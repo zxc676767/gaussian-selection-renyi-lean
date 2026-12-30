@@ -1,6 +1,6 @@
 # Gaussian selection and Rényi entropy in Lean
 
-This is a verified subset of a larger research project. It covers seven lemmas, listed below by their working manuscript numbers. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+This is a verified subset of a larger research project. It covers seven lemmas and one theorem, listed below by their working manuscript numbers. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -9,10 +9,13 @@ This is a verified subset of a larger research project. It covers seven lemmas, 
 | 8 | Binary test | [BinaryTest.lemma8](BinaryTest.lean) |
 | 9 | Sign of the third central moment | [Selection.lemma9](SkewSign.lean) |
 | 10 | Normal ratios | [Selection.lemma10](NormalRatios.lean) |
+| 19 | Bounds on exceptional laws, uniqueness at high entropy, and stabilization up to zero coordinates | [Rank limits](Rank8Global.lean), [large-entropy minimum](Rank8Min.lean), [maximizer](Rank8Max.lean) and [stabilization](Rank8Stable.lean) |
 | 195 | Monotonicity and limiting values of an envelope | [Selection.lemma195](TiltHull.lean) |
 | 197 | Curvature on the offset hull | [Selection.lemma197](FisherHull.lean) |
 
-The import closure contains 160 proof modules with 897 named theorem and lemma declarations. Many are intermediate implications. When a helper assumes a bound, its proof establishes the implication only. The full finite-dimensional classification, the sharp transition, the unrestricted three-level and two-level results, and the full set of integral certificates are outside the claims of this release. No claim of priority is made.
+For item 19 take a positive entropy level for the full-support maximum. At entropy zero all feasible laws are point masses. The exceptional cases in [Rank8Global](Rank8Global.lean) are expressed by excluding the endpoint patterns. The rank threshold uses [the expectation formula](Rank8Expectation.lean) and [the integer maximum](Rank8Index.lean). The stabilization result matches every minimizing law across dimensions by a bijection of the positive coordinates.
+
+The import closure contains 304 proof modules with 1496 named theorem and lemma declarations. Many are intermediate implications. When a helper assumes a bound, its proof establishes the implication only. The full finite-dimensional classification, the sharp transition, the unrestricted three-level and two-level results, and the full set of integral certificates are outside the claims of this release. No claim of priority is made.
 
 ## Reproduce
 
