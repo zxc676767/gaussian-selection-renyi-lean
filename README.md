@@ -7,7 +7,7 @@
 
 [Windows x64 助算说明与分片包](WORKER.md) · [Source kit for one additional worker](cert8-worker.zip)
 
-The Lean code is a verified subset of a larger research project. The table lists nine lemmas and three theorems by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. The table lists fourteen results by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -19,7 +19,9 @@ The Lean code is a verified subset of a larger research project. The table lists
 | 19 | Bounds on exceptional laws, uniqueness at high entropy, and stabilization up to zero coordinates | [Rank limits](Rank8Global.lean), [large-entropy minimum](Rank8Min.lean), [maximizer](Rank8Max.lean) and [stabilization](Rank8Stable.lean) |
 | 21 | At most three positive levels at fixed-face stationary points and multiplicities at local extrema for every order above one | [Selection.theorem21](Full10Closed.lean) |
 | 140 | Largest third moment for monotone Gaussian contractions at fixed variance | [Selection.lemma140](Clip10All.lean) |
+| 194 | Strict weighted four-offset comparison at β ≥ 0.23 | [Selection.lemma194](Bound11Closed.lean) |
 | 195 | Monotonicity and limiting values of an envelope | [Selection.lemma195](TiltHull.lean) |
+| 196 | Triple-mean comparison, secants with ties, and the two-level property at α ≥ 1.25 | [Selection.lemma196](Quarter11Final.lean) |
 | 197 | Curvature on the offset hull | [Selection.lemma197](FisherHull.lean) |
 | 209 | Strict differential inequality on normalized rays for mean score at most five | [Selection.theorem209](Full10Closed.lean) |
 | 215 | Strict convexity and a four-zero bound for normal ratios | [Selection.lemma215](Wr9Finish.lean) |
@@ -42,15 +44,23 @@ For m ≤ 5, [Act9Power](Act9Power.lean) proves a truncated-power form almost ev
 
 For the precise class see [Cap10Law](Cap10Core.lean). The logarithm of the weight is concave as a function of log Φ(t − x) on the interior where it is finite. A [simultaneous change in offset and weight](Slide10Exclude.lean) rules out all exponents greater than one in the density at a global maximum. The [reduction](Slide10Reduction.lean) proves that strict negativity on normalized rays with exponent one is equivalent to a uniform negative bound for the full class. In particular [the uniform inequality](Full10Closed.lean) applies to the entire [power family](Whole10Powers.lean) with density proportional to ω(t) Φ(t − x)ᵏ on any upper ray or the whole line, all real k ≥ 1, x ≥ 0 and m ≤ 5.
 
-Let β = α − 1. At a fixed-face local minimum there are at most two distinct positive masses when β ≤ 1/70, when α ≥ 24/17, or when the entropy h ≥ 53.5 in natural units. The [order-dependent bound](Curve10RefWindow.lean) is stronger and includes all global ties above its closed entropy threshold. For β ≥ 1/37 and h ≥ 53.5 the [minimizing orbit](Curve10RefExact.lean) is unique and its support has size ⌈exp h⌉. For 1.1 ≤ α ≤ 1.25, a [three-level local minimum](Curve10FinalRegion.lean) would require exactly three positive entries and entropy strictly between the [binary entropy with odds exp(2)](Binary10Ratio.lean) and log 3. In both complementary closed entropy ranges, [the orbit test](Full10Closed.lean) includes ties. The all-order two-level claim remains open in this formalization.
+## Sharp threshold and finite-dimensional extrema
 
-The [three-label local secant test](Sharp9Lower.lean) holds exactly at orders α ≥ 2 − 4/(3√3) among α > 1. This statement concerns a neighborhood of equal offsets with positive span. Two offsets may coincide. The [explicit radius](Sharp10Radius.lean) is 1/200. [Further global implications](Sharp10Join.lean) require Sharp10Matched, a list of 53 block equalities. The 209 integer comparisons with candidate inputs have been checked. This snapshot leaves the equalities to the actual quadrature sums as explicit hypotheses. It does not assert the global secant comparison unconditionally.
+Write β = α − 1 > 0 and use natural logarithms. P has the smallest feasible support and all but at most one of its positive masses are equal maxima. Q has full support at positive entropy and all but at most one mass are equal minima. Uniqueness here is up to permutation.
+
+[Selection.gaussian_bound11_threshold](Bound11Closed.lean) proves that P minimizes at all feasible levels in all dimensions exactly for α ≥ 2 − 4/(3√3). The same threshold characterizes Q maximizing at all positive entropy levels in all dimensions. [Below the threshold](Bound11Failure.lean) both assertions fail in dimension three in an explicit interval just below log 3. [The integral proof](Step11Closed.lean) checks all 53 groups for the sharp three-label test. The compact margin is bounded below by x²/10¹⁶, with equality at zero. [The four-label comparison](Slide11Closed.lean) uses 189 intervals and [the triple-mean comparison](Quarter11Closed.lean) uses 14. These proofs do not assume the separate angular grid.
+
+[The orbit tests](Orbit11Quadrature.lean) characterize all optimizers by multiplicities and integrals at every finite dimension and order α > 1. These are exact criteria. They do not bound the cost of evaluating the integrals or deciding equality of real values. [Additional uniqueness results](Bound11Final.lean) hold for α ≥ 1.23 outside the three-label transition.
+
+[At a fixed-face local minimum](Inter11Class.lean) with 1 < α ≤ 1.25, three distinct positive masses require exactly three positive entries. The proof excludes the [interior curvature failure](Inter11End.lean). Every putative three-level local minimum must have 1 + 1/14 < α < 2 − 4/(3√3) − 4.5 × 10⁻¹⁴. [The remaining test](Triad11Closed.lean) is a sufficient system of four strict inequalities for a one-variable integral with two price gaps. [The scalar domain](Focus11Box.lean) requires their sum to lie in (0.006, 4), the smallest mass to exceed 0.001 and the middle to smallest log ratio to be below 6. [The global two-level question](Sweep11Closed.lean) is equivalent to vanishing of a specified sum of three nonnegative integrals. Neither scalar test is claimed here.
+
+[The minimum recursion](List11Closed.lean) propagates all winning support sizes, including ties, by comparing one new candidate each time the dimension increases from n ≥ 3 at fixed 0 < h ≤ log n. Only the starting three-dimensional case can require a three-level candidate. [An explicit stopping bound](Stable11Closed.lean) holds uniformly for α ≥ a > 1 and 0 < e ≤ h ≤ log k. The [auxiliary margin](Bound11Ray.lean) is negative on the ray x ≤ −8, so its compact sign test cannot be extended to the whole real line.
 
 ## Proof and audit scope
 
 The proof of the zero bound differentiates along the Gaussian curve, eliminates the leading terms in three polynomial identities, and checks the resulting univariate signs with exact integer arithmetic in the kernel. See [the propagation argument](Cross9Step.lean), [the sign certificates](Wr9Mark.lean), and [Rolle’s theorem applied to the ratios](Wr9Zeros.lean). The general Wronskian framework is classical. See also [Novaes and Torregrosa](https://www.sciencedirect.com/science/article/pii/S0022247X16306813).
 
-The import closure contains 989 proof modules with 7288 named theorem and lemma declarations. Many are intermediate implications. When a helper assumes a bound, its proof establishes the implication only. The full finite-dimensional classification, the sharp transition, the unrestricted two-level result, and the full set of integral certificates are outside the claims of this release. No claim of priority is made.
+The import closure contains 1651 proof modules with 26106 named theorem and lemma declarations. Many are intermediate implications. When a helper assumes a bound, its proof establishes the implication only. The unrestricted low-order two-level theorem for minima, per-dimension asymptotics and an independent angular grid of certificates remain outside this release. No claim of priority is made.
 
 ## Reproduce
 
