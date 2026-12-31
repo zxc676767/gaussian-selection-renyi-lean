@@ -5,6 +5,8 @@
 > Only selected results have been verified. The full text has not undergone peer review.  
 > **研究预印本，尚未完全形式化。** 下表列出已逐项对照的结果。全文仍需独立审查。
 
+[Windows x64 助算说明与分片包](WORKER.md) · [Source kit for one additional worker](cert8-worker.zip)
+
 The Lean code is a verified subset of a larger research project. The table lists nine lemmas and three theorems by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
