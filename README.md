@@ -1,6 +1,11 @@
 # Gaussian selection and Rényi entropy in Lean
 
-This is a verified subset of a larger research project. The table lists nine lemmas and three theorems by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+> **Research preprint · Partial Lean formalization**  
+> [Read the 416-page manuscript](PowerBounds.pdf) · [Scope and limitations](PREPRINT.md)  
+> Only selected results have been verified. The full text has not undergone peer review.  
+> **研究预印本，尚未完全形式化。** 下表列出已逐项对照的结果。全文仍需独立审查。
+
+The Lean code is a verified subset of a larger research project. The table lists nine lemmas and three theorems by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
