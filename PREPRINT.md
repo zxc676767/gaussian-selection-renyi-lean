@@ -14,6 +14,8 @@ The paper studies random maxima, Gaussian selection and extremal distributions a
 
 ## What the Lean code establishes
 
+The [angular certificate](Cert8Closed.lean) now covers 11,904 node tests. The [associated results](Cert8Application.lean) include the two-level conclusion for `PriceSolution` with α ≥ 1.23 and at least four positive coordinates. See the [verification record](FORMALIZATION.md) for the distinction between this grid and the supplementary calculations on pages 417–421.
+
 Use the [current table of verified statements](README.md) to match manuscript numbers to Lean declarations. The formal hypotheses and conclusions are in those declarations. A check of a special case, a reduction or a necessary condition covers only that statement. A successful build of the repository does not certify every assertion in the PDF.
 
 In particular, the unrestricted two-level assertion for low-order minima in Theorem 180 and the full three-label exclusion in Theorem 198 still require verification. The text retains the proposed proofs for scrutiny.
@@ -21,6 +23,8 @@ In particular, the unrestricted two-level assertion for low-order minima in Theo
 The manuscript discloses AI assistance from OpenAI Codex. It has not undergone independent peer review. No claim of publication priority or journal acceptance is made. Corrections with page numbers and explicit mathematical objections are welcome.
 
 ## 阅读说明
+
+[角向证书及合并定理](FORMALIZATION.md)已通过 Lean 核验。上述 11,904 项属于角向网格，与第 417–421 页的三标签补充计算分别统计。
 
 第 355 页标记的乘积估计有误，第 417–418 页给出替代证明，第 419–421 页给出独立的二阶变分检验。随附的 Lean 代码已检查整数表中的不等式，积分到表格的推导尚未完全形式化。
 

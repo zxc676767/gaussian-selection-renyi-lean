@@ -1,0 +1,6 @@
+declaration_in_Selection	axioms
+cert8_closed	Classical.choice, Quot.sound, propext
+cert8_grid_final	Classical.choice, Quot.sound, propext
+PriceSolution.cert8_at_most_two	Classical.choice, Quot.sound, propext
+cert8_all_columns	Classical.choice, Quot.sound, propext
+cert8_all_residuals	Classical.choice, Quot.sound, propext

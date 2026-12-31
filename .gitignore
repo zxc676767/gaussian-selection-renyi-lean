@@ -1,3 +1,11 @@
 .lake/
 *.olean
 *.ilean
+*.olean.*
+*.ilean.*
+*.c.o
+*.trace
+__pycache__/
+results.zip
+handoff-private.zip
+tailState/

@@ -7,7 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
-[Windows x64 助算说明与分片包](WORKER.md) · [Source kit for one additional worker](cert8-worker.zip)
+## Angular residuals verified in Lean
+
+**All 11,904 residual checks passed.** The [joint theorem](Cert8Closed.lean) proves `Selection.cert8_closed : zoneCoeff31`. The [full residual bound](Cert8Residuals.lean) is available as `Selection.cert8_all_residuals : Cert8Tight`. It bounds the absolute error of every cosine fit at every angular node by $10^{-35}$. The [coefficient conclusion](ZoneIndices.lean) covers 31 × 8,193 normalized coefficients, each at least $10^{-18}$.
+
+[Download the standalone Lean sources](cert8-replay.zip) · [Residual intervals (TSV)](Cert8Residuals.tsv) · [Axiom report](Cert8Audit.tsv) · [核验方法与形式化进度](FORMALIZATION.md)
+
+The [application theorems](Cert8Application.lean) establish the grid tests throughout [−3, 3]. For a `PriceSolution` with α ≥ 1.23 and at least four positive coordinates, the positive probabilities take at most two distinct values. The low-order three-label case remains open in this formalization.
+
+**384 列、每列 31 项均已通过，其中 58 列由辅助设备完成。** 合并定理已在主设备编译通过。原[分片任务](WORKER.md)已结束。逐项区间表供查阅，Lean 证明不依赖导出表。
+
+## Manuscript correspondence
 
 The Lean code is a verified subset of a larger research project. The table lists fourteen results by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
@@ -66,7 +76,7 @@ A [standalone source archive](sharp10-replay.zip) includes the original calculat
 
 The proof of the zero bound differentiates along the Gaussian curve, eliminates the leading terms in three polynomial identities, and checks the resulting univariate signs with exact integer arithmetic in the kernel. See [the propagation argument](Cross9Step.lean), [the sign certificates](Wr9Mark.lean), and [Rolle’s theorem applied to the ratios](Wr9Zeros.lean). The general Wronskian framework is classical. See also [Novaes and Torregrosa](https://www.sciencedirect.com/science/article/pii/S0022247X16306813).
 
-The import closure contains 1651 proof modules with 26106 named theorem and lemma declarations. Many are intermediate implications. When a helper assumes a bound, its proof establishes the implication only. The unrestricted low-order two-level theorem for minima, per-dimension asymptotics and an independent angular grid of certificates remain outside this release. No claim of priority is made.
+The default `Audit` target covers 1,651 proof modules with 26,106 named theorem and lemma declarations. The optional `Angular` target adds 349 modules and reuses 376 modules from the default target. Many are intermediate implications. When a helper assumes a bound, its proof establishes the implication only. The unrestricted low-order two-level theorem for minima and per-dimension asymptotics remain outside the verified subset. No claim of priority is made.
 
 ## Reproduce
 
@@ -79,4 +89,21 @@ lake build
 lake env lean -DwarningAsError=true AxiomAudit.lean
 ```
 
-[AxiomAudit.lean](AxiomAudit.lean) imports the entire subset and prints the axiom dependencies of every named result. A local audit of every declaration in disjoint batches on a clean project build found only *propext*, *Classical.choice* and *Quot.sound* across these declarations. No external quadrature computations are needed to check this subset.
+[AxiomAudit.lean](AxiomAudit.lean) imports the default subset and prints the axiom dependencies of every named result in that subset. A local audit of every declaration in disjoint batches on a clean project build found only *propext*, *Classical.choice* and *Quot.sound* across these declarations. No external quadrature computations are needed to check this subset.
+
+### Optional angular calculation
+
+From the same checkout, after fetching the pinned dependencies, run the following commands. These checks can take many hours. The default build target is unchanged.
+
+```sh
+lake build Angular
+lake env lean -DwarningAsError=true Cert8Closed.lean
+lake env lean -DwarningAsError=true Cert8Residuals.lean
+lake env lean -DwarningAsError=true Cert8Application.lean
+```
+
+The [standalone archive](cert8-replay.zip) contains the 724 source modules for the joint theorem and its two applications, with build instructions and a checksum manifest. Unpack it into a separate empty directory. Its SHA-256 is `7e604705d47d4f9fd7550c5c66d6ac9cf84f6560efef4351f107de2aa18dfc5a`. The repository also includes the direct residual statement in `Cert8Residuals.lean`.
+
+The completed run used staged builds on two Windows x64 machines. The primary machine regenerated the 58 returned sources, replayed their integer checks, compared the toolchain and file digests, checked the types and axiom dependencies of the imported declarations, and compiled the joint theorem. Compiled files are excluded. The full clean rebuild is still in progress.
+
+The [optional Python exporter](export_cert8.py) replays the interval arithmetic and checks the TSV byte for byte. In each row, multiply the two integer endpoints by $10^{-100}$ to recover the interval for the grid value minus its cosine fit. The table itself is an external export. Use the Lean declarations for the formal bounds.
