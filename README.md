@@ -1,9 +1,11 @@
 # Gaussian selection and Rényi entropy in Lean
 
 > **Research preprint · Partial Lean formalization**  
-> [Read the 416-page manuscript](PowerBounds.pdf) · [Scope and limitations](PREPRINT.md)  
+> [Read the 421-page manuscript](PowerBounds.pdf) · [Scope and limitations](PREPRINT.md)  
 > Only selected results have been verified. The full text has not undergone peer review.  
 > **研究预印本，尚未完全形式化。** 下表列出已逐项对照的结果。全文仍需独立审查。
+
+**Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
 [Windows x64 助算说明与分片包](WORKER.md) · [Source kit for one additional worker](cert8-worker.zip)
 

@@ -1,8 +1,14 @@
 # Sharp power bounds for random maxima and Gaussian likelihoods
 
-[Open the research preprint (PDF, 416 pages)](PowerBounds.pdf)
+[Open the research preprint (PDF, 421 pages)](PowerBounds.pdf)
 
-**This is a working manuscript. Lean formalization is incomplete.** The manuscript is dated 30 December 2026. The public copy carries a notice above the original title. The page and result numbers are unchanged.
+**This is a working manuscript. Lean formalization is incomplete.** The manuscript is dated 30 December 2026. The public copy carries a notice above the original title. Pages 1–416 retain their original numbering. Links on pp. 1 and 355 point to the supplement.
+
+## Correction and verification
+
+The product on page 355 is 2.21184 × 10²⁰, above the stated 10¹⁸ bound. The replacement on pp. 417–418 uses a single complex disk to handle all ties simultaneously. A separate inverse-Hessian test and its computation are on pp. 419–421. The PDF marks the superseded paragraph.
+
+The [three-label replay](three-label-replay.zip) includes the five-page LaTeX supplement, two external numerical computations and a self-contained Lean project for the table. Its SHA-256 digest is `174bfa77fd98ad8d7be20c13fd1caa3c6cbc9a74d7126be29ce5032a8aa636fd`. Lean checks the recorded cell margins. The proof that the integrals produce the entries still requires formalization.
 
 The paper studies random maxima, Gaussian selection and extremal distributions at fixed Rényi entropy. Its claims include computer-assisted arguments using interval arithmetic. The PDF records the state of the manuscript when written. Some supporting calculations and scripts described there are outside this repository.
 
@@ -16,6 +22,8 @@ The manuscript discloses AI assistance from OpenAI Codex. It has not undergone i
 
 ## 阅读说明
 
+第 355 页标记的乘积估计有误，第 417–418 页给出替代证明，第 419–421 页给出独立的二阶变分检验。随附的 Lean 代码已检查整数表中的不等式，积分到表格的推导尚未完全形式化。
+
 这是供讨论的研究预印本，尚未完成全篇 Lean 形式化。论文中的形式化进度反映写作时的情况。请以[仓库首页的核对表](README.md)和具体 Lean 声明为准。部分论证依赖区间算术，文中提到的辅助计算及脚本未全部随附。第 180 项低阶极小值的两值结论和第 198 项三标签排除仍需完整核验。本文使用了 OpenAI Codex，未经独立同行评审，也未确认首创性。
 
-The SHA-256 digest of the public PDF is `f7cbd394a9e96e8e8e304d980982ad63d8afb29f3e2efec19ece3fe717897c0d`.
+The SHA-256 digest of the public PDF is `4cc819896a7a2dc40607a9f0ed548c61f1efec06ceb74157da221d0acf4f7e0c`.
