@@ -5,7 +5,42 @@
 > Only selected results have been verified. The full text has not undergone peer review.  
 > **研究预印本，尚未完全形式化。** 下表列出已逐项对照的结果。全文仍需独立审查。
 
-**Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
+**Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
+
+## Theorem 198 · both endpoint inequalities and the diagonal exclusion
+
+[Selection.diagonal17_endpoints and PriceSolution.diagonal17_exclude](Diagonal17Conclusion.lean) close the numerical premise of the diagonal argument. The proof uses three strictly ordered positive masses, support size three, a price solution, the affine power stationarity equation with positive coefficient and the single specified diagonal test. It works for $\alpha>1$ without assuming local minimality. The theorem excludes that combination of hypotheses. It makes no assertion of nonexistence from stationarity alone.
+
+For $0<x\le371/192$, $y>0$, $x+y\le385/96$ and $1/8\le t\le1/4$ the [enlarged region estimate](Diagonal18Cells.lean) gives
+
+$$d_{16}(x,y,t)> 0.0000023\,(xy(x+y))^2.$$
+
+Here $d_{16}$ denotes `d16Kernel`. This includes both endpoints. On the original triangle, the [minimum is at an endpoint](Diagonal18Full.lean). See also the [strict interpolation gain](Diagonal18Gain.lean) and [first quantitative bounds](Diagonal17Unconditional.lean).
+
+The proof uses a separate 20,539-site grid, 41,078 endpoint comparisons, 61,617 integer products, 1,136 vector identities, 1,792 weights and 124,416 direct CDF samples. The full sample and weight audit checks 17,751 declarations. The [dependency check](Probe17EndGraph.lean) traces 31,961 required dependencies for endpoint positivity and 31,960 for the three-label exclusion.
+
+### Replaying the diagonal proof
+
+The [standalone builder](make_diagonal17.py) reconstructs the 423 inputs from the tracked tables and sources. [Source manifest](Diagonal17Sources.tsv) · [Sample and conclusion audit digests](Diagonal17Counts.tsv). Python 3.11 or later suffices to reconstruct the inputs. Use Lean 4.16.0 and the pinned Mathlib version for the proof run. From the repository root, with a new output directory, run
+
+```text
+python make_diagonal17.py
+lake build Grid17Joined Word17Connect Chunk17Vector Fx17Final Diagonal17Quantitative Run18Applications Run18Bonus Run18CellRegion
+lake env python make_diagonal17.py diagonal-check --replay
+```
+
+The final command is a long computation. The generated modules are separate from the standard Lake targets. The local checks used batched Lean processes. All 423 regenerated inputs were compared byte for byte with those runs. Source reconstruction alone does not check proofs.
+
+## Corollary 38 · largest reversal
+
+The supremum over support ratios is [attained](Run18DropSet.lean). The [uniform law](Run18DropUniform.lean) proves
+$2\beta\log\mathcal D_n=\min(T,z^\dagger)-\min(T,z_*)+o(1)$ for $T=2\beta\log n$, including all ties at the two prescribed entropy levels. For $0<c<z^\dagger-z_*$, the [least dimension](Run18DropResult.lean) admitting a ratio at least $\exp(c/(2\beta))$ exists for all sufficiently small $\beta>0$ and satisfies $2\beta\log n_c\to z_*+c$.
+
+[Threshold comparison](Run18DropThreshold.lean) · [mesh error](Run18DropFirst.lean) · [26 declarations](LargestDrop18.tsv) · [audit](LargestDrop18Audit.lean). Run `lake build LargestDrop18` and `lake env lean LargestDrop18Audit.lean`.
+
+### Reading earlier progress entries
+
+The dated or intermediate checks below retain their original hypotheses. Older descriptions of open steps for items 37 and 198 are superseded by the statements linked above.
 
 ## Theorem 37 · uniform support law
 
@@ -705,7 +740,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 25 whose statements are covered. Another 48 have checks for part of the argument or for special cases. The other 142 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 27 whose statements are covered. Another 47 have checks for part of the argument or for special cases. The other 141 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -719,6 +754,7 @@ The Lean code is a verified subset of a larger research project. Of the 215 manu
 | 35 | Lower profile, support and largest atom, exceptional entropy | [finite and infinite scales](Run18FloorProfiles.lean) · [threshold](Run18FloorStar.lean) |
 | 36 | Largest exceptional support and uniform realization at the prescribed levels | [limits](Run18RareResult.lean) · [uniform estimate](Run18RareUniform.lean) |
 | 37 | Uniform support law, shape of the support curve and limiting minimum | [uniform](Run18LawUniform.lean) · [curve](Run18LawProfile.lean) · [minimum](Run18CrestResult.lean) |
+| 38 | Largest support reversal, prescribed levels and least dimension for a fixed exponent | [maximum](Run18DropUniform.lean) · [first dimension](Run18DropResult.lean) |
 | 44 | Exclusion at large gaps, via the stronger result for all positive gaps | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 45 | Compact gap exclusion by the same fixed-face argument | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 51 | Fixed-face exclusion for all positive middle multiplicities | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
@@ -731,6 +767,7 @@ The Lean code is a verified subset of a larger research project. Of the 215 manu
 | 195 | Monotonicity and limiting values of an envelope | [Selection.lemma195](TiltHull.lean) |
 | 196 | Triple-mean comparison, secants with ties, and the two-level property at α ≥ 1.25 | [Selection.lemma196](Quarter11Final.lean) |
 | 197 | Curvature on the offset hull | [Selection.lemma197](FisherHull.lean) |
+| 198 | Stationarity contradicts the single diagonal test for three ordered positive labels | [exclusion](Diagonal17Conclusion.lean) · [numerical replay](make_diagonal17.py) |
 | 209 | Strict differential inequality on normalized rays for mean score at most five | [Selection.theorem209](Full10Closed.lean) |
 | 211 | Grouping, the sharp Shannon constant with all equality cases, and the single-group bound | [Grouping](Run18MixAppend.lean), [sharp bound](Run18MixSharp.lean), [one group](Run18BinarySingle.lean) |
 | 215 | Strict convexity and a four-zero bound for normal ratios | [Selection.lemma215](Wr9Finish.lean) |
@@ -739,7 +776,7 @@ For item 19 take a positive entropy level for the full-support maximum. At entro
 
 For item 21, [stationarity](Full10Stationary.lean) uses two-sided differentiable feasible paths in the positive face. The [multiplicity statements](Full10Levels.lean) concern distinct positive probabilities. A three-level local maximum has a single middle entry. A three-level local minimum has a single entry at each extreme, and a two-level local minimum has at least one singleton. The full-order proof uses kernel-checked interval arithmetic. For 1 < α ≤ 36/35, [a separate argument](Full10Direct.lean) avoids the 161 cutoff integrals. It does not formalize a separate purely analytic derivation over the entire low-order interval in the manuscript.
 
-For item 180 (p. 330), the local theorem holds for every order above one, without a stationarity assumption. It implies the statement on stationary points in the manuscript. Theorem 198 (p. 352) asks for a contradiction under stationarity and the diagonal condition alone. [The diagonal reduction](D16Window.lean) leaves two positivity checks open in this formalization.
+For item 180 (p. 330), the local theorem holds for every order above one, without a stationarity assumption. It implies the statement on stationary points in the manuscript. Theorem 198 (p. 352) asks for a contradiction under stationarity and the diagonal condition alone. The [two endpoint bounds](Diagonal17Conclusion.lean) now close the [diagonal reduction](D16Window.lean).
 
 For item 209, take the density proportional to ω(t) Φ(t − x) on a right ray or on the real line, with x ≥ 0 and ω = φ/Φ. Write m = E(t + ω), Q = E(ω″/ω), R = E(−ω‴/ω). If m ≤ 5, the conclusion is R + mQ − 2Q²/m < 0. The [finite comparison](Arc10Grid.lean) uses sixteen intervals. The [quadrature bound](Quad10Rule.lean) includes truncation and integration error. The 161 integral signs are checked in 2,576 panels, with 64 nodes each. [The final assembly](Quad10Closed.lean) uses all 40 groups and the initial integral. No external numeric oracle is assumed.
 

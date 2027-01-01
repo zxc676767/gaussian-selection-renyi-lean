@@ -14,7 +14,7 @@ The paper studies random maxima, Gaussian selection and extremal distributions a
 
 ## What the Lean code establishes
 
-On page 330, [Theorem 180](Fill15Paper.lean) now has a complete statement in Lean. The proof uses the stronger [local result](Fill15Final.lean). This does not settle the separate diagonal assertion on page 352.
+On page 330, [Theorem 180](Fill15Paper.lean) now has a complete statement in Lean. The proof uses the stronger [local result](Fill15Final.lean). The separate [diagonal assertion on page 352](Diagonal17Conclusion.lean) now has a complete proof via a new 20,539-site grid. Use the [standalone replay](make_diagonal17.py) described in the [README](README.md) for this computation.
 
 The [angular certificate](Cert8Closed.lean) now covers 11,904 node tests. The [associated results](Cert8Application.lean) include the two-level conclusion for `PriceSolution` with α ≥ 1.23 and at least four positive coordinates. See the [verification record](FORMALIZATION.md) for the distinction between this grid and the supplementary calculations on pages 417–421.
 
@@ -28,8 +28,8 @@ The manuscript discloses AI assistance from OpenAI Codex. It has not undergone i
 
 [角向证书及合并定理](FORMALIZATION.md)已通过 Lean 核验。上述 11,904 项属于角向网格，与第 417–421 页的三标签补充计算分别统计。
 
-第 355 页标记的乘积估计有误，第 417–418 页给出替代证明，第 419–421 页给出独立的二阶变分检验。随附的 Lean 代码已检查整数表中的不等式，积分到表格的推导尚未完全形式化。
+第 355 页标记的乘积估计有误，第 417–418 页给出替代证明，第 419–421 页给出独立的二阶变分检验。旧补充包中的 Lean 代码只检查了整数表的不等式，独立的新网格已验证积分误差和表格之间的关系。
 
-这是供讨论的研究预印本，尚未完成全篇 Lean 形式化。论文中的形式化进度反映写作时的情况。请以[仓库首页的核对表](README.md)和具体 Lean 声明为准。部分论证依赖区间算术，文中提到的辅助计算及脚本未全部随附。[第 180 项](Fill15Paper.lean)的两项结论已通过 Lean。第 198 项仅凭驻点和对角条件排除三标签的更强断言仍需完整核验。本文使用了 OpenAI Codex，未经独立同行评审，也未确认首创性。
+这是供讨论的研究预印本，尚未完成全篇 Lean 形式化。论文中的形式化进度反映写作时的情况。请以[仓库首页的核对表](README.md)和具体 Lean 声明为准。部分论证依赖区间算术，文中提到的辅助计算及脚本未全部随附。[第 180 项](Fill15Paper.lean)的两项结论已通过 Lean。[第 198 项](Diagonal17Conclusion.lean)仅凭驻点和单个对角条件排除三标签的结论已由独立的新网格证明，复核命令见[仓库首页](README.md)。本文使用了 OpenAI Codex，未经独立同行评审，也未确认首创性。
 
 The SHA-256 digest of the public PDF is `4cc819896a7a2dc40607a9f0ed548c61f1efec06ceb74157da221d0acf4f7e0c`.

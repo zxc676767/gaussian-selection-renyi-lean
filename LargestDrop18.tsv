@@ -1,0 +1,27 @@
+declaration	module	line	axioms
+Selection.Drop18Window.bound	Run18DropCompare.lean	25	Classical.choice, Quot.sound, propext
+Selection.Drop18Window.comparison	Run18DropCompare.lean	14	Classical.choice, Quot.sound, propext
+Selection.Drop18Window.first	Run18DropFirst.lean	12	Classical.choice, Quot.sound, propext
+Selection.Drop18Window.lower	Run18DropWindow.lean	29	Classical.choice, Quot.sound, propext
+Selection.Drop18Window.necessary	Run18DropThreshold.lean	21	Classical.choice, Quot.sound, propext
+Selection.Drop18Window.sample	Run18DropCompare.lean	20	Classical.choice, Quot.sound, propext
+Selection.Drop18Window.sufficient	Run18DropThreshold.lean	35	Classical.choice, Quot.sound, propext
+Selection.drop18_finish	Run18DropLevels.lean	35	Classical.choice, Quot.sound, propext
+Selection.drop18_finite	Run18DropSet.lean	18	Classical.choice, Quot.sound, propext
+Selection.drop18_first_bound	Run18DropResult.lean	11	Classical.choice, Quot.sound, propext
+Selection.drop18_first_limit	Run18DropResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.drop18_iff	Run18DropThreshold.lean	17	Classical.choice, Quot.sound, propext
+Selection.drop18_leading	Run18DropShape.lean	37	Classical.choice, Quot.sound, propext
+Selection.drop18_log	Run18DropSet.lean	35	Classical.choice, Quot.sound, propext
+Selection.drop18_max	Run18DropSet.lean	38	Classical.choice, Quot.sound, propext
+Selection.drop18_mid	Run18DropLevels.lean	12	Classical.choice, Quot.sound, propext
+Selection.drop18_nonneg	Run18DropShape.lean	15	Classical.choice, Quot.sound, propext
+Selection.drop18_pos	Run18DropCompare.lean	10	Classical.choice, Quot.sound, propext
+Selection.drop18_ratio	Run18DropUpper.lean	13	Classical.choice, Quot.sound, propext
+Selection.drop18_ready	Run18DropWindow.lean	24	Classical.choice, Quot.sound, propext
+Selection.drop18_realized	Run18DropSet.lean	26	Classical.choice, Quot.sound, propext
+Selection.drop18_shape	Run18DropShape.lean	25	Classical.choice, Quot.sound, propext
+Selection.drop18_start	Run18DropLevels.lean	16	Classical.choice, Quot.sound, propext
+Selection.drop18_top	Run18DropShape.lean	18	Classical.choice, Quot.sound, propext
+Selection.drop18_uniform	Run18DropUniform.lean	10	Classical.choice, Quot.sound, propext
+Selection.drop18_upper	Run18DropUpper.lean	20	Classical.choice, Quot.sound, propext

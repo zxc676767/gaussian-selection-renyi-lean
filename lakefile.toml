@@ -611,3 +611,11 @@ roots = [
   "Run18LawCompact", "Run18LawPlan", "Run18LawCases", "Run18LawError", "Run18LawLimit",
   "Run18LawUniform", "Run18LawProfile", "UniformLaw18Audit"
 ]
+
+[[lean_lib]]
+name = "LargestDrop18"
+roots = [
+  "Run18DropShape", "Run18DropLevels", "Run18DropUpper", "Run18DropWindow", "Run18DropSet",
+  "Run18DropCompare", "Run18DropThreshold", "Run18DropFirst", "Run18DropUniform", "Run18DropResult",
+  "LargestDrop18Audit"
+]
