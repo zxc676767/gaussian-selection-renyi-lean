@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Second-order value at a fixed Rényi level
+
+Write $n=m+1$, $K_n=\sqrt{2\log n}$, $k=K_m$, $R=\exp((1-\alpha)h/\alpha)$ and $G(x)=\varphi(\Phi^{-1}(x))$. Let $M_n$ be the maximum of the independent Gaussian selection width at entropy $h$. For every fixed $\alpha>1$ and $h>0$, the following limit refines the fixed-level expansion in Theorem 17.
+
+$$\lim_{m\to\infty}\frac{k}{\log k}\bigl[M_{m+1}-(1-R)K_{m+1}-G(R)\bigr]=-(1-R).$$
+
+[Lean statements](Run18ValueLimit.lean) · [finite residual](Run18ValueResidual.lean) · [limit of its bound](Run18ValueDecay.lean). The dimension parameter in the correction is $m=n-1$.
+
+There is also a [finite estimate](Run18ValueEffective.lean) with no unknown head mass. Assume $m\ge2$, $k\ge1$, $\alpha>1$, $0<h<\log n$ and $(\alpha-1)^2\log n\ge0.92$. Set $L=\sqrt{k^2-2\log k}$ and $D=m^{1-\alpha}/R^{\alpha-1}$. Then
+
+$$\left|M_n-(1-R)L-G(R)\right|\le\frac{\sqrt{2\pi}}{k}+D\left(k+\frac{G(R)}R+\frac{G(R)}{1-R}\right).$$
+
+For a law with one large mass $b$ and $m$ equal positive smaller masses, [the first error term alone](Run18ValueError.lean) suffices for its width with $b$ in place of $R$, assuming only $m\ge2$. The proof bounds the deficit of a shifted maximum by integrating a product-cdf estimate. The remaining assertions of Theorem 17 are tracked separately. [42 declarations](ValueExpansion18.tsv).
+
 ## A necessary condition at entropy log 2
 
 Let $n\ge3$, $m=n-1$, $k=\sqrt{2\log m}$, $\lambda=1/(\sqrt\pi\log 2)$ and $c=1/\sqrt{2\pi}$. At entropy $\log 2$, a maximizer with one larger and $m$ equal smaller positive masses can exist at order $\alpha>1$ only if, for **every** $z\ge0$,

@@ -526,3 +526,13 @@ roots = [
   "Run18BarrierLog", "Run18BarrierSpeed", "Run18BarrierConstant", "Run18BarrierLimit", "Run18BarrierExclude",
   "Run18BarrierReciprocal", "OrderObstruction18Audit"
 ]
+
+[[lean_lib]]
+name = "ValueExpansion18"
+roots = [
+  "Run18ValueDeficit", "Run18ValueSlope", "Run18ValueTail", "Run18ValueIntegral", "Run18ValueShape",
+  "Run18ValueCompare", "Run18ValueScale", "Run18ValueControl", "Run18ValueSandwich", "Run18ValueError",
+  "Run18ValueMax", "Run18ValueChord", "Run18ValueMove", "Run18ValueRatio", "Run18ValueEffective",
+  "Run18ValueStep", "Run18ValueResidual", "Run18ValueSpeed", "Run18ValueDecay", "Run18ValueLimit",
+  "ValueExpansion18Audit"
+]
