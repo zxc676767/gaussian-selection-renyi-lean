@@ -7,6 +7,24 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 17 and sharp Gaussian selection
+
+[Theorem 17](Run18OrdersTotal.lean) combines [the independent case](Run18OrdersStatement.lean) with the selection result below. It covers full support of maximizers, the universal order boundary with strict reversal in dimension three below it, the all-level threshold in each dimension, its limiting constant and the fixed positive entropy expansion. The two endpoint entropies are handled separately. [The selection threshold](Run18OrdersGaussian.lean) is the same. Strictly above it there are exactly $n$ maximizing probability vectors at each interior entropy for $n\ge 3$.
+
+For $D>0$ let the observation vector have the law of $AZ$, where $A$ is any real rectangular matrix and $Z$ has independent standard normal coordinates. This definition of a centered Gaussian vector includes singular laws. The observations and the selector may be defined on a larger probability space. The [moment calculation](Run18BridgeMoment.lean) proves centering, integrability of squared differences and $\mathbb E(G_i-G_j)^2=\|A_i-A_j\|^2$.
+
+For any probability vector $p$, including zero components, [the best possible reward](Run18BridgeSharp.lean) over all such observations with $\mathbb E(G_i-G_j)^2\le D^2$ and all measurable selectors with law $p$ is
+
+$$\max\mathbb E[G_I]=\frac{D}{\sqrt{2}}\,W(p).$$
+
+[The upper bound](Run18BridgeBound.lean) uses the same offsets for the Gaussian comparison and then takes the infimum in the independent model. A scaled independent vector attains the bound. [The set of maximizing laws](Run18BridgeOpt.lean) transfers to any constraint on $p$ for which the independent maximum exists. This is a joint optimization over models and selectors. A fixed observation model may attain less.
+
+For $\alpha>1$ and $0\le h\le\log n$, [the Rényi statement](Run18BridgeRenyi.lean) gives the sharp value and both implications for equality of the optimizing laws. [The finite list](Run18BridgeRoster.lean) transfers the exact count and the least initial and permanent stopping depths to these probability vectors. The list uses exact real comparisons.
+
+For the fixed-mass problem see also [Yongxian Zhang, Theorem 3](https://github.com/mxym/math/blob/f4c80083b8d2bb31f4c211247f1ac3d06ce2c492/research/gaussian-prescribed-mass-centroid-ellipsoid/paper.md#L237) on a covariance bound with a mass-dependent metric and the accompanying [scope of the Lean proofs](https://github.com/mxym/math/blob/f4c80083b8d2bb31f4c211247f1ac3d06ce2c492/research/gaussian-prescribed-mass-centroid-ellipsoid/formal/README.md). The argument here uses a direct comparison of shifted maxima. We make no priority claim for the fixed-mass inequality.
+
+[38 declarations](GaussianChoice18.tsv) · [audit](GaussianChoice18Audit.lean). Run `lake build GaussianChoice18` and `lake env lean GaussianChoice18Audit.lean`.
+
 ## Expected Gaussian maxima with common offsets
 
 [Finite Sudakov–Fernique comparison](Run18TurnMax.lean) allows rectangular matrices $A,B$ with the same positive number $n$ of rows and possibly different numbers of columns. If $\|A_i-A_j\|^2\le\|B_i-B_j\|^2$ for all pairs, then for every $d\in\mathbb R^n$ and standard Gaussian inputs of the appropriate sizes,

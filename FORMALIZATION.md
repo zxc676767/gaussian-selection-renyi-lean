@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 定理 17 与增量直径约束下的高斯选择
+
+[统一声明](Run18OrdersTotal.lean)把[独立情形](Run18OrdersStatement.lean)与一般高斯选择放在一个定理内。前者包括极大值的满支撑、分界及两侧的形状、每一维全部熵水平的精确相变、临界阶数的极限常数、固定正熵的极大值展开。两个熵端点单独处理。在[允许相关的模型](Run18OrdersGaussian.lean)中，严格高于相变阈值时，每个内部熵仍恰有 $n$ 个最优概率向量。
+
+以任意有限个独立标准正态变量的线性像定义中心高斯向量，允许退化，也允许选择规则使用额外随机性。[二阶矩](Run18BridgeMoment.lean)在原样本空间中严格等于行间距离的平方。对任意给定概率向量 $p$，若 $D>0$ 且 $\mathbb E(G_i-G_j)^2\le D^2$ 对每一对坐标成立，则在全部允许的观测模型和选择规则中，[最大收益](Run18BridgeSharp.lean)为 $DW(p)/\sqrt{2}$。缩放后的独立模型取等，概率为零的标签也在范围内。单个固定模型未必取等。
+
+[一般分布约束](Run18BridgeOpt.lean)和[定理 17 的 Rényi 情形](Run18BridgeRenyi.lean)给出最优选择概率向量集合的双向等价。[最优分布清单](Run18BridgeRoster.lean)保留精确解数、首次完整层及永久完整层，以精确实数比较为基础。这里的计数对象是概率向量。
+
+给定质量问题与[张永贤的协方差不等式](https://github.com/mxym/math/blob/f4c80083b8d2bb31f4c211247f1ac3d06ce2c492/research/gaussian-prescribed-mass-centroid-ellipsoid/paper.md#L237)相关，另见其 [Lean 核验范围](https://github.com/mxym/math/blob/f4c80083b8d2bb31f4c211247f1ac3d06ce2c492/research/gaussian-prescribed-mass-centroid-ellipsoid/formal/README.md)。本仓库用带偏移的高斯比较直接证明，不主张给定质量不等式的首创性。新增 16 个模块、[38 条声明](GaussianChoice18.tsv)及[审计入口](GaussianChoice18Audit.lean)。
+
 ## 带任意固定偏移量的高斯最大值比较
 
 [有限维 Sudakov–Fernique 不等式](Run18TurnMax.lean)允许两个矩阵列数不同、协方差奇异。若 $\|A_i-A_j\|^2\le\|B_i-B_j\|^2$ 对所有行对成立，则给两组得分各加同一个向量 $d$ 后，第一组的期望最大值不超过第二组。沿圆弧插值[在积分号下求导](Run18TurnUnder.lean)，分别对两组独立正态坐标分部积分，得到[导数符号](Run18TurnSign.lean)。[平滑逼近](Run18TurnSandwich.lean)的误差上界为 $\log(n)/k$。

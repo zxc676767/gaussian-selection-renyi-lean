@@ -727,3 +727,12 @@ roots = [
   "Run18TurnSides", "Run18TurnFirst", "Run18TurnSign", "Run18TurnSmooth", "Run18TurnScale",
   "Run18TurnSandwich", "Run18TurnMax", "GaussianMax18Audit"
 ]
+
+[[lean_lib]]
+name = "GaussianChoice18"
+roots = [
+  "Run18BridgePair", "Run18BridgeSquare", "Run18BridgeTransfer", "Run18BridgeMoment", "Run18BridgeDiagonal",
+  "Run18BridgeSurplus", "Run18BridgeBound", "Run18BridgeSharp", "Run18BridgeOpt", "Run18BridgeRenyi",
+  "Run18BridgeRoster", "Run18OrdersLaws", "Run18OrdersPhase", "Run18OrdersStatement", "Run18OrdersGaussian",
+  "Run18OrdersTotal", "GaussianChoice18Audit"
+]
