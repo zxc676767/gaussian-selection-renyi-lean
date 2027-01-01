@@ -1,0 +1,186 @@
+declaration	module	line	axioms
+Selection.PriceSolution.d17_exclude	D17Reduction.lean	38	Classical.choice, Quot.sound, propext
+Selection.d17_G_cont	D17Entire.lean	9	Classical.choice, Quot.sound, propext
+Selection.d17_analytic	D17Analytic.lean	13	Classical.choice, Quot.sound, propext
+Selection.d17_arc	D17Swap.lean	27	Classical.choice, Quot.sound, propext
+Selection.d17_arc_y	D17Swap.lean	37	Classical.choice, Quot.sound, propext
+Selection.d17_arc_z	D17Swap.lean	44	Classical.choice, Quot.sound, propext
+Selection.d17_at_sq	D17Scale.lean	7	Classical.choice, Quot.sound, propext
+Selection.d17_bounded	D17Bound.lean	52	Classical.choice, Quot.sound, propext
+Selection.d17_cauchy	D17Moment.lean	59	Classical.choice, Quot.sound, propext
+Selection.d17_check	D17Reduction.lean	23	Classical.choice, Quot.sound, propext
+Selection.d17_clear	D17Clear.lean	10	Classical.choice, Quot.sound, propext
+Selection.d17_cont	D17Integral.lean	16	Classical.choice, Quot.sound, propext
+Selection.d17_csplit	D17Entire.lean	53	Classical.choice, Quot.sound, propext
+Selection.d17_cswap	D17Integral.lean	58	Classical.choice, Quot.sound, propext
+Selection.d17_cycle	D17Swap.lean	12	Classical.choice, Quot.sound, propext
+Selection.d17_deriv	D17Real.lean	8	Classical.choice, Quot.sound, propext
+Selection.d17_deriv_reg	D17Entries.lean	10	Classical.choice, Quot.sound, propext
+Selection.d17_energy	D17Charge.lean	15	Classical.choice, Quot.sound, propext
+Selection.d17_entire	D17Entire.lean	30	Classical.choice, Quot.sound, propext
+Selection.d17_entries	D17Entries.lean	26	Classical.choice, Quot.sound, propext
+Selection.d17_estimates	D17Bound.lean	24	Classical.choice, Quot.sound, propext
+Selection.d17_flip	D17Swap.lean	19	Classical.choice, Quot.sound, propext
+Selection.d17_g_int	D17Moment.lean	44	Classical.choice, Quot.sound, propext
+Selection.d17_g_nonneg	D17Moment.lean	48	Classical.choice, Quot.sound, propext
+Selection.d17_g_real	D17Integral.lean	51	Classical.choice, Quot.sound, propext
+Selection.d17_g_reg	D17Entries.lean	16	Classical.choice, Quot.sound, propext
+Selection.d17_g_swap	D17Real.lean	41	Classical.choice, Quot.sound, propext
+Selection.d17_integrable	D17Moment.lean	12	Classical.choice, Quot.sound, propext
+Selection.d17_interval	D17Reduction.lean	28	Classical.choice, Quot.sound, propext
+Selection.d17_j	D17Real.lean	21	Classical.choice, Quot.sound, propext
+Selection.d17_jets	D17Jets.lean	46	Classical.choice, Quot.sound, propext
+Selection.d17_joint	D17Charge.lean	9	Classical.choice, Quot.sound, propext
+Selection.d17_k_bound	D17Charge.lean	40	Classical.choice, Quot.sound, propext
+Selection.d17_k_swap	D17Pack.lean	22	Classical.choice, Quot.sound, propext
+Selection.d17_major	D17Integral.lean	37	Classical.choice, Quot.sound, propext
+Selection.d17_mul_cdf	D17Moment.lean	36	Classical.choice, Quot.sound, propext
+Selection.d17_opp_bound	D17Charge.lean	30	Classical.choice, Quot.sound, propext
+Selection.d17_opp_exp	D17Charge.lean	22	Classical.choice, Quot.sound, propext
+Selection.d17_opp_swap	D17Pack.lean	20	Classical.choice, Quot.sound, propext
+Selection.d17_point	D17Integral.lean	25	Classical.choice, Quot.sound, propext
+Selection.d17_power4	D17Power.lean	7	Classical.choice, Quot.sound, propext
+Selection.d17_power8	D17Power.lean	28	Classical.choice, Quot.sound, propext
+Selection.d17_profile	D17Trace.lean	9	Classical.choice, Quot.sound, propext
+Selection.d17_quad	D17Moment.lean	52	Classical.choice, Quot.sound, propext
+Selection.d17_ratio	D17Scale.lean	30	Classical.choice, Quot.sound, propext
+Selection.d17_reflect	D17Swap.lean	33	Classical.choice, Quot.sound, propext
+Selection.d17_second	D17Moment.lean	24	Classical.choice, Quot.sound, propext
+Selection.d17_simplex	D17Scale.lean	51	Classical.choice, Quot.sound, propext
+Selection.d17_split	D17Real.lean	32	Classical.choice, Quot.sound, propext
+Selection.d17_split_jet	D17Jets.lean	27	Classical.choice, Quot.sound, propext
+Selection.d17_swap	D17Swap.lean	7	Classical.choice, Quot.sound, propext
+Selection.d17_tilt	D17Integral.lean	44	Classical.choice, Quot.sound, propext
+Selection.d17_top	D17Scale.lean	18	Classical.choice, Quot.sound, propext
+Selection.d17_total	D17Real.lean	27	Classical.choice, Quot.sound, propext
+Selection.d17_trace	D17Trace.lean	49	Classical.choice, Quot.sound, propext
+Selection.d17_triangle	D17Reduction.lean	13	Classical.choice, Quot.sound, propext
+Selection.d17_u_bound	D17Bound.lean	9	Classical.choice, Quot.sound, propext
+Selection.d17_v_mul	D17Pack.lean	28	Classical.choice, Quot.sound, propext
+Selection.d17_v_reg	D17Entries.lean	19	Classical.choice, Quot.sound, propext
+Selection.d17_v_swap	D17Pack.lean	25	Classical.choice, Quot.sound, propext
+Selection.d17_vel_eq	D17Jets.lean	10	Classical.choice, Quot.sound, propext
+Selection.d17_weight_int	D17Moment.lean	18	Classical.choice, Quot.sound, propext
+Selection.d17_weight_nonneg	D17Moment.lean	20	Classical.choice, Quot.sound, propext
+Selection.diag17_at	D17Rows.lean	249	Quot.sound, propext
+Selection.diag17_bounds	D17Control.lean	12	Classical.choice, Quot.sound, propext
+Selection.diag17_check_000	D17Table0.lean	61	
+Selection.diag17_check_001	D17Table0.lean	101	
+Selection.diag17_check_002	D17Table0.lean	141	
+Selection.diag17_check_003	D17Table0.lean	181	
+Selection.diag17_check_004	D17Table0.lean	221	
+Selection.diag17_check_005	D17Table0.lean	261	
+Selection.diag17_check_006	D17Table0.lean	301	
+Selection.diag17_check_007	D17Table0.lean	341	
+Selection.diag17_check_008	D17Table0.lean	381	
+Selection.diag17_check_009	D17Table0.lean	421	
+Selection.diag17_check_010	D17Table0.lean	461	
+Selection.diag17_check_011	D17Table0.lean	501	
+Selection.diag17_check_012	D17Table0.lean	541	
+Selection.diag17_check_013	D17Table0.lean	581	
+Selection.diag17_check_014	D17Table0.lean	621	
+Selection.diag17_check_015	D17Table0.lean	661	
+Selection.diag17_check_016	D17Table1.lean	45	
+Selection.diag17_check_017	D17Table1.lean	85	
+Selection.diag17_check_018	D17Table1.lean	125	
+Selection.diag17_check_019	D17Table1.lean	165	
+Selection.diag17_check_020	D17Table1.lean	205	
+Selection.diag17_check_021	D17Table1.lean	245	
+Selection.diag17_check_022	D17Table1.lean	285	
+Selection.diag17_check_023	D17Table1.lean	325	
+Selection.diag17_check_024	D17Table1.lean	365	
+Selection.diag17_check_025	D17Table1.lean	405	
+Selection.diag17_check_026	D17Table1.lean	445	
+Selection.diag17_check_027	D17Table1.lean	485	
+Selection.diag17_check_028	D17Table1.lean	524	
+Selection.diag17_check_029	D17Table1.lean	563	
+Selection.diag17_check_030	D17Table1.lean	602	
+Selection.diag17_check_031	D17Table1.lean	641	
+Selection.diag17_check_032	D17Table2.lean	44	
+Selection.diag17_check_033	D17Table2.lean	83	
+Selection.diag17_check_034	D17Table2.lean	121	
+Selection.diag17_check_035	D17Table2.lean	159	
+Selection.diag17_check_036	D17Table2.lean	197	
+Selection.diag17_check_037	D17Table2.lean	235	
+Selection.diag17_check_038	D17Table2.lean	273	
+Selection.diag17_check_039	D17Table2.lean	311	
+Selection.diag17_check_040	D17Table2.lean	348	
+Selection.diag17_check_041	D17Table2.lean	385	
+Selection.diag17_check_042	D17Table2.lean	422	
+Selection.diag17_check_043	D17Table2.lean	459	
+Selection.diag17_check_044	D17Table2.lean	496	
+Selection.diag17_check_045	D17Table2.lean	533	
+Selection.diag17_check_046	D17Table2.lean	569	
+Selection.diag17_check_047	D17Table2.lean	605	
+Selection.diag17_check_048	D17Table2.lean	641	
+Selection.diag17_check_049	D17Table2.lean	677	
+Selection.diag17_check_050	D17Table3.lean	41	
+Selection.diag17_check_051	D17Table3.lean	77	
+Selection.diag17_check_052	D17Table3.lean	112	
+Selection.diag17_check_053	D17Table3.lean	147	
+Selection.diag17_check_054	D17Table3.lean	182	
+Selection.diag17_check_055	D17Table3.lean	217	
+Selection.diag17_check_056	D17Table3.lean	252	
+Selection.diag17_check_057	D17Table3.lean	287	
+Selection.diag17_check_058	D17Table3.lean	321	
+Selection.diag17_check_059	D17Table3.lean	355	
+Selection.diag17_check_060	D17Table3.lean	389	
+Selection.diag17_check_061	D17Table3.lean	423	
+Selection.diag17_check_062	D17Table3.lean	457	
+Selection.diag17_check_063	D17Table3.lean	491	
+Selection.diag17_check_064	D17Table3.lean	524	
+Selection.diag17_check_065	D17Table3.lean	557	
+Selection.diag17_check_066	D17Table3.lean	590	
+Selection.diag17_check_067	D17Table3.lean	623	
+Selection.diag17_check_068	D17Table3.lean	656	
+Selection.diag17_check_069	D17Table3.lean	689	
+Selection.diag17_check_070	D17Table4.lean	37	
+Selection.diag17_check_071	D17Table4.lean	69	
+Selection.diag17_check_072	D17Table4.lean	101	
+Selection.diag17_check_073	D17Table4.lean	133	
+Selection.diag17_check_074	D17Table4.lean	165	
+Selection.diag17_check_075	D17Table4.lean	197	
+Selection.diag17_check_076	D17Table4.lean	228	
+Selection.diag17_check_077	D17Table4.lean	259	
+Selection.diag17_check_078	D17Table4.lean	290	
+Selection.diag17_check_079	D17Table4.lean	321	
+Selection.diag17_check_080	D17Table4.lean	352	
+Selection.diag17_check_081	D17Table4.lean	383	
+Selection.diag17_check_082	D17Table4.lean	413	
+Selection.diag17_check_083	D17Table4.lean	443	
+Selection.diag17_check_084	D17Table4.lean	473	
+Selection.diag17_check_085	D17Table4.lean	503	
+Selection.diag17_check_086	D17Table4.lean	533	
+Selection.diag17_check_087	D17Table4.lean	563	
+Selection.diag17_check_088	D17Table4.lean	592	
+Selection.diag17_check_089	D17Table4.lean	621	
+Selection.diag17_check_090	D17Table4.lean	650	
+Selection.diag17_check_091	D17Table4.lean	679	
+Selection.diag17_check_092	D17Table4.lean	708	
+Selection.diag17_check_093	D17Table5.lean	34	
+Selection.diag17_check_094	D17Table5.lean	62	
+Selection.diag17_check_095	D17Table5.lean	90	
+Selection.diag17_check_096	D17Table5.lean	118	
+Selection.diag17_check_097	D17Table5.lean	146	
+Selection.diag17_check_098	D17Table5.lean	174	
+Selection.diag17_check_099	D17Table5.lean	202	
+Selection.diag17_check_100	D17Table5.lean	229	
+Selection.diag17_check_101	D17Table5.lean	256	
+Selection.diag17_check_102	D17Table5.lean	283	
+Selection.diag17_check_103	D17Table5.lean	310	
+Selection.diag17_check_104	D17Table5.lean	337	
+Selection.diag17_check_105	D17Table5.lean	364	
+Selection.diag17_check_106	D17Table5.lean	390	
+Selection.diag17_check_107	D17Table5.lean	416	
+Selection.diag17_check_108	D17Table5.lean	442	
+Selection.diag17_check_109	D17Table5.lean	468	
+Selection.diag17_check_110	D17Table5.lean	494	
+Selection.diag17_check_111	D17Table5.lean	520	
+Selection.diag17_check_112	D17Table5.lean	545	
+Selection.diag17_check_113	D17Table5.lean	570	
+Selection.diag17_check_114	D17Table5.lean	595	
+Selection.diag17_edges	D17Control.lean	25	Classical.choice, Quot.sound, propext
+Selection.diag17_horiz	D17Control.lean	43	Classical.choice, Quot.sound, propext
+Selection.diag17_positive	D17Positive.lean	7	Classical.choice, Quot.sound, propext
+Selection.diag17_rows	D17Rows.lean	130	propext
+Selection.diag17_vert	D17Control.lean	55	Classical.choice, Quot.sound, propext

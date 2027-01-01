@@ -240,3 +240,14 @@ name = "Ends16"
 roots = [
   "Paper16Ends", "Ends16Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalGrid17"
+roots = [
+  "D17Moment", "D17Integral", "D17Pack", "D17Real", "D17Scale",
+  "D17Charge", "D17Power", "D17Bound", "D17Trace", "D17Clear",
+  "D17Entire", "D17Entries", "D17Swap", "D17Jets", "D17Analytic",
+  "D17Table0", "D17Table1", "D17Table2", "D17Table3", "D17Table4",
+  "D17Table5", "D17Rows", "D17Control", "D17Positive", "D17Reduction",
+  "DiagonalGrid17Audit"
+]

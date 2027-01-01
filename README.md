@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Theorem 198 now reduces to real enclosures at 20,539 grid sites
+
+**Partial proof.** Put $V=xy(x+y)$ and $Z_t=\mathtt{d16Kernel}(x,y,t)/V^2$ off the three tie lines. For both $t=1/8$ and $t=1/4$, [d17_analytic](D17Analytic.lean) proves the bounded complex extension used for interpolation. The new argument includes [a Gaussian second moment](D17Moment.lean), [the real derivative formula for signed gaps](D17Trace.lean) and [complex norm estimates](D17Bound.lean). These results have no grid accuracy assumption.
+
+[The six tables](D17Rows.lean) contain one pair of integers per site. Lean checks the integer ranges and horizontal and vertical comparisons by kernel reduction. [D17Rounding](D17Reduction.lean) still requires the actual $Z_t$ at each shifted site to be within $10^{-10}$ of the corresponding scaled integer. **These 41,078 real inequalities remain open.** The table entries alone cannot establish them.
+
+Under precisely that assumption, [d17_interval](D17Reduction.lean) proves strict positivity on $0<x\le 23/12$, $0<y\le 4$, $x+y<4$ for every $1/8\le t\le 1/4$. The same file gives the resulting conditional three-label exclusion from stationarity and the diagonal condition. The older inverse-Hessian and angular certificates concern different expressions.
+
+Run `lake build DiagonalGrid17` for 25 proof modules and [the audit](DiagonalGrid17Audit.lean). The [index](DiagonalGrid17.tsv) lists 185 declarations. The independent full-project rebuild is in progress.
+
 ## Theorem 71 holds without either threshold
 
 For every finite dimension and Rényi order $\alpha>1$, a sorted global minimizer, or a sorted local minimizer on its fixed support, belongs to $P$ or $Q_r$. Here $r$ is its actual support size. The $P$ branch has support $\lceil e^h\rceil$, with at most one smaller positive entry. The strict $Q_r$ branch has one large entry and $r-1$ equal smaller entries. All unused coordinates vanish. Uniform laws and support sizes one and two are accounted for by $P$ whenever the alternatives overlap.

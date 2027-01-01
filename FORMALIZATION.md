@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 定理 198 已归约到 20,539 个网格点上的实数误差界
+
+取 $V=xy(x+y)$。离开三条重合直线时，$Z_t=\mathtt{d16Kernel}(x,y,t)/V^2$。[d17_analytic](D17Analytic.lean) 已无条件证明 $t=1/8,1/4$ 插值所需的有界复解析延拓，包括[高斯二阶矩](D17Moment.lean)、[带符号间隙的导数公式](D17Trace.lean)和[复数模长界](D17Bound.lean)。
+
+六组整数表的取值范围、横向与纵向相邻比较已由 Lean 内核核验。**仍须证明 41,078 个实数误差界**，即每个节点的真实 $Z_t$ 与对应整数除以 $10^{10}$ 后的差的绝对值不超过 $10^{-10}$。整数表检查不涵盖这一步。
+
+在 [D17Rounding](D17Reduction.lean) 前提下，`d17_interval` 给出 $0<x\le23/12$、$0<y\le4$、$x+y<4$、$1/8\le t\le1/4$ 上的严格正性。`PriceSolution.d17_exclude` 随即仅用驻点和对角必要条件排除三标签。定理 198 继续按部分完成计。旧的逆 Hessian 及角向残差证书与这组新数值不同。
+
+运行 `lake build DiagonalGrid17` 可重建本组 25 个证明模块和[审计文件](DiagonalGrid17Audit.lean)。[声明索引](DiagonalGrid17.tsv)含 185 项。全项目独立重建仍在进行。
+
 ## 第 71 项的支撑数和阶数限制都可去掉
 
 [综合稿第 138 页](PowerBounds.pdf)的定理 71 要求两个统一门槛。旧版 [Selection.theorem71](List12Endpoint.lean) 已给出 $r_0=3$ 和 $\epsilon_0=1/37$，上版对照表漏记了这一点。
