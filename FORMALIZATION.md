@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 198 的端点整数残差
+
+[Grid17Joined](Grid17Joined.lean) 已无条件证明 `grid17_rows`。115 行共 20,539 个节点，两个端点对应 **41,078 项整数残差检验**，包括所用整次方根的整数包围条件。[审计清单](EndpointRows18.tsv)收录 4,255 条逐行声明和 3 条合并声明，可用 `lake build EndpointRows18` 和 `lake env lean EndpointRows18Audit.lean` 复核。
+
+**剩余条件**为 `Bound17Values grid17Vector`。[grid17_rounding 和 grid17_interval](Grid17Joined.lean)需要它来确认表中各值与实数函数的关系。尚须验证分布函数样值、六组向量与点积等环节，才能无条件得到整个区域的严格正性和定理 198 的排除结论。
+
 ## 最小可行支撑数的统一分界
 
 [cut18_exact](Cut18Exact.lean) 同时量化所有正整数维数、可行熵和全部全局极小值。对阶数 $a>1$，所有极小值都恰有 $\lceil e^h\rceil$ 个正坐标，当且仅当 $a>c$。其中 $1\le c<2-4/(3\sqrt3)$，且 $c$ 是所有支撑分界值中实际取到的最大值。存在一个固定的 $j\ge2$，使得每个 $1<a\le c$ 在同一个维数 $j+1$ 中都有某个 $0<h\le\log j$，全支撑解和支撑数至多为 $j$ 的解同时最优。这里的熵水平可随阶数改变。该条件只涉及支撑数，不判定同一支撑数内的形状，也不判定支撑数随熵变化时是否下降。

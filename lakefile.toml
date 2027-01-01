@@ -356,3 +356,32 @@ roots = [
   "Cut18Bound", "Cut18Rank", "Cut18Log", "Cut18Global", "Cut18Step",
   "Cut18Tail", "Cut18Exact", "Cut18Sharp", "CutUniform18Audit"
 ]
+
+[[lean_lib]]
+name = "EndpointRows18"
+roots = [
+  "Grid17Check000", "Grid17Check001", "Grid17Check002", "Grid17Check003", "Grid17Check004",
+  "Grid17Check005", "Grid17Check006", "Grid17Check007", "Grid17Check008", "Grid17Check009",
+  "Grid17Check010", "Grid17Check011", "Grid17Check012", "Grid17Check013", "Grid17Check014",
+  "Grid17Check015", "Grid17Check016", "Grid17Check017", "Grid17Check018", "Grid17Check019",
+  "Grid17Check020", "Grid17Check021", "Grid17Check022", "Grid17Check023", "Grid17Check024",
+  "Grid17Check025", "Grid17Check026", "Grid17Check027", "Grid17Check028", "Grid17Check029",
+  "Grid17Check030", "Grid17Check031", "Grid17Check032", "Grid17Check033", "Grid17Check034",
+  "Grid17Check035", "Grid17Check036", "Grid17Check037", "Grid17Check038", "Grid17Check039",
+  "Grid17Check040", "Grid17Check041", "Grid17Check042", "Grid17Check043", "Grid17Check044",
+  "Grid17Check045", "Grid17Check046", "Grid17Check047", "Grid17Check048", "Grid17Check049",
+  "Grid17Check050", "Grid17Check051", "Grid17Check052", "Grid17Check053", "Grid17Check054",
+  "Grid17Check055", "Grid17Check056", "Grid17Check057", "Grid17Check058", "Grid17Check059",
+  "Grid17Check060", "Grid17Check061", "Grid17Check062", "Grid17Check063", "Grid17Check064",
+  "Grid17Check065", "Grid17Check066", "Grid17Check067", "Grid17Check068", "Grid17Check069",
+  "Grid17Check070", "Grid17Check071", "Grid17Check072", "Grid17Check073", "Grid17Check074",
+  "Grid17Check075", "Grid17Check076", "Grid17Check077", "Grid17Check078", "Grid17Check079",
+  "Grid17Check080", "Grid17Check081", "Grid17Check082", "Grid17Check083", "Grid17Check084",
+  "Grid17Check085", "Grid17Check086", "Grid17Check087", "Grid17Check088", "Grid17Check089",
+  "Grid17Check090", "Grid17Check091", "Grid17Check092", "Grid17Check093", "Grid17Check094",
+  "Grid17Check095", "Grid17Check096", "Grid17Check097", "Grid17Check098", "Grid17Check099",
+  "Grid17Check100", "Grid17Check101", "Grid17Check102", "Grid17Check103", "Grid17Check104",
+  "Grid17Check105", "Grid17Check106", "Grid17Check107", "Grid17Check108", "Grid17Check109",
+  "Grid17Check110", "Grid17Check111", "Grid17Check112", "Grid17Check113", "Grid17Check114",
+  "Grid17Joined", "EndpointRows18Audit"
+]

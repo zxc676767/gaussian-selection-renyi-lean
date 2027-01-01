@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Diagonal grid for Theorem 198
+
+[Grid17Joined](Grid17Joined.lean) proves `grid17_rows` unconditionally. The 115 checked rows cover 20,539 nodes and both endpoint orders, for **41,078 integer residual tests**. The proof also checks the integer root enclosures used in those tests. The [audit index](EndpointRows18.tsv) lists 4,255 row declarations and three assembly theorems. To reproduce, run `lake build EndpointRows18` then `lake env lean EndpointRows18Audit.lean` with the pinned toolchain.
+
+**Remaining hypothesis.** [grid17_rounding and grid17_interval](Grid17Joined.lean) still assume `Bound17Values grid17Vector`. This is the link to the actual real-valued samples. The integer calculation alone does not prove the strict positivity of the real kernel or the unconditional exclusion in Theorem 198.
+
 ## A uniform cutoff for the minimum feasible support size
 
 For every Rényi order $a>1$, consider the assertion that **every** global width minimizer has exactly $\lceil e^h\rceil$ positive coordinates at every feasible entropy $h$ in every positive finite dimension. [cut18_exact](Cut18Exact.lean) proves that this assertion holds exactly for $a>c$, with one constant $1\le c<2-4/(3\sqrt 3)$. The cutoff is attained by a single adjacent insertion in dimension $j+1$. For that same $j\ge2$, each $1<a\le c$ has some $0<h\le\log j$ where full support and a support of size at most $j$ both minimize. The entropy can vary with the order. This tests support size, independently of shape or the number of support reversals.
