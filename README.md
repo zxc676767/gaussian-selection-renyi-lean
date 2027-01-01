@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## A single sufficient inequality for the complex extension
+
+[Gauss15Pack](Gauss15Pack.lean) matches the actual Gaussian data on the real slice. [Gauss15Jets](Gauss15Jets.lean) verifies the cancellation conditions at the three ties assuming zero avoidance. The [complex edge bound](Gauss15Norm.lean) of 1 and [probability bound](Gauss15Mass.lean) of 2.8 hold throughout [the region](Gauss15Zone.lean).
+
+Write P for `gauss15P` and E for `gauss15Edge`. [gauss15_analytic](Gauss15Close.lean) now proves the full analytic input under just this inequality on that region
+
+\[
+ |E(a,b)|+|E(b,a)| < 320\,|P(a,b)|.
+\]
+
+The inequality [Gauss15Ratio](Gauss15Ratio.lean) is a **hypothesis**. It implies zero avoidance and bounds the entries involving the reciprocal of P. The all-order two-value conclusion in the same file additionally needs the complete grid certificate.
+
+[Rows 085–089](Tile15Part17.lean) bring the cumulative total to **17,139 sites**. Run `lake build Gaussian15` for 22 more modules and the [261-declaration audit](Gaussian15.tsv).
+
 ## Grid coverage through row 084
 
 The [first](Tile15Part05.lean) and [last](Tile15Part16.lean) groups in this batch span rows 025–084. They add **11,010 sites**. Cumulative coverage is **16,384 of 20,539 sites**, or **32,768 real endpoint bounds**. Both orders use the same absolute error limit of 10⁻¹⁶. The last rows of the grid are shorter, so the site counts use [the actual index set](Node12Rows.lean). This batch leaves 4,155 sites outside the published proofs.

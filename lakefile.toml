@@ -168,3 +168,13 @@ roots = [
   "Tile15Part15", "Tile12Check080", "Tile12Check081", "Tile12Check082", "Tile12Check083",
   "Tile12Check084", "Tile15Part16", "Rows15Audit"
 ]
+
+[[lean_lib]]
+name = "Gaussian15"
+roots = [
+  "Gauss15Pack", "Gauss15Zone", "Gauss15Entries", "Gauss15Swap", "Gauss15Gradient",
+  "Gauss15Jets", "Gauss15Vertical", "Gauss15Norm", "Gauss15Stretch", "Min12Weak",
+  "Min12Shift", "Min12Level", "Gauss15Mass", "Gauss15Ratio", "Gauss15Close",
+  "Gauss15Tail", "Tile12Check085", "Tile12Check086", "Tile12Check087", "Tile12Check088",
+  "Tile12Check089", "Tile15Part17", "Gaussian15Audit"
+]

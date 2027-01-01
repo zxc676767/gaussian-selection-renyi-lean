@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 实际高斯数据的复延拓
+
+[Gauss15Pack](Gauss15Pack.lean) 核对了三种概率、三条边权及导数项与原实数公式的一致性。[Gauss15Jets](Gauss15Jets.lean) 在无零点条件下证明了三条等值线上的消去恒等式。在 [Gauss15Zone](Gauss15Zone.lean) 区域内，无条件得到[复边权模长至多 1](Gauss15Norm.lean) 和[复概率模长至多 2.8](Gauss15Mass.lean)。
+
+令 P 为 `gauss15P`，E 为 `gauss15Edge`。[gauss15_analytic](Gauss15Close.lean) 将解析前提约化为该区域内的一条充分不等式，要求 |E(a,b)|+|E(b,a)| < 320|P(a,b)|。该不等式同时保证非零性与导数项的界。[Gauss15Ratio](Gauss15Ratio.lean) 仍是待证明的前提。全阶两值结论还需整个网格的实数误差证书。
+
+[第 085–089 行](Tile15Part17.lean) 累计覆盖 17,139 个节点，两个阶数共 34,278 项实数界。新增 22 个模块和 [261 条命名声明](Gaussian15.tsv)，公理审计仅检出 `propext`、`Classical.choice`、`Quot.sound` 范围内的依赖。可运行 `lake build Gaussian15` 复核。
+
 ## 新网格第 025–084 行
 
 本批次通过了第 025–084 行共 60 行的核验。每 5 行合为一组，从 [第 05 组](Tile15Part05.lean) 到 [第 16 组](Tile15Part16.lean)，新增 11,010 个节点。根据 [Node12Site](Node12Rows.lean) 的实际行长统计，累计覆盖 **16,384 / 20,539 个节点**，对应 **32,768 项**实数绝对误差界，每项均不超过 10⁻¹⁶。按本批次发布范围还差 4,155 个节点。整张表的输入数据与已证明的误差界分别统计。
