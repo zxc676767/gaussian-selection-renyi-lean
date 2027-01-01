@@ -1,0 +1,12 @@
+declaration	module	line	axioms
+Selection.bound17_box	Bound17Box.lean	16	Classical.choice, Quot.sound, propext
+Selection.bound17_checked	Bound17Node.lean	12	Classical.choice, Quot.sound, propext
+Selection.bound17_compare	Bound17Arithmetic.lean	6	Classical.choice, Quot.sound, propext
+Selection.bound17_entry	Bound17Grid.lean	19	Quot.sound, propext
+Selection.bound17_equal	Bound17Equal.lean	9	Classical.choice, Quot.sound, propext
+Selection.bound17_interval	Bound17Grid.lean	47	Classical.choice, Quot.sound, propext
+Selection.bound17_list	Bound17Core.lean	55	
+Selection.bound17_power	Bound17Def.lean	21	Classical.choice, Quot.sound, propext
+Selection.bound17_rounding	Bound17Grid.lean	30	Classical.choice, Quot.sound, propext
+Selection.bound17_test	Bound17Arithmetic.lean	17	Classical.choice, Quot.sound, propext
+Selection.bound17_width	Bound17Def.lean	18	Classical.choice, Quot.sound, propext

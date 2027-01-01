@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## How the finite sums imply diagonal positivity
+
+[bound17_rounding](Bound17Grid.lean) now splits the remaining proof of `D17Rounding` into two independent checks on the **same** table of triples.
+
+* [Bound17Rows](Bound17Grid.lean) checks the two final output codes at each site by exact arithmetic given three derivative enclosures. The underlying [integer comparison](Bound17Core.lean) clears the denominators, allows the shifted coordinates to have either sign and reuses the certified Gaussian probability enclosures.
+* [Bound17Values](Bound17Grid.lean) requires each of 61,617 finite sums to be within $1.5\times10^{-28}$ of its encoded value. [bound17_box](Bound17Box.lean) combines this allowance with the analytic integration error to enclose the actual derivative within $2\times10^{-28}$.
+
+Together these assumptions imply strict positivity throughout the triangle $0<x\le23/12$, $0<y\le4$, $x+y<4$ and for all $1/8\le t\le1/4$. The new results include the implication and the exact node arithmetic. **The two table-wide hypotheses are still open in Lean.** A separate interval computation is a diagnostic only.
+
+Run `lake build DiagonalTransfer17` for 7 proof modules and [the audit](DiagonalTransfer17Audit.lean). The [index](DiagonalTransfer17.tsv) lists 11 declarations.
+
 ## A certified finite quadrature for the three profile derivatives
 
 [quad17_approx and quad17_profile](Quad17Final.lean) prove a uniform absolute error of $10^{-30}$ for every real pair of shifts, with no grid hypothesis. The three derivatives in the diagonal test reduce to evaluations of

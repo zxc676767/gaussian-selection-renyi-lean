@@ -282,3 +282,10 @@ roots = [
   "Quad17Integrand", "Quad17Transfer", "Quad17Mesh", "Quad17Tail", "Quad17Global",
   "Quad17Final", "ProfileQuadrature17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalTransfer17"
+roots = [
+  "Bound17Core", "Bound17Def", "Bound17Box", "Bound17Arithmetic", "Bound17Equal",
+  "Bound17Node", "Bound17Grid", "DiagonalTransfer17Audit"
+]

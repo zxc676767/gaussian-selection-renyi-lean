@@ -1,5 +1,14 @@
 # Lean 形式化进度
 
+## 定理 198 的舍入误差已拆成两项独立核验
+
+[bound17_rounding](Bound17Grid.lean) 证明，同一份三元组表满足以下两项条件，即可推出 `D17Rounding`。
+
+* `Bound17Rows` 要求在每个节点给定三个导数区间后，通过[整数运算](Bound17Core.lean)核对两个端点的目标编码。该计算允许平移坐标有正有负。
+* `Bound17Values` 要求 61,617 个有限和的编码误差均不超过 $1.5\times10^{-28}$。[bound17_box](Bound17Box.lean) 把此误差与求积误差相加，给出实际导数半径 $2\times10^{-28}$ 的包围区间。
+
+这两项条件足以推出整个三角形及 $1/8\le t\le1/4$ 上的严格正性。**这两个整表前提尚未在 Lean 中闭合。** 外部区间复算仅供交叉检查。构建目标为 `lake build DiagonalTransfer17`，含 7 个证明模块、[11 条声明](DiagonalTransfer17.tsv)及其[公理审计](DiagonalTransfer17Audit.lean)。
+
 ## 三个导数积分已有统一的有限求积误差界
 
 [quad17_approx 和 quad17_profile](Quad17Final.lean) 对每一对实数平移量证明了 $10^{-30}$ 的绝对误差界，不依赖网格舍入假设。对角判据所需的三个导数都适用。
