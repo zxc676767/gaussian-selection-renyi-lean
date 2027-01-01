@@ -392,3 +392,11 @@ roots = [
   "Seed18Near", "Seed18Mass", "Seed18Price", "Seed18Tail", "Seed18Cost",
   "Seed18Positive", "SupportSeed18Audit"
 ]
+
+[[lean_lib]]
+name = "FullSupport18"
+roots = [
+  "Grow18Balance", "Grow18Move", "Grow18Price", "Grow18Tail", "Grow18Cost",
+  "Grow18Entropy", "Grow18Improve", "Grow18Slopes", "Grow18Compact", "Grow18Renyi",
+  "Grow18Cuts", "FullSupport18Audit"
+]

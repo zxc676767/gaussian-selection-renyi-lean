@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Full support uniformly away from zero
+
+Fix a positive finite dimension $n$ and $\varepsilon>0$. [grow18_renyi_full](Grow18Renyi.lean) proves that for some $b>1$, simultaneously for **all** orders $1<a<b$ and entropy levels $h\ge\varepsilon$, every global minimum of Gaussian selection width has all $n$ coordinates positive. [grow18_full](Grow18Cuts.lean) gives the corresponding assertion for entropy maximizers at any fixed width $w\ge\varepsilon$. In particular the support cut increment is strictly positive on the entire punctured width interval, including its right endpoint. For each $n$, the separation from zero is uniform over all the support thresholds and widths bounded below by $\varepsilon$. This supplies the positivity step of Theorem 43. The proof gives no numerical value of $b$ or finite monotonicity partition.
+
+The proof starts with [a strict improvement](Grow18Improve.lean) at any nonvertex law on a proper face. A perturbation raises Shannon entropy and lowers width. The [balance estimate](Grow18Balance.lean) also covers a uniform law on its support, where the linear gain vanishes. A uniform tangent bound at order one and compactness yield the common order interval. The [40 declarations](FullSupport18.tsv) can be checked with `lake build FullSupport18` and `lake env lean FullSupport18Audit.lean`.
+
 ## The support cutoff is strictly above one
 
 [seed18_cutoff](Seed18Positive.lean) strengthens the uniform cutoff to $1<c<2-4/(3\sqrt{3})$. For every order $a>1$ sufficiently close to one, consider the Rényi entropy of $(2/3,1/3,0)$. All three-dimensional global minimizers at that entropy have **three** positive coordinates, although two are feasible. The proof uses a strict Shannon improvement by an exponentially small third mass, one-coordinate Gaussian exponential moments and a dual price gap. The new result is qualitative and supplies no numerical lower bound above one.

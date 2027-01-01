@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 固定维数下远离零的统一满支撑区间
+
+固定任意正整数维数 $n$ 和 $\varepsilon>0$。[grow18_renyi_full](Grow18Renyi.lean) 证明存在 $b>1$，对所有 $1<a<b$ 和所有 $h\ge\varepsilon$，每一个全局极小值均有 $n$ 个正坐标。[grow18_full](Grow18Cuts.lean) 对宽度 $w\ge\varepsilon$ 下的熵极大值给出相同结论。这证明了第 43 项支撑分界增量在整个正宽度区间严格为正，包括右端点。在宽度有正下界时，对该维数所有支撑指标还有统一正下界。此处未给出 $b$ 的数值，也未证明有限单调分段。
+
+[任意维扰动](Grow18Improve.lean)在缺少正坐标且并非单点分布时，严格提高 Shannon 熵并降低宽度。[参数选择](Grow18Balance.lean)涵盖正质量相等、一阶收益消失的情况。再用幂和在阶数 1 的统一切线估计和紧性取得公共区间。共 11 个证明模块和 [40 条声明](FullSupport18.tsv)，可用 `lake build FullSupport18` 和 `lake env lean FullSupport18Audit.lean` 复核。
+
 ## 统一支撑分界严格大于 1
 
 [seed18_cutoff](Seed18Positive.lean) 将统一分界的范围强化为 $1<c<2-4/(3\sqrt{3})$。当阶数 $a>1$ 充分接近 1 时，取 $(2/3,1/3,0)$ 在该阶的 Rényi 熵。虽然两个正坐标已经可行，但三维的**每一个全局极小值**都有三个正坐标。[质量扰动](Seed18Mass.lean)严格提高 Shannon 熵。[对偶比较](Seed18Cost.lean)同时严格降低宽度。幂和在阶数 1 的右导数把严格比较传递给邻近的 Rényi 阶数。此结果尚未给出超出 1 的具体数值下界。
