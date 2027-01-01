@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 带任意固定偏移量的高斯最大值比较
+
+[有限维 Sudakov–Fernique 不等式](Run18TurnMax.lean)允许两个矩阵列数不同、协方差奇异。若 $\|A_i-A_j\|^2\le\|B_i-B_j\|^2$ 对所有行对成立，则给两组得分各加同一个向量 $d$ 后，第一组的期望最大值不超过第二组。沿圆弧插值[在积分号下求导](Run18TurnUnder.lean)，分别对两组独立正态坐标分部积分，得到[导数符号](Run18TurnSign.lean)。[平滑逼近](Run18TurnSandwich.lean)的误差上界为 $\log(n)/k$。
+
+已有相关 Lean 实现包括[中心高斯协方差形式](https://github.com/RemyDegenne/Maiti2026Power/blob/e1d921f9ac6d3fc66bdbdfc93fd2d5fab2825faa/Maiti2026Power/ForLMLExplore/Probability/SudakovFernique.lean#L274)、[平移不变次模函数比较](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/GaussianRows/Compare.lean#L251)和[对数配分函数比较](https://github.com/pmaronow/slowequilibration-palomar/blob/a28aaa336343c4caf43791ababd8ed0ee5c7b58e/SlowEquilibration/GaussianIncrementComparison.lean#L55)。这里独立证明带偏移向量的形式，用于处理指定选择概率的对偶问题。新增 12 个模块、[27 条声明](GaussianMax18.tsv)及[审计入口](GaussianMax18Audit.lean)。
+
 ## 高斯分部积分与成对增量
 
 [坐标分部积分公式](Run18SteinIdentity.lean)只需规定单个坐标方向上的导数。令 $Z$ 为标准高斯向量，$p_i$ 为 $cAZ+d$ 的指数归一化权重。[加权积分恒等式](Run18GibbsMaster.lean)和[成对增量公式](Run18GibbsEnergy.lean)将 $\mathbb E\sum_i p_i(AZ)_i$ 化为 $\frac c2\mathbb E\sum_{i,j}p_ip_j\|A_i-A_j\|^2$。此处允许矩形系数矩阵。相关工作包括 [Stein 公式的其他 Lean 表述](https://github.com/fxeqxmulfx/transformer/blob/4f85620da7c268eb7067aeb46bee4c6159e6eb66/src/Transformer/Homogenized/Section7_StandardGaussianPolynomialStein.lean#L93)与[高斯插值导数](https://github.com/fxeqxmulfx/transformer/blob/4f85620da7c268eb7067aeb46bee4c6159e6eb66/src/Transformer/Homogenized/GaussianInterp.lean#L101)。新增 12 个模块、[39 条声明](GaussianStein18.tsv)及[审计入口](GaussianStein18Audit.lean)。相关高斯比较的端点不等式另列。

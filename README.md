@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Expected Gaussian maxima with common offsets
+
+[Finite Sudakov–Fernique comparison](Run18TurnMax.lean) allows rectangular matrices $A,B$ with the same positive number $n$ of rows and possibly different numbers of columns. If $\|A_i-A_j\|^2\le\|B_i-B_j\|^2$ for all pairs, then for every $d\in\mathbb R^n$ and standard Gaussian inputs of the appropriate sizes,
+
+$$\mathbb E\max_i((AZ)_i+d_i)\le \mathbb E\max_i((BZ')_i+d_i).$$
+
+The [derivative under the integral](Run18TurnUnder.lean) has a common integrable bound along $\cos(t)AZ+\sin(t)BZ'+d$ with independent inputs. [Integration by parts in each block](Run18TurnFirst.lean) gives [the sign of the mean derivative](Run18TurnSign.lean). Applying the [smooth comparison](Run18TurnSmooth.lean) at scale $k>0$ and [bounding the error](Run18TurnSandwich.lean) by $\log(n)/k$ rules out every strictly positive gap in the wrong direction. The proof includes singular covariance and zero latent dimension.
+
+This classical comparison has other Lean treatments. See [the centered covariance form](https://github.com/RemyDegenne/Maiti2026Power/blob/e1d921f9ac6d3fc66bdbdfc93fd2d5fab2825faa/Maiti2026Power/ForLMLExplore/Probability/SudakovFernique.lean#L274), [a comparison for shift-invariant submodular tests](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/GaussianRows/Compare.lean#L251) and [a log-partition comparison](https://github.com/pmaronow/slowequilibration-palomar/blob/a28aaa336343c4caf43791ababd8ed0ee5c7b58e/SlowEquilibration/GaussianIncrementComparison.lean#L55). Here the offset vector is explicit and the proof uses the product-coordinate identities in this repository.
+
+[27 declarations](GaussianMax18.tsv) · [audit](GaussianMax18Audit.lean). Run `lake build GaussianMax18` and `lake env lean GaussianMax18Audit.lean`.
+
 ## Gaussian integration by parts for finite log weights
 
 On a product of standard normals, [the coordinate identity](Run18SteinIdentity.lean) gives $\mathbb E[Z_j f(Z)]=\mathbb E[g(Z)]$ for continuous bounded $f,g$ when the derivative in coordinate $j$ is $g$. Bounds on other partial derivatives are unnecessary. The [one-dimensional calculation](Run18SteinLine.lean) also allows polynomial growth of both functions.

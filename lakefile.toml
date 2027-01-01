@@ -719,3 +719,11 @@ roots = [
   "Run18GibbsPair", "Run18GibbsEnergy", "Run18GibbsLinear", "Run18GibbsKernel", "Run18GibbsLink",
   "Run18GibbsColumn", "Run18GibbsMaster", "GaussianStein18Audit"
 ]
+
+[[lean_lib]]
+name = "GaussianMax18"
+roots = [
+  "Run18TurnPath", "Run18TurnInt", "Run18TurnUnder", "Run18TurnCompare", "Run18TurnProduct",
+  "Run18TurnSides", "Run18TurnFirst", "Run18TurnSign", "Run18TurnSmooth", "Run18TurnScale",
+  "Run18TurnSandwich", "Run18TurnMax", "GaussianMax18Audit"
+]
