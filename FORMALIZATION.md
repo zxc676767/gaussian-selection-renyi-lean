@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 允许有符号端点值的严格插值
+
+取 $x,y>0$，三项高斯选择概率为 $a>b>c>0$。写 $U_t=a^t-b^t$、$V_t=b^t-c^t$、$\Delta(r,s)=U_sV_r-U_rV_s$。若 $0<r<t<s\le1$，令
+$$p=\frac{\Delta(t,s)}{\Delta(r,s)},\qquad q=\frac{\Delta(r,t)}{\Delta(r,s)}.$$
+[比值 $U_t/V_t$](Run18Ratio.lean) 严格递增，[两个系数](Run18Weights.lean) 均严格为正且 $p+q>1$。无论两端值的符号如何，高斯核及其除以 $[xy(x+y)]^2$ 的归一化形式均满足[严格不等式](Run18Field.lean)
+$$K(t)>pK(r)+qK(s).$$
+[三次加权中值定理](Run18Markov.lean) 允许两个端点比较同时取等。核函数扣除任意实系数的 $P U_t+Q V_t$ 后仍满足该不等式。若所得函数在两个阶数处取相同的非负值，则在 $(0,1]$ 内[两点之间严格高于该值，外侧严格低于该值](Run18Contacts.lean)。
+
+取 $r=1/8$、$s=1/4$，[arc18_boost](Run18Bonus.lean) 在定理 198 网格区域给出内部归一化检验的下界 $(p+q)\,3.7\cdot10^{-7}$，仍需实数舍入前提 `D17Rounding`。一般插值结论无需该前提。共 9 个模块和 [19 条声明](Signed18.tsv)，可用 `lake build Signed18` 和 `lake env lean Signed18Audit.lean` 复核。
+
 ## 任意熵输入下的极大值解表与最小停止层数
 
 对 $n\ge1$、$\alpha>1$ 和任意实数 $h$，[run18_fast_roster](Run18AllInputs.lean) 给出保留全部并列解的有限集合及其精确基数，坐标排列不同的分布分别计数。零熵时有 $n$ 个顶点，最大熵时只有均匀分布。$n=1$ 时两者一致。可行区间 $[0,\log n]$ 外解集为空。[端点结论](Run18Edges.lean) 同时覆盖极小值。

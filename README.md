@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A strict two-endpoint inequality for signed kernel values
+
+Take $x,y>0$ and the three Gaussian probabilities $a>b>c>0$. Write $U_t=a^t-b^t$, $V_t=b^t-c^t$, $\Delta(r,s)=U_sV_r-U_rV_s$. For $0<r<t<s\le1$ define
+$$p=\frac{\Delta(t,s)}{\Delta(r,s)},\qquad q=\frac{\Delta(r,t)}{\Delta(r,s)}.$$
+The [ratio lemma](Run18Ratio.lean) shows that $U_t/V_t$ increases strictly. [Both weights](Run18Weights.lean) are positive and $p+q>1$. For $K(t)$ equal to the Gaussian kernel, or the kernel divided by $[xy(x+y)]^2$, [the strict inequality](Run18Field.lean) is
+$$K(t)>pK(r)+qK(s).$$
+The endpoints may have either sign. [Three weighted mean-value steps](Run18Markov.lean) allow equality in both endpoint comparisons. After subtracting $P U_t+Q V_t$ from the kernel for arbitrary real $P,Q$, the inequality still holds. If this residual takes the same nonnegative value at two orders, [it is strictly above that level between them and strictly below outside](Run18Contacts.lean) on $(0,1]$.
+
+At $r=1/8$, $s=1/4$, [arc18_boost](Run18Bonus.lean) gives the interior lower bound $(p+q)\,3.7\cdot10^{-7}$ for the normalized test on the Theorem 198 grid region **assuming** `D17Rounding`. The general interpolation has no such hypothesis. Check the [19 declarations](Signed18.tsv) with `lake build Signed18` and `lake env lean Signed18Audit.lean`.
+
 ## Maximizers and stopping depths at every entropy input
 
 For $n\ge1$, $\alpha>1$ and any real $h$, [run18_fast_roster](Run18AllInputs.lean) returns a finite set equal to the set of **all labeled maximizers**, with its exact cardinality. At $h=0$ the answers are the $n$ vertices. At $h=\log n$ there is only the uniform law. These descriptions agree for $n=1$. Outside $[0,\log n]$ the set is empty. The [endpoint proofs](Run18Edges.lean) also apply to minimizers.

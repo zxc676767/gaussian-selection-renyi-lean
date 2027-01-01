@@ -1,0 +1,20 @@
+declaration	module	line	axioms
+Selection.arc18_boost	Run18Bonus.lean	24	Classical.choice, Quot.sound, propext
+Selection.arc18_contacts	Run18Contacts.lean	10	Classical.choice, Quot.sound, propext
+Selection.arc18_field	Run18Field.lean	23	Classical.choice, Quot.sound, propext
+Selection.arc18_fit	Run18Weights.lean	14	Classical.choice, Quot.sound, propext
+Selection.arc18_gain	Run18Weights.lean	29	Classical.choice, Quot.sound, propext
+Selection.arc18_markov	Run18Markov.lean	26	Classical.choice, Quot.sound, propext
+Selection.arc18_orientation	Run18Ratio.lean	27	Classical.choice, Quot.sound, propext
+Selection.arc18_pair	Run18Tight.lean	10	Classical.choice, Quot.sound, propext
+Selection.arc18_ratio	Run18Ratio.lean	41	Classical.choice, Quot.sound, propext
+Selection.arc18_residual	Run18Residual.lean	14	Classical.choice, Quot.sound, propext
+Selection.arc18_secant	Run18Ratio.lean	14	Classical.choice, Quot.sound, propext
+Selection.arc18_sides	Run18Bonus.lean	12	Classical.choice, Quot.sound, propext
+Selection.arc18_superlevel	Run18Residual.lean	26	Classical.choice, Quot.sound, propext
+Selection.arc18_test	Run18Field.lean	37	Classical.choice, Quot.sound, propext
+Selection.arc18_touch	Run18Chord.lean	45	Classical.choice, Quot.sound, propext
+Selection.arc18_touch_aux	Run18Chord.lean	30	Classical.choice, Quot.sound, propext
+Selection.arc18_weak_mvt	Run18Markov.lean	11	Classical.choice, Quot.sound, propext
+Selection.arc18_weak_sign	Run18Chord.lean	11	Classical.choice, Quot.sound, propext
+Selection.arc18_weights	Run18Field.lean	15	Classical.choice, Quot.sound, propext

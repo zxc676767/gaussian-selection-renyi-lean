@@ -458,3 +458,10 @@ name = "AllInputs18"
 roots = [
   "Run18Edges", "Run18Unified", "Run18Ready", "Run18AllInputs", "AllInputs18Audit"
 ]
+
+[[lean_lib]]
+name = "Signed18"
+roots = [
+  "Run18Markov", "Run18Tight", "Run18Chord", "Run18Ratio", "Run18Weights",
+  "Run18Field", "Run18Residual", "Run18Contacts", "Run18Bonus", "Signed18Audit"
+]
