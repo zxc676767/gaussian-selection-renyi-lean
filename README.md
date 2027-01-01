@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Least common depths for a sequence of dimensions
+
+Take any prescribed sequences $a_n>1$ and $h_n\in\mathbb R$. Suppose that the [elementary test](Run18AllInputs.lean) holds for every $n>D$. The [simultaneous theorem](Run18Sequence.lean) determines the first positive layer complete in **every** positive dimension, the least positive layer from which all subsequent layers work in every dimension, and the least integer $K\ge0$ bounding the number of labeled maximizers by $n+K$ everywhere.
+
+Compute the permanent depth $B$ as the maximum of 1 and [the individual permanent depths](Run18Joint.lean) for $1\le n\le D$. For the [first common layer](Run18Simul.lean), test the counts at each depth $1,\ldots,B$ on this same finite set of dimensions and take the first simultaneous hit. Depth zero works exactly when no input is interior. The [optimal excess](Run18Budget.lean) is the maximum of zero and the individual counts minus $n$ up to $D$. The test uses exact comparisons of real numbers and integrals.
+
+Two sufficient conditions give explicit $D$.
+
+* If $a_n\ge1+b$ for fixed $b>0$, use [run18Limit](Run18Envelope.lean).
+* If $(a_n-1)^2\log n\ge C>\pi/8$ for $n>N$, take $D=\max(N,D_C)$. For $C\ge2.01$ set $D_C=0$. Otherwise $D_C$ is `run18Limit` at the largest $0<b\le0.23$ satisfying both
+$$\pi/8+13b/4+(2+18/\pi)b^2\le C,\qquad 33b/4+2b^2\le C.$$
+[The two quadratic formulas](Run18Screen.lean) give this $b$ explicitly. This is a sufficient dimension cutoff. Minimality refers to the two stopping depths and the additive count bound.
+
+Check the [26 declarations](Sequence18.tsv) with `lake build Sequence18` and `lake env lean Sequence18Audit.lean`.
+
 ## A strict two-endpoint inequality for signed kernel values
 
 Take $x,y>0$ and the three Gaussian probabilities $a>b>c>0$. Write $U_t=a^t-b^t$, $V_t=b^t-c^t$, $\Delta(r,s)=U_sV_r-U_rV_s$. For $0<r<t<s\le1$ define

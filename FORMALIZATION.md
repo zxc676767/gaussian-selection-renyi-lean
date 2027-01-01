@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 任意给定序列的共同最小停止层数
+
+给定 $a_n>1$、$h_n\in\mathbb R$，若所有 $n>D$ 都满足[初等充分判据](Run18AllInputs.lean)，则[同时分类定理](Run18Sequence.lean)给出适用于全部正整数维数的首次完整正层数、永久完整的最小正层数，以及使带标签的极大值解数始终不超过 $n+K$ 的最小非负整数 $K$。
+
+先取 1 和 $1\le n\le D$ 各维[永久层数](Run18Joint.lean)的最大值 $B$。在这有限多个维数上逐层比较解数，取 $1,\dots,B$ 中[首次全部命中](Run18Simul.lean)的一层。第零层对所有维数同时完整当且仅当没有任何内部熵输入。[最小加法常数](Run18Budget.lean)等于 0 和前 $D$ 维各自的解数减去维数所得差的最大值。有限比较仍用到实数精确比较和积分。
+
+有两类可显式确定 $D$ 的充分条件。
+
+* 若 $a_n\ge1+b$，其中 $b>0$ 固定，取 [run18Limit](Run18Envelope.lean)。
+* 若 $n>N$ 时 $(a_n-1)^2\log n\ge C>\pi/8$，取 $D=\max(N,D_C)$。当 $C\ge2.01$ 时取 $D_C=0$。否则将同时满足下列两式的最大 $0<b\le0.23$ 代入 `run18Limit` 得到 $D_C$。
+$$\pi/8+13b/4+(2+18/\pi)b^2\le C,\qquad 33b/4+2b^2\le C.$$
+[两个二次根式](Run18Screen.lean)显式给出这个 $b$。维数截断只主张充分性。最小性对应两种停止层数和加法常数。
+
+共 8 个模块和 [26 条声明](Sequence18.tsv)，用 `lake build Sequence18` 和 `lake env lean Sequence18Audit.lean` 复核。
+
 ## 允许有符号端点值的严格插值
 
 取 $x,y>0$，三项高斯选择概率为 $a>b>c>0$。写 $U_t=a^t-b^t$、$V_t=b^t-c^t$、$\Delta(r,s)=U_sV_r-U_rV_s$。若 $0<r<t<s\le1$，令

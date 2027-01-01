@@ -1,0 +1,27 @@
+declaration	module	line	axioms
+Selection.Run18Orders.order	Run18Joint.lean	22	Classical.choice, Quot.sound, propext
+Selection.peak18_explicit	Run18Screen.lean	44	Classical.choice, Quot.sound, propext
+Selection.run18_check_iff	Run18Family.lean	33	Classical.choice, Quot.sound, propext
+Selection.run18_common_list	Run18Budget.lean	40	Classical.choice, Quot.sound, propext
+Selection.run18_cost_eq	Run18Quadratic.lean	29	Classical.choice, Quot.sound, propext
+Selection.run18_delta_iff	Run18Screen.lean	21	Classical.choice, Quot.sound, propext
+Selection.run18_delta_pos	Run18Screen.lean	15	Classical.choice, Quot.sound, propext
+Selection.run18_elementary	Run18Envelope.lean	23	Classical.choice, Quot.sound, propext
+Selection.run18_excess	Run18Budget.lean	35	Classical.choice, Quot.sound, propext
+Selection.run18_excess_iff	Run18Budget.lean	17	Classical.choice, Quot.sound, propext
+Selection.run18_fall	Run18Envelope.lean	15	Classical.choice, Quot.sound, propext
+Selection.run18_fast_number	Run18Family.lean	20	Classical.choice, Quot.sound, propext
+Selection.run18_finite	Run18Joint.lean	25	Classical.choice, Quot.sound, propext
+Selection.run18_orders	Run18Sequence.lean	12	Classical.choice, Quot.sound, propext
+Selection.run18_permanent_iff	Run18Family.lean	25	Classical.choice, Quot.sound, propext
+Selection.run18_root_iff	Run18Quadratic.lean	18	Classical.choice, Quot.sound, propext
+Selection.run18_root_pos	Run18Quadratic.lean	14	Classical.choice, Quot.sound, propext
+Selection.run18_screen	Run18Screen.lean	34	Classical.choice, Quot.sound, propext
+Selection.run18_sequence	Run18Sequence.lean	26	Classical.choice, Quot.sound, propext
+Selection.run18_slow	Run18Sequence.lean	18	Classical.choice, Quot.sound, propext
+Selection.run18_tail	Run18Family.lean	10	Classical.choice, Quot.sound, propext
+Selection.run18_tail_test	Run18Envelope.lean	33	Classical.choice, Quot.sound, propext
+Selection.run18_together	Run18Simul.lean	21	Classical.choice, Quot.sound, propext
+Selection.run18_uniform	Run18Simul.lean	17	Classical.choice, Quot.sound, propext
+Selection.run18_uniform_iff	Run18Joint.lean	38	Classical.choice, Quot.sound, propext
+Selection.run18_zero_common	Run18Simul.lean	41	Classical.choice, Quot.sound, propext
