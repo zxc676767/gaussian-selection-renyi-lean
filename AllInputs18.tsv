@@ -1,0 +1,17 @@
+declaration	module	line	axioms
+Selection.run18_all_card	Run18Ready.lean	41	Classical.choice, Quot.sound, propext
+Selection.run18_all_ready	Run18Unified.lean	56	Classical.choice, Quot.sound, propext
+Selection.run18_atom	Run18Edges.lean	14	Classical.choice, Quot.sound, propext
+Selection.run18_atom_injective	Run18Edges.lean	34	Classical.choice, Quot.sound, propext
+Selection.run18_atom_swap	Run18Edges.lean	41	Classical.choice, Quot.sound, propext
+Selection.run18_core_pos	Run18Ready.lean	10	Classical.choice, Quot.sound, propext
+Selection.run18_direct	Run18AllInputs.lean	33	Classical.choice, Quot.sound, propext
+Selection.run18_edge_ready	Run18Unified.lean	34	Classical.choice, Quot.sound, propext
+Selection.run18_empty	Run18Edges.lean	76	Classical.choice, Quot.sound, propext
+Selection.run18_fast_least	Run18AllInputs.lean	61	Classical.choice, Quot.sound, propext
+Selection.run18_fast_roster	Run18AllInputs.lean	43	Classical.choice, Quot.sound, propext
+Selection.run18_flat	Run18Edges.lean	66	Classical.choice, Quot.sound, propext
+Selection.run18_interior_ready	Run18Unified.lean	51	Classical.choice, Quot.sound, propext
+Selection.run18_least_all	Run18Ready.lean	20	Classical.choice, Quot.sound, propext
+Selection.run18_number	Run18Unified.lean	66	Classical.choice, Quot.sound, propext
+Selection.run18_zero	Run18Edges.lean	50	Classical.choice, Quot.sound, propext

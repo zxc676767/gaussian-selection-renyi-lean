@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Maximizers and stopping depths at every entropy input
+
+For $n\ge1$, $\alpha>1$ and any real $h$, [run18_fast_roster](Run18AllInputs.lean) returns a finite set equal to the set of **all labeled maximizers**, with its exact cardinality. At $h=0$ the answers are the $n$ vertices. At $h=\log n$ there is only the uniform law. These descriptions agree for $n=1$. Outside $[0,\log n]$ the set is empty. The [endpoint proofs](Run18Edges.lean) also apply to minimizers.
+
+[run18_fast_least](Run18AllInputs.lean) proves two minima for the [specified layer construction](Run18Unified.lean). They are the first complete layer and the first layer from which every layer is complete. Both are zero off the open entropy interval. Inside it, the sufficient test `Run18Easy` includes $(\alpha-1)^2\log n\ge2.01$. Whenever the test succeeds the answer is the $n$ permutations of a one-large law, obtained from one scalar integral, and both depths are one. Otherwise the finite formula uses exact real comparisons and integrals. It does not supply a floating-point stopping tolerance or a uniform computational cost.
+
+Check the [16 declarations](AllInputs18.tsv) with `lake build AllInputs18` and `lake env lean AllInputs18Audit.lean`.
+
 ## Endpoint interpolation with no loss of the lower bound
 
 For fixed $x,y>0$ write $K(t)$ for [d16Kernel](D16Kernel.lean). If $0<r<s\le1$ and both endpoint values are positive, then

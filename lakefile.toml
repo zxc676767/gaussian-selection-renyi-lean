@@ -452,3 +452,9 @@ roots = [
   "Run18Bend", "Run18Interpolation", "Run18GapSystem", "Run18Barrier", "Run18Margin",
   "Run18Levels", "Run18Applications", "Interval18Audit"
 ]
+
+[[lean_lib]]
+name = "AllInputs18"
+roots = [
+  "Run18Edges", "Run18Unified", "Run18Ready", "Run18AllInputs", "AllInputs18Audit"
+]

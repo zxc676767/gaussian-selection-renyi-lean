@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 任意熵输入下的极大值解表与最小停止层数
+
+对 $n\ge1$、$\alpha>1$ 和任意实数 $h$，[run18_fast_roster](Run18AllInputs.lean) 给出保留全部并列解的有限集合及其精确基数，坐标排列不同的分布分别计数。零熵时有 $n$ 个顶点，最大熵时只有均匀分布。$n=1$ 时两者一致。可行区间 $[0,\log n]$ 外解集为空。[端点结论](Run18Edges.lean) 同时覆盖极小值。
+
+[run18_fast_least](Run18AllInputs.lean) 证明了[指定分层法](Run18Unified.lean)首次收齐解和此后每层都收齐解的两个最小层数。开区间外两者均为零。内部充分判据 `Run18Easy` 包括 $(\alpha-1)^2\log n\ge2.01$ 等情形。命中时只需求一个标量积分，恰有 $n$ 个一大其余相等的解，两种层数均为一。其余情形的有限公式涉及精确实数比较和积分，未给出统一运行量或浮点停止容差。
+
+共 4 个模块和 [16 条声明](AllInputs18.tsv)。可用 `lake build AllInputs18` 和 `lake env lean AllInputs18Audit.lean` 复核。
+
 ## 端点下界无损传递与正水平集
 
 固定 $x,y>0$，记 $K(t)$ 为 [d16Kernel](D16Kernel.lean)。若 $0<r<s\le1$ 且两个端点值均为正，则
