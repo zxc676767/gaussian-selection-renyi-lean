@@ -711,3 +711,11 @@ roots = [
   "Run18CrownNext", "Run18CrownSpace", "Run18CrownTail", "Run18CrownPermit", "Run18CrownActivate",
   "Run18CrownLimit", "Run18CrownPhase", "MaximumLimit18Audit"
 ]
+
+[[lean_lib]]
+name = "GaussianStein18"
+roots = [
+  "Run18SteinLine", "Run18SteinSlice", "Run18SteinIdentity", "Run18GibbsLaw", "Run18GibbsDiff",
+  "Run18GibbsPair", "Run18GibbsEnergy", "Run18GibbsLinear", "Run18GibbsKernel", "Run18GibbsLink",
+  "Run18GibbsColumn", "Run18GibbsMaster", "GaussianStein18Audit"
+]

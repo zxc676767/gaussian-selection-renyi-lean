@@ -1,5 +1,9 @@
 # Lean 形式化进度
 
+## 高斯分部积分与成对增量
+
+[坐标分部积分公式](Run18SteinIdentity.lean)只需规定单个坐标方向上的导数。令 $Z$ 为标准高斯向量，$p_i$ 为 $cAZ+d$ 的指数归一化权重。[加权积分恒等式](Run18GibbsMaster.lean)和[成对增量公式](Run18GibbsEnergy.lean)将 $\mathbb E\sum_i p_i(AZ)_i$ 化为 $\frac c2\mathbb E\sum_{i,j}p_ip_j\|A_i-A_j\|^2$。此处允许矩形系数矩阵。相关工作包括 [Stein 公式的其他 Lean 表述](https://github.com/fxeqxmulfx/transformer/blob/4f85620da7c268eb7067aeb46bee4c6159e6eb66/src/Transformer/Homogenized/Section7_StandardGaussianPolynomialStein.lean#L93)与[高斯插值导数](https://github.com/fxeqxmulfx/transformer/blob/4f85620da7c268eb7067aeb46bee4c6159e6eb66/src/Transformer/Homogenized/GaussianInterp.lean#L101)。新增 12 个模块、[39 条声明](GaussianStein18.tsv)及[审计入口](GaussianStein18Audit.lean)。相关高斯比较的端点不等式另列。
+
 ## 极大值临界阶数的精确极限
 
 令 $K_n=\sqrt{2\log n}$，$\tau_n$ 为单大质量分布在所有熵水平同时最优的临界阶数。[极限定理](Run18CrownLimit.lean)给出

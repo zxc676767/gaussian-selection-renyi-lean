@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Gaussian integration by parts for finite log weights
+
+On a product of standard normals, [the coordinate identity](Run18SteinIdentity.lean) gives $\mathbb E[Z_j f(Z)]=\mathbb E[g(Z)]$ for continuous bounded $f,g$ when the derivative in coordinate $j$ is $g$. Bounds on other partial derivatives are unnecessary. The [one-dimensional calculation](Run18SteinLine.lean) also allows polynomial growth of both functions.
+
+Let $A$ have rows $A_i$, put $X=cAZ+d$ and let $p_i(X)=\exp(X_i)/\sum_j\exp(X_j)$. Combining [the integral identity](Run18GibbsMaster.lean) with [the pair formula](Run18GibbsEnergy.lean) gives
+
+$$\mathbb E\sum_i p_i(X)(AZ)_i
+=\frac c2\,\mathbb E\sum_{i,j}p_i(X)p_j(X)\|A_i-A_j\|^2.$$
+
+The pair sum for fixed weights increases with the squared distances. This step belongs to the proof of the correlated comparison. It does not yet compare the expectations at the endpoints of an interpolation.
+
+Related Lean work includes [a coordinate Stein identity](https://github.com/fxeqxmulfx/transformer/blob/4f85620da7c268eb7067aeb46bee4c6159e6eb66/src/Transformer/Homogenized/Section7_StandardGaussianPolynomialStein.lean#L93) for continuously differentiable tests with polynomial bounds, and [Gaussian interpolation](https://github.com/fxeqxmulfx/transformer/blob/4f85620da7c268eb7067aeb46bee4c6159e6eb66/src/Transformer/Homogenized/GaussianInterp.lean#L101) for tests with bounded derivatives of orders zero through two. This development uses its own scalar proof and product coordinates. The integration by parts principle is classical.
+
+[39 declarations](GaussianStein18.tsv) · [audit](GaussianStein18Audit.lean). Run `lake build GaussianStein18` and `lake env lean GaussianStein18Audit.lean`.
+
 ## Exact leading constant for the critical order of maxima
 
 For $n\ge3$ let $\tau_n$ be the least order above one for which the single large mass with a uniform tail maximizes the Gaussian selection value at every entropy level. Write $K_n=\sqrt{2\log n}$. [The limit theorem](Run18CrownLimit.lean) proves
