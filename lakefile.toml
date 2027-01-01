@@ -696,3 +696,11 @@ roots = [
   "Run18GroupAtom", "Run18GroupPower", "Run18GroupTangent", "Run18GroupRemove", "Run18GroupScreen",
   "Run18GroupScale", "Run18GroupLimit", "Run18GroupPair", "Run18GroupUniform", "GroupTest18Audit"
 ]
+
+[[lean_lib]]
+name = "MaximumMass18"
+roots = [
+  "Run18BulkFloor", "Run18BulkSecant", "Run18BulkRate", "Run18BulkMass", "Run18BulkShape",
+  "Run18BulkSplit", "Run18BulkTail", "Run18BulkExtract", "Run18BulkUpper", "Run18BulkTest",
+  "Run18BulkFinite", "MaximumMass18Audit"
+]

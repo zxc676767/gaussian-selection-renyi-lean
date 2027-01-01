@@ -1,0 +1,21 @@
+declaration	module	line	axioms
+Selection.Bulk18Head.extract	Run18BulkExtract.lean	16	Classical.choice, Quot.sound, propext
+Selection.Bulk18Test.test	Run18BulkTest.lean	15	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bulk18_cost	Run18BulkSecant.lean	37	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bulk18_floor	Run18BulkFloor.lean	26	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bulk18_mass	Run18BulkMass.lean	21	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bulk18_rate	Run18BulkRate.lean	16	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bulk18_shape	Run18BulkShape.lean	30	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bulk18_top	Run18BulkShape.lean	14	Classical.choice, Quot.sound, propext
+Selection.bulk18_all	Run18BulkUpper.lean	38	Classical.choice, Quot.sound, propext
+Selection.bulk18_finite	Run18BulkFinite.lean	12	Classical.choice, Quot.sound, propext
+Selection.bulk18_floor	Run18BulkFloor.lean	14	Classical.choice, Quot.sound, propext
+Selection.bulk18_head	Run18BulkUpper.lean	13	Classical.choice, Quot.sound, propext
+Selection.bulk18_least	Run18BulkTail.lean	13	Classical.choice, Quot.sound, propext
+Selection.bulk18_low	Run18BulkSecant.lean	12	Classical.choice, Quot.sound, propext
+Selection.bulk18_positive	Run18BulkMass.lean	14	Classical.choice, Quot.sound, propext
+Selection.bulk18_secant	Run18BulkSecant.lean	28	Classical.choice, Quot.sound, propext
+Selection.bulk18_split	Run18BulkSplit.lean	13	Classical.choice, Quot.sound, propext
+Selection.bulk18_tail	Run18BulkTail.lean	37	Classical.choice, Quot.sound, propext
+Selection.bulk18_tail_sum	Run18BulkTail.lean	19	Classical.choice, Quot.sound, propext
+Selection.bulk18_upper	Run18BulkUpper.lean	22	Classical.choice, Quot.sound, propext

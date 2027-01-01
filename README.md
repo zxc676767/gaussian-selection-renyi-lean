@@ -7,6 +7,22 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## An explicit mass floor and a finite test for the maximum
+
+Write $K_n=\sqrt{2\log n}$, $\beta=a-1>0$. Suppose $n\ge3$ and choose
+
+$$0<D\le\beta(K_n-1-3/\sqrt{\beta}),\qquad R=2+\frac9{2D^2}+\log(1+1/D),\qquad \delta=e^{-R}.$$
+
+Consider an interior entropy level. If a maximizing law is outside the one-large shape, [at least two labels exceed the least mass](Run18BulkUpper.lean), and **every** label above the minimum carries more than $\delta$. The proof bounds the [score at the bottom](Run18BulkFloor.lean) below by $K_n-1$, the [leading secant](Run18BulkRate.lean) above by $1/D$, and the [log mass difference](Run18BulkSecant.lean) above by $4/D^2$. [Repeated top labels](Run18BulkShape.lean) are included.
+
+For $a\le2$, set $T=n^{-\beta}/\delta$ in the [group comparison](Run18GroupScreen.lean). [Splitting off the minimum labels](Run18BulkExtract.lean) justifies this bound even when their total mass tends to zero. Use $C=1/\sqrt{2\pi}$, $U(t)=\mathbb E[(Z-t)_+]$ for a standard normal, $S=\beta/(a(1+\beta R))$, $k=K_{n-1}$, $V=\sqrt{k^2-2\log k}-t$, $A=SV-\lambda_*$. If $t,V,A\ge0$ and
+
+$$TV+4C/k+1/(Ck)+U(t)<A\delta,$$
+
+[the scalar test](Run18BulkFinite.lean) implies $\tau_n\le a$ and the one-large shape for every maximizer at every interior level. This is a sufficient condition.
+
+[20 declarations](MaximumMass18.tsv) · [audit](MaximumMass18Audit.lean). Run `lake build MaximumMass18` and `lake env lean MaximumMass18Audit.lean`.
+
 ## A uniform comparison for two groups of labels
 
 Consider a law $bp+(1-b)q$ on $n\ge3$ labels with disjoint supports, $0<b<1$. For any truncation level $v$, [the group bound](Run18GroupCost.lean) gives

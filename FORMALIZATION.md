@@ -1,5 +1,9 @@
 # Lean 形式化进度
 
+## 主组质量的显式下界和极大值的有限维判据
+
+取 $\beta=a-1>0$、$0<D\le\beta(K_n-1-3/\sqrt\beta)$ 和 $R=2+9/(2D^2)+\log(1+1/D)$。若内点熵水平下的极大值分布偏离单大质量形状，则[每个超过最小质量的标签](Run18BulkUpper.lean)都具有严格大于 $e^{-R}$ 的质量，且这样的标签至少有两个。证明包括[最大质量并列](Run18BulkShape.lean)的情形。阶数至多为 2 时，[分解与尾部上界](Run18BulkExtract.lean)给出的补集项至多为 $n^{-\beta}e^R$。由此得到[仅含标量的充分条件](Run18BulkFinite.lean)，其假设中没有分布和熵水平。新增 11 个模块、[20 条声明](MaximumMass18.tsv)及[审计入口](MaximumMass18Audit.lean)。
+
 ## 极大值的分组排除判据
 
 将一个内点熵水平的极大值分布写成支撑互不相交的两组 $bp+(1-b)q$。主组 $p$ 的正质量满足 $-\log p_i\le R$。令 $k=\sqrt{2\log(n-1)}$、$T=(1-b)^a\sum_i q_i^a/(ab^{a-1})$。[有限维必要条件](Run18GroupScreen.lean)结合[截断误差](Run18GroupRemove.lean)，得到[一致排除定理](Run18GroupUniform.lean)。若 $k\to\infty$、$a\to1$、$(a-1)k\to L>\lambda_*$、$(a-1)R\to0$ 且 $kT\to0$，则 $bH_1(p)\to0$，主组不能同时含两个质量有统一正下界的标签。此处允许熵水平和两组标签随维数变化，主组与尾组的尺度条件仍需验证。新增 14 个模块、[30 条声明](GroupTest18.tsv)及[审计入口](GroupTest18Audit.lean)。
