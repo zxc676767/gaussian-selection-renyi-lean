@@ -302,3 +302,10 @@ name = "DiagonalMirror17"
 roots = [
   "Half17Phi", "Word17Core", "Word17Connect", "Half17Fill", "DiagonalMirror17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalRational17"
+roots = [
+  "Rat17Constant", "Rat17Gauss", "Rat17Cast", "Rat17Ratio", "Rat17Weight",
+  "Rat17Samples", "Rat17Columns", "Rat17Final", "DiagonalRational17Audit"
+]

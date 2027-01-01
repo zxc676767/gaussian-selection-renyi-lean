@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A finite arithmetic criterion for the diagonal test
+
+[rat17_interval and rat17_exclude](Rat17Final.lean) replace the analytic sampling hypothesis by five finite conditions. [The two Gaussian polynomials](Rat17Gauss.lean) have 672 terms each and use a [60-place rational normalizer](Rat17Constant.lean). Both errors are at most $10^{-57}$ for $|x|\le20$. For $|t|\le14$, [a denominator bound](Rat17Ratio.lean) and [a cancellation identity](Rat17Weight.lean) give a $10^{-54}$ weight error. [Rat17Cast](Rat17Cast.lean) transfers the estimates to tests over the rationals.
+
+**Theorem 198 is still conditional.** The remaining inputs are the residuals for both endpoints (`Bound17Rows`), the packed dot products (`Word17Rows`), the identity of the packed operands with the sample tables (`Word17Binding`), and the rational bounds for the weights and shifted CDF values (`Rat17Weights`, `Rat17Columns`). The rational tolerance is $3/(4\cdot10^{36})$. Numerical cross-checks do not establish these hypotheses in Lean.
+
+Run `lake build DiagonalRational17` for 8 proof modules and [the audit](DiagonalRational17Audit.lean). The [index](DiagonalRational17.tsv) lists 28 statements. The full clean rebuild is separate.
+
 ## Reflection halves the Gaussian table
 
 [half17_rounding](Half17Fill.lean) requires direct CDF estimates only on the first 14 quadrature intervals. The identity $\Phi(-x)=1-\Phi(x)$, the symmetry of the nodes, and the pairing of opposite shifts reconstruct the other 14. This leaves 772,352 direct CDF checks and 1,792 weight checks. [Word17Connect](Word17Connect.lean) requires all six families of packed integers to use these same samples.

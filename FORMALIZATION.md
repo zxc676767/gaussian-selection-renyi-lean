@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 对角检验的有限算术判据
+
+[rat17_interval 和 rat17_exclude](Rat17Final.lean) 将解析取值前提化为五个有限算术条件。[两个高斯多项式](Rat17Gauss.lean)各取 672 项，使用[小数点后 60 位的有理常数](Rat17Constant.lean)。在 $|x|\le20$ 上，两个绝对误差均不超过 $10^{-57}$。在 $|t|\le14$ 上，由[分母下界](Rat17Ratio.lean)和[消去恒等式](Rat17Weight.lean)得到权重误差上界 $10^{-54}$。[Rat17Cast](Rat17Cast.lean) 将结果转为有理数检验。
+
+**定理 198 仍有前提。** 待核验的五组条件分别是两端整数残差 `Bound17Rows`、编码点积 `Word17Rows`、编码整数与样值表的一致性 `Word17Binding`、权重 `Rat17Weights` 和平移分布函数样值 `Rat17Columns`。有理数检验容差为 $3/(4\cdot10^{36})$。外部复算没有替代 Lean 对这些前提的验证。
+
+构建目标为 `lake build DiagonalRational17`，含 8 个证明模块、[28 条声明](DiagonalRational17.tsv)和[公理审计](DiagonalRational17Audit.lean)。全量空目录重建独立统计。
+
 ## 用反射公式减少一半高斯样值核验
 
 [half17_rounding](Half17Fill.lean) 只需直接估计前 14 个求积区间的分布函数值。利用 $\Phi(-x)=1-\Phi(x)$、节点对称性和正负平移配对重建其余 14 个区间。剩余 772,352 个分布函数值和 1,792 个权重需要直接核验。[Word17Connect](Word17Connect.lean) 要求六组编码整数全部使用这同一份样值。
