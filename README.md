@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The new proof below uses a separate grid with verified numerical and analytic bounds.
 
+## Recovering all maximizing laws from finite sets
+
+For $n\ge 1$, $\alpha>1$ and $0<h<\log n$, put $B=\lceil\exp h\rceil$. At each positive resolution $d$ the construction uses at most $2(B-1)d$ cells before permutations. Each cell is an overlapping interval in a single row of [the multiplicity table](Fill15Upper.lean). Its endpoints are $\max(0,(j-1)/d)$ and $(j+1)/d$, $0\le j<d$. The overlap covers winners exactly on internal boundaries.
+
+* [upper16_sound and upper16_complete](Upper16Cell.lean) show that every retained cell supplies an exact winner. Every winning angle has a representative in its row at distance less than $2/d$.
+* [upper16_classify](Upper16Limit.lean) recovers the full set as the closure of the union over **any tail** of the meshes, including permutations.
+* [upper16_uniform and upper16_stabilizes](Upper16Finite.lean) give uniform coverage in the space of laws. The finite meshes eventually equal the entire maximizing set if and only if that set is finite.
+
+The bound $2/d$ applies to angles. The uniform statement for probabilities is qualitative. The construction uses exact real integrals and sign tests. It supplies neither a computable stopping index nor a general proof of finiteness.
+
+Run `lake build Upper16` for the five new source modules and their [axiom report commands](Upper16Audit.lean). The [index](Upper16.tsv) lists the 20 audited results. The independent full rebuild is still in progress.
+
 ## Two positive probability values suffice at every minimum
 
 For every finite dimension $n\ge 1$ and Rényi order $\alpha>1$, each minimum of `gaussianWidth` at prescribed Rényi entropy has **at most two distinct positive coordinate values**. The same holds at every local minimum relative to the fixed-support entropy fiber. A minimizing law may have more than two positive coordinates.

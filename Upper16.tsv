@@ -1,0 +1,21 @@
+declaration	module	line	axioms
+Selection.upper16_approx	Upper16Limit.lean	10	Classical.choice, Quot.sound, propext
+Selection.upper16_bounds	Upper16Mesh.lean	13	Classical.choice, Quot.sound, propext
+Selection.upper16_card	Upper16Mesh.lean	59	Classical.choice, Quot.sound, propext
+Selection.upper16_center_eq	Upper16Net.lean	42	Classical.choice, Quot.sound, propext
+Selection.upper16_classify	Upper16Limit.lean	34	Classical.choice, Quot.sound, propext
+Selection.upper16_compact	Upper16Net.lean	59	Classical.choice, Quot.sound, propext
+Selection.upper16_complete	Upper16Cell.lean	38	Classical.choice, Quot.sound, propext
+Selection.upper16_cover	Upper16Mesh.lean	20	Classical.choice, Quot.sound, propext
+Selection.upper16_depth_eq	Upper16Cell.lean	9	Classical.choice, Quot.sound, propext
+Selection.upper16_diameter	Upper16Mesh.lean	30	Classical.choice, Quot.sound, propext
+Selection.upper16_exact	Upper16Net.lean	49	Classical.choice, Quot.sound, propext
+Selection.upper16_finite	Upper16Finite.lean	8	Classical.choice, Quot.sound, propext
+Selection.upper16_isolated	Upper16Finite.lean	36	Classical.choice, Quot.sound, propext
+Selection.upper16_mem	Upper16Mesh.lean	66	Classical.choice, Quot.sound, propext
+Selection.upper16_net_card	Upper16Net.lean	22	Classical.choice, Quot.sound, propext
+Selection.upper16_pick_eq	Upper16Cell.lean	15	Classical.choice, Quot.sound, propext
+Selection.upper16_point	Upper16Net.lean	29	Classical.choice, Quot.sound, propext
+Selection.upper16_sound	Upper16Cell.lean	23	Classical.choice, Quot.sound, propext
+Selection.upper16_stabilizes	Upper16Finite.lean	50	Classical.choice, Quot.sound, propext
+Selection.upper16_uniform	Upper16Finite.lean	21	Classical.choice, Quot.sound, propext

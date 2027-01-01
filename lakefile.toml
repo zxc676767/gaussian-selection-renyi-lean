@@ -218,3 +218,10 @@ name = "Paper15"
 roots = [
   "Fill15Paper", "Paper15Audit"
 ]
+
+[[lean_lib]]
+name = "Upper16"
+roots = [
+  "Upper16Mesh", "Upper16Cell", "Upper16Net", "Upper16Limit", "Upper16Finite",
+  "Upper16Audit"
+]
