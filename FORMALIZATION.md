@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 37 的双零极限
+
+设 $\beta\downarrow0$，$h>0$，$2\beta h\to0$，$(-2\beta\log h)_+\to0$，且 $\min(z_*,2\beta\log n)\to v$。允许维数、正熵和全局极小值随参数同时变化，允许并列极小值。则支撑数满足 $2\beta\log r\to v$，包括 $v=0$。若 $v>0$，还得到 $W/(h\sqrt{\beta})\to\sqrt v/(1-e^{-v/2})$。只要求截断后的环境尺度收敛。
+
+先对两个独立标签的价格界取平均，证明全体有限概率律的[宽度下界](Run18GiniBound.lean)。再用[乘积下界](Run18GiniGap.lean)和[有限代价竞争者](Run18GiniPlan.lean)排除应有正极限却塌缩到零的情形。合并陈述见[双零极限](Run18GiniMatch.lean)。本批 18 个模块、[36 条声明](GiniLower18.tsv)，另附[公理审计](GiniLower18Audit.lean)。全尺度一致结论仍需最后合并。
+
 ## 定理 198 的整数点积合并
 
 [115 行合并证明](Word17Joined.lean)覆盖 20,539 个节点的 61,617 项整数点积。点积部分审计了 4,256 条声明，包括已公开的 `word17_list`。合并部分另有 3 条。整数等式无待证前提，实数比较仍以向量绑定、权重和样值条件为输入。

@@ -595,3 +595,12 @@ roots = [
   "Run18ApexCeiling", "Run18ApexMass", "Run18ApexRatio", "Run18ApexDepth", "Run18ApexFour",
   "Run18ApexEnds", "Run18ApexUniform", "OuterBounds18Audit"
 ]
+
+[[lean_lib]]
+name = "GiniLower18"
+roots = [
+  "Run18GiniPair", "Run18GiniBound", "Run18GiniMass", "Run18GiniScale", "Run18GiniBand",
+  "Run18GiniLevel", "Run18GiniCharge", "Run18GiniFit", "Run18GiniWitness", "Run18GiniMove",
+  "Run18GiniBox", "Run18GiniGap", "Run18GiniLimit", "Run18GiniPositive", "Run18GiniPlan",
+  "Run18GiniCluster", "Run18GiniResult", "Run18GiniMatch", "GiniLower18Audit"
+]

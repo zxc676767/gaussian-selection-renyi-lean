@@ -7,6 +7,15 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Theorem 37 · matching the two vanishing scales
+
+Let $\beta\downarrow 0$, $h>0$, $t=2\beta h\to0$ and $D=(-2\beta\log h)_+\to0$. Suppose only that $\min(z_*,2\beta\log n)\to v$. Then every choice of a global minimizer with support size $r$ satisfies
+$2\beta\log r\to v$, including $v=0$. When $v>0$, the minimum also satisfies $W/(h\sqrt{\beta})\to \sqrt v/(1-e^{-v/2})$. The ambient scale itself need not converge.
+
+The proof first averages the two-label price comparison to bound Gaussian width below by $\sqrt{2}\,G(1/2)(1-\sum_i p_i^2)$. The resulting [product bound](Run18GiniGap.lean) excludes a vanishing support scale at bounded normalized cost. This supplies the missing transition case. The full uniform statement is a separate step.
+
+[Width inequality](Run18GiniBound.lean) · [limit for all minimizing choices](Run18GiniMatch.lean) · [36 declarations](GiniLower18.tsv) · [audit](GiniLower18Audit.lean). Run `lake build GiniLower18` and `lake env lean GiniLower18Audit.lean`.
+
 ## Theorem 198 · full integer product check
 
 [Word17Joined](Word17Joined.lean) combines all 115 rows. Lean checked 61,617 integer dot products on 20,539 grid points. The row audit covered 4,256 declarations, including the existing `word17_list`. The joint audit added three. The integer identity is unconditional. The real comparison here still takes the binding, weight and sample bounds as inputs.
