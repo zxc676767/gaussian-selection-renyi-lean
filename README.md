@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A finite test for the first dimension with a support decrease
+
+Fix $1<a\le\alpha$ and put $x=3/\sqrt{a-1}$,
+$D=1+\lfloor x\sqrt{2\pi}\exp(x^2/2)\rfloor$.
+For $n\ge d\ge D$, [jump18_laws](Jump18Law.lean) identifies all minimizing distributions at $0\le h\le\log d$ in dimensions $d$ and $n$ up to padding by zeros and permuting the coordinates. The minimum value and the full set of optimal support sizes are preserved. At $\log d<h\le\log n$, [jump18_high](Jump18High.lean) gives a single permutation orbit of the small-end distribution with $\lceil e^h\rceil$ positive entries.
+
+[jump18_pair](Jump18Pair.lean) preserves the full relation on ordered entropy pairs for ordinary decreases (some choice of minimizers) and forced decreases (every choice). Both entropies must lie in the old range. For each dimension $1\le m\le D$, [jump18_test](Jump18Reverse.lean) tests positivity of the band integral for some integer $2\le k<m$. [jump18_first](Jump18First.lean) proves that the first passing dimension is the absolute first in the given convention. A return of zero certifies absence in every dimension. The underlying roster stores $m-1$.
+
+The bound is uniform over all $\alpha\ge a$ and uses a larger constant than the manuscript's Theorem 39. The test uses exact real comparisons and integrals. The ordered enumeration of all transition entropies remains separate. Check [22 declarations](Reversal18.tsv) with `lake build Reversal18` and `lake env lean Reversal18Audit.lean`.
+
 ## Exact counts and stopping tests from occupied bins
 
 For any finite $n$, order $a>1$ and $0<h<\log n$, [run18_total](Run18Total.lean) counts all labeled maximizing laws including ties. A row $(k,l)$ has $k$ highest masses, $l\in\{0,1\}$ middle masses and $m=n-k-l>0$ lowest masses. Admissible rows satisfy $1\le k<\lceil\exp h\rceil$. [run18_bijection](Run18Rows.lean) associates each maximizing law in the row with one winning parameter and one choice of labels. Binary rows use the single parameter $1/2$.

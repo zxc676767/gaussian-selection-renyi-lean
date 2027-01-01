@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 首次发生支撑下降的有限维数检验
+
+给定 $1<a\le\alpha$，令 $x=3/\sqrt{a-1}$，
+$D=1+\lfloor x\sqrt{2\pi}\exp(x^2/2)\rfloor$。
+对 $n\ge d\ge D$，[jump18_laws](Jump18Law.lean) 证明在 $0\le h\le\log d$ 时，两个维数的全部极小值分布都可通过补零、去零和重排相互转换。最小值和所有最优支撑数均保持不变。在 $\log d<h\le\log n$ 时，[jump18_high](Jump18High.lean) 证明极小值分布只有一个置换类，恰有 $\lceil e^h\rceil$ 个正坐标，其中至多一个小于最大质量。
+
+[jump18_pair](Jump18Pair.lean) 保留每一对递增熵值上的两种下降关系，分别对应某种极小值选择使支撑数下降和任意选择都使支撑数下降。两种下降都只能发生在原熵区间内。对每个 $1\le m\le D$，[jump18_test](Jump18Reverse.lean) 检查是否有 $2\le k<m$ 的带状区域积分严格为正。[jump18_first](Jump18First.lean) 证明首次通过检验的维数即相应约定下的绝对最小维数。返回零表示在所有有限维数中都不存在这种下降。内部索引从零开始，记录 $m-1$。
+
+此界统一适用于所有 $\alpha\ge a$，常数较原稿定理 39 大。判据仍需精确实数比较和积分。按顺序列出全部转折熵值仍待验证。共 8 个模块和 [22 条声明](Reversal18.tsv)，可用 `lake build Reversal18` 及 `lake env lean Reversal18Audit.lean` 复核。
+
 ## 用占用格子数精确计数并判定何时停止
 
 对任意有限维数 $n$、阶数 $a>1$ 和 $0<h<\log n$，[run18_total](Run18Total.lean) 计算包括并列情形在内的全部带标签极大值解数。每组重数用 $(k,l)$ 表示，最大质量出现 $k$ 次，中间质量出现 $l\in\{0,1\}$ 次，最小质量出现 $m=n-k-l>0$ 次，且 $1\le k<\lceil\exp h\rceil$。[run18_bijection](Run18Rows.lean) 证明这一组内的解与最优参数和标签分配的组合一一对应。两值分布的参数统一为 $1/2$。

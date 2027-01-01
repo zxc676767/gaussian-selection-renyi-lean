@@ -424,3 +424,10 @@ roots = [
   "Run18Occupied", "Run18Stop", "Run18Index", "Run18Collision", "Run18Refine",
   "Run18Single", "MaxCount18Audit"
 ]
+
+[[lean_lib]]
+name = "Reversal18"
+roots = [
+  "Jump18Band", "Jump18Reverse", "Jump18Support", "Jump18Cap", "Jump18First",
+  "Jump18Pair", "Jump18Law", "Jump18High", "Reversal18Audit"
+]

@@ -1,0 +1,23 @@
+declaration	module	line	axioms
+Selection.jump18_band	Jump18Band.lean	29	Classical.choice, Quot.sound, propext
+Selection.jump18_cap	Jump18Cap.lean	26	Classical.choice, Quot.sound, propext
+Selection.jump18_compare	Jump18Band.lean	12	Classical.choice, Quot.sound, propext
+Selection.jump18_dichotomy	Jump18Support.lean	17	Classical.choice, Quot.sound, propext
+Selection.jump18_exists	Jump18Support.lean	11	Classical.choice, Quot.sound, propext
+Selection.jump18_first	Jump18First.lean	18	Classical.choice, Quot.sound, propext
+Selection.jump18_high	Jump18High.lean	24	Classical.choice, Quot.sound, propext
+Selection.jump18_high_small	Jump18High.lean	12	Classical.choice, Quot.sound, propext
+Selection.jump18_hit	Jump18Cap.lean	42	Classical.choice, Quot.sound, propext
+Selection.jump18_laws	Jump18Law.lean	39	Classical.choice, Quot.sound, propext
+Selection.jump18_order	Jump18Pair.lean	11	Classical.choice, Quot.sound, propext
+Selection.jump18_pair	Jump18Pair.lean	21	Classical.choice, Quot.sound, propext
+Selection.jump18_rank	Jump18Cap.lean	13	Classical.choice, Quot.sound, propext
+Selection.jump18_reduce	Jump18Reverse.lean	27	Classical.choice, Quot.sound, propext
+Selection.jump18_roster_iff	Jump18Cap.lean	36	Classical.choice, Quot.sound, propext
+Selection.jump18_search_iff	Jump18Reverse.lean	41	Classical.choice, Quot.sound, propext
+Selection.jump18_supports	Jump18Support.lean	46	Classical.choice, Quot.sound, propext
+Selection.jump18_test	Jump18Reverse.lean	18	Classical.choice, Quot.sound, propext
+Selection.jump18_transfer	Jump18Law.lean	21	Classical.choice, Quot.sound, propext
+Selection.jump18_value	Jump18Law.lean	14	Classical.choice, Quot.sound, propext
+Selection.jump18_wins	Jump18Support.lean	30	Classical.choice, Quot.sound, propext
+Selection.jump18_witness	Jump18Reverse.lean	47	Classical.choice, Quot.sound, propext
