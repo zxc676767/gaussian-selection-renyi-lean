@@ -1,5 +1,12 @@
 # Lean 形式化进度
 
+## 极大值临界阶数的精确极限
+
+令 $K_n=\sqrt{2\log n}$，$\tau_n$ 为单大质量分布在所有熵水平同时最优的临界阶数。[极限定理](Run18CrownLimit.lean)给出
+$$\lim_{n\to\infty} K_n(\tau_n-1)=1/(\sqrt\pi\log2).$$
+
+下界来自[二元比较](Run18ScanBelow.lean)。对任意 $L>1/(\sqrt\pi\log2)$，取 $k=K_{n-1}$、$a=1+L/k$、$D=L/2$，在 $t=\sqrt{2\log k}$ 处[验证有限维判据](Run18CrownActivate.lean)，得到匹配的上界。[临界值两侧](Run18CrownPhase.lean)分别得到严格失效参数集正长度，或所有内点熵层恰有 $n$ 个带标签极大值且两种最早停止层均为 1。此处完成定理 17 的临界阶数极限，相关高斯向量比较另列。新增 7 个模块、[15 条声明](MaximumLimit18.tsv)及[审计入口](MaximumLimit18Audit.lean)。
+
 ## 主组质量的显式下界和极大值的有限维判据
 
 取 $\beta=a-1>0$、$0<D\le\beta(K_n-1-3/\sqrt\beta)$ 和 $R=2+9/(2D^2)+\log(1+1/D)$。若内点熵水平下的极大值分布偏离单大质量形状，则[每个超过最小质量的标签](Run18BulkUpper.lean)都具有严格大于 $e^{-R}$ 的质量，且这样的标签至少有两个。证明包括[最大质量并列](Run18BulkShape.lean)的情形。阶数至多为 2 时，[分解与尾部上界](Run18BulkExtract.lean)给出的补集项至多为 $n^{-\beta}e^R$。由此得到[仅含标量的充分条件](Run18BulkFinite.lean)，其假设中没有分布和熵水平。新增 11 个模块、[20 条声明](MaximumMass18.tsv)及[审计入口](MaximumMass18Audit.lean)。

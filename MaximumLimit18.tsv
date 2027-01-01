@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.crown18_above	Run18CrownLimit.lean	28	Classical.choice, Quot.sound, propext
+Selection.crown18_activate	Run18CrownActivate.lean	11	Classical.choice, Quot.sound, propext
+Selection.crown18_bound	Run18CrownLimit.lean	11	Classical.choice, Quot.sound, propext
+Selection.crown18_decay	Run18CrownTail.lean	15	Classical.choice, Quot.sound, propext
+Selection.crown18_limit	Run18CrownLimit.lean	37	Classical.choice, Quot.sound, propext
+Selection.crown18_mono	Run18CrownNext.lean	13	Classical.choice, Quot.sound, propext
+Selection.crown18_next	Run18CrownNext.lean	19	Classical.choice, Quot.sound, propext
+Selection.crown18_order	Run18CrownSpace.lean	19	Classical.choice, Quot.sound, propext
+Selection.crown18_parameters	Run18CrownActivate.lean	28	Classical.choice, Quot.sound, propext
+Selection.crown18_permit	Run18CrownPermit.lean	20	Classical.choice, Quot.sound, propext
+Selection.crown18_phase	Run18CrownPhase.lean	14	Classical.choice, Quot.sound, propext
+Selection.crown18_product	Run18CrownPermit.lean	14	Classical.choice, Quot.sound, propext
+Selection.crown18_small	Run18CrownSpace.lean	16	Classical.choice, Quot.sound, propext
+Selection.crown18_space	Run18CrownSpace.lean	26	Classical.choice, Quot.sound, propext
+Selection.crown18_tail	Run18CrownTail.lean	22	Classical.choice, Quot.sound, propext

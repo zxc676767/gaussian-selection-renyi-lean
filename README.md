@@ -7,6 +7,23 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact leading constant for the critical order of maxima
+
+For $n\ge3$ let $\tau_n$ be the least order above one for which the single large mass with a uniform tail maximizes the Gaussian selection value at every entropy level. Write $K_n=\sqrt{2\log n}$. [The limit theorem](Run18CrownLimit.lean) proves
+
+$$\lim_{n\to\infty} K_n(\tau_n-1)=\lambda_*=\frac{1}{\sqrt\pi\log 2}.$$
+
+The binary entropy test gives the [lower bound](Run18ScanBelow.lean). For each fixed $L>\lambda_*$, take $k=K_{n-1}$ and $a=1+L/k$. With $D=L/2$, the [separation condition](Run18CrownSpace.lean) holds eventually. The [tail estimate](Run18CrownTail.lean) is exponentially small in $k$. These estimates [activate](Run18CrownActivate.lean) the [finite sufficient test](Run18BulkFinite.lean) with truncation $t=\sqrt{2\log k}$. Thus $\tau_n\le 1+L/k$ eventually, and passing to $K_n$ gives the same upper constant.
+
+For any $L_-<\lambda_*<L_+$ the [two tests](Run18CrownPhase.lean) hold simultaneously for all large $n$ and all orders $a>1$.
+
+* If $K_n(a-1)\le L_-$, the set of single-leader parameters with a strict loss has positive length.
+* If $K_n(a-1)\ge L_+$, every interior entropy level has precisely $n$ labeled maximizers. Both least stopping layers equal one.
+
+This completes the limit in Theorem 17 for independent Gaussian selection. The comparison across correlated Gaussian vectors is a separate assertion.
+
+[15 declarations](MaximumLimit18.tsv) · [audit](MaximumLimit18Audit.lean). Run `lake build MaximumLimit18` and `lake env lean MaximumLimit18Audit.lean`.
+
 ## An explicit mass floor and a finite test for the maximum
 
 Write $K_n=\sqrt{2\log n}$, $\beta=a-1>0$. Suppose $n\ge3$ and choose

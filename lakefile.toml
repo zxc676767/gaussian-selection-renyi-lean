@@ -704,3 +704,10 @@ roots = [
   "Run18BulkSplit", "Run18BulkTail", "Run18BulkExtract", "Run18BulkUpper", "Run18BulkTest",
   "Run18BulkFinite", "MaximumMass18Audit"
 ]
+
+[[lean_lib]]
+name = "MaximumLimit18"
+roots = [
+  "Run18CrownNext", "Run18CrownSpace", "Run18CrownTail", "Run18CrownPermit", "Run18CrownActivate",
+  "Run18CrownLimit", "Run18CrownPhase", "MaximumLimit18Audit"
+]
