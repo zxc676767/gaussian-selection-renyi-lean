@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## An exact low-order minimum in every dimension
+
+Fix $n>1$ and $\varepsilon>0$. [full18_explicit](Full18Count.lean) provides a single $b>1$ for **all** $1<a<b$ and $\varepsilon\le h<\log n$. The minimizing laws are exactly the $n$ choices of one heavy label of mass $x$ with the other masses all equal to $(1-x)/(n-1)$. In particular $1/n<x<1$. The [formula](Full18Formula.lean) adds to $1/n$ the length of the set of $t\in(1/n,1)$ satisfying $t^a+(n-1)((1-t)/(n-1))^a<\exp((1-a)h)$.
+
+[Uniform separation from the boundary](Full18Interior.lean) allows a [curvature test on each optimizer](Full18Window.lean). [Shape and its converse](Full18Shape.lean) then give a single orbit under permutations. This proves the qualitative low-order minimum statement for levels bounded away from zero. The proof uses an integral for the mass, and gives no numerical value for $b$ or explicit scale as $h$ tends to zero. Recheck the [21 declarations](LowOrder18.tsv) with `lake build LowOrder18` and `lake env lean LowOrder18Audit.lean`.
+
 ## Full support uniformly away from zero
 
 Fix a positive finite dimension $n$ and $\varepsilon>0$. [grow18_renyi_full](Grow18Renyi.lean) proves that for some $b>1$, simultaneously for **all** orders $1<a<b$ and entropy levels $h\ge\varepsilon$, every global minimum of Gaussian selection width has all $n$ coordinates positive. [grow18_full](Grow18Cuts.lean) gives the corresponding assertion for entropy maximizers at any fixed width $w\ge\varepsilon$. In particular the support cut increment is strictly positive on the entire punctured width interval, including its right endpoint. For each $n$, the separation from zero is uniform over all the support thresholds and widths bounded below by $\varepsilon$. This supplies the positivity step of Theorem 43. The proof gives no numerical value of $b$ or finite monotonicity partition.

@@ -1,0 +1,22 @@
+declaration	module	line	axioms
+Selection.Full18Window.curve	Full18Window.lean	20	Classical.choice, Quot.sound, propext
+Selection.Full18Window.full	Full18Window.lean	17	Classical.choice, Quot.sound, propext
+Selection.Full18Window.min_shape	Full18Window.lean	143	Classical.choice, Quot.sound, propext
+Selection.Full18Window.min_single	Full18Window.lean	134	Classical.choice, Quot.sound, propext
+Selection.Full18Window.signs	Full18Window.lean	79	Classical.choice, Quot.sound, propext
+Selection.Full18Window.top	Full18Window.lean	49	Classical.choice, Quot.sound, propext
+Selection.Full18Window.two	Full18Window.lean	111	Classical.choice, Quot.sound, propext
+Selection.full18_atoms	Full18Interior.lean	72	Classical.choice, Quot.sound, propext
+Selection.full18_box	Full18Interior.lean	15	Classical.choice, Quot.sound, propext
+Selection.full18_explicit	Full18Count.lean	31	Classical.choice, Quot.sound, propext
+Selection.full18_iff	Full18Shape.lean	56	Classical.choice, Quot.sound, propext
+Selection.full18_injective	Full18Count.lean	20	Classical.choice, Quot.sound, propext
+Selection.full18_interior	Full18Interior.lean	57	Classical.choice, Quot.sound, propext
+Selection.full18_local	Full18Interior.lean	27	Classical.choice, Quot.sound, propext
+Selection.full18_model	Full18Formula.lean	37	Classical.choice, Quot.sound, propext
+Selection.full18_orbit	Full18Shape.lean	44	Classical.choice, Quot.sound, propext
+Selection.full18_pattern	Full18Shape.lean	20	Classical.choice, Quot.sound, propext
+Selection.full18_permute	Full18Shape.lean	35	Classical.choice, Quot.sound, propext
+Selection.full18_scale	Full18Shape.lean	13	Classical.choice, Quot.sound, propext
+Selection.full18_sublevel	Full18Formula.lean	15	Classical.choice, Quot.sound, propext
+Selection.full18_swap	Full18Count.lean	11	Classical.choice, Quot.sound, propext

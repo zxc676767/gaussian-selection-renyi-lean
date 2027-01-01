@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意有限维的低阶极小值与精确解数
+
+固定 $n>1$ 和 $\varepsilon>0$。[full18_explicit](Full18Count.lean) 给出一个公共的 $b>1$，使得对所有 $1<a<b$ 和 $\varepsilon\le h<\log n$，极小值分布恰有 $n$ 个。任选一个标签赋予质量 $x$，其余各点的质量都等于 $(1-x)/(n-1)$，其中 $1/n<x<1$。[质量公式](Full18Formula.lean)给出的 $x$ 等于 $1/n$ 加上满足 $t^a+(n-1)((1-t)/(n-1))^a<\exp((1-a)h)$ 的 $t\in(1/n,1)$ 所成集合的长度。
+
+证明先取得[全部极小值正坐标的统一下界](Full18Interior.lean)，再用[单个极值点的曲率判据](Full18Window.lean)完成[形状分类及逆命题](Full18Shape.lean)。这验证了第 26 项中熵有正下界时的定性极小值结论。质量公式使用积分，尚未给出 $b$ 的有效数值及熵趋零时的显式尺度。共 5 个证明模块和 [21 条声明](LowOrder18.tsv)，可用 `lake build LowOrder18` 和 `lake env lean LowOrder18Audit.lean` 复核。
+
 ## 固定维数下远离零的统一满支撑区间
 
 固定任意正整数维数 $n$ 和 $\varepsilon>0$。[grow18_renyi_full](Grow18Renyi.lean) 证明存在 $b>1$，对所有 $1<a<b$ 和所有 $h\ge\varepsilon$，每一个全局极小值均有 $n$ 个正坐标。[grow18_full](Grow18Cuts.lean) 对宽度 $w\ge\varepsilon$ 下的熵极大值给出相同结论。这证明了第 43 项支撑分界增量在整个正宽度区间严格为正，包括右端点。在宽度有正下界时，对该维数所有支撑指标还有统一正下界。此处未给出 $b$ 的数值，也未证明有限单调分段。

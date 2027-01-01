@@ -400,3 +400,10 @@ roots = [
   "Grow18Entropy", "Grow18Improve", "Grow18Slopes", "Grow18Compact", "Grow18Renyi",
   "Grow18Cuts", "FullSupport18Audit"
 ]
+
+[[lean_lib]]
+name = "LowOrder18"
+roots = [
+  "Full18Interior", "Full18Window", "Full18Shape", "Full18Formula", "Full18Count",
+  "LowOrder18Audit"
+]
