@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 定理 198 的定量端点比较
+
+[幂差比较](Diagonal17Barrier.lean)允许两个幂差的系数为任意实数。在概率次序、正权重及对数斜率条件下，只要同一线性组合在两端都严格低于对角核函数，中间各阶也严格低于它。对高斯核 $K$，[d17_dyadic](Diagonal17Dyadic.lean) 无需数值前提。对任意正间隙和 $0<r\le1/2$，若 $K(x,y,r)$ 和 $K(x,y,2r)$ 都大于 $M\ge0$，则整个 $[r,2r]$ 上都有 $K(x,y,t)>M/2$。
+
+在 $0<x\le23/12$、$0<y\le4$、$x+y<4$ 上，令 $R=K(x,y,t)/[xy(x+y)]^2$。**下列数值界保留 D17Rounding 前提**。
+
+* [两次插值](Diagonal17Margin.lean)给出 $R(x,y,1/8),R(x,y,1/4)>3.7\cdot10^{-7}$。
+* [统一下界](Diagonal17Quantitative.lean)给出每个 $1/8\le t\le1/4$ 上 $R>1.85\cdot10^{-7}$。
+
+去掉前提仍需核验四组数值条件。未归一化的下界含因子 $[xy(x+y)]^2$，趋近并列时可以趋于零。本批构建目标为 `lake build DiagonalMargin17`，含四个证明模块、[13 条声明](DiagonalMargin17.tsv)和[公理审计入口](DiagonalMargin17Audit.lean)。
+
 ## 任意有限维极大值的首次完整层与永久停止层
 
 取 $n\ge1$、$\alpha>1$、$0<h<\log n$。对每一行使用左闭右开分格 $[j/d,(j+1)/d)$。[边界检验](Upper17Pick.lean) 优先保留正角度的最优左端点，否则用开区间内的积分检验选取。[Upper17Length](Upper17Length.lean) 定义仅由输入确定的长度 $L$。新的充分停止层为

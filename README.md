@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Quantitative diagonal comparison
+
+[Diagonal17Barrier](Diagonal17Barrier.lean) proves that a strict lower bound of the form $P(a^t-b^t)+Q(b^t-c^t)$ propagates from two orders to every order between them, for arbitrary real $P,Q$ under the stated ordering and logarithmic slope hypotheses. For the Gaussian diagonal kernel $K$, [d17_dyadic](Diagonal17Dyadic.lean) gives a grid-independent bound. If $x,y>0$, $0<r\le 1/2$ and $K(x,y,r),K(x,y,2r)>M\ge0$, then $K(x,y,t)>M/2$ throughout $[r,2r]$.
+
+**Conditional application to Theorem 198.** Write $R=K(x,y,t)/[xy(x+y)]^2$. On $0<x\le23/12$, $0<y\le4$, $x+y<4$, [the enclosure assumption](D17Reduction.lean) implies
+
+* $R>3.7\cdot10^{-7}$ at $t=1/8,1/4$ by [two-step interpolation](Diagonal17Margin.lean).
+* $R>1.85\cdot10^{-7}$ for every $1/8\le t\le1/4$ by [dyadic comparison](Diagonal17Quantitative.lean).
+
+The four finite checks needed for the enclosure are still pending. The bounds above concern the normalized kernel. The unscaled bounds vanish at ties. Build with `lake build DiagonalMargin17`. See the [13 declarations](DiagonalMargin17.tsv) and [axiom report entry point](DiagonalMargin17Audit.lean).
+
 ## First exact layer and permanent stopping layer for all maximizers
 
 For $n\ge1$, $\alpha>1$ and $0<h<\log n$, use left-closed, right-open bins $[j/d,(j+1)/d)$. The [boundary test](Upper17Pick.lean) keeps a winning left endpoint with positive angle before selecting from the open bin. With $L$ the input-defined length in [Upper17Length](Upper17Length.lean), the new sufficient bound is

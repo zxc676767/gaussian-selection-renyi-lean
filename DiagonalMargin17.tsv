@@ -1,0 +1,14 @@
+declaration	module	line	axioms
+Selection.d17_barrier	Diagonal17Barrier.lean	34	Classical.choice, Quot.sound, propext
+Selection.d17_barrier_sign	Diagonal17Barrier.lean	12	Classical.choice, Quot.sound, propext
+Selection.d17_deviation	Diagonal17Margin.lean	9	Classical.choice, Quot.sound, propext
+Selection.d17_dyadic	Diagonal17Dyadic.lean	53	Classical.choice, Quot.sound, propext
+Selection.d17_gap_factor	Diagonal17Dyadic.lean	23	Classical.choice, Quot.sound, propext
+Selection.d17_kernel_barrier	Diagonal17Barrier.lean	52	Classical.choice, Quot.sound, propext
+Selection.d17_margin	Diagonal17Margin.lean	53	Classical.choice, Quot.sound, propext
+Selection.d17_margin_endpoint	Diagonal17Margin.lean	92	Classical.choice, Quot.sound, propext
+Selection.d17_plane	Diagonal17Margin.lean	20	Classical.choice, Quot.sound, propext
+Selection.d17_quantitative	Diagonal17Quantitative.lean	21	Classical.choice, Quot.sound, propext
+Selection.d17_quantitative_endpoints	Diagonal17Quantitative.lean	12	Classical.choice, Quot.sound, propext
+Selection.d17_top_mass	Diagonal17Dyadic.lean	11	Classical.choice, Quot.sound, propext
+Selection.d17_uniform_margin	Diagonal17Quantitative.lean	31	Classical.choice, Quot.sound, propext

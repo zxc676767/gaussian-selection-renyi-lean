@@ -343,3 +343,9 @@ roots = [
   "Upper17Bins", "Upper17Pick", "Upper17Sweep", "Upper17Tight", "Upper17Roster",
   "Upper17First", "Upper17Stable", "UpperStopping17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalMargin17"
+roots = [
+  "Diagonal17Barrier", "Diagonal17Dyadic", "Diagonal17Margin", "Diagonal17Quantitative", "DiagonalMargin17Audit"
+]
