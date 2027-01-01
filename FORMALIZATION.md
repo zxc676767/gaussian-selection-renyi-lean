@@ -1,5 +1,22 @@
 # Lean 形式化进度
 
+## 定理 198 的实数样值误差界
+
+对 $i=0,\ldots,63$，取整数 $c$，假设 $4\nmid c$、$|c|\le3552$，且 $|c|<1664$ 或 $2592\le |c|$。令 $x_i$ 为经核验的求积节点，$m$ 为查表并按符号对称处理后的非负整数。[sample18_real](Sample18Real.lean) 无条件给出
+$$m\le 10^{36},\qquad |\Phi(x_i-c/192)-m/10^{36}|\le 10^{-57}+3/(4\cdot10^{36}).$$
+
+[前 104 批](Sample18Range.lean)有 1,248 行，每行 64 项，共 79,872 个表项。负方向由对称性得到，尾部另有解析证明。**本次合并不含 $1664\le|c|<2592$**。表中共需 124,416 项。余下批次和点积还需要合并，两个二维端点的实数全域正性仍未由本批结果推出。
+
+[独立复核脚本](make_samples17.py)使用向量核验所用的六份公开整数表。脚本重建 104 批检验源码和公理审计入口，核对 [116 份源码摘要](Samples17Sources.tsv)。第一条命令只核对源码。后两条命令使用 Lean 4.16.0 从新目录重编这一专项，计算可能需要数小时。Python 3.10 及以上版本只用标准库。
+
+```sh
+python -B make_samples17.py
+lake build +Fx17Final
+lake env python -B make_samples17.py sample-check --replay
+```
+
+[逐模块公理审计](Samples17Counts.tsv)覆盖 11,237 条定理，逐条只接受 propext、Classical.choice、Quot.sound 的子集。每个模块将定理全名、制表符和逗号分隔的有序公理名按行排序，以 LF 结尾后计算 SHA-256。[独立依赖检查](Sample18Reach.lean)从实数误差结论回溯到 1,248 个行证明、9,984 个分块证明和 11 条指定引理。该专项与默认 Lake 目标分别复核。
+
 ## 极大值的全维充分常数降到 1.14
 
 令 $b=\alpha-1>0$ 且 $0<h<\log n$。若

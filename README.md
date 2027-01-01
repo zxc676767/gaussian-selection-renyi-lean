@@ -7,6 +7,24 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A bound for actual normal CDF samples
+
+[Selection.sample18_real](Sample18Real.lean) applies to $0\le i<64$ and signed integers $c$ satisfying
+$$4\nmid c,\quad |c|\le3552,\qquad (|c|<1664\ \text{or}\ 2592\le|c|).$$
+With $x_i$ the certified abscissa and $m$ the reflected table code, it gives
+$$0\le m\le 10^{36},\qquad |\Phi(x_i-c/192)-m/10^{36}|\le 10^{-57}+3/(4\cdot10^{36}).$$
+The [first 104 batches](Sample18Range.lean) contain 1,248 rows with 64 entries each. Symmetry and the separate tail estimate require no additional numerical rows. **The range $1664\le |c|<2592$ is omitted.** This partial result uses 79,872 of 124,416 tabulated entries. The two-dimensional positivity theorem below still requires a complete table and the dot-product verification.
+
+The [standalone check](make_samples17.py) reads the same six Lean input files used in the vector proof. It reconstructs the 104 batches and the axiom queries, checks [116 source digests](Samples17Sources.tsv), and optionally replays Lean. The first command checks only the sources. Run the last two lines for the full sample replay in a new directory. The kernel calculations can take hours. Python 3.10 or newer with the standard library suffices.
+
+```sh
+python -B make_samples17.py
+lake build +Fx17Final
+lake env python -B make_samples17.py sample-check --replay
+```
+
+The [axiom report](Samples17Counts.tsv) covers 11,237 theorems. The [dependency test](Sample18Reach.lean) checks that the real-valued bound reaches every one of the 1,248 row proofs, the 9,984 block proofs and 11 specified supporting lemmas. These checks are separate from the default Lake target.
+
 ## A smaller all-dimensional sufficient bound for the maximum
 
 Let $b=\alpha-1>0$ and $0<h<\log n$. If
