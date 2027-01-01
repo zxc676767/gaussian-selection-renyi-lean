@@ -315,3 +315,11 @@ name = "DiagonalFold17"
 roots = [
   "Fold17Tail", "Fold17Table", "Fold17Join", "DiagonalFold17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalInteger17"
+roots = [
+  "Fx17Nat", "Fx17Eight", "Fx17Fraction", "Fx17Run", "Fx17Series",
+  "Fx17Bound", "Fx17Point", "Fx17Cdf", "Fx17Slope", "Fx17Weights",
+  "Fx17Final", "DiagonalInteger17Audit"
+]

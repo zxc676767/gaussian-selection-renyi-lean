@@ -1,0 +1,36 @@
+declaration	module	line	axioms
+Selection.fx17_abs	Fx17Bound.lean	10	Classical.choice, Quot.sound, propext
+Selection.fx17_approx	Fx17Point.lean	35	Classical.choice, Quot.sound, propext
+Selection.fx17_arg	Fx17Point.lean	26	Classical.choice, Quot.sound, propext
+Selection.fx17_bound	Fx17Bound.lean	27	Classical.choice, Quot.sound, propext
+Selection.fx17_c	Fx17Fraction.lean	31	Classical.choice, Quot.sound, propext
+Selection.fx17_c_small	Fx17Cdf.lean	11	Classical.choice, Quot.sound, propext
+Selection.fx17_cert	Fx17Fraction.lean	21	Classical.choice, Quot.sound, propext
+Selection.fx17_d_pos	Fx17Fraction.lean	36	Classical.choice, Quot.sound, propext
+Selection.fx17_e_pos	Fx17Fraction.lean	37	Classical.choice, Quot.sound, propext
+Selection.fx17_eight	Fx17Eight.lean	5	propext
+Selection.fx17_exp	Fx17Bound.lean	16	Classical.choice, Quot.sound, propext
+Selection.fx17_f_raw	Fx17Fraction.lean	39	Classical.choice, Quot.sound, propext
+Selection.fx17_f_series	Fx17Point.lean	53	Classical.choice, Quot.sound, propext
+Selection.fx17_floor	Fx17Run.lean	17	Classical.choice, Quot.sound, propext
+Selection.fx17_fraction	Fx17Fraction.lean	7	Classical.choice, Quot.sound, propext
+Selection.fx17_interval	Fx17Final.lean	17	Classical.choice, Quot.sound, propext
+Selection.fx17_local	Fx17Series.lean	18	Classical.choice, Quot.sound, propext
+Selection.fx17_nonzero	Fx17Run.lean	11	propext
+Selection.fx17_p_raw	Fx17Fraction.lean	46	Classical.choice, Quot.sound, propext
+Selection.fx17_p_series	Fx17Point.lean	46	Classical.choice, Quot.sound, propext
+Selection.fx17_pdf	Fx17Cdf.lean	24	Classical.choice, Quot.sound, propext
+Selection.fx17_phi	Fx17Cdf.lean	15	Classical.choice, Quot.sound, propext
+Selection.fx17_point	Fx17Point.lean	10	Classical.choice, Quot.sound, propext
+Selection.fx17_quotient	Fx17Weights.lean	11	Classical.choice, Quot.sound, propext
+Selection.fx17_ratio	Fx17Slope.lean	10	Classical.choice, Quot.sound, propext
+Selection.fx17_rounding	Fx17Final.lean	12	Classical.choice, Quot.sound, propext
+Selection.fx17_sample	Fx17Cdf.lean	31	Classical.choice, Quot.sound, propext
+Selection.fx17_series	Fx17Series.lean	31	Classical.choice, Quot.sound, propext
+Selection.fx17_size	Fx17Point.lean	15	Classical.choice, Quot.sound, propext
+Selection.fx17_slope	Fx17Slope.lean	25	Classical.choice, Quot.sound, propext
+Selection.fx17_t	Fx17Weights.lean	6	Classical.choice, Quot.sound, propext
+Selection.fx17_table	Fx17Cdf.lean	44	Classical.choice, Quot.sound, propext
+Selection.fx17_term_next	Fx17Series.lean	10	Classical.choice, Quot.sound, propext
+Selection.fx17_weight	Fx17Weights.lean	18	Classical.choice, Quot.sound, propext
+Selection.fx17_weights	Fx17Weights.lean	45	Classical.choice, Quot.sound, propext

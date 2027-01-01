@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Fixed-point Gaussian tests in the kernel
+
+[fx17_interval](Fx17Final.lean) replaces the two rational sampling hypotheses by integer tests on 1,792 weights and 124,416 CDF entries. All five premises can now be checked with integer arithmetic. **The endpoint theorem remains conditional on the actual tables.** This target proves the correctness of the tests. It does not assert that the tables have passed.
+
+[Fx17Nat](Fx17Nat.lean) uses a 672-step recurrence with scale $10^{180}$, a positive offset, and a zero state that propagates failure. A positive final state rules out a saturated subtraction on the entire path. Each local error is at most three units. [Exponential-series weights](Fx17Series.lean) bound their total contribution by $3e^{200}/10^{180}\le 10^{-80}$ [after rescaling](Fx17Bound.lean). The resulting errors for the [two polynomials](Fx17Cdf.lean) and the [slope](Fx17Slope.lean) are bounded by $10^{-75}$ and $10^{-70}$ respectively. The integer comparisons allow $3/(5\cdot10^{36})$ in value units.
+
+Run `lake build DiagonalInteger17` for 11 proof modules, [35 statements](DiagonalInteger17.tsv) and [the audit](DiagonalInteger17Audit.lean). The numerical jobs and the full clean rebuild run separately.
+
 ## Removing repeated Gaussian arguments
 
 [Fold17Join](Fold17Join.lean) combines the interval number $k$ and signed shift $m$ into $c=2592-192k-m$. In every case $c$ is nonzero modulo four. [Reflection and translation](Fold17Table.lean) identify coincident arguments, and [the tail bound](Fold17Tail.lean) permits the zero code in the left tail. Only the 1,944 positive indices below 2,592 that are not multiples of four require rows. This leaves $1944\times64=124416$ CDF entries.
