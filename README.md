@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Testing the common interval by support cuts
+
+In dimension $n+1$ write $C_k$ for the actual cut at size $k$, $w_k$ for the uniform width, $e_n=C_n(w_n)$ and $P_n=1+p_n=\max C_n$. The [terminal sign identities](Run18AnchorRule.lean) hold for every $n\ge2$, including the first extension from two to three labels. Under both single-level rules in dimensions 3 through $n+1$, every forced reversal in the last dimension admits a [uniform endpoint witness](Run18AnchorCriterion.lean).
+
+For $t\ge0$ set $c=1+t$. The [common-interval criterion](Run18AnchorGlobal.lean) states that the two rules hold for all dimensions at every $0<\beta<t$ iff each $n\ge2$ passes three tests.
+
+1. Whenever $0\le u<v\le w_k$ and $C_k(v)<\min(c,e_n)$, one has $C_k(u)<C_k(v)$ for $2\le k\le n$.
+2. If $e_n<c$, some such $k,u,v$ satisfy $C_k(u)\ge e_n=C_k(v)$, with only the index and width restrictions imposed.
+3. Require $c\le P_n$ when $n=2$, $P_n<e_{n-1}$, or $e_n<P_n=e_{n-1}$.
+
+The distinction between equal heights in the [third test](Run18AnchorBlock.lean) is essential. When $e_n<P_n$ and either $n=2$ or $P_n\le e_{n-1}$, [a rule fails](Run18AnchorPeak.lean) at $\beta=p_n$ in a dimension between 3 and $n+1$. Identifying the manuscript constant $B_7^+$ still requires estimates of the actual cuts.
+
+[29 declarations](AnchorTests18.tsv) · [audit](AnchorTests18Audit.lean). Run `lake build AnchorTests18` and `lake env lean AnchorTests18Audit.lean`.
+
 ## Inverting the least stabilizing dimension
 
 For each $j\ge2$ let $p_j$ be the maximum of the **actual last support cut** in dimension $j+1$, expressed as an increment over order one. Put $T_d=\sup_{j\ge d}p_j$ for $d\ge2$. All competing sizes in the old dimension are included. Pairwise comparisons of selected candidates need separate analysis.

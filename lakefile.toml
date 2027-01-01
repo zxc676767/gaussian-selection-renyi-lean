@@ -656,3 +656,11 @@ roots = [
   "Run18EnvelopePeak", "Run18EnvelopeTie", "Run18EnvelopeTail", "Run18EnvelopeInverse", "Run18EnvelopeSteps",
   "Run18EnvelopeMinimal", "Run18EnvelopeSmall", "Run18EnvelopeLimit", "Run18EnvelopeWindow", "InversePeaks18Audit"
 ]
+
+[[lean_lib]]
+name = "AnchorTests18"
+roots = [
+  "Run18AnchorSlots", "Run18AnchorRule", "Run18AnchorStart", "Run18AnchorBlock", "Run18AnchorRun",
+  "Run18AnchorCriterion", "Run18AnchorEarly", "Run18AnchorContact", "Run18AnchorPeak", "Run18AnchorGlobal",
+  "AnchorTests18Audit"
+]
