@@ -125,3 +125,17 @@ roots = [
   "Tile12Check011", "Tile12Check012", "Tile12Check013", "Tile12Check014", "Tile15Part02",
   "Extension15Audit"
 ]
+
+[[lean_lib]]
+name = "LowOrder15"
+roots = [
+  "Triad12Sample01", "Triad12Sample02", "Triad12Sample03", "Triad12Sample04", "Triad12Sample05",
+  "Triad12Sample06", "Triad12Sample07", "Triad12Sample08", "Triad12Sample09", "Triad12Sample10",
+  "Triad12Sample11", "Triad12Sample12", "Triad12Sample13", "Triad12Sample14", "Triad12Sample15",
+  "Triad12Sample16", "Triad12Sample17", "Triad12Sample18", "Triad12Sample19", "Triad12Sample20",
+  "Triad12Sample21", "Triad12Sample22", "Triad12Sample23", "Triad12Sample24", "Triad12Sample25",
+  "Triad12Sample26", "Triad12Sample27", "Triad12Sample28", "Triad12Sample29", "Triad12Sample30",
+  "Triad12Closed", "Triad12WideClosed", "Class15Closed", "Class15Cut", "Class15Size",
+  "Triad12Proof", "Triad12Eighth", "Tile12Check015", "Tile12Check016", "Tile12Check017",
+  "Tile12Check018", "Tile12Check019", "Tile15Part03", "LowOrder15Audit"
+]

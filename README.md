@@ -7,6 +7,19 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## The low-order exclusion and the remaining interval
+
+[Triad12Closed](Triad12Closed.lean) assembles all 30 scalar certificates. [Triad12WideClosed](Triad12WideClosed.lean) and [Class15Closed](Class15Closed.lean) exclude **three distinct positive masses** for a local minimum on a fixed support in any positive finite dimension when **1 < α ≤ 1.135**. This allows repeated masses. The proof is independent of the Hessian grid.
+
+A remaining exception must have support size three and satisfy all the strict inequalities below, together with the Hessian obstruction in [class15_window](Class15Closed.lean).
+
+* 1.135 < α < 2 − 4/(3√3) − 4.5 × 10⁻¹⁴
+* Hα(4/5,1/5) < h < log 3 − 3.6 × 10⁻⁷
+
+Outside this window, `class15_lower` gives all minimizing laws up to permutation, including ties. Inside it, [size15_classify](Class15Size.lean) describes the dimensions admitting a global minimum with three distinct positive masses. At fixed α and h they form the empty set, an interval from 3 through a finite index, or all dimensions from 3 onward. The [finite test](Class15Cut.lean) still uses the three-dimensional real-valued comparison. No assertion of existence of an exception is made.
+
+[Rows 015–019](Tile15Part03.lean) bring the cumulative grid count to 4,300 sites. Run `lake build LowOrder15` for 43 modules and the [724-declaration audit](LowOrder15.tsv). The sections below record earlier stages.
+
 ## Removing the singularities at ties
 
 [Ties15Triple](Ties15Triple.lean) and [Ties15Chart](Ties15Chart.lean) handle division by the three cubed linear factors, including their common zero. [Tube15Data](Tube15Data.lean) reduces the analytic input to regularity, identities at ties, agreement on the real slice and bounds on the entries. [Tube15Apply](Tube15Apply.lean) gives a sufficient second-moment test for the bounds with additional edge and mass estimates. Applying this reduction to the Gaussian functions still requires proofs of its hypotheses.
