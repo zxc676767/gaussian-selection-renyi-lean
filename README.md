@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## Which dimensions admit a given minimizing support?
+
+Fix α > 1 and entropy h. [Class15All](Class15All.lean) defines a finite bound D independent of the ambient dimension. For each eligible support r ≤ D, let s be the first index in the same table with **strictly lower** cost than r. Use D + 1 if none exists. Then r occurs among the minimizing supports in dimension n exactly when
+
+\[
+r \le n \quad\text{and}\quad \min(n,D)<s.
+\]
+
+[band15_support and band15_law](Class15Stop.lean) cover all n ≥ 1, including ties. The interval is empty if s ≤ r and extends indefinitely if s = D + 1. This is a finite comparison rule with real inputs. [The cost for r = 3](List12Cost.lean) can require a continuous optimization.
+
+[Gauss15Jet](Gauss15Jet.lean) proves the derivative formula for the complex three-label probability on affine lines. [Gauss15Branch](Gauss15Branch.lean) and [Gauss15Forms](Gauss15Forms.lean) construct the powers using a continuous logarithm along zero-free radial paths, and prove agreement with the positive real powers. Zero avoidance on the required domain and the quantitative estimates remain to be proved.
+
+[Rows 020–024](Tile15Part04.lean) raise the cumulative count to 5,374 sites. Run `lake build Dimension15` to check these 17 modules and the [239-declaration audit](Dimension15.tsv).
+
 ## The low-order exclusion and the remaining interval
 
 [Triad12Closed](Triad12Closed.lean) assembles all 30 scalar certificates. [Triad12WideClosed](Triad12WideClosed.lean) and [Class15Closed](Class15Closed.lean) exclude **three distinct positive masses** for a local minimum on a fixed support in any positive finite dimension when **1 < α ≤ 1.135**. This allows repeated masses. The proof is independent of the Hessian grid.

@@ -139,3 +139,12 @@ roots = [
   "Triad12Proof", "Triad12Eighth", "Tile12Check015", "Tile12Check016", "Tile12Check017",
   "Tile12Check018", "Tile12Check019", "Tile15Part03", "LowOrder15Audit"
 ]
+
+[[lean_lib]]
+name = "Dimension15"
+roots = [
+  "Class15All", "Class15Stop", "Gauss15Integral", "Gauss15Lift", "Gauss15Phi",
+  "Gauss15Edge", "Gauss15Ray", "Gauss15Jet", "Gauss15Path", "Gauss15Branch",
+  "Gauss15Forms", "Tile12Check020", "Tile12Check021", "Tile12Check022", "Tile12Check023",
+  "Tile12Check024", "Tile15Part04", "Dimension15Audit"
+]

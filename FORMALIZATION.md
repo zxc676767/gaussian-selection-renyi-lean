@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 每种最优支撑数对应的维数区间
+
+对固定的 α > 1 和熵 h，[Class15All](Class15All.lean) 定义了独立于环境维数的有限上界 D。对表中每个可行支撑数 r，取首个代价严格低于 r 的下标 s。若没有这样的下标，则取 D+1。
+
+[band15_support](Class15Stop.lean) 证明维数 n 中存在支撑数 r 的全局极小分布，当且仅当 r ≤ n 且 min(n,D) < s。因此 s ≤ r 时无解，r < s ≤ D 时恰为 r 至 s−1 维，s = D+1 时为所有 n ≥ r。相同代价的候选保留。[band15_law](Class15Stop.lean) 同时给出单个可行分布的等价判据。表中的实数代价仍须计算，[第三项](List12Cost.lean) 可能需要连续优化。
+
+[复概率](Gauss15Jet.lean) 沿复直线的导数已验证。[连续对数和分数幂](Gauss15Branch.lean) 在径向路径无零点的前提下成立，并已证明与实数原式一致。目标复区域的无零性及定量估计仍须证明。
+
+[第 020–024 行](Tile15Part04.lean) 合并后累计 5,374 个节点，两个阶数共 10,748 项实数界。本批增加 17 个模块及 [239 条命名声明](Dimension15.tsv)，复核命令为 `lake build Dimension15`。
+
 ## 低阶排除和三点例外出现的维数
 
 [三十份标量证书](Triad12Closed.lean) 已合并。[低阶定理](Triad12WideClosed.lean) 与 [class15_window](Class15Closed.lean) 证明了任意正有限维、1 < α ≤ 1.135 时，固定支撑上的局部极小分布至多取两种不同的正概率值。允许相同正值出现在多个坐标。该证明独立于新网格。
