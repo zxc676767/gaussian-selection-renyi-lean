@@ -536,3 +536,17 @@ roots = [
   "Run18ValueStep", "Run18ValueResidual", "Run18ValueSpeed", "Run18ValueDecay", "Run18ValueLimit",
   "ValueExpansion18Audit"
 ]
+
+[[lean_lib]]
+name = "LowerProfile18"
+roots = [
+  "Run18FloorAtom", "Run18FloorSandwich", "Run18FloorRough", "Run18FloorBinary", "Run18FloorPower",
+  "Run18FloorScalar", "Run18FloorBand", "Run18FloorRows", "Run18FloorCompetitor", "Run18FloorAll",
+  "Run18FloorMesh", "Run18FloorCross", "Run18FloorRoot", "Run18FloorTarget", "Run18FloorClip",
+  "Run18FloorDerivative", "Run18FloorLocate", "Run18FloorRate", "Run18FloorStep", "Run18FloorOptimal",
+  "Run18FloorLimits", "Run18FloorHead", "Run18FloorMass", "Run18FloorTop", "Run18FloorResult",
+  "Run18FloorProfiles", "Run18FloorExceptional", "Run18FloorWitness", "Run18FloorBelow", "Run18FloorMargin",
+  "Run18FloorArc", "Run18FloorHalf", "Run18FloorLine", "Run18FloorObstacle", "Run18FloorPrice",
+  "Run18FloorSpan", "Run18FloorNecessary", "Run18FloorTransfer", "Run18FloorReduction", "Run18FloorStar",
+  "LowerProfile18Audit"
+]

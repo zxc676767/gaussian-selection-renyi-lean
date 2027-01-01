@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Theorem 35 · The minimum and the last exceptional entropy
+
+Put $\beta=\alpha-1>0$ and let $z_*$ be the [unique positive solution](Run18FloorRoot.lean) of $e^{z/2}=1+z$. A $P$ law is uniform on its support or has equal larger masses and a single smaller positive mass. Let $H^*_\beta$ be the supremum of the entropies at which at least one minimizer in some finite dimension is outside this class, with zero included. Then
+
+$$2\beta H^*_\beta\longrightarrow z_*\qquad (\beta\downarrow0).$$
+
+[Threshold proof](Run18FloorStar.lean) · [finite witness below it](Run18FloorWitness.lean) · [necessary condition for an exception](Run18FloorReduction.lean). The upper bound is uniform in dimension and allows ties. In particular, fix $z_*<z<w$ and take $c=\min(1/4,(z/2-\log(1+z))/z,(w-z)/(4z))$. If $\beta\le 1/4$ and $\beta(13/c+3)^2<w$, every minimum with $2\beta h\ge w$ belongs to $P$.
+
+For any minimizing laws at feasible levels with $2\beta h\to t>0$ and $2\beta\log n\to T\in[t,\infty]$, put $u=\min(T,\max(t,z_*))$. Their width $W$, support size $r$ and largest mass $a$ satisfy
+
+$$\sqrt{\beta}W\to\frac{(1-e^{-t/2})\sqrt u}{1-e^{-u/2}},\qquad 2\beta\log r\to u,\qquad a\to\frac{e^{-t/2}-e^{-u/2}}{1-e^{-u/2}}.$$
+
+[Both cases of the dimension limit](Run18FloorProfiles.lean) follow from a [joint statement](Run18FloorResult.lean) that only needs convergence of the clipped dimension scale, even if $2\beta\log n$ oscillates. [100 declarations](LowerProfile18.tsv) · [axiom check](LowerProfile18Audit.lean).
+
 ## Second-order value at a fixed Rényi level
 
 Write $n=m+1$, $K_n=\sqrt{2\log n}$, $k=K_m$, $R=\exp((1-\alpha)h/\alpha)$ and $G(x)=\varphi(\Phi^{-1}(x))$. Let $M_n$ be the maximum of the independent Gaussian selection width at entropy $h$. For every fixed $\alpha>1$ and $h>0$, the following limit refines the fixed-level expansion in Theorem 17.
@@ -589,7 +603,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 22 whose statements are covered. Another 48 have checks for part of the argument or for special cases. The other 145 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 23 whose statements are covered. Another 48 have checks for part of the argument or for special cases. The other 144 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -600,6 +614,7 @@ The Lean code is a verified subset of a larger research project. Of the 215 manu
 | 10 | Normal ratios | [Selection.lemma10](NormalRatios.lean) |
 | 19 | Bounds on exceptional laws, uniqueness at high entropy, and stabilization up to zero coordinates | [Rank limits](Rank8Global.lean), [large-entropy minimum](Rank8Min.lean), [maximizer](Rank8Max.lean) and [stabilization](Rank8Stable.lean) |
 | 21 | At most three positive levels at fixed-face stationary points and multiplicities at local extrema for every order above one | [Selection.theorem21](Full10Closed.lean) |
+| 35 | Lower profile, support and largest atom, exceptional entropy | [finite and infinite scales](Run18FloorProfiles.lean) · [threshold](Run18FloorStar.lean) |
 | 44 | Exclusion at large gaps, via the stronger result for all positive gaps | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 45 | Compact gap exclusion by the same fixed-face argument | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 51 | Fixed-face exclusion for all positive middle multiplicities | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |

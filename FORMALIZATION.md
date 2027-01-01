@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+## 定理 35 的极小值、支撑数、最大原子与例外熵上确界
+
+取 $\beta=\alpha-1>0$，记 $z_*$ 为方程 $e^{z/2}=1+z$ 的[唯一正根](Run18FloorRoot.lean)。$P$ 型指支撑上均匀，或除一个较小正质量外其余正质量相等。若某个有限维度的全局极小值中至少有一个不属此类，就把相应熵记入例外集合。该集合与零的并集有有限上确界 $H^*_\beta$，且 [阈值定理](Run18FloorStar.lean) 给出
+
+$$2\beta H^*_\beta\longrightarrow z_*\qquad(\beta\downarrow0).$$
+
+下界由[严格比较](Run18FloorWitness.lean)构造有限维例子。上界从[非 P 型极小值的必要条件](Run18FloorReduction.lean)推出。固定 $z_*<z<w$，取 $c=\min(1/4,(z/2-\log(1+z))/z,(w-z)/(4z))$。只要 $\beta\le1/4$ 且 $\beta(13/c+3)^2<w$，所有满足 $2\beta h\ge w$ 的有限维极小值均属 $P$ 型，结论包括并列最优的情形。
+
+当 $2\beta h\to t>0$，$2\beta\log n\to T\in[t,\infty]$ 时，令 $u=\min(T,\max(t,z_*))$。任取一列可行熵上的极小值，其宽度 $W$、支撑数 $r$ 和最大原子 $a$ 满足
+
+$$\sqrt{\beta}W\to\frac{(1-e^{-t/2})\sqrt u}{1-e^{-u/2}},\qquad 2\beta\log r\to u,\qquad a\to\frac{e^{-t/2}-e^{-u/2}}{1-e^{-u/2}}.$$
+
+[维数尺度的有限和无穷极限](Run18FloorProfiles.lean)均由[联合极限](Run18FloorResult.lean)推出。后者只要求截断后的尺度收敛，允许原维数尺度振荡。共 40 个模块、[100 条声明](LowerProfile18.tsv)。可用 `lake build LowerProfile18` 和 `lake env lean LowerProfile18Audit.lean` 复核。
+
 ## 固定 Rényi 熵的极大值二阶展开
 
 令 $n=m+1$，$K_n=\sqrt{2\log n}$，$k=K_m$，$R=\exp((1-\alpha)h/\alpha)$，$G(x)=\varphi(\Phi^{-1}(x))$。记 $M_n$ 为独立标准高斯选择问题在给定熵 $h$ 下的最大宽度。对每个固定的 $\alpha>1$ 和 $h>0$，有
@@ -14,7 +28,7 @@ $$\left|M_n-(1-R)L-G(R)\right|\le\frac{\sqrt{2\pi}}{k}+D\left(k+\frac{G(R)}R+\fr
 
 若只估计一个大质量 $b$ 和 $m$ 个相等正小质量组成的分布的宽度，用 $b$ 替换 $R$ 后只需保留[第一项误差](Run18ValueError.lean)，条件仅为 $m\ge2$。证明使用对数分布函数的支撑直线，对平移最大值的下尾概率积分。[42 条声明](ValueExpansion18.tsv)。
 
-综合稿 215 项中，已核对完整陈述 22 项，部分对应 48 项，未核定 145 项，合计 193 项尚未完全核定。见[论文对照表](README.md)。下文保留各批次记录，早期数字只适用于相应版本。第 44、45、51、113、170 项由更强结论推出，原数值推导未逐行复核。
+综合稿 215 项中，已核对完整陈述 23 项，部分对应 48 项，未核定 144 项，合计 192 项尚未完全核定。见[论文对照表](README.md)。下文保留各批次记录，早期数字只适用于相应版本。第 44、45、51、113、170 项由更强结论推出，原数值推导未逐行复核。
 
 ## 熵为 log 2 时的阶数必要条件
 
