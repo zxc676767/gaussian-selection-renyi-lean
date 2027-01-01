@@ -664,3 +664,11 @@ roots = [
   "Run18AnchorCriterion", "Run18AnchorEarly", "Run18AnchorContact", "Run18AnchorPeak", "Run18AnchorGlobal",
   "AnchorTests18Audit"
 ]
+
+[[lean_lib]]
+name = "InversionArea18"
+roots = [
+  "Run18ValleyValues", "Run18ValleyHeight", "Run18ValleyBlock", "Run18ValleyArea", "Run18ValleyStrict",
+  "Run18ValleyExact", "Run18ValleyLevel", "Run18ValleyContact", "Run18ValleyGate", "Run18ValleyIntegral",
+  "Run18ValleyScalar", "Run18ValleyUniform", "InversionArea18Audit"
+]

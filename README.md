@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Integral formula for the common reversal threshold
+
+For a continuous cut $f$ on $[0,W]$ let $A_f(t)$ be the area of pairs $0\le x<y\le W$ with $f(y)<t$ and $f(y)\le f(x)$. [Positivity](Run18ValleyExact.lean) is equivalent to existence of a single such pair. In the equality case, either the curve is constant between the points, or a strict inversion ends below $t$. [Measurability](Run18ValleyIntegral.lean) only uses continuity on the stated interval.
+
+For dimension $n+1$ use the $n-1$ actual cuts, their terminal height $e_n$ for the last cut, and the peak $P_n$ of that last cut. Compute
+
+$$L_n=1+\int_1^2 {\bf1}\{A_f(t)=0\text{ for all cuts }f\}\,dt.$$
+
+This is the [infimum of the inversion heights](Run18ValleyLevel.lean), with 2 included. Take $G_n=L_n$ if $L_n<e_n$. Otherwise take $G_n=2$ if the weak band test at $e_n$ detects a reversal, and $G_n=e_n$ if it does not. The [contact check](Run18ValleyGate.lean) matters when an infimum is unattained. Set $H_n=P_n$ if $n=2$, $P_n<e_{n-1}$ or $e_n<P_n=e_{n-1}$, and $H_n=2$ otherwise.
+
+[The formula](Run18ValleyUniform.lean) gives the sharp common threshold as $\inf_{n\ge2}(\min(G_n,H_n)-1)$. Truncating to $2\le n\le N$ gives the corresponding exact test for dimensions 3 through $N+1$. Each term uses bounded depth integrals and real comparisons. The infinite infimum has not been evaluated here.
+
+[27 declarations](InversionArea18.tsv) · [audit](InversionArea18Audit.lean). Run `lake build InversionArea18` and `lake env lean InversionArea18Audit.lean`.
+
 ## Testing the common interval by support cuts
 
 In dimension $n+1$ write $C_k$ for the actual cut at size $k$, $w_k$ for the uniform width, $e_n=C_n(w_n)$ and $P_n=1+p_n=\max C_n$. The [terminal sign identities](Run18AnchorRule.lean) hold for every $n\ge2$, including the first extension from two to three labels. Under both single-level rules in dimensions 3 through $n+1$, every forced reversal in the last dimension admits a [uniform endpoint witness](Run18AnchorCriterion.lean).
