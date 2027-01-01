@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Six vector families for the diagonal estimate
+
+[bind17_all](Bind17All.lean) proves the identities between 1,136 packed vectors and the sample and weight tables, including the reflected entries and padding. The [audit](Bind17Audit.lean) covers [5,691 statements](Vectors17.tsv). This proves the representation step. The analytic sample bounds and dot products still have to be joined before the real-valued conclusion for Theorem 198 follows.
+
+This is an optional standalone check, separate from the default Lake target. [make_vectors17.py](make_vectors17.py) uses only the Python standard library. It recovers 48 large literal pages from the published Lean tables and checks the [117 source digests](Vectors17Sources.tsv), including the audit. Run the first line for a read-only check. The last two lines rebuild the dependencies and run the full Lean check. Choose a new output directory. The kernel replay is a long computation.
+
+```sh
+python make_vectors17.py
+lake build +Chunk17Vector +Fx17Final +Word17Core
+lake env python make_vectors17.py vector-check --replay
+```
+
+Python supplies numeral literals and compares hashes. The Lean proofs check the packed identities by kernel reduction and combine them in ten blocks. The other 69 files in this check, including the audit source, are published directly.
+
 ## When depth one lists every maximizer
 
 Let $b=a-1>0$. For **all** finite dimensions and all $0<h<\log n$, the condition

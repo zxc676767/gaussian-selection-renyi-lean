@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+## 定理 198 的六组向量对应关系
+
+[bind17_all](Bind17All.lean) 已证明全部 1,136 个向量与样值、权重表的对应关系，包括反射项及补零。[公理审计](Bind17Audit.lean)逐条检查了 [5,691 条声明](Vectors17.tsv)。这一步核定了整数的编码。要得到实数区域的结论，仍须合并样值误差及点积的证明。
+
+这组核验独立于默认 Lake 目标。[复核脚本](make_vectors17.py)只使用 Python 标准库，从公开的 Lean 整数表重建 48 页字面量，并核对全部 [117 个源码文件的摘要](Vectors17Sources.tsv)。其余 69 个文件直接公开，含公理审计源码。第一条命令只检查源码。后两条命令构建前置依赖，再用 Lean 逐一核验，耗时较长。输出目录须为新目录。
+
+```sh
+python make_vectors17.py
+lake build +Chunk17Vector +Fx17Final +Word17Core
+lake env python make_vectors17.py vector-check --replay
+```
+
+Python 负责生成整数及核对文件。每个向量的对应关系由 Lean 内核计算核实，再分十块组合。
+
 ## 极大值何时在第 1 层就能列全
 
 设 $b=a-1>0$。对所有有限维数和 $0<h<\log n$，[peak18_uniform](Run18Dimension.lean) 给出充分条件
