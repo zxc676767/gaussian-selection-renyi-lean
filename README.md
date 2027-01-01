@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Certifying the finite sums with integer dot products
+
+[dot17_rounding](Dot17Table.lean) reduces the sample part of the proof to 1,792 weight bounds, a shared set of univariate Gaussian CDF bounds and 61,617 dot products. The formulas use only 862 distinct shifts, so the CDF table has 1,544,704 entries. With scale $10^{36}$, [the product error](Dot17Error.lean) is at most $41\cdot10^{-36}$ per summand.
+
+[pack17_rounding](Pack17Grid.lean) provides a second way to check the dot products. Pack the weighted first vector and the second vector in opposite directions at base $2^{384}$. A single digit of the product recovers the exact dot product. [The carry bound](Pack17Split.lean) applies to all 1,792 entries. Both packed operands must match the same sample tables.
+
+**Open in Lean.** The generic reductions are proved. The full numerical tables and their connection to the analytic values still require verification. Theorem 198 remains conditional. Earlier sections below give the analytic estimates and the original obligations.
+
+Run `lake build DiagonalProducts17` for 7 proof modules and [the audit](DiagonalProducts17Audit.lean). The [index](DiagonalProducts17.tsv) lists 16 statements. The separate full-project rebuild is in progress.
+
 ## How the finite sums imply diagonal positivity
 
 [bound17_rounding](Bound17Grid.lean) now splits the remaining proof of `D17Rounding` into two independent checks on the **same** table of triples.

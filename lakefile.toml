@@ -289,3 +289,10 @@ roots = [
   "Bound17Core", "Bound17Def", "Bound17Box", "Bound17Arithmetic", "Bound17Equal",
   "Bound17Node", "Bound17Grid", "DiagonalTransfer17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalProducts17"
+roots = [
+  "Dot17Error", "Dot17Sum", "Dot17Table", "Pack17Split", "Pack17Digit",
+  "Pack17Apply", "Pack17Grid", "DiagonalProducts17Audit"
+]
