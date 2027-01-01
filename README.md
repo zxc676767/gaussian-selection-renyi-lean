@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Exact counts and stopping tests from occupied bins
+
+For any finite $n$, order $a>1$ and $0<h<\log n$, [run18_total](Run18Total.lean) counts all labeled maximizing laws including ties. A row $(k,l)$ has $k$ highest masses, $l\in\{0,1\}$ middle masses and $m=n-k-l>0$ lowest masses. Admissible rows satisfy $1\le k<\lceil\exp h\rceil$. [run18_bijection](Run18Rows.lean) associates each maximizing law in the row with one winning parameter and one choice of labels. Binary rows use the single parameter $1/2$.
+
+At depth $d$ let $c_{kl}$ count occupied half-open bins of the row, using the existing endpoint and open interval tests. Set $w_{k0}=\min(1,c_{k0})$ and $w_{k1}=c_{k1}$. [run18_tally](Run18Occupied.lean) proves that at **every** depth the number of distinct laws in the layer equals
+$$\sum_{(k,l)}\binom nk\binom{n-k}{l}w_{kl}.$$
+The formula uses occupancy alone, avoiding the construction of the selected points and their permutations. The occupancy tests still use real integrals and exact comparisons. [run18_least](Run18Stop.lean) recovers both the first complete layer and the least depth after which all layers are complete. At any complete depth the total number of maximizers is at most $2^n+n2^{n-1}d$.
+
+[run18_collision_iff](Run18Collision.lean) gives a second criterion. At positive depth $d$, the list is complete exactly when $u\mapsto\lfloor du\rfloor$ is injective on the winning roots of each row separately. [Integer refinement](Run18Refine.lean) preserves completeness. [run18_band_count](Run18Single.lean) reduces the sum to one row in the explicit interior bands, and the final band has first and permanent stopping depths both equal to one. Check the [51 declarations](MaxCount18.tsv) with `lake build MaxCount18` and `lake env lean MaxCount18Audit.lean`.
+
 ## Explicit maximum multiplicities in each entropy band
 
 Put $b=a-1>0$ and assume $b(1+\log n)\le 1/400$. For every integer $1\le j<n$ set

@@ -415,3 +415,12 @@ roots = [
   "Tail18Shape", "Tail18Effective", "Tail18Log", "Tail18Gap", "Tail18Last",
   "Tail18Model", "Tail18Final", "EntropyBands18Audit"
 ]
+
+[[lean_lib]]
+name = "MaxCount18"
+roots = [
+  "Run18Labels", "Run18Roots", "Run18Rows", "Run18Count", "Run18Total",
+  "Run18Normal", "Run18Hits", "Run18Layer", "Run18Fast", "Run18Bound",
+  "Run18Occupied", "Run18Stop", "Run18Index", "Run18Collision", "Run18Refine",
+  "Run18Single", "MaxCount18Audit"
+]

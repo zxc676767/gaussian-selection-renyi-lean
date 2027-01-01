@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 用占用格子数精确计数并判定何时停止
+
+对任意有限维数 $n$、阶数 $a>1$ 和 $0<h<\log n$，[run18_total](Run18Total.lean) 计算包括并列情形在内的全部带标签极大值解数。每组重数用 $(k,l)$ 表示，最大质量出现 $k$ 次，中间质量出现 $l\in\{0,1\}$ 次，最小质量出现 $m=n-k-l>0$ 次，且 $1\le k<\lceil\exp h\rceil$。[run18_bijection](Run18Rows.lean) 证明这一组内的解与最优参数和标签分配的组合一一对应。两值分布的参数统一为 $1/2$。
+
+第 $d$ 层中，按原有的左端点及开区间判据，记每一组命中最优参数的左闭右开格子数为 $c_{kl}$。令 $w_{k0}=\min(1,c_{k0})$、$w_{k1}=c_{k1}$。[run18_tally](Run18Occupied.lean) 证明在**任意一层**，去重后的解数等于
+$$\sum_{(k,l)}\binom nk\binom{n-k}{l}w_{kl}.$$
+这一公式只使用格子是否命中的信息，省去格子内选点和标签置换的枚举。格子判定仍需要实数积分及精确比较。[run18_least](Run18Stop.lean) 给出首次完整层和从此层起永久完整的最小层数。任一完整层给出的极大值解数上界为 $2^n+n2^{n-1}d$。
+
+[run18_collision_iff](Run18Collision.lean) 还给出了充要判据。当 $d>0$ 时，恰在每组重数内部的不同最优参数 $u$ 都有不同的 $\lfloor du\rfloor$ 时，该层完整。[按正整数倍细分](Run18Refine.lean)会保持完整性。[run18_band_count](Run18Single.lean) 将前述显式内部熵区间的求和压缩到一组重数。在最高熵区间的给定条件下，首次和永久停止层都等于 1。共 16 个证明模块和 [51 条声明](MaxCount18.tsv)，可用 `lake build MaxCount18` 和 `lake env lean MaxCount18Audit.lean` 复核。
+
 ## 各熵区间内极大值的显式重数
 
 令 $b=a-1>0$，假设 $b(1+\log n)\le 1/400$。对任意整数 $1\le j<n$ 取
