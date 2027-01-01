@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A uniform cutoff for the minimum feasible support size
+
+For every Rényi order $a>1$, consider the assertion that **every** global width minimizer has exactly $\lceil e^h\rceil$ positive coordinates at every feasible entropy $h$ in every positive finite dimension. [cut18_exact](Cut18Exact.lean) proves that this assertion holds exactly for $a>c$, with one constant $1\le c<2-4/(3\sqrt 3)$. The cutoff is attained by a single adjacent insertion in dimension $j+1$. For that same $j\ge2$, each $1<a\le c$ has some $0<h\le\log j$ where full support and a support of size at most $j$ both minimize. The entropy can vary with the order. This tests support size, independently of shape or the number of support reversals.
+
+[cut18_peak_error](Cut18Tail.lean) gives an elementary uniform approximation by one adjacent insertion in dimension at most $d$. For integer $d\ge6$ the shortfall is strictly less than $9/(2\log d-\log(4\pi\log d))$. [cut18_shortest](Cut18Sharp.lean) identifies $c-1$ as the least common nonnegative integration limit for the support cuts with $2\le k<n$. The [paper's upper limit](Cut18Bound.lean) is therefore sufficient. The proofs do not compute the maximizing insertion or the numerical value of $c$.
+
+The eight proof files have [32 audited declarations](CutUniform18.tsv). Run `lake build CutUniform18` and `lake env lean CutUniform18Audit.lean` for this group.
+
 ## Quantitative diagonal comparison
 
 [Diagonal17Barrier](Diagonal17Barrier.lean) proves that a strict lower bound of the form $P(a^t-b^t)+Q(b^t-c^t)$ propagates from two orders to every order between them, for arbitrary real $P,Q$ under the stated ordering and logarithmic slope hypotheses. For the Gaussian diagonal kernel $K$, [d17_dyadic](Diagonal17Dyadic.lean) gives a grid-independent bound. If $x,y>0$, $0<r\le 1/2$ and $K(x,y,r),K(x,y,2r)>M\ge0$, then $K(x,y,t)>M/2$ throughout $[r,2r]$.

@@ -349,3 +349,10 @@ name = "DiagonalMargin17"
 roots = [
   "Diagonal17Barrier", "Diagonal17Dyadic", "Diagonal17Margin", "Diagonal17Quantitative", "DiagonalMargin17Audit"
 ]
+
+[[lean_lib]]
+name = "CutUniform18"
+roots = [
+  "Cut18Bound", "Cut18Rank", "Cut18Log", "Cut18Global", "Cut18Step",
+  "Cut18Tail", "Cut18Exact", "Cut18Sharp", "CutUniform18Audit"
+]
