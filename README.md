@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Checking packed operands in small blocks
+
+[Chunk17Split](Chunk17Split.lean) proves how to reconstruct a base-$2^{384}$ integer from 28 blocks of 64 coefficients. The reverse encoding uses blocks in the opposite order. [Chunk17Vector](Chunk17Vector.lean) proves that the block tests, together with a strict size bound ruling out any additional leading digits, suffice to identify the full operand. The tests may run in four groups of seven blocks.
+
+Run `lake build DiagonalBlocks17` for 2 proof modules, [10 statements](DiagonalBlocks17.tsv) and [the audit](DiagonalBlocks17Audit.lean). This establishes the block method. The full set of 1,136 identities between encoded operands and sample vectors is still being checked. Theorem 198 remains conditional on the five numerical inputs below.
+
 ## Fixed-point Gaussian tests in the kernel
 
 [fx17_interval](Fx17Final.lean) replaces the two rational sampling hypotheses by integer tests on 1,792 weights and 124,416 CDF entries. All five premises can now be checked with integer arithmetic. **The endpoint theorem remains conditional on the actual tables.** This target proves the correctness of the tests. It does not assert that the tables have passed.

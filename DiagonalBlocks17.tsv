@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.chunk17_backward	Chunk17Split.lean	41	Quot.sound, propext
+Selection.chunk17_coordinates	Chunk17Vector.lean	15	Classical.choice, Quot.sound, propext
+Selection.chunk17_forward	Chunk17Split.lean	26	Classical.choice, Quot.sound, propext
+Selection.chunk17_high	Chunk17Split.lean	15	propext
+Selection.chunk17_join	Chunk17Vector.lean	57	Quot.sound, propext
+Selection.chunk17_left	Chunk17Vector.lean	35	Classical.choice, Quot.sound, propext
+Selection.chunk17_low	Chunk17Split.lean	6	propext
+Selection.chunk17_right	Chunk17Vector.lean	45	Classical.choice, Quot.sound, propext
+Selection.chunk17_same_high	Chunk17Vector.lean	28	Quot.sound, propext
+Selection.chunk17_same_low	Chunk17Vector.lean	21	Quot.sound, propext

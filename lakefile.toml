@@ -323,3 +323,9 @@ roots = [
   "Fx17Bound", "Fx17Point", "Fx17Cdf", "Fx17Slope", "Fx17Weights",
   "Fx17Final", "DiagonalInteger17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalBlocks17"
+roots = [
+  "Chunk17Split", "Chunk17Vector", "DiagonalBlocks17Audit"
+]
