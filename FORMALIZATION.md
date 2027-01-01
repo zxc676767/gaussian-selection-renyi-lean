@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 1,792 个高斯权重的完整核验
+
+[weight17_error](Weight17Actual.lean) 无条件证明 28 × 64 个实际权重的绝对误差全部不超过 $10^{-36}$。七个数值模块由内核检查 224 个分块，每块八个权重，再合并为 28 行。每个权重都需要计算两次 672 步递推。[整数检验](Fx17Nat.lean) 拒绝任何中途归零的计算。
+
+[weight17_interval 和 weight17_exclude](Weight17Actual.lean) 中的定理 198 尚有四组实际数值条件，分别是端点残差、点积、六组编码向量与同一份权重及分布函数样值的对应、124,416 个直接分布函数样值。全量空目录重建单独统计。
+
+构建目标为 `lake build DiagonalWeights17`，含 8 个证明模块、[259 条声明](DiagonalWeights17.tsv)和[公理审计](DiagonalWeights17Audit.lean)，重建该目标时会实际核验全部权重。
+
 ## 按块核验整数编码
 
 [Chunk17Split](Chunk17Split.lean) 证明了如何用 28 个各含 64 个系数的块还原以 $2^{384}$ 为底的整数。逆向编码采用相反的块序。[Chunk17Vector](Chunk17Vector.lean) 证明，只要另有严格大小界排除额外高位，所有分块检验就足以确定完整编码。每条向量可拆成四组，每组七块。

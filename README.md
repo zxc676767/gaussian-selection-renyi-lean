@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## All 1,792 Gaussian weight bounds
+
+[weight17_error](Weight17Actual.lean) proves an absolute error at most $10^{-36}$ for every one of the 28 × 64 **actual** fixed-point weights, with no table assumptions. Seven source modules verify 224 blocks of eight weights by kernel reduction and combine them into 28 rows. Both 672-step recurrences are checked at each weight. The [integer tests](Fx17Nat.lean) reject any calculation in which a state reaches zero.
+
+[weight17_interval and weight17_exclude](Weight17Actual.lean) now require **four** further checks for Theorem 198. These are the endpoint residuals, the dot products, agreement of all six vector families with the same weight and CDF tables, and the 124,416 reduced CDF samples. The numerical workers run separately from the full clean rebuild.
+
+Run `lake build DiagonalWeights17` for 8 proof modules, [259 statements](DiagonalWeights17.tsv) and [the audit](DiagonalWeights17Audit.lean). This target includes the numerical work for all weights.
+
 ## Checking packed operands in small blocks
 
 [Chunk17Split](Chunk17Split.lean) proves how to reconstruct a base-$2^{384}$ integer from 28 blocks of 64 coefficients. The reverse encoding uses blocks in the opposite order. [Chunk17Vector](Chunk17Vector.lean) proves that the block tests, together with a strict size bound ruling out any additional leading digits, suffice to identify the full operand. The tests may run in four groups of seven blocks.

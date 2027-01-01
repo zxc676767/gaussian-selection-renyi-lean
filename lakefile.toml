@@ -329,3 +329,10 @@ name = "DiagonalBlocks17"
 roots = [
   "Chunk17Split", "Chunk17Vector", "DiagonalBlocks17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalWeights17"
+roots = [
+  "Fx17CheckW000", "Fx17CheckW001", "Fx17CheckW002", "Fx17CheckW003", "Fx17CheckW004",
+  "Fx17CheckW005", "Fx17CheckW006", "Weight17Actual", "DiagonalWeights17Audit"
+]
