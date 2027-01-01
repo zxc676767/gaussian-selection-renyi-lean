@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Gaussian grouping and the sharp Shannon bound
+
+The [two-group theorem](Run18MixAppend.lean) applies to arbitrary finite probability vectors $q,r$, with possibly different lengths, and $0<b<1$. It gives
+$$W(bq,(1-b)r)\le bW(q)+(1-b)W(r)+\sqrt2\,G(b).$$
+The proof uses [invariance under zero padding](Run18MixInject.lean), [independence on disjoint supports](Run18MixFace.lean) and [two successive stop-loss comparisons](Run18MixProduct.lean). The variance-two law and scaling are derived in [MixDifference](Run18MixDifference.lean) and [MixScale](Run18MixScale.lean).
+
+For $H_1(p)=-\sum_i p_i\log p_i$, [mix18_shannon](Run18MixSharp.lean) proves
+$$W(p)\le H_1(p)/(\sqrt\pi\log 2)$$
+with equality precisely for a point mass or two equal positive masses. On every binary face the exact width is $\sqrt2\,G(p_i)$ for either positive label. Together with [bin18_single](Run18BinarySingle.lean), this covers the statements of Lemma 211. No numerical table enters these results.
+
+[54 checked statements](Shannon18.tsv). Run `lake build Shannon18` and `lake env lean Shannon18Audit.lean`.
+
 ## Strict Gaussian contraction and one group in Lemma 211
 
 For independent standard normal coordinates and arbitrary real offsets, [bin18_contract](Run18BinaryContract.lean) proves strict contraction between every two distinct normal quantiles when at least two coordinates are active. [bin18_max_strict](Run18BinaryValue.lean) transfers this to the actual shifted maximum. Writing $X=\max_i(Z_i+a_i)$, at every real threshold $z$,

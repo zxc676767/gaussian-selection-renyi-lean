@@ -507,3 +507,12 @@ roots = [
   "Run18BinaryCentered", "Run18BinaryGaussian", "Run18BinaryValue", "Run18BinaryCompare", "Run18BinaryUpper",
   "Run18BinarySingle", "GroupBounds18Audit"
 ]
+
+[[lean_lib]]
+name = "Shannon18"
+roots = [
+  "Run18MixFubini", "Run18MixProduct", "Run18MixSquare", "Run18MixDifference", "Run18MixScale",
+  "Run18MixJoint", "Run18MixLaw", "Run18MixFace", "Run18MixMajor", "Run18MixGroup",
+  "Run18MixChain", "Run18MixVertex", "Run18MixRemove", "Run18MixStep", "Run18MixTangent",
+  "Run18MixTwo", "Run18MixSharp", "Run18MixInject", "Run18MixAppend", "Shannon18Audit"
+]

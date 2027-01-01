@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 高斯选择的分组不等式与香农熵最优常数
+
+任取两个长度可以不同的有限概率向量 $q,r$ 和 $0<b<1$，[双组定理](Run18MixAppend.lean)给出
+$$W(bq,(1-b)r)\le bW(q)+(1-b)W(r)+\sqrt2\,G(b).$$
+证明用到[补零不变性](Run18MixInject.lean)、[不相交正支撑上的独立性](Run18MixFace.lean)与[两次上尾期望比较](Run18MixProduct.lean)。[差分布](Run18MixDifference.lean)和[缩放公式](Run18MixScale.lean)给出方差为 2 时的常数。
+
+取 $H_1(p)=-\sum_i p_i\log p_i$。[香农熵界和全部等号情形](Run18MixSharp.lean)为
+$$W(p)\le H_1(p)/(\sqrt\pi\log 2).$$
+恰好在单点质量或两个正质量各半时取等。仅有两个正坐标时，任取其一 $p_i$，宽度恰为 $\sqrt2\,G(p_i)$。结合[单组贡献界](Run18BinarySingle.lean)，覆盖引理 211 的完整陈述。这组结果不依赖数值表。
+
+[本批 54 条声明](Shannon18.tsv)可用 `lake build Shannon18` 和 `lake env lean Shannon18Audit.lean` 复核。
+
 ## 引理 211 的严格收缩与单组贡献界
 
 对任意实偏移和至少两个独立标准正态坐标，[分位数映射](Run18BinaryContract.lean)在任意两个不同输入之间严格收缩。对实际的移位最大值 $X=\max_i(Z_i+a_i)$，[中心化后的上尾期望](Run18BinaryValue.lean)在任意实阈值 $z$ 都满足
