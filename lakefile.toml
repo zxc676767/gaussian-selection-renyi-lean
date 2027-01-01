@@ -385,3 +385,10 @@ roots = [
   "Grid17Check110", "Grid17Check111", "Grid17Check112", "Grid17Check113", "Grid17Check114",
   "Grid17Joined", "EndpointRows18Audit"
 ]
+
+[[lean_lib]]
+name = "SupportSeed18"
+roots = [
+  "Seed18Near", "Seed18Mass", "Seed18Price", "Seed18Tail", "Seed18Cost",
+  "Seed18Positive", "SupportSeed18Audit"
+]

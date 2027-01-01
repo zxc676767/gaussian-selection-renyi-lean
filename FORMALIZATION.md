@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 统一支撑分界严格大于 1
+
+[seed18_cutoff](Seed18Positive.lean) 将统一分界的范围强化为 $1<c<2-4/(3\sqrt{3})$。当阶数 $a>1$ 充分接近 1 时，取 $(2/3,1/3,0)$ 在该阶的 Rényi 熵。虽然两个正坐标已经可行，但三维的**每一个全局极小值**都有三个正坐标。[质量扰动](Seed18Mass.lean)严格提高 Shannon 熵。[对偶比较](Seed18Cost.lean)同时严格降低宽度。幂和在阶数 1 的右导数把严格比较传递给邻近的 Rényi 阶数。此结果尚未给出超出 1 的具体数值下界。
+
+本组有 6 个证明文件和 [22 条声明](SupportSeed18.tsv)，可用 `lake build SupportSeed18` 和 `lake env lean SupportSeed18Audit.lean` 复核。
+
 ## 定理 198 的端点整数残差
 
 [Grid17Joined](Grid17Joined.lean) 已无条件证明 `grid17_rows`。115 行共 20,539 个节点，两个端点对应 **41,078 项整数残差检验**，包括所用整次方根的整数包围条件。[审计清单](EndpointRows18.tsv)收录 4,255 条逐行声明和 3 条合并声明，可用 `lake build EndpointRows18` 和 `lake env lean EndpointRows18Audit.lean` 复核。

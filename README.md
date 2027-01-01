@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## The support cutoff is strictly above one
+
+[seed18_cutoff](Seed18Positive.lean) strengthens the uniform cutoff to $1<c<2-4/(3\sqrt{3})$. For every order $a>1$ sufficiently close to one, consider the Rényi entropy of $(2/3,1/3,0)$. All three-dimensional global minimizers at that entropy have **three** positive coordinates, although two are feasible. The proof uses a strict Shannon improvement by an exponentially small third mass, one-coordinate Gaussian exponential moments and a dual price gap. The new result is qualitative and supplies no numerical lower bound above one.
+
+The [22 declarations](SupportSeed18.tsv) can be checked with `lake build SupportSeed18` and `lake env lean SupportSeed18Audit.lean`.
+
 ## Diagonal grid for Theorem 198
 
 [Grid17Joined](Grid17Joined.lean) proves `grid17_rows` unconditionally. The 115 checked rows cover 20,539 nodes and both endpoint orders, for **41,078 integer residual tests**. The proof also checks the integer root enclosures used in those tests. The [audit index](EndpointRows18.tsv) lists 4,255 row declarations and three assembly theorems. To reproduce, run `lake build EndpointRows18` then `lake env lean EndpointRows18Audit.lean` with the pinned toolchain.

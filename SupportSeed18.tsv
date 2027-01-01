@@ -1,0 +1,23 @@
+declaration	module	line	axioms
+Selection.seed18_active0	Seed18Price.lean	9	Classical.choice, Quot.sound, propext
+Selection.seed18_active1	Seed18Price.lean	10	Classical.choice, Quot.sound, propext
+Selection.seed18_binary	Seed18Positive.lean	12	Classical.choice, Quot.sound, propext
+Selection.seed18_compare	Seed18Cost.lean	37	Classical.choice, Quot.sound, propext
+Selection.seed18_cutoff	Seed18Positive.lean	48	Classical.choice, Quot.sound, propext
+Selection.seed18_diff	Seed18Near.lean	15	Classical.choice, Quot.sound, propext
+Selection.seed18_error_integrable	Seed18Tail.lean	12	Classical.choice, Quot.sound, propext
+Selection.seed18_error_nonneg	Seed18Tail.lean	20	Classical.choice, Quot.sound, propext
+Selection.seed18_error_point	Seed18Tail.lean	23	Classical.choice, Quot.sound, propext
+Selection.seed18_failure	Seed18Positive.lean	37	Classical.choice, Quot.sound, propext
+Selection.seed18_full	Seed18Positive.lean	21	Classical.choice, Quot.sound, propext
+Selection.seed18_gain	Seed18Mass.lean	59	Classical.choice, Quot.sound, propext
+Selection.seed18_improve	Seed18Cost.lean	50	Classical.choice, Quot.sound, propext
+Selection.seed18_law	Seed18Mass.lean	14	Classical.choice, Quot.sound, propext
+Selection.seed18_lawQ	Seed18Mass.lean	41	Classical.choice, Quot.sound, propext
+Selection.seed18_log_bound	Seed18Mass.lean	53	Classical.choice, Quot.sound, propext
+Selection.seed18_near	Seed18Near.lean	28	Classical.choice, Quot.sound, propext
+Selection.seed18_prices	Seed18Price.lean	12	Classical.choice, Quot.sound, propext
+Selection.seed18_shift_price	Seed18Price.lean	28	Classical.choice, Quot.sound, propext
+Selection.seed18_size	Seed18Mass.lean	23	Classical.choice, Quot.sound, propext
+Selection.seed18_small	Seed18Mass.lean	34	Classical.choice, Quot.sound, propext
+Selection.seed18_surplus	Seed18Cost.lean	11	Classical.choice, Quot.sound, propext
