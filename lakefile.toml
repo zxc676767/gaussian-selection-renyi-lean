@@ -225,3 +225,12 @@ roots = [
   "Upper16Mesh", "Upper16Cell", "Upper16Net", "Upper16Limit", "Upper16Finite",
   "Upper16Audit"
 ]
+
+[[lean_lib]]
+name = "Diagonal16"
+roots = [
+  "D16Tangent", "D16Edge", "D16Region", "D16Variation", "D16Compact",
+  "D16Single", "D16Cut", "D16First", "D16Cone", "D16Box",
+  "D16Z", "D16Fail", "D16Kernel", "D16Bridge", "D16Window",
+  "D16Polynomial", "D16Eighth", "Diagonal16Audit"
+]

@@ -7,6 +7,22 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The new proof below uses a separate grid with verified numerical and analytic bounds.
 
+## Theorem 198 reduces to two tests in the gap variables
+
+**Partial proof.** There is no assumed local minimum in the following argument. [d16_span and d16_one](D16Single.lean) reduce the diagonal condition on three positive labels to the direction $(y/x,-1-y/x,1)$ in descending mass order. [d16_iff](D16Fail.lean) proves the sign equivalence, including equality. Here $x,y$ are the consecutive price gaps, and zero coordinates are allowed outside the support.
+
+[PriceSolution.d16_localize](D16Window.lean) shows that any putative counterexample with $\alpha>1$ satisfies all of
+
+* $1.135<\alpha<2-4/(3\sqrt{3})-4.5\cdot10^{-14}$ and $h<\log 3-0.00000036$,
+* $0<x<16/9$, $y>0$, $0.006<x+y<4$, plus the mass and log-ratio bounds in `D16Domain`,
+* at least one nonpositive value of `d16Kernel` at **$t=1/8$ or $t=1/4$**, where $t$ denotes the order shift.
+
+The [two-endpoint principle](D16Kernel.lean) holds throughout the positive quadrant. The [polynomial form](D16Eighth.lean) reuses three positive eighth roots for both tests. Only the numerator is polynomial in its inputs. The inputs still involve Gaussian integrals.
+
+**Remaining proof obligations.** The two universal inequalities `D16Check (1/8)` and `D16Check (1/4)` are hypotheses of `d16_exclude_of_checks`. The numerical mesh for the inverse Hessian in Theorem 180 does not certify this diagonal kernel. The external replay linked above supplies no Lean proof of these hypotheses.
+
+Run `lake build Diagonal16` for 17 modules and [the audit](Diagonal16Audit.lean). The [index](Diagonal16.tsv) covers 50 results, including the conditional implication. The full independent rebuild is ongoing.
+
 ## Recovering all maximizing laws from finite sets
 
 For $n\ge 1$, $\alpha>1$ and $0<h<\log n$, put $B=\lceil\exp h\rceil$. At each positive resolution $d$ the construction uses at most $2(B-1)d$ cells before permutations. Each cell is an overlapping interval in a single row of [the multiplicity table](Fill15Upper.lean). Its endpoints are $\max(0,(j-1)/d)$ and $(j+1)/d$, $0\le j<d$. The overlap covers winners exactly on internal boundaries.
