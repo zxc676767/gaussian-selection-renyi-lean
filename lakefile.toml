@@ -74,3 +74,38 @@ roots = [
   "Cert8Node380", "Cert8Node381", "Cert8Node382", "Cert8Node383", "Cert8Closed", "Cert8Application",
   "Cert8Residuals"
 ]
+
+[[lean_lib]]
+name = "Grid15"
+roots = [
+  "List12Endpoint", "List12Slot", "List12Cost", "List12Support", "List12Tail",
+  "List12One", "List12Decision", "List12Pure", "List12Finite", "Orbit12Mix",
+  "Orbit12Length", "Orbit12Band", "Orbit12Dual", "Orbit12Chord", "Orbit12Profile",
+  "Orbit12Inverse", "Orbit12Uniform", "Orbit12Place", "Orbit12Inner", "Orbit12Price",
+  "Orbit12Strict", "Orbit12Moment", "Orbit12Anchor", "Orbit12Cap", "Orbit12Graph",
+  "Orbit12Sides", "Orbit12Cut", "Orbit12Continuity", "Orbit12Gap", "Orbit12Move",
+  "Orbit12Tie", "Orbit12Transport", "Orbit12Integral", "Orbit12Rule", "Orbit12Turn",
+  "Orbit12Force", "Orbit12Order", "Orbit12Reverse", "List12Raw", "Orbit12Box",
+  "Orbit12Exchange", "Orbit12Unique", "Orbit12Jump", "Orbit12Spread", "Orbit12Lower",
+  "Orbit12Upper", "Orbit12Sorted", "Orbit12Split", "Orbit12Ties", "Orbit12Transfer",
+  "Orbit12Update", "Min12Exponent", "Tri8Weight", "Tri8Closed", "Tri8Ray",
+  "Min12Edge", "Min12Rate", "Min12Curvature", "Min12Tangent", "Min12Cost",
+  "Min12Det", "Min12Restriction", "Min12Region", "Hessian12Gap", "Hessian12Closed",
+  "Min12Canonical", "Min12Kernel", "Min12Function", "Min12Station", "Min12Interpolation",
+  "Min12Markov", "Min12Chain", "Min12Positive", "Min12Pair", "Min12Power",
+  "Min12Flag", "Min12Rational", "Min12Complete", "Min12Segment", "Min12Tests",
+  "Min12Summary", "Min12Closed", "Min12Ordered", "Min12Equiv", "Circle12Sum",
+  "Circle12Index", "Circle12Prod", "Circle12Weights", "Circle12Extract", "Circle12Slice",
+  "Circle12Plane", "Disk12Product", "Disk12Numerator", "Disk12Bound", "Disk12Hessian",
+  "Circle12Domain", "Circle12Join", "Node12Data", "Node12Rows", "Node12Spread",
+  "Node12Control", "Node12Join", "Node12Final", "Node12List", "Nat12Run",
+  "Ball12Def", "Ball12Bounds", "Ball12Product", "Tri8Taylor", "Min12Radial",
+  "Min12Coeff", "Min12CoeffBound", "Min12Approx", "Tri8Unit", "Tri8Bound",
+  "Tri8Bridge", "Tri8Pair", "Tri8Envelope", "Min12Error", "Min12Node",
+  "Min12Grid", "Min12Rec", "Nat12Den", "Nat12RowStep", "Nat12Terms",
+  "Nat12Exact", "Nat12Ball", "Ball12Kernel", "Pi12Bounds", "Ball12Constants",
+  "Ball12RootBound", "Ball12Residual", "Ball12Identity", "Tri8Point", "Ball12Node",
+  "Ball12Strip", "Ball12Cover", "Tile12Check000", "Tile12Check001", "Tile12Check002",
+  "Tile12Check003", "Tile12Check004", "Tile15Part00", "Tile12Check005", "Tile12Check006",
+  "Tile12Check007", "Tile12Check008", "Tile12Check009", "Tile15Part01", "Grid15Audit"
+]

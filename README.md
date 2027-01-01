@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## Finite-dimensional extrema and Hessian checks
+
+For every finite dimension and order α > 1, [list12_raw_reversal](List12Raw.lean) characterizes the existence of a decrease in the support of a minimizing distribution. The two versions ask whether *some* pair of minimizers exhibits a decrease or *every* pair does at the same two entropy values. The criterion uses one integral test per intermediate support size. [list12_decision_iff](List12Decision.lean) and [list12_upper_all](List12Finite.lean) give optimizer tests up to permutation. They still involve real-valued comparisons and a continuous parameter.
+
+The Hessian grid has **20,539 sites**. The first two groups ([000–004](Tile15Part00.lean), [005–009](Tile15Part01.lean)) certify **2,150 sites** with error at most 10⁻¹⁶ at each of two orders. [Ball12Cover](Ball12Cover.lean) proves the integer-to-real implication for any verified row. The [full interpolation result](Node12Final.lean) assumes the complete rounding certificate and the complex extension. The grid is separate from the angular certificate below.
+
+Run `lake build Grid15` after setting up the pinned dependencies. [Declaration and axiom index](Grid15.tsv) · [中文说明](FORMALIZATION.md). This stage adds 149 source modules and 1,040 named declarations. Its audit uses at most `propext`, `Classical.choice` and `Quot.sound`. The independent clean build of the larger project is ongoing.
+
 ## Angular residuals verified in Lean
 
 **All 11,904 residual checks passed.** The [joint theorem](Cert8Closed.lean) proves `Selection.cert8_closed : zoneCoeff31`. The [full residual bound](Cert8Residuals.lean) is available as `Selection.cert8_all_residuals : Cert8Tight`. It bounds the absolute error of every cosine fit at every angular node by $10^{-35}$. The [coefficient conclusion](ZoneIndices.lean) covers 31 × 8,193 normalized coefficients, each at least $10^{-18}$.

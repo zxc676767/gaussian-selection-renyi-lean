@@ -1,8 +1,30 @@
-# Lean 形式化进度与角向残差核验
+# Lean 形式化进度
+
+## 有限维分类和实数误差界
+
+本批次以 Lean 4.16.0 严格编译，新增 149 个证明模块。逐条检查了 [1,040 条命名声明](Grid15.tsv)，公理并集仅含 `propext`、`Classical.choice` 和 `Quot.sound`。完整工程的空目录重建另行进行。本批核验复用已编译的固定版本依赖。
+
+| 结论 | 适用范围与限制 |
+| --- | --- |
+| [最小值支撑下降](List12Raw.lean) | 任意正有限维和 α > 1。分别判断是否存在一对极小分布实现下降，以及是否存在两个熵值使两端的所有极小分布都实现下降。对每个中间支撑数做一次[积分判定](Orbit12Reverse.lean)。 |
+| [最小分布](List12Decision.lean)与[最大分布](List12Finite.lean) | 给出包含并列解与坐标置换的等价条件。最小值仍须考虑三点例外，最大值仍有连续参数。尚无只用初等运算的完整算法。 |
+| [单个节点](Ball12Node.lean)与[逐行推导](Ball12Cover.lean) | 由 160 项径向级数、π 的有理界、整数球运算及十六次幂夹逼，得到两个阶数上的实数绝对误差界。 |
+| [第 000–004 行](Tile15Part00.lean)与[第 005–009 行](Tile15Part01.lean) | 2,150 个节点，4,300 个端点值。每个端点值与表中整数除以 10¹⁶ 的差的绝对值至多 10⁻¹⁶。 |
+| [全域插值](Node12Final.lean)与[候选列表](Node12List.lean) | 是有前提的蕴含。完整表格包含 20,539 对整数。全网格实数夹逼与复解析延拓仍须另证。 |
+
+### 复核本批源码
+
+在已取得固定依赖的仓库根目录运行 `lake build Grid15`，再运行 `lake env lean -j2 -DwarningAsError=true Grid15Audit.lean`。用 [Grid15.tsv](Grid15.tsv) 核对声明、公理列表和源码行号。计数只涵盖此次新增的证明模块，不含生成的审计入口。之前的论文条目对照表保持原口径。
+
+### 公开代码查重
+
+排除本仓库，使用 GitHub 代码检索检查了 33 组表达式，含 `positiveMasses gaussianWidth`、`hess12Test`、`ball12Brackets`、`Node12Rounding` 和 `Chart12Extends`。宽泛关键词也会命中[模型坍塌综述](https://github.com/aidotse/deeper-research/blob/7b242cf91052071e3bd45813e702edb7ae5038b5/surveys/model-collapse.md)和[投影问题的文章](https://github.com/yeqkalx/jsp-000131-lean/blob/bda7b38ab24827aca2ae32d2c7616035538c45f0/paper/Powers.tex)。核对的命中中未发现同一套极值证明。检索受公开索引、结果上限和命名差异限制，不能据此断言首创。
+
+## 先前的角向残差核验
 
 本次完成角向网格的 **11,904 项残差** 和合并定理 [`Selection.cert8_closed`](Cert8Closed.lean)。[论文](PowerBounds.pdf)仍为部分形式化的研究预印本。仓库首页的 [14 项论文对照表](README.md)另行统计。每个数值格点都服务于同一组证明，不能按论文定理计数。
 
-## 本次结果
+### 角向结果
 
 | 核验对象 | 已通过 | Lean 入口 |
 | --- | ---: | --- |
