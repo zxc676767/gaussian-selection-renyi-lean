@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 定理 37 的正有限衰减率与极小值
+
+设 $\beta\downarrow0$，$h>0$，$D=(-2\beta\log h)_+\to D_0\in(0,\infty)$，$2\beta\log n\to T\in[0,\infty]$。每次任取全局极小值 $p$，有
+
+$$\frac{W(p)}{h\sqrt{\beta}}\longrightarrow \min_{0\le u\le T} g_{D_0}(u),\qquad
+g_d(u)=\frac{\sqrt{(\sqrt d+\sqrt u)^2+(\sqrt d-\sqrt u)_+^2}}{1-\exp(-(d+u)/2)}.$$
+
+当 $T=\infty$ 时在所有非负实数上取最小值。[两种极限](Run18RaceResult.lean)都证明了最小值取到。若 $r$ 表示实际支撑数，则 $2\beta\log(r-1)$ 的[每个聚点](Run18RaceCluster.lean)均达到此最小值。由此推出 $2\beta\log r$ 收敛的引理仍假设标量极小点唯一。本批只核定了定理 37 的极小值极限部分。
+
+对一个原子质量为 $1-\delta\ge1/2$、其余 $m\ge1$ 个正质量相等的分布，令 $y=-2\beta\log\delta$，$u=2\beta\log m$，以 $N(y,u)$ 表示 $g_y(u)$ 的分子。[有限维误差](Run18RaceBand.lean)满足
+
+$$N(y,u)-8\sqrt\beta\le\frac{\sqrt\beta W}{\delta}\le N(y,u)+\frac{2\beta}{\sqrt y}.$$
+
+[小尾部下界](Run18RaceSmall.lean) · [比较分布取整](Run18RaceMove.lean) · [46 条声明](RareCost18.tsv) · [审计入口](RareCost18Audit.lean)。
+
 ## 定理 36 的最大例外支撑与上界取到的证明
 
 记 $s=\sqrt{z^\dagger}$，临界极小点为 $1+d$，$D_*=z^\dagger d^2$。在原稿指定的输入
@@ -58,7 +73,7 @@ $$\left|M_n-(1-R)L-G(R)\right|\le\frac{\sqrt{2\pi}}{k}+D\left(k+\frac{G(R)}R+\fr
 
 若只估计一个大质量 $b$ 和 $m$ 个相等正小质量组成的分布的宽度，用 $b$ 替换 $R$ 后只需保留[第一项误差](Run18ValueError.lean)，条件仅为 $m\ge2$。证明使用对数分布函数的支撑直线，对平移最大值的下尾概率积分。[42 条声明](ValueExpansion18.tsv)。
 
-综合稿 215 项中，已核对完整陈述 24 项，部分对应 48 项，未核定 143 项，合计 191 项尚未完全核定。见[论文对照表](README.md)。下文保留各批次记录，早期数字只适用于相应版本。第 44、45、51、113、170 项由更强结论推出，原数值推导未逐行复核。
+综合稿 215 项中，已核对完整陈述 24 项，部分对应 49 项，未核定 142 项，合计 191 项尚未完全核定。见[论文对照表](README.md)。下文保留各批次记录，早期数字只适用于相应版本。第 44、45、51、113、170 项由更强结论推出，原数值推导未逐行复核。
 
 ## 熵为 log 2 时的阶数必要条件
 

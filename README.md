@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Theorem 37 · minimum at positive finite depth
+
+Let $\beta\downarrow0$, $h>0$, $D=(-2\beta\log h)_+\to D_0\in(0,\infty)$ and $2\beta\log n\to T\in[0,\infty]$. For any choice of global minimizers $p$ at these inputs,
+
+$$\frac{W(p)}{h\sqrt{\beta}}\longrightarrow \min_{0\le u\le T} g_{D_0}(u),\qquad
+g_d(u)=\frac{\sqrt{(\sqrt d+\sqrt u)^2+(\sqrt d-\sqrt u)_+^2}}{1-\exp(-(d+u)/2)}.$$
+
+For $T=\infty$ the domain is all nonnegative reals. [Both limits](Run18RaceResult.lean) include attainment of the infimum. [Every cluster point](Run18RaceCluster.lean) of $2\beta\log(r-1)$ for support size $r$ minimizes this cost. The support limit there assumes uniqueness of the scalar minimizer. The full uniform support law remains open in this formalization.
+
+The [finite error bound](Run18RaceBand.lean) holds for a law with one mass $1-\delta\ge1/2$ and $m\ge1$ equal positive tail masses. With $y=-2\beta\log\delta$, $u=2\beta\log m$, and $N(y,u)$ the numerator of $g_y(u)$, one has
+
+$$N(y,u)-8\sqrt\beta\le\frac{\sqrt\beta W}{\delta}\le N(y,u)+\frac{2\beta}{\sqrt y}.$$
+
+[Small-tail argument](Run18RaceSmall.lean) · [rounded competitors](Run18RaceMove.lean) · [46 declarations](RareCost18.tsv) · [audit](RareCost18Audit.lean).
+
 ## Theorem 36 · the largest exceptional support
 
 The upper scale below is attained. Write $s=\sqrt{z^\dagger}$, let $1+d$ be the critical argument and set $D_*=z^\dagger d^2$. For the prescribed inputs
@@ -633,7 +648,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 24 whose statements are covered. Another 48 have checks for part of the argument or for special cases. The other 143 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 24 whose statements are covered. Another 49 have checks for part of the argument or for special cases. The other 142 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |

@@ -569,3 +569,13 @@ roots = [
   "Run18RareTest", "Run18RareOpt", "Run18RareCurve", "Run18RareSeparation", "Run18RareEstimate",
   "Run18RareRate", "Run18RareDecay", "Run18RareUniform", "Run18RareResult", "RareProfile18Audit"
 ]
+
+[[lean_lib]]
+name = "RareCost18"
+roots = [
+  "Run18RaceKernel", "Run18RaceCompact", "Run18RaceLevel", "Run18RaceParts", "Run18RaceTangent",
+  "Run18RaceEvent", "Run18RaceReward", "Run18RaceLeft", "Run18RaceUnion", "Run18RaceSmall",
+  "Run18RaceBand", "Run18RaceFit", "Run18RaceSandwich", "Run18RaceWitness", "Run18RaceNormalize",
+  "Run18RaceRound", "Run18RaceCap", "Run18RaceMove", "Run18RacePlan", "Run18RaceLeast",
+  "Run18RaceCluster", "Run18RaceResult", "RareCost18Audit"
+]
