@@ -1,0 +1,27 @@
+declaration	module	line	axioms
+Selection.envelope18_above	Run18EnvelopeSmall.lean	25	Classical.choice, Quot.sound, propext
+Selection.envelope18_above_limit	Run18EnvelopeSmall.lean	30	Classical.choice, Quot.sound, propext
+Selection.envelope18_anti	Run18EnvelopeSteps.lean	35	Classical.choice, Quot.sound, propext
+Selection.envelope18_bound	Run18EnvelopeTail.lean	20	Classical.choice, Quot.sound, propext
+Selection.envelope18_coexist	Run18EnvelopeTie.lean	43	Classical.choice, Quot.sound, propext
+Selection.envelope18_decreasing	Run18EnvelopeInverse.lean	37	Classical.choice, Quot.sound, propext
+Selection.envelope18_first	Run18EnvelopeSteps.lean	22	Classical.choice, Quot.sound, propext
+Selection.envelope18_global	Run18EnvelopeMinimal.lean	37	Classical.choice, Quot.sound, propext
+Selection.envelope18_identify	Run18EnvelopeMinimal.lean	33	Classical.choice, Quot.sound, propext
+Selection.envelope18_iff	Run18EnvelopeTie.lean	39	Classical.choice, Quot.sound, propext
+Selection.envelope18_inverse	Run18EnvelopeInverse.lean	19	Classical.choice, Quot.sound, propext
+Selection.envelope18_le	Run18EnvelopeTie.lean	13	Classical.choice, Quot.sound, propext
+Selection.envelope18_limit	Run18EnvelopeLimit.lean	12	Classical.choice, Quot.sound, propext
+Selection.envelope18_lower	Run18EnvelopeInverse.lean	14	Classical.choice, Quot.sound, propext
+Selection.envelope18_max	Run18EnvelopeTail.lean	31	Classical.choice, Quot.sound, propext
+Selection.envelope18_mem	Run18EnvelopeTie.lean	34	Classical.choice, Quot.sound, propext
+Selection.envelope18_minimal	Run18EnvelopeMinimal.lean	13	Classical.choice, Quot.sound, propext
+Selection.envelope18_not_two	Run18EnvelopeSteps.lean	14	Classical.choice, Quot.sound, propext
+Selection.envelope18_peak	Run18EnvelopePeak.lean	18	Classical.choice, Quot.sound, propext
+Selection.envelope18_positive	Run18EnvelopePeak.lean	35	Classical.choice, Quot.sound, propext
+Selection.envelope18_range	Run18EnvelopeTail.lean	24	Classical.choice, Quot.sound, propext
+Selection.envelope18_small	Run18EnvelopeSmall.lean	15	Classical.choice, Quot.sound, propext
+Selection.envelope18_stable	Run18EnvelopeInverse.lean	33	Classical.choice, Quot.sound, propext
+Selection.envelope18_steps	Run18EnvelopeSteps.lean	29	Classical.choice, Quot.sound, propext
+Selection.envelope18_tie	Run18EnvelopeTie.lean	28	Classical.choice, Quot.sound, propext
+Selection.envelope18_window	Run18EnvelopeWindow.lean	11	Classical.choice, Quot.sound, propext

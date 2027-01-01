@@ -649,3 +649,10 @@ roots = [
   "Run18TerminalThreshold", "Run18TerminalLocal", "Run18TerminalLimit", "Run18TerminalObstruction", "Run18TerminalGlobal",
   "Run18TerminalRelay", "TerminalTest18Audit"
 ]
+
+[[lean_lib]]
+name = "InversePeaks18"
+roots = [
+  "Run18EnvelopePeak", "Run18EnvelopeTie", "Run18EnvelopeTail", "Run18EnvelopeInverse", "Run18EnvelopeSteps",
+  "Run18EnvelopeMinimal", "Run18EnvelopeSmall", "Run18EnvelopeLimit", "Run18EnvelopeWindow", "InversePeaks18Audit"
+]

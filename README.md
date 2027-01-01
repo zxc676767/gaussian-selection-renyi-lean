@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Inverting the least stabilizing dimension
+
+For each $j\ge2$ let $p_j$ be the maximum of the **actual last support cut** in dimension $j+1$, expressed as an increment over order one. Put $T_d=\sup_{j\ge d}p_j$ for $d\ge2$. All competing sizes in the old dimension are included. Pairwise comparisons of selected candidates need separate analysis.
+
+[Exposure and ties](Run18EnvelopeTie.lean). A full-support minimum in dimension $j+1$ occurs at some $0<h\le\log j$ iff $\beta\le p_j$. In this case coexistence with an old support occurs at some such level. [Finite search](Run18EnvelopeTail.lean) attains $T_d$ at an index in $[d,K(p_d))$ using the [floor cutoff](Run18AtlasScore.lean).
+
+[The exact inverse](Run18EnvelopeInverse.lean) gives $D(\beta)>d$ iff $\beta\le T_d$, where $D$ is the least stabilizing dimension. Thus $D$ is nonincreasing, never equals 2, and satisfies $D(\beta)=d+1$ iff $T_{d+1}<\beta\le T_d$. For $\beta>T_2$ it is 1. This also [identifies the global threshold](Run18EnvelopeMinimal.lean) for minimal support.
+
+[Sharp rate](Run18EnvelopeLimit.lean). As $d\to\infty$, $2T_d\log d\to z^\dagger$. For each $q>1$ and all sufficiently large $d$, an index attaining the supremum lies in $[d,d^q)$. [The window theorem](Run18EnvelopeWindow.lean) gives matching lower witnesses and a uniform upper bound at all later indices. This does not prove eventual monotonicity of $p_j$ or uniqueness of the maximizing width.
+
+[26 declarations](InversePeaks18.tsv) · [audit](InversePeaks18Audit.lean). Run `lake build InversePeaks18` and `lake env lean InversePeaks18Audit.lean`.
+
 ## A finite dimension test for orders bounded away from one
 
 Let $a=\alpha-1>0$. In dimension $n+1$, write $\Delta_{n+1}(a)$ for the width of the one-large candidate at entropy $\log n$ minus the width of the uniform law on $n$ labels. [All three signs](Run18TerminalSign.lean) agree with those of $1+a-F_n(w_n)$ for $n\ge3$, where $F_n$ is the final support cut in dimension $n+1$, expressed as an order. [The induction criterion](Run18TerminalRelay.lean) now applies directly to this comparison.

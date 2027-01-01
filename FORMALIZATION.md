@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 最小稳定维数的反函数与峰值渐近式
+
+取 $p_j$ 为 $j+1$ 维最后一条支撑分界曲线的最高阶数减 1，$T_d=\sup_{j\ge d}p_j$。这里保留旧维数的全部竞争支撑。$p_j$ 与只比较两个指定分布所得的峰值需要分别研究。
+
+[并列判据](Run18EnvelopeTie.lean)给出旧熵范围内新增支撑胜出的充要条件 $\beta\le p_j$。[有限检验范围](Run18EnvelopeTail.lean)包含取到 $T_d$ 的下标。对 $d\ge2$，[最小稳定维数](Run18EnvelopeInverse.lean)超过 $d$ 当且仅当 $\beta\le T_d$。[各台阶](Run18EnvelopeSteps.lean)的阶数区间为 $(T_{d+1},T_d]$，允许空区间。稳定维数不会等于 2，且在 $\beta>T_2$ 时为 1。
+
+[渐近式](Run18EnvelopeLimit.lean)为 $2T_d\log d\to z^\dagger$。对于任意 $q>1$，当 $d$ 充分大时，[区间检验](Run18EnvelopeWindow.lean)在 $[d,d^q)$ 中给出一个取到最高值的下标。没有据此推断各曲线本身单峰或相邻峰值递减。本批 9 个模块、[26 条声明](InversePeaks18.tsv)及[审计入口](InversePeaks18Audit.lean)。
+
 ## 单点差值、有限维检验与统一门槛
 
 设 $a=\alpha-1$。实际维数为 $n+1$ 时，代码把单点差值写作 `terminal18Delta n (1+a)`。[三个符号](Run18TerminalSign.lean)与末条分界曲线端点的关系已在 $n\ge3$ 时核验。[递推定理](Run18TerminalRelay.lean)现可直接用于单点判据。
