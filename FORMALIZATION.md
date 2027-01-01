@@ -1,5 +1,18 @@
 # Lean 形式化进度
 
+## 引理 211 的严格收缩与单组贡献界
+
+对任意实偏移和至少两个独立标准正态坐标，[分位数映射](Run18BinaryContract.lean)在任意两个不同输入之间严格收缩。对实际的移位最大值 $X=\max_i(Z_i+a_i)$，[中心化后的上尾期望](Run18BinaryValue.lean)在任意实阈值 $z$ 都满足
+$$\mathbb E(X-\mathbb EX-z)_+ < \varphi(z)-z\Phi(-z).$$
+
+[单组贡献定理](Run18BinarySingle.lean)适用于任意概率为 $0<b<1$ 的可测事件。若在该事件内选中标签 $i$ 的联合概率为 $bq_i$，该组对总期望的贡献至多为 $bW(q)+G(b)$。当 $q$ 至少含两个正坐标时严格小于此界。允许零质量标签、额外随机化及依赖高斯坐标的分组事件。
+
+取 $G(p)=\varphi(\Phi^{-1}(p))$ 且端点值为零。[二元熵弦界](Run18BinaryProfile.lean)在 $[0,1]$ 上给出
+$$\sqrt 2\,G(p)\le\frac{-p\log p-(1-p)\log(1-p)}{\sqrt\pi\log 2},$$
+恰在 $0,1/2,1$ 取等。引理 211 仍需完成双组比较与一般的香农熵界。
+
+[本批 68 条声明](GroupBounds18.tsv)可用 `lake build GroupBounds18` 和 `lake env lean GroupBounds18Audit.lean` 复核。
+
 ## 定理 198 的扩大区域与更强条件下界
 
 [网格覆盖的充要条件](Run18CellSharp.lean)已无条件通过。采用现有 $23\times23$ 插值模板，给定 $A>1/64$、$B\ge2$，整个区域 $x,y>0$、$x\le A$、$x+y\le B$ 可以覆盖，当且仅当

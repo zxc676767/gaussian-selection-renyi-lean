@@ -497,3 +497,13 @@ roots = [
   "Run18CellSlice", "Run18CellDisk", "Run18CellSharp", "Run18CellExtension", "Run18CellRegion",
   "CellBounds18Audit"
 ]
+
+[[lean_lib]]
+name = "GroupBounds18"
+roots = [
+  "Run18BinaryOdds", "Run18BinaryGap", "Run18BinaryChord", "Run18BinaryProfile", "Run18BinaryEvent",
+  "Run18BinaryLoss", "Run18BinaryCrossing", "Run18BinaryQuantile", "Run18BinaryContract", "Run18BinaryNormal",
+  "Run18BinaryLaw", "Run18BinarySupport", "Run18BinarySelect", "Run18BinaryTail", "Run18BinaryStop",
+  "Run18BinaryCentered", "Run18BinaryGaussian", "Run18BinaryValue", "Run18BinaryCompare", "Run18BinaryUpper",
+  "Run18BinarySingle", "GroupBounds18Audit"
+]

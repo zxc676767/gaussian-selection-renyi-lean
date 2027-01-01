@@ -7,6 +7,19 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Strict Gaussian contraction and one group in Lemma 211
+
+For independent standard normal coordinates and arbitrary real offsets, [bin18_contract](Run18BinaryContract.lean) proves strict contraction between every two distinct normal quantiles when at least two coordinates are active. [bin18_max_strict](Run18BinaryValue.lean) transfers this to the actual shifted maximum. Writing $X=\max_i(Z_i+a_i)$, at every real threshold $z$,
+$$\mathbb E(X-\mathbb EX-z)_+ < \varphi(z)-z\Phi(-z).$$
+
+[bin18_single](Run18BinarySingle.lean) bounds the reward earned on any measurable event of mass $0<b<1$. If label $i$ has mass $bq_i$ on that event, the reward is at most $bW(q)+G(b)$, strictly smaller if $q$ has at least two positive coordinates. Zero masses and auxiliary randomness are allowed. The event need not be independent of the coordinates.
+
+For $G(p)=\varphi(\Phi^{-1}(p))$ with zero endpoint values, [bin18_chord](Run18BinaryProfile.lean) proves
+$$\sqrt 2\,G(p)\le\frac{-p\log p-(1-p)\log(1-p)}{\sqrt\pi\log 2}$$
+on $[0,1]$, with equality exactly at $0,1/2,1$. These are parts of Lemma 211. The two-group comparison and the general Shannon bound require further steps.
+
+[68 checked statements](GroupBounds18.tsv). Run `lake build GroupBounds18` and `lake env lean GroupBounds18Audit.lean`.
+
 ## A larger domain and a stronger conditional margin for Theorem 198
 
 For the present 23-by-23 interpolation stencils, [cell18_optimal](Run18CellSharp.lean) gives an exact geometric criterion. Given $A>1/64$ and $B\ge 2$, the whole region $x,y>0$, $x\le A$, $x+y\le B$ can be covered precisely when
