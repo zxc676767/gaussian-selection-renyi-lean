@@ -588,3 +588,10 @@ roots = [
   "Run18CrestMinimum", "Run18CrestConcave", "Run18CrestShape", "Run18CrestResult", "Run18CrestContinuous",
   "SupportCurve18Audit"
 ]
+
+[[lean_lib]]
+name = "OuterBounds18"
+roots = [
+  "Run18ApexCeiling", "Run18ApexMass", "Run18ApexRatio", "Run18ApexDepth", "Run18ApexFour",
+  "Run18ApexEnds", "Run18ApexUniform", "OuterBounds18Audit"
+]

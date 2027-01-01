@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 定理 198 的整数点积合并
+
+[115 行合并证明](Word17Joined.lean)覆盖 20,539 个节点的 61,617 项整数点积。点积部分审计了 4,256 条声明，包括已公开的 `word17_list`。合并部分另有 3 条。整数等式无待证前提，实数比较仍以向量绑定、权重和样值条件为输入。
+
+[复核脚本](make_products17.py)用公开表重建 48 页向量和 115 行点积证明，核对 [169 份源码摘要](Products17Sources.tsv)及[分模块公理清单](Products17Counts.tsv)。全部源码已与原始 Lean 输入逐字节比对。可在新目录独立复编，命令见 README。
+
+## 定理 37 的两个显式外侧区域
+
+记 $D=(-2\beta\log h)_+$，$t=2\beta h$，$T=2\beta\log n$。在任意有限维和正可行熵下，任一全局极小值的实际支撑数 $r$ 满足以下界。
+
+* 若 $0<\beta\le1$ 且 $D\ge4$，则[恰有两个正坐标](Run18ApexFour.lean)。在 $0<h<\log 2$ 时可用[更强门槛](Run18ApexDepth.lean) $D>2\log(1+2z^\dagger)$。
+* 若 $0<\beta\le1/5$，且 $D\ge4$ 或 $t\ge4$，则 $\min(T,\max(t,U(D)))=t$，且 $0\le2\beta\log r-t\le2\beta\log2$。
+
+[质量比上界](Run18ApexRatio.lean) · [有效支撑上界](Run18ApexCeiling.lean) · [两端统一结论](Run18ApexUniform.lean) · [14 条声明](OuterBounds18.tsv) · [审计入口](OuterBounds18Audit.lean)。全尺度一致律仍未完成。
+
 ## 定理 37 的支撑极限与分支形状
 
 在 $0\le d\le z_*/2$ 上，令 $U(d)$ 为方程

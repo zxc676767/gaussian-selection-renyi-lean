@@ -7,6 +7,28 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Theorem 198 · full integer product check
+
+[Word17Joined](Word17Joined.lean) combines all 115 rows. Lean checked 61,617 integer dot products on 20,539 grid points. The row audit covered 4,256 declarations, including the existing `word17_list`. The joint audit added three. The integer identity is unconditional. The real comparison here still takes the binding, weight and sample bounds as inputs.
+
+[Replay script](make_products17.py) · [169 source digests](Products17Sources.tsv) · [per-module audit digests](Products17Counts.tsv). With Python 3.11 or later, run `python make_products17.py` in the repository root to reconstruct the sources in memory. For a full replay in a new directory, use
+
+```text
+lake build Grid17Joined Word17Connect
+lake env python make_products17.py products-replay --replay
+```
+
+The 48 vector pages and 115 row files are generated from published tables. The source checks were run against the original Lean inputs. The replay script does not rely on a precompiled project cache for these 169 files.
+
+## Theorem 37 · explicit bounds in both outer ranges
+
+Set $D=(-2\beta\log h)_+$, $t=2\beta h$ and $T=2\beta\log n$. For every global minimizer of support size $r$ at positive entropy,
+
+* If $0<\beta\le1$ and $D\ge4$, then [exactly two labels are active](Run18ApexFour.lean). At $0<h<\log 2$, the [sharper test](Run18ApexDepth.lean) is $D>2\log(1+2z^\dagger)$.
+* If $0<\beta\le1/5$ and either $D\ge4$ or $t\ge4$, then $\min(T,\max(t,U(D)))=t$ and $0\le2\beta\log r-t\le2\beta\log 2$.
+
+[Ratio estimate](Run18ApexRatio.lean) · [effective support cap](Run18ApexCeiling.lean) · [uniform conclusion](Run18ApexUniform.lean) · [14 declarations](OuterBounds18.tsv) · [audit](OuterBounds18Audit.lean). The uniform law over all levels is still incomplete.
+
 ## Theorem 37 · location and shape of the support limit
 
 For $0\le d\le z_*/2$, let $U(d)$ be the unique root in $[z_*/2,z^\dagger]$ of

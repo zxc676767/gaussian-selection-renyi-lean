@@ -1,0 +1,15 @@
+declaration	module	line	axioms
+Selection.PriceSolution.apex18_ratio	Run18ApexRatio.lean	9	Classical.choice, Quot.sound, propext
+Selection.apex18_basic	Run18ApexEnds.lean	16	Classical.choice, Quot.sound, propext
+Selection.apex18_binary	Run18ApexDepth.lean	28	Classical.choice, Quot.sound, propext
+Selection.apex18_bound	Run18ApexUniform.lean	12	Classical.choice, Quot.sound, propext
+Selection.apex18_ceiling	Run18ApexCeiling.lean	27	Classical.choice, Quot.sound, propext
+Selection.apex18_deep	Run18ApexFour.lean	31	Classical.choice, Quot.sound, propext
+Selection.apex18_depth	Run18ApexDepth.lean	12	Classical.choice, Quot.sound, propext
+Selection.apex18_four	Run18ApexFour.lean	10	Classical.choice, Quot.sound, propext
+Selection.apex18_high	Run18ApexEnds.lean	40	Classical.choice, Quot.sound, propext
+Selection.apex18_low	Run18ApexFour.lean	21	Classical.choice, Quot.sound, propext
+Selection.apex18_mass	Run18ApexMass.lean	11	Classical.choice, Quot.sound, propext
+Selection.apex18_residual	Run18ApexCeiling.lean	9	Classical.choice, Quot.sound, propext
+Selection.apex18_standard	Run18ApexEnds.lean	26	Classical.choice, Quot.sound, propext
+Selection.apex18_uniform	Run18ApexUniform.lean	19	Classical.choice, Quot.sound, propext
