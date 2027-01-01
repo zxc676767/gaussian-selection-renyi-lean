@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.gaussian15_three_end	Fill15Paper.lean	23	Classical.choice, Quot.sound, propext
+Selection.gaussian15_three_strict	Fill15Paper.lean	38	Classical.choice, Quot.sound, propext
+Selection.gaussian15_three_test	Fill15Paper.lean	30	Classical.choice, Quot.sound, propext
+Selection.theorem180	Fill15Paper.lean	10	Classical.choice, Quot.sound, propext

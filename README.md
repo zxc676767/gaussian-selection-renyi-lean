@@ -5,7 +5,42 @@
 > Only selected results have been verified. The full text has not undergone peer review.  
 > **研究预印本，尚未完全形式化。** 下表列出已逐项对照的结果。全文仍需独立审查。
 
-**Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
+**Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The new proof below uses a separate grid with verified numerical and analytic bounds.
+
+## Two positive probability values suffice at every minimum
+
+For every finite dimension $n\ge 1$ and Rényi order $\alpha>1$, each minimum of `gaussianWidth` at prescribed Rényi entropy has **at most two distinct positive coordinate values**. The same holds at every local minimum relative to the fixed-support entropy fiber. A minimizing law may have more than two positive coordinates.
+
+The [statement of Theorem 180](Fill15Paper.lean) on page 330 follows from a stronger local result. The [main theorems](Fill15Final.lean) are `Selection.gaussian15_local` and `Selection.gaussian15_global`. Neither assumes numerical bounds, analytic continuation or a prior structural classification of the optimizer. The proofs use kernel-checked numerical certificates.
+
+| Question | Declaration and evidence |
+| --- | --- |
+| Can three distinct positive values tie for the minimum in dimension three? | [gaussian15_arc](Fill15Strict.lean) proves strict improvement by the better endpoint for every $0<h<\log 3$ and every interior angle. This includes $h=\log 2$. |
+| What happened to the residual window $1.1\le\alpha\le1.25$? | [gaussian15_middle](Fill15Strict.lean) proves all three scalar cell values vanish. [gaussian15_triangle](Fill15Final.lean) proves strict positivity of the Hessian test on its specified triangle. |
+| Which support sizes minimize? | [gaussian15_indices](Fill15Final.lean) retains **all ties** in a finite comparison. For $h>0$ the indices range from $\lceil e^h\rceil$ through $\min(n,\mathrm{band15Cap}(\alpha,h))$. |
+| Which distributions attain the extrema? | [gaussian15_interiors and gaussian15_endpoints](Fill15Selection.lean) cover the entire feasible entropy interval. [gaussian15_unique and gaussian15_keys](Fill15Final.lean) give exactly one integer code per minimizing orbit under coordinate permutations. |
+| What is left to evaluate? | [gaussian15_extrema](Fill15Selection.lean) gives a minimum over a finite set and an [integral formula](Fill15Top.lean) for the maximum. For $0<h<\log n$ there are [at most](Fill15Upper.lean) $2(\lceil e^h\rceil-1)$ upper multiplicity rows. A row can have several winning angles. |
+
+**Scope.** These are mathematical criteria involving real comparisons and integration. No elementary evaluation algorithm, global uniqueness of the maximizer, or completion of the whole preprint is claimed.
+
+### Reproduce this result
+
+In a fresh checkout, use the pinned [Lean](lean-toolchain) and [mathlib](lakefile.toml) versions. With elan and Git installed, run
+
+```sh
+lake update
+lake exe cache get
+lake build Selection15 Paper15
+lake env lean -DwarningAsError=true Selection15Audit.lean
+lake env lean -DwarningAsError=true Paper15Audit.lean
+```
+
+[Mid15Closed](Mid15Closed.lean) supplies the analytic extension. [Tile15Complete](Tile15Complete.lean) combines the 115 rows, covering **20,539 sites at $t=1/16,1/4$** and **41,078 absolute errors bounded by** $10^{-16}$. These counts are separate from the 11,904 angular residuals. The [audit index](Selection15.tsv) covers the 225 named results in the 13 core modules of this release. [Four further results](Paper15.tsv) state the manuscript correspondence and the exact three-label comparison. Across these batches the only axiom dependencies are `propext`, `Classical.choice` and `Quot.sound`. Earlier batches have separate indices. The independent project-wide clean rebuild is in progress.
+
+[中文进展与复核说明](FORMALIZATION.md) · [Proof entry points](Fill15Selection.lean) · [Manuscript correspondence](#manuscript-correspondence)
+
+<details>
+<summary>Earlier development notes, including intermediate hypotheses and partial grid counts</summary>
 
 ## An integer code for each minimizing orbit
 
@@ -96,6 +131,8 @@ The Hessian grid has **20,539 sites**. The first two groups ([000–004](Tile15P
 
 Run `lake build Grid15` after setting up the pinned dependencies. [Declaration and axiom index](Grid15.tsv) · [中文说明](FORMALIZATION.md). This stage adds 149 source modules and 1,040 named declarations. Its audit uses at most `propext`, `Classical.choice` and `Quot.sound`. The independent clean build of the larger project is ongoing.
 
+</details>
+
 ## Angular residuals verified in Lean
 
 **All 11,904 residual checks passed.** The [joint theorem](Cert8Closed.lean) proves `Selection.cert8_closed : zoneCoeff31`. The [full residual bound](Cert8Residuals.lean) is available as `Selection.cert8_all_residuals : Cert8Tight`. It bounds the absolute error of every cosine fit at every angular node by $10^{-35}$. The [coefficient conclusion](ZoneIndices.lean) covers 31 × 8,193 normalized coefficients, each at least $10^{-18}$.
@@ -108,7 +145,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. The table lists fourteen results by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. The table lists fifteen results by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -120,6 +157,7 @@ The Lean code is a verified subset of a larger research project. The table lists
 | 19 | Bounds on exceptional laws, uniqueness at high entropy, and stabilization up to zero coordinates | [Rank limits](Rank8Global.lean), [large-entropy minimum](Rank8Min.lean), [maximizer](Rank8Max.lean) and [stabilization](Rank8Stable.lean) |
 | 21 | At most three positive levels at fixed-face stationary points and multiplicities at local extrema for every order above one | [Selection.theorem21](Full10Closed.lean) |
 | 140 | Largest third moment for monotone Gaussian contractions at fixed variance | [Selection.lemma140](Clip10All.lean) |
+| 180 | No three positive levels at a local minimum on its positive face for 0 < α−1 ≤ 1/4, and at most two positive levels at every global minimum for α > 1 | [Selection.theorem180](Fill15Paper.lean) |
 | 194 | Strict weighted four-offset comparison at β ≥ 0.23 | [Selection.lemma194](Bound11Closed.lean) |
 | 195 | Monotonicity and limiting values of an envelope | [Selection.lemma195](TiltHull.lean) |
 | 196 | Triple-mean comparison, secants with ties, and the two-level property at α ≥ 1.25 | [Selection.lemma196](Quarter11Final.lean) |
@@ -130,6 +168,8 @@ The Lean code is a verified subset of a larger research project. The table lists
 For item 19 take a positive entropy level for the full-support maximum. At entropy zero all feasible laws are point masses. The exceptional cases in [Rank8Global](Rank8Global.lean) are expressed by excluding the endpoint patterns. The rank threshold uses [the expectation formula](Rank8Expectation.lean) and [the integer maximum](Rank8Index.lean). The stabilization result matches every minimizing law across dimensions by a bijection of the positive coordinates.
 
 For item 21, [stationarity](Full10Stationary.lean) uses two-sided differentiable feasible paths in the positive face. The [multiplicity statements](Full10Levels.lean) concern distinct positive probabilities. A three-level local maximum has a single middle entry. A three-level local minimum has a single entry at each extreme, and a two-level local minimum has at least one singleton. The full-order proof uses kernel-checked interval arithmetic. For 1 < α ≤ 36/35, [a separate argument](Full10Direct.lean) avoids the 161 cutoff integrals. It does not formalize a separate purely analytic derivation over the entire low-order interval in the manuscript.
+
+For item 180 (p. 330), the local theorem holds for every order above one, without a stationarity assumption. It implies the statement on stationary points in the manuscript. Theorem 198 (p. 352) asks for a contradiction under stationarity and the diagonal condition alone. The new argument uses the local minimum condition. The stronger diagonal assertion remains open in this formalization.
 
 For item 209, take the density proportional to ω(t) Φ(t − x) on a right ray or on the real line, with x ≥ 0 and ω = φ/Φ. Write m = E(t + ω), Q = E(ω″/ω), R = E(−ω‴/ω). If m ≤ 5, the conclusion is R + mQ − 2Q²/m < 0. The [finite comparison](Arc10Grid.lean) uses sixteen intervals. The [quadrature bound](Quad10Rule.lean) includes truncation and integration error. The 161 integral signs are checked in 2,576 panels, with 64 nodes each. [The final assembly](Quad10Closed.lean) uses all 40 groups and the initial integral. No external numeric oracle is assumed.
 
@@ -157,15 +197,15 @@ A [standalone source archive](sharp10-replay.zip) includes the original calculat
 
 [The orbit tests](Orbit11Quadrature.lean) characterize all optimizers by multiplicities and integrals at every finite dimension and order α > 1. These are exact criteria. They do not bound the cost of evaluating the integrals or deciding equality of real values. [Additional uniqueness results](Bound11Final.lean) hold for α ≥ 1.23 outside the three-label transition.
 
-[At a fixed-face local minimum](Inter11Class.lean) with 1 < α ≤ 1.25, three distinct positive masses require exactly three positive entries. The proof excludes the [interior curvature failure](Inter11End.lean). Every putative three-level local minimum must have 1 + 1/14 < α < 2 − 4/(3√3) − 4.5 × 10⁻¹⁴. [The remaining test](Triad11Closed.lean) is a sufficient system of four strict inequalities for a one-variable integral with two price gaps. [The scalar domain](Focus11Box.lean) requires their sum to lie in (0.006, 4), the smallest mass to exceed 0.001 and the middle to smallest log ratio to be below 6. [The global two-level question](Sweep11Closed.lean) is equivalent to vanishing of a specified sum of three nonnegative integrals. Neither scalar test is claimed here.
+[At a fixed-face local minimum](Inter11Class.lean) with 1 < α ≤ 1.25, three distinct positive masses require exactly three positive entries. The proof excludes the [interior curvature failure](Inter11End.lean). Every putative three-level local minimum must have 1 + 1/14 < α < 2 − 4/(3√3) − 4.5 × 10⁻¹⁴. [The earlier test](Triad11Closed.lean) is a sufficient system of four strict inequalities for a one-variable integral with two price gaps. [The scalar domain](Focus11Box.lean) requires their sum to lie in (0.006, 4), the smallest mass to exceed 0.001 and the middle to smallest log ratio to be below 6. [The global two-level question](Sweep11Closed.lean) is equivalent to vanishing of a specified sum of three nonnegative integrals. The integral equality is now [proved](Fill15Strict.lean) via the Hessian obstruction. No independent proof of the entire four-inequality system is claimed here.
 
-[The minimum recursion](List11Closed.lean) propagates all winning support sizes, including ties, by comparing one new candidate each time the dimension increases from n ≥ 3 at fixed 0 < h ≤ log n. Only the starting three-dimensional case can require a three-level candidate. [An explicit stopping bound](Stable11Closed.lean) holds uniformly for α ≥ a > 1 and 0 < e ≤ h ≤ log k. The [auxiliary margin](Bound11Ray.lean) is negative on the ray x ≤ −8, so its compact sign test cannot be extended to the whole real line.
+[The minimum recursion](List11Closed.lean) propagates all winning support sizes, including ties, by comparing one new candidate each time the dimension increases from n ≥ 3 at fixed 0 < h ≤ log n. The new [three-label strict inequality](Fill15Strict.lean) eliminates the extra candidate even in the starting three-dimensional case. [An explicit stopping bound](Stable11Closed.lean) holds uniformly for α ≥ a > 1 and 0 < e ≤ h ≤ log k. The [auxiliary margin](Bound11Ray.lean) is negative on the ray x ≤ −8, so its compact sign test cannot be extended to the whole real line.
 
 ## Proof and audit scope
 
 The proof of the zero bound differentiates along the Gaussian curve, eliminates the leading terms in three polynomial identities, and checks the resulting univariate signs with exact integer arithmetic in the kernel. See [the propagation argument](Cross9Step.lean), [the sign certificates](Wr9Mark.lean), and [Rolle’s theorem applied to the ratios](Wr9Zeros.lean). The general Wronskian framework is classical. See also [Novaes and Torregrosa](https://www.sciencedirect.com/science/article/pii/S0022247X16306813).
 
-The default `Audit` target covers 1,651 proof modules with 26,106 named theorem and lemma declarations. The optional `Angular` target adds 349 modules and reuses 376 modules from the default target. Many are intermediate implications. When a helper assumes a bound, its proof establishes the implication only. The unrestricted low-order two-level theorem for minima and per-dimension asymptotics remain outside the verified subset. No claim of priority is made.
+The default `Audit` target covers 1,651 proof modules with 26,106 named theorem and lemma declarations. The optional `Angular` target adds 349 modules and reuses 376 modules from the default target. Many are intermediate implications. When a helper assumes a bound, its proof establishes the implication only. The separate `Selection15` target proves the all-order two-value theorem for minima. The entire collection of dimension-dependent asymptotic claims still needs separate verification. No claim of priority is made.
 
 ## Reproduce
 

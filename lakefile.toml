@@ -204,3 +204,17 @@ roots = [
   "Fill15Keys", "Fill15Orbits", "Fill15Canon", "Tile12Check105", "Tile12Check106",
   "Tile12Check107", "Tile12Check108", "Tile12Check109", "Tile15Part21", "OrbitCodes15Audit"
 ]
+
+[[lean_lib]]
+name = "Selection15"
+roots = [
+  "Tile12Check110", "Tile12Check111", "Tile12Check112", "Tile12Check113", "Tile12Check114",
+  "Tile15Part22", "Tile15Complete", "Fill15Final", "Fill15Strict", "Fill15Upper",
+  "Fill15Top", "Fill15Extrema", "Fill15Selection", "Selection15Audit"
+]
+
+[[lean_lib]]
+name = "Paper15"
+roots = [
+  "Fill15Paper", "Paper15Audit"
+]

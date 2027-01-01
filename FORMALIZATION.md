@@ -1,5 +1,37 @@
 # Lean 形式化进度
 
+## 任意有限维极小值的两值定理已经通过 Lean
+
+对任何正整数维数和任意 Rényi 阶数 $\alpha>1$，给定熵的高斯宽度极小分布至多有**两种不同的正概率值**。同一支撑面、同一熵水平上的局部极小分布也满足这个结论。正坐标的个数仍可大于二。
+
+[gaussian15_local 与 gaussian15_global](Fill15Final.lean) 的前提中已没有复解析延拓、数值证书或极值形状假设。证明使用内核核验的数值估计。
+
+[综合稿第 330 页](PowerBounds.pdf)的两项结论合并为 [Selection.theorem180](Fill15Paper.lean)。第 352 页的定理 198 要求只用驻点条件和对角必要条件推出矛盾，仍列为部分完成。当前对照表按综合稿 215 项统计，完整对应 15 项，另有 200 项尚未全部核定。
+
+### 证明链
+
+1. [mid15_analytic](Mid15Closed.lean) 从高斯积分的复延拓和中点估计推出所需非零性、比值界与解析估计。
+2. [tile15_complete](Tile15Complete.lean) 合并 23 组共 115 行。20,539 个节点各在 $t=1/16,1/4$ 检查一次，得到 41,078 项绝对误差不超过 $10^{-16}$ 的界。此前 11,904 项角向残差属于另一张表。
+3. [gaussian15_triangle](Fill15Final.lean) 给出 $0<x\le23/12$、$0<y$、$x+y<4$、$1/16\le t\le1/4$ 上的严格正性。[gaussian15_arc](Fill15Strict.lean) 证明三维时开弧上任一点都严格劣于较优端点，覆盖 $0<h<\log3$，包括 $h=\log2$。
+4. [gaussian15_middle](Fill15Strict.lean) 消去 $1.1\le\alpha\le1.25$ 的三个积分检验。[gaussian15_cell](Fill15Strict.lean) 将结论推广到阶数大于一的任意闭区间及所有符合条件的熵分段。
+
+### 如何读出极值
+
+- **极小值**　令 $B=\lceil e^h\rceil$，$D=\min(n,\mathrm{band15Cap}(\alpha,h))$。当 $h>0$ 时，[gaussian15_indices](Fill15Final.lean) 比较从 B 到 D 的全部[端点分数](List12Slot.lean)，保留每个并列最优支撑数。整数编号与置换轨道一一对应，零号只用来表示首个支撑数上可能存在的另一种方向。
+- **极大值**　当 $0<h<\log n$ 时，[候选重数](Fill15Upper.lean) 至多有 $2(B-1)$ 组。每组由较大概率的重数 k 和中间概率的重数 l 决定，其中 $1\le k<B$、$l\in\{0,1\}$、$k+l<n$。较小概率的重数为 $n-k-l$。[积分公式](Fill15Top.lean) 给出极大值，获胜角度可以不唯一。
+- **边界**　[gaussian15_endpoints](Fill15Selection.lean) 处理零熵和满熵，包括一维。零熵时为点质量，满熵时为均匀分布。两个边界上所有可行分布都同时达到极大值和极小值。
+
+以上是严格的实数判据，仍需积分及实数比较。论文的其余命题和各维渐近分类需要分项核对。网格节点和辅助引理均不计作论文定理。
+
+### 核验范围
+
+运行 [README 所列命令](README.md#reproduce-this-result) 可检查 `Selection15` 目标。核心批次包括 13 个模块、[225 条命名声明](Selection15.tsv)。`Paper15` 另有 [4 条声明](Paper15.tsv)。批次审计只出现 `propext`、`Classical.choice`、`Quot.sound`。本次新网格全部在同一台设备计算。独立的全项目空目录重建和总审计仍在运行。
+
+GitHub 公开代码检索还核对了 `gaussian15_global`、`mid15_analytic`、`Fill15Orbit`、`Orbit11Benchmark gaussianWidth` 等标识和相关主题词。在已检查的公开命中中未发现相同证明。索引、命名和可见性限制使检索无法保证首创性。
+
+<details>
+<summary>前期记录，按当时进度保留条件结论和分批计数</summary>
+
 ## 极小分布的整数编号
 
 [Fill15Keys](Fill15Keys.lean) 将正编号解释为支撑数。对应分布为均匀分布或只有一个较大的正概率。零号专供首个可行支撑数 $B=\lceil e^h\rceil$ 上只有一个较小正概率的另一种分布。它只有在 $B\ge3$、$h<\log B$ 且支撑数 B 获胜时才有可能出现。
@@ -88,9 +120,11 @@
 
 排除本仓库，使用 GitHub 代码检索检查了 33 组表达式，含 `positiveMasses gaussianWidth`、`hess12Test`、`ball12Brackets`、`Node12Rounding` 和 `Chart12Extends`。宽泛关键词也会命中[模型坍塌综述](https://github.com/aidotse/deeper-research/blob/7b242cf91052071e3bd45813e702edb7ae5038b5/surveys/model-collapse.md)和[投影问题的文章](https://github.com/yeqkalx/jsp-000131-lean/blob/bda7b38ab24827aca2ae32d2c7616035538c45f0/paper/Powers.tex)。核对的命中中未发现同一套极值证明。检索受公开索引、结果上限和命名差异限制，不能据此断言首创。
 
+</details>
+
 ## 先前的角向残差核验
 
-本次完成角向网格的 **11,904 项残差** 和合并定理 [`Selection.cert8_closed`](Cert8Closed.lean)。[论文](PowerBounds.pdf)仍为部分形式化的研究预印本。仓库首页的 [14 项论文对照表](README.md)另行统计。每个数值格点都服务于同一组证明，不能按论文定理计数。
+本次完成角向网格的 **11,904 项残差** 和合并定理 [`Selection.cert8_closed`](Cert8Closed.lean)。[论文](PowerBounds.pdf)仍为部分形式化的研究预印本。仓库首页的 [15 项论文对照表](README.md)另行统计。每个数值格点都服务于同一组证明，不能按论文定理计数。
 
 ### 角向结果
 
