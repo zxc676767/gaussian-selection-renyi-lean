@@ -558,3 +558,14 @@ roots = [
   "Run18DaggerUnique", "Run18DaggerResidual", "Run18DaggerLabels", "Run18DaggerObstruction", "Run18DaggerSecant",
   "Run18DaggerUpper", "Run18DaggerScore", "Run18DaggerSize", "SupportCeiling18Audit"
 ]
+
+[[lean_lib]]
+name = "RareProfile18"
+roots = [
+  "Run18RarePivot", "Run18RareErase", "Run18RareDistribution", "Run18RareJoint", "Run18RarePrice",
+  "Run18RareLower", "Run18RareTail", "Run18RareRow", "Run18RareHead", "Run18RarePower",
+  "Run18RareRange", "Run18RareLevel", "Run18RareScale", "Run18RareTilt", "Run18RareBudget",
+  "Run18RareEnvelope", "Run18RareDual", "Run18RareUpper", "Run18RareBox", "Run18RareCompare",
+  "Run18RareTest", "Run18RareOpt", "Run18RareCurve", "Run18RareSeparation", "Run18RareEstimate",
+  "Run18RareRate", "Run18RareDecay", "Run18RareUniform", "Run18RareResult", "RareProfile18Audit"
+]

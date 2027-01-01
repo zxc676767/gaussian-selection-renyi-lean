@@ -1,5 +1,25 @@
 # Lean 形式化进度
 
+## 定理 36 的最大例外支撑与上界取到的证明
+
+记 $s=\sqrt{z^\dagger}$，临界极小点为 $1+d$，$D_*=z^\dagger d^2$。在原稿指定的输入
+
+$$h=\exp(-D_*/(2\beta)),\qquad n=\left\lceil\exp(z^\dagger/(2\beta))\right\rceil$$
+
+下，充分小的 $\beta>0$ 均有全局极小值。任意极小值的实际支撑数 $r$ 与所有维数及熵水平上的最大例外支撑数 $S_\beta$ 满足
+
+$$2\beta\log r\longrightarrow z^\dagger,\qquad 2\beta\log S_\beta\longrightarrow z^\dagger.$$
+
+[存在性与两个极限](Run18RareResult.lean) · [同时排除所有 P 型极小值](Run18RareUniform.lean) · [有限维比较式](Run18RareOpt.lean)。
+
+设一个原子质量为 $1-\delta\ge1/2$，其余 $m$ 个正质量相等，取 $K=\sqrt{2\log m}$ 和 $L=\sqrt{-2\log\delta}$。有
+
+$$\delta(K+L-8)\le W,\qquad L\le K\ \Longrightarrow\ W\le\delta(K+L+2/L).$$
+
+[下界](Run18RareRow.lean)包含 $m=1$。[上界](Run18RareUpper.lean)对任意剩余质量都成立。无需比较 $K$ 和 $L$ 时还可取 $t=\sqrt{\log(m/\delta)}$，得到 $W\le\delta(2t+1/t)$。
+
+令 $a=\sqrt{D_*}$。[单变量证明](Run18RareSeparation.lean)给出 $a(x+a)-1+\exp(-(D_*+x^2)/2)$ 在 $[0,s)$ 的每个闭子区间上的严格正下界。由此不需要数值寻优，也不需要选择极小值分支。共 29 个模块和 [67 条声明](RareProfile18.tsv)。
+
 ## 定理 36 的例外支撑数上界
 
 固定 $\beta>0$，在所有维数和可行熵中对非 $P$ 型全局极小值取[最大支撑数](Run18DaggerMaximum.lean) $S_\beta$。如无例外则取 1。已证明
@@ -8,7 +28,7 @@ $$2\beta H^*_\beta\le 2\beta\log S_\beta \le \max\{0,z^\dagger+\beta\log(2\pi z^
 
 在 $z>z_*$ 的范围，令 $z(1+(v-1)^2)/2-\log(1+zv)$ 在 $[1,2]$ 上的最小值为零的[参数唯一](Run18DaggerUnique.lean)，满足 $z_*<z^\dagger<3$。唯一极小点为 $1+d$，满足 $d(1+z^\dagger(1+d))=1$ 和 $0<z^\dagger d^2<1/4$。
 
-证明在两个仿射下界相交处[分割割线](Run18DaggerSecant.lean)，再用[两个相等小原子的变分条件](Run18DaggerScore.lean)。[有限维上界及渐近区间](Run18DaggerSize.lean)表明所有极限点都在 $[z_*,z^\dagger]$ 内。指定指数级小熵下达到上界的证明尚未完成。共 13 个模块和 [25 条声明](SupportCeiling18.tsv)。
+证明在两个仿射下界相交处[分割割线](Run18DaggerSecant.lean)，再用[两个相等小原子的变分条件](Run18DaggerScore.lean)。[有限维上界及渐近区间](Run18DaggerSize.lean)表明所有极限点都在 $[z_*,z^\dagger]$ 内。[同尺度的下界](Run18RareResult.lean)已在后续批次补齐。共 13 个模块和 [25 条声明](SupportCeiling18.tsv)。
 
 ## 定理 35 的极小值、支撑数、最大原子与例外熵上确界
 
@@ -38,7 +58,7 @@ $$\left|M_n-(1-R)L-G(R)\right|\le\frac{\sqrt{2\pi}}{k}+D\left(k+\frac{G(R)}R+\fr
 
 若只估计一个大质量 $b$ 和 $m$ 个相等正小质量组成的分布的宽度，用 $b$ 替换 $R$ 后只需保留[第一项误差](Run18ValueError.lean)，条件仅为 $m\ge2$。证明使用对数分布函数的支撑直线，对平移最大值的下尾概率积分。[42 条声明](ValueExpansion18.tsv)。
 
-综合稿 215 项中，已核对完整陈述 23 项，部分对应 49 项，未核定 143 项，合计 192 项尚未完全核定。见[论文对照表](README.md)。下文保留各批次记录，早期数字只适用于相应版本。第 44、45、51、113、170 项由更强结论推出，原数值推导未逐行复核。
+综合稿 215 项中，已核对完整陈述 24 项，部分对应 48 项，未核定 143 项，合计 191 项尚未完全核定。见[论文对照表](README.md)。下文保留各批次记录，早期数字只适用于相应版本。第 44、45、51、113、170 项由更强结论推出，原数值推导未逐行复核。
 
 ## 熵为 log 2 时的阶数必要条件
 

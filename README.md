@@ -7,6 +7,26 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Theorem 36 · the largest exceptional support
+
+The upper scale below is attained. Write $s=\sqrt{z^\dagger}$, let $1+d$ be the critical argument and set $D_*=z^\dagger d^2$. For the prescribed inputs
+
+$$h=\exp(-D_*/(2\beta)),\qquad n=\left\lceil\exp(z^\dagger/(2\beta))\right\rceil,$$
+
+minimizers exist for all sufficiently small $\beta>0$. **Every** minimizing support size $r$ at these inputs satisfies
+
+$$2\beta\log r\longrightarrow z^\dagger,\qquad 2\beta\log S_\beta\longrightarrow z^\dagger.$$
+
+[Existence and both limits](Run18RareResult.lean) · [uniform exclusion of the P class](Run18RareUniform.lean) · [finite comparison](Run18RareOpt.lean).
+
+For a law with one mass $1-\delta\ge1/2$ and $m$ equal positive residual masses, put $K=\sqrt{2\log m}$ and $L=\sqrt{-2\log\delta}$. The new estimates are
+
+$$\delta(K+L-8)\le W,\qquad W\le\delta(K+L+2/L)\quad\text{if } L\le K.$$
+
+The [lower estimate](Run18RareRow.lean) holds even for $m=1$. The [upper estimate](Run18RareUpper.lean) allows arbitrary residual masses. It also gives $W\le\delta(2t+1/t)$ with $t=\sqrt{\log(m/\delta)}$ without the comparison of $K$ and $L$.
+
+The [scalar argument](Run18RareSeparation.lean) separates all closed subintervals of $[0,s)$ from the minimum using $a=\sqrt{D_*}$ and the gap $a(x+a)-1+\exp(-(D_*+x^2)/2)$. No numerical optimization or branch selection is required. [67 declarations](RareProfile18.tsv) · [audit](RareProfile18Audit.lean).
+
 ## Exceptional support in Theorem 36 · upper bound
 
 Let $S_\beta$ be the [largest support size](Run18DaggerMaximum.lean) among all non-$P$ global minima of order $1+\beta$, allowing all finite dimensions and entropy levels. The default is 1. For every $\beta>0$,
@@ -15,7 +35,7 @@ $$2\beta H^*_\beta\le 2\beta\log S_\beta \le \max\{0,z^\dagger+\beta\log(2\pi z^
 
 Here $z^\dagger\in(z_*,3)$ is the [unique parameter above $z_*$](Run18DaggerUnique.lean) for which the minimum of $z(1+(v-1)^2)/2-\log(1+zv)$ on $1\le v\le2$ is zero. Its minimizer $1+d$ is unique, with $d(1+z^\dagger(1+d))=1$ and $0<z^\dagger d^2<1/4$.
 
-The proof [splits a secant at the crossing of two affine bounds](Run18DaggerSecant.lean), then [uses the repeated minor masses](Run18DaggerScore.lean). The [finite bound and asymptotic window](Run18DaggerSize.lean) place all limit points in $[z_*,z^\dagger]$. Attainment of the upper limit at the exponentially small entropy in Theorem 36 is still open in this formalization. [25 declarations](SupportCeiling18.tsv) · [audit](SupportCeiling18Audit.lean).
+The proof [splits a secant at the crossing of two affine bounds](Run18DaggerSecant.lean), then [uses the repeated minor masses](Run18DaggerScore.lean). The [finite bound and asymptotic window](Run18DaggerSize.lean) place all limit points in $[z_*,z^\dagger]$. The matching lower bound is proved in [the realization theorem](Run18RareResult.lean). [25 declarations](SupportCeiling18.tsv) · [audit](SupportCeiling18Audit.lean).
 
 ## Theorem 35 · The minimum and the last exceptional entropy
 
@@ -613,7 +633,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 23 whose statements are covered. Another 49 have checks for part of the argument or for special cases. The other 143 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 24 whose statements are covered. Another 48 have checks for part of the argument or for special cases. The other 143 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -625,6 +645,7 @@ The Lean code is a verified subset of a larger research project. Of the 215 manu
 | 19 | Bounds on exceptional laws, uniqueness at high entropy, and stabilization up to zero coordinates | [Rank limits](Rank8Global.lean), [large-entropy minimum](Rank8Min.lean), [maximizer](Rank8Max.lean) and [stabilization](Rank8Stable.lean) |
 | 21 | At most three positive levels at fixed-face stationary points and multiplicities at local extrema for every order above one | [Selection.theorem21](Full10Closed.lean) |
 | 35 | Lower profile, support and largest atom, exceptional entropy | [finite and infinite scales](Run18FloorProfiles.lean) · [threshold](Run18FloorStar.lean) |
+| 36 | Largest exceptional support and uniform realization at the prescribed levels | [limits](Run18RareResult.lean) · [uniform estimate](Run18RareUniform.lean) |
 | 44 | Exclusion at large gaps, via the stronger result for all positive gaps | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 45 | Compact gap exclusion by the same fixed-face argument | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 51 | Fixed-face exclusion for all positive middle multiplicities | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
