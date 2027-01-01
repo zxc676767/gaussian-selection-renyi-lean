@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Explicit maximum multiplicities in each entropy band
+
+Put $b=a-1>0$ and assume $b(1+\log n)\le 1/400$. For every integer $1\le j<n$ set
+$$E=\exp(-1/(25b)),\qquad g=4E/(bn).$$
+[tail18_exponential](Tail18Gap.lean) proves $\log j+g<\log(j+1)$. For $\log j+g\le h\le\log(j+1)$ with $h<\log n$, [tail18_bands](Tail18Final.lean) proves the following simultaneous conclusions.
+
+* If $j+1<n$, every maximizing law has **exactly** $j$ copies of $x$, one of $y$, and $n-j-1$ of $z$, with $0<z<E/n^2\le y<x$. Different winning mass triples may still be possible.
+* If $j+1=n$, each extremum has exactly $n$ labeled laws. The maximum has one small mass and the minimum one large mass. [Tail18Last.both](Tail18Model.lean) gives both sets by exact sublevel integrals.
+
+[tail18_count](Tail18Delete.lean) uses Jensen on two complementary blocks. A [curvature argument](Tail18Split.lean) forces the lowest mass below the cutoff. [tail18_shape](Tail18Shape.lean) then pins down all multiplicities. The sharper entropy test allows equality at the two-block threshold. [tail18_maximum](Tail18Effective.lean) gives a second criterion with a polynomial gap. These are sufficient conditions. The constants differ from those of Theorem 26 in the draft. The bands leave small intervals above the logarithms untreated. Check all [31 declarations](EntropyBands18.tsv) with `lake build EntropyBands18` and `lake env lean EntropyBands18Audit.lean`.
+
 ## An exact low-order minimum in every dimension
 
 Fix $n>1$ and $\varepsilon>0$. [full18_explicit](Full18Count.lean) provides a single $b>1$ for **all** $1<a<b$ and $\varepsilon\le h<\log n$. The minimizing laws are exactly the $n$ choices of one heavy label of mass $x$ with the other masses all equal to $(1-x)/(n-1)$. In particular $1/n<x<1$. The [formula](Full18Formula.lean) adds to $1/n$ the length of the set of $t\in(1/n,1)$ satisfying $t^a+(n-1)((1-t)/(n-1))^a<\exp((1-a)h)$.

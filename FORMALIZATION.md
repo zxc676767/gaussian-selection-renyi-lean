@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 各熵区间内极大值的显式重数
+
+令 $b=a-1>0$，假设 $b(1+\log n)\le 1/400$。对任意整数 $1\le j<n$ 取
+$$E=\exp(-1/(25b)),\qquad g=4E/(bn).$$
+[tail18_exponential](Tail18Gap.lean) 证明 $\log j+g<\log(j+1)$。当 $\log j+g\le h\le\log(j+1)$ 且 $h<\log n$ 时，[tail18_bands](Tail18Final.lean) 给出以下结果。
+
+* 若 $j+1<n$，每个极大值恰有 $j$ 个质量为 $x$ 的标签、1 个质量为 $y$ 的标签以及 $n-j-1$ 个质量为 $z$ 的标签，且 $0<z<E/n^2\le y<x$。尚未断言最优质量三元组唯一。
+* 若 $j+1=n$，极大值与极小值各有恰好 $n$ 个带标签的解。极大值有一个小质量，极小值有一个大质量。[Tail18Last.both](Tail18Model.lean) 用次水平集的积分给出两个完整解集。
+
+[tail18_count](Tail18Delete.lean) 分别对互补的两组标签使用 Jensen 不等式。[曲率估计](Tail18Split.lean)迫使最低质量小于阈值，[tail18_shape](Tail18Shape.lean) 由此确定所有重数。较精细的熵判据允许在两组质量的熵阈值处取等。[tail18_maximum](Tail18Effective.lean) 还给出了多项式间隔版本。以上都是充分条件，常数与综合稿第 26 项不同，仍留有紧邻各个对数值右侧的小区间。共 12 个证明模块和 [31 条声明](EntropyBands18.tsv)，可用 `lake build EntropyBands18` 和 `lake env lean EntropyBands18Audit.lean` 复核。
+
 ## 任意有限维的低阶极小值与精确解数
 
 固定 $n>1$ 和 $\varepsilon>0$。[full18_explicit](Full18Count.lean) 给出一个公共的 $b>1$，使得对所有 $1<a<b$ 和 $\varepsilon\le h<\log n$，极小值分布恰有 $n$ 个。任选一个标签赋予质量 $x$，其余各点的质量都等于 $(1-x)/(n-1)$，其中 $1/n<x<1$。[质量公式](Full18Formula.lean)给出的 $x$ 等于 $1/n$ 加上满足 $t^a+(n-1)((1-t)/(n-1))^a<\exp((1-a)h)$ 的 $t\in(1/n,1)$ 所成集合的长度。

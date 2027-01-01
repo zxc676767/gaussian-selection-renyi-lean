@@ -407,3 +407,11 @@ roots = [
   "Full18Interior", "Full18Window", "Full18Shape", "Full18Formula", "Full18Count",
   "LowOrder18Audit"
 ]
+
+[[lean_lib]]
+name = "EntropyBands18"
+roots = [
+  "Tail18Band", "Tail18Bound", "Tail18Delete", "Tail18Small", "Tail18Split",
+  "Tail18Shape", "Tail18Effective", "Tail18Log", "Tail18Gap", "Tail18Last",
+  "Tail18Model", "Tail18Final", "EntropyBands18Audit"
+]
