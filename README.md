@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## When depth one lists every maximizer
+
+Let $b=a-1>0$. For **all** finite dimensions and all $0<h<\log n$, the condition
+$$b^2\log n\ge 4$$
+suffices for [peak18_uniform](Run18Dimension.lean). There are exactly $n$ labeled maximizers, each with one large probability and all other probabilities equal. [Peak18Exact](Run18PeakLaw.lean) specifies the large mass by the sublevel integral in [full18Head](Full18Formula.lean). The first complete depth and the first permanently complete depth both equal one.
+
+For $0<b\le 0.23$, [peak18_refined](Run18Dimension.lean) permits replacing 4 by
+$$R(b)=b^2+b+\tfrac12(3\sqrt b+\sqrt{2\pi}/2)^2.$$
+[peak18_eventually](Run18Delta.lean) shows that for each $C>\pi/4$, in every sufficiently large dimension the condition $b^2\log n\ge C$ suffices **uniformly in the order and the interior entropy**. [peak18_envelope](Run18Rate.lean) identifies $\pi/4$ as the limiting scaled logarithm of the elementary upper bound used here. Optimality for the underlying extremal problem is open.
+
+The [range theorem](Run18Peak.lean) also includes $a\ge1.23$ outside dimension three and the previously certified high-order phase in every dimension. Check the [21 declarations](Peak18.tsv) with `lake build Peak18` and `lake env lean Peak18Audit.lean`.
+
 ## A finite test for the first dimension with a support decrease
 
 Fix $1<a\le\alpha$ and put $x=3/\sqrt{a-1}$,

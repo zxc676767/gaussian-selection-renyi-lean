@@ -1,0 +1,22 @@
+declaration	module	line	axioms
+Selection.peak18_asymptotic	Run18Delta.lean	10	Classical.choice, Quot.sound, propext
+Selection.peak18_binary	Run18Peak.lean	31	Classical.choice, Quot.sound, propext
+Selection.peak18_cut	Run18Dimension.lean	12	Classical.choice, Quot.sound, propext
+Selection.peak18_envelope	Run18Rate.lean	29	Classical.choice, Quot.sound, propext
+Selection.peak18_eventually	Run18Delta.lean	21	Classical.choice, Quot.sound, propext
+Selection.peak18_exact	Run18PeakLaw.lean	17	Classical.choice, Quot.sound, propext
+Selection.peak18_exception	Run18Dimension.lean	39	Classical.choice, Quot.sound, propext
+Selection.peak18_iff	Run18PeakLaw.lean	39	Classical.choice, Quot.sound, propext
+Selection.peak18_limit	Run18Log.lean	37	Classical.choice, Quot.sound, propext
+Selection.peak18_log	Run18Log.lean	12	Classical.choice, Quot.sound, propext
+Selection.peak18_log_lower	Run18Rate.lean	12	Classical.choice, Quot.sound, propext
+Selection.peak18_log_test	Run18Log.lean	41	Classical.choice, Quot.sound, propext
+Selection.peak18_pattern	Run18Peak.lean	16	Classical.choice, Quot.sound, propext
+Selection.peak18_prefactor	Run18Scale.lean	36	Classical.choice, Quot.sound, propext
+Selection.peak18_rate_cont	Run18Log.lean	28	Classical.choice, Quot.sound, propext
+Selection.peak18_rate_le	Run18Scale.lean	31	Classical.choice, Quot.sound, propext
+Selection.peak18_rate_zero	Run18Log.lean	32	Classical.choice, Quot.sound, propext
+Selection.peak18_refined	Run18Dimension.lean	34	Classical.choice, Quot.sound, propext
+Selection.peak18_scale_le	Run18Scale.lean	24	Classical.choice, Quot.sound, propext
+Selection.peak18_scaled	Run18Scale.lean	14	Classical.choice, Quot.sound, propext
+Selection.peak18_uniform	Run18Dimension.lean	30	Classical.choice, Quot.sound, propext

@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 极大值何时在第 1 层就能列全
+
+设 $b=a-1>0$。对所有有限维数和 $0<h<\log n$，[peak18_uniform](Run18Dimension.lean) 给出充分条件
+$$b^2\log n\ge 4.$$
+在此条件下带标签的极大值分布恰有 $n$ 个，均为一个大质量、其余质量相等。[Peak18Exact](Run18PeakLaw.lean) 用 [full18Head](Full18Formula.lean) 的次水平集积分确定大质量。首次完整和从此永久完整的最小层数均为 1。
+
+若 $0<b\le 0.23$，[peak18_refined](Run18Dimension.lean) 允许将 4 换成
+$$R(b)=b^2+b+\tfrac12(3\sqrt b+\sqrt{2\pi}/2)^2.$$
+[peak18_eventually](Run18Delta.lean) 证明，对每个 $C>\pi/4$，当维数充分大时，$b^2\log n\ge C$ 就足以推出结论。维数下界与阶数、内部熵值无关。[peak18_envelope](Run18Rate.lean) 确定 $\pi/4$ 是这里所用初等上界的对数乘 $b^2$ 后的极限。原极值问题的最优常数仍待确定。
+
+[适用区域](Run18Peak.lean)还包括三维以外的 $a\ge1.23$ 以及所有维数的已证高阶区域。共 7 个模块和 [21 条声明](Peak18.tsv)，可用 `lake build Peak18` 及 `lake env lean Peak18Audit.lean` 复核。
+
 ## 首次发生支撑下降的有限维数检验
 
 给定 $1<a\le\alpha$，令 $x=3/\sqrt{a-1}$，

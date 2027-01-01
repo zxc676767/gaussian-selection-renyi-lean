@@ -431,3 +431,10 @@ roots = [
   "Jump18Band", "Jump18Reverse", "Jump18Support", "Jump18Cap", "Jump18First",
   "Jump18Pair", "Jump18Law", "Jump18High", "Reversal18Audit"
 ]
+
+[[lean_lib]]
+name = "Peak18"
+roots = [
+  "Run18Scale", "Run18Log", "Run18Peak", "Run18PeakLaw", "Run18Dimension",
+  "Run18Delta", "Run18Rate", "Peak18Audit"
+]
