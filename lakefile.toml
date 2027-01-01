@@ -641,3 +641,11 @@ roots = [
   "Run18ForcedSet", "Run18ForcedPair", "Run18ForcedBracket", "Run18ForcedUniform", "Run18ForcedLimit",
   "Run18ForcedJump", "Run18ForcedFirst", "ForcedDrop18Audit"
 ]
+
+[[lean_lib]]
+name = "TerminalTest18"
+roots = [
+  "Run18TerminalBase", "Run18TerminalBound", "Run18TerminalSign", "Run18TerminalTail", "Run18TerminalFinite",
+  "Run18TerminalThreshold", "Run18TerminalLocal", "Run18TerminalLimit", "Run18TerminalObstruction", "Run18TerminalGlobal",
+  "Run18TerminalRelay", "TerminalTest18Audit"
+]

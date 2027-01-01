@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A finite dimension test for orders bounded away from one
+
+Let $a=\alpha-1>0$. In dimension $n+1$, write $\Delta_{n+1}(a)$ for the width of the one-large candidate at entropy $\log n$ minus the width of the uniform law on $n$ labels. [All three signs](Run18TerminalSign.lean) agree with those of $1+a-F_n(w_n)$ for $n\ge3$, where $F_n$ is the final support cut in dimension $n+1$, expressed as an order. [The induction criterion](Run18TerminalRelay.lean) now applies directly to this comparison.
+
+Fix $\varepsilon>0$, let $v=\sqrt{z^\dagger/\varepsilon}$ and $K=\max(3,\lfloor v/\varphi(v)\rfloor)$ with $\varphi$ the standard normal density. For **every** $a\ge\varepsilon$, [the two equivalences](Run18TerminalFinite.lean) of Theorem 41 hold in all dimensions from three onward iff they hold through dimension $K+1$. Beyond this point the difference is strictly positive and both reversal tests stabilize. Dimension three is retained as a separate input.
+
+[The uniform threshold](Run18TerminalGlobal.lean) is the greatest $t\ge0$ for which both equivalences hold for every $0<a<t$ in all dimensions. For each $\varepsilon$ take the infimum of the failure orders $a\ge\varepsilon$ in the indicated finite range, adjoining the sentinel `triadOrder - 1`. These values converge to the uniform threshold as $\varepsilon\downarrow0$. They equal it for every positive $\varepsilon$ at or below it. [An actual obstruction](Run18TerminalObstruction.lean) places this threshold strictly below the sentinel.
+
+This result still uses a real infimum. It neither certifies a positive numerical lower bound for this threshold nor identifies it with the conjectured value. The numerical cutoff of Theorem 70 and the full Theorem 41 remain open in Lean.
+
+[35 declarations](TerminalTest18.tsv) · [audit](TerminalTest18Audit.lean). Run `lake build TerminalTest18` and `lake env lean TerminalTest18Audit.lean`.
+
 ## A common entropy pair and the onset of permanent drops
 
 [The stronger comparison](Run18ForcedPair.lean) uses the same two entropy levels in every dimension, one depending on $\beta=\alpha-1$ and one equal to $(\log 2)/2$. Fix $0<c<z^\dagger-z_*$. Consider the target support ratio $\exp(c/(2\beta))$ between a lower and a higher positive entropy level.

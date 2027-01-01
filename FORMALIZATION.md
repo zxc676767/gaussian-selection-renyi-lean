@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 单点差值、有限维检验与统一门槛
+
+设 $a=\alpha-1$。实际维数为 $n+1$ 时，代码把单点差值写作 `terminal18Delta n (1+a)`。[三个符号](Run18TerminalSign.lean)与末条分界曲线端点的关系已在 $n\ge3$ 时核验。[递推定理](Run18TerminalRelay.lean)现可直接用于单点判据。
+
+固定 $\varepsilon>0$，令 $v=\sqrt{z^\dagger/\varepsilon}$，$K=\max(3,\lfloor v/\varphi(v)\rfloor)$。对全部 $a\ge\varepsilon$，[定理 41 的两条等价关系](Run18TerminalFinite.lean)在所有维数成立，当且仅当在第 3 至 $K+1$ 维都成立。这里仍保留三维作为独立输入。
+
+[统一门槛](Run18TerminalGlobal.lean)是使两种判据在所有维数及 $0<a<t$ 上同时成立的最大非负 $t$。有限维失效集合限制在 $a\ge\varepsilon$，加入 `triadOrder - 1` 后取下确界。下界趋零时结果收敛到统一门槛。若下界已不超过门槛，结果就已精确。[失效见证](Run18TerminalObstruction.lean)证明统一门槛严格小于所加的数。
+
+仍需对实数集合取下确界。这里尚未证明正数值下界和猜测的具体门槛，也没有完成定理 41、70 全文。本批 11 个模块、[35 条声明](TerminalTest18.tsv)及[审计入口](TerminalTest18Audit.lean)。
+
 ## 强制下降与此后每一维均达标的首次维数
 
 固定 $0<c<z^\dagger-z_*$，考察支撑数之比达到 $\exp(c/(2\beta))$。在两个熵值上允许任意并列极小值，要求所有选择都达标，可以使用严格或非严格比较。甚至可以[指定一对不随维数改变的熵值](Run18ForcedPair.lean)，在此处要求严格超过门槛。
