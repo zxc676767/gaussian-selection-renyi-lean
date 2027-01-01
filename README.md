@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## The complex continuation is proved
+
+[Selection.mid15_analytic](Mid15Closed.lean) proves `Node12Analytic` without any additional hypotheses. On [Gauss15Zone](Gauss15Zone.lean), set $c=((\Im a)^2+(\Im b)^2+(\Im(b-a))^2)/6$. The proof gives
+
+$$
+|P(a,b)|>e^c P(\Re a,\Re b)/12,\quad |E(a,b)|+|E(b,a)|<320|P(a,b)|.
+$$
+
+The [integral identity](Lift15Identity.lean) continues the shifted Gaussian representation from the real line. A [common displacement](Lift15Good.lean) minimizes the sum of the three squared shifts. [Balancing the two real evaluations](Phase15Balance.lean) and using the [midpoint bound](Mid15Bounds.lean) gives the lower estimate. This discharges the edge hypothesis in the earlier progress notes below.
+
+[Rows 100–104](Tile15Part20.lean) bring the grid to **19,254 sites**. [Fill15Table](Fill15Table.lean) gives the endpoint comparison rule, conditional here on the two inputs of [Node12Final](Node12Final.lean). Run `lake build Continuation15` to check 16 modules and [226 declarations](Continuation15.tsv).
+
 ## Two estimates for the remaining complex lower bound
 
 [Gauss15Compare](Gauss15Compare.lean) proves that the sum of the two incident edge norms is at most 80/3 times the real three-label probability multiplied by exp(c), where c is the sum of the squared imaginary parts of a, b and b−a divided by six. Thus it suffices to prove that the complex probability has norm strictly greater than one twelfth of that scaled real probability.

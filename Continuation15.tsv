@@ -1,0 +1,227 @@
+declaration	module	line	axioms
+Selection.fill15_cost	Fill15Rule.lean	23	Classical.choice, Quot.sound, propext
+Selection.fill15_dimension	Fill15Table.lean	39	Classical.choice, Quot.sound, propext
+Selection.fill15_distribution	Fill15Table.lean	30	Classical.choice, Quot.sound, propext
+Selection.fill15_indices	Fill15Table.lean	21	Classical.choice, Quot.sound, propext
+Selection.fill15_law	Fill15Rule.lean	44	Classical.choice, Quot.sound, propext
+Selection.fill15_rule	Fill15Rule.lean	34	Classical.choice, Quot.sound, propext
+Selection.fill15_support	Fill15Table.lean	16	Classical.choice, Quot.sound, propext
+Selection.fill15_third_iff	Fill15Rule.lean	19	Classical.choice, Quot.sound, propext
+Selection.fill15_three	Fill15Rule.lean	10	Classical.choice, Quot.sound, propext
+Selection.lift15_bound	Lift15Kernel.lean	28	Classical.choice, Quot.sound, propext
+Selection.lift15_bound_int	Lift15Kernel.lean	15	Classical.choice, Quot.sound, propext
+Selection.lift15_cdf	Lift15Box.lean	40	Classical.choice, Quot.sound, propext
+Selection.lift15_cont	Lift15Kernel.lean	36	Classical.choice, Quot.sound, propext
+Selection.lift15_density	Lift15Kernel.lean	18	Classical.choice, Quot.sound, propext
+Selection.lift15_entire	Lift15Kernel.lean	63	Classical.choice, Quot.sound, propext
+Selection.lift15_ext	Lift15Identity.lean	36	Classical.choice, Quot.sound, propext
+Selection.lift15_good	Lift15Good.lean	30	Classical.choice, Quot.sound, propext
+Selection.lift15_hd	Lift15Kernel.lean	51	Classical.choice, Quot.sound, propext
+Selection.lift15_identity	Lift15Identity.lean	50	Classical.choice, Quot.sound, propext
+Selection.lift15_int	Lift15Kernel.lean	46	Classical.choice, Quot.sound, propext
+Selection.lift15_kernel_real	Lift15Identity.lean	13	Classical.choice, Quot.sound, propext
+Selection.lift15_major	Lift15Box.lean	16	Classical.choice, Quot.sound, propext
+Selection.lift15_major_int	Lift15Box.lean	12	Classical.choice, Quot.sound, propext
+Selection.lift15_pair_diff	Lift15Identity.lean	32	Classical.choice, Quot.sound, propext
+Selection.lift15_param	Lift15Param.lean	12	Classical.choice, Quot.sound, propext
+Selection.lift15_real	Lift15Identity.lean	22	Classical.choice, Quot.sound, propext
+Selection.lift15_weighted	Lift15Good.lean	9	Classical.choice, Quot.sound, propext
+Selection.mid15_analytic	Mid15Closed.lean	37	Classical.choice, Quot.sound, propext
+Selection.mid15_balance	Mid15Bounds.lean	24	Classical.choice, Quot.sound, propext
+Selection.mid15_good	Lift15Good.lean	44	Classical.choice, Quot.sound, propext
+Selection.mid15_imag	Mid15Closed.lean	16	Classical.choice, Quot.sound, propext
+Selection.mid15_lower	Mid15Closed.lean	22	Classical.choice, Quot.sound, propext
+Selection.mid15_nonzero	Mid15Closed.lean	35	Classical.choice, Quot.sound, propext
+Selection.mid15_product	Mid15Bounds.lean	10	Classical.choice, Quot.sound, propext
+Selection.mid15_ratio	Mid15Closed.lean	33	Classical.choice, Quot.sound, propext
+Selection.mid15_real	Mid15Closed.lean	9	Classical.choice, Quot.sound, propext
+Selection.phase15_balance	Phase15Balance.lean	17	Classical.choice, Quot.sound, propext
+Selection.phase15_equalize	Phase15Balance.lean	7	Classical.choice, Quot.sound, propext
+Selection.phase15_exp	Phase15Balance.lean	43	Classical.choice, Quot.sound, propext
+Selection.tile12_block_100_00	Tile12Check100.lean	147	
+Selection.tile12_block_100_01	Tile12Check100.lean	150	
+Selection.tile12_block_100_02	Tile12Check100.lean	153	
+Selection.tile12_block_100_03	Tile12Check100.lean	156	
+Selection.tile12_block_100_04	Tile12Check100.lean	159	
+Selection.tile12_block_100_05	Tile12Check100.lean	162	
+Selection.tile12_block_100_06	Tile12Check100.lean	165	
+Selection.tile12_block_100_07	Tile12Check100.lean	168	
+Selection.tile12_block_100_08	Tile12Check100.lean	171	
+Selection.tile12_block_100_09	Tile12Check100.lean	174	
+Selection.tile12_block_100_10	Tile12Check100.lean	177	
+Selection.tile12_block_100_11	Tile12Check100.lean	180	
+Selection.tile12_block_100_12	Tile12Check100.lean	183	
+Selection.tile12_block_100_13	Tile12Check100.lean	186	
+Selection.tile12_block_100_14	Tile12Check100.lean	189	
+Selection.tile12_block_100_15	Tile12Check100.lean	192	
+Selection.tile12_block_100_16	Tile12Check100.lean	195	
+Selection.tile12_block_100_17	Tile12Check100.lean	198	
+Selection.tile12_block_100_18	Tile12Check100.lean	201	
+Selection.tile12_block_100_19	Tile12Check100.lean	204	
+Selection.tile12_block_100_20	Tile12Check100.lean	207	
+Selection.tile12_block_100_21	Tile12Check100.lean	210	
+Selection.tile12_block_100_22	Tile12Check100.lean	213	
+Selection.tile12_block_100_23	Tile12Check100.lean	216	
+Selection.tile12_block_100_24	Tile12Check100.lean	219	
+Selection.tile12_block_100_25	Tile12Check100.lean	222	
+Selection.tile12_block_100_26	Tile12Check100.lean	225	
+Selection.tile12_block_100_27	Tile12Check100.lean	228	
+Selection.tile12_block_100_28	Tile12Check100.lean	231	
+Selection.tile12_block_100_29	Tile12Check100.lean	234	
+Selection.tile12_block_100_30	Tile12Check100.lean	237	
+Selection.tile12_block_100_31	Tile12Check100.lean	240	
+Selection.tile12_block_100_32	Tile12Check100.lean	243	
+Selection.tile12_block_100_33	Tile12Check100.lean	246	
+Selection.tile12_block_100_34	Tile12Check100.lean	249	
+Selection.tile12_block_100_35	Tile12Check100.lean	252	
+Selection.tile12_block_101_00	Tile12Check101.lean	146	
+Selection.tile12_block_101_01	Tile12Check101.lean	149	
+Selection.tile12_block_101_02	Tile12Check101.lean	152	
+Selection.tile12_block_101_03	Tile12Check101.lean	155	
+Selection.tile12_block_101_04	Tile12Check101.lean	158	
+Selection.tile12_block_101_05	Tile12Check101.lean	161	
+Selection.tile12_block_101_06	Tile12Check101.lean	164	
+Selection.tile12_block_101_07	Tile12Check101.lean	167	
+Selection.tile12_block_101_08	Tile12Check101.lean	170	
+Selection.tile12_block_101_09	Tile12Check101.lean	173	
+Selection.tile12_block_101_10	Tile12Check101.lean	176	
+Selection.tile12_block_101_11	Tile12Check101.lean	179	
+Selection.tile12_block_101_12	Tile12Check101.lean	182	
+Selection.tile12_block_101_13	Tile12Check101.lean	185	
+Selection.tile12_block_101_14	Tile12Check101.lean	188	
+Selection.tile12_block_101_15	Tile12Check101.lean	191	
+Selection.tile12_block_101_16	Tile12Check101.lean	194	
+Selection.tile12_block_101_17	Tile12Check101.lean	197	
+Selection.tile12_block_101_18	Tile12Check101.lean	200	
+Selection.tile12_block_101_19	Tile12Check101.lean	203	
+Selection.tile12_block_101_20	Tile12Check101.lean	206	
+Selection.tile12_block_101_21	Tile12Check101.lean	209	
+Selection.tile12_block_101_22	Tile12Check101.lean	212	
+Selection.tile12_block_101_23	Tile12Check101.lean	215	
+Selection.tile12_block_101_24	Tile12Check101.lean	218	
+Selection.tile12_block_101_25	Tile12Check101.lean	221	
+Selection.tile12_block_101_26	Tile12Check101.lean	224	
+Selection.tile12_block_101_27	Tile12Check101.lean	227	
+Selection.tile12_block_101_28	Tile12Check101.lean	230	
+Selection.tile12_block_101_29	Tile12Check101.lean	233	
+Selection.tile12_block_101_30	Tile12Check101.lean	236	
+Selection.tile12_block_101_31	Tile12Check101.lean	239	
+Selection.tile12_block_101_32	Tile12Check101.lean	242	
+Selection.tile12_block_101_33	Tile12Check101.lean	245	
+Selection.tile12_block_101_34	Tile12Check101.lean	248	
+Selection.tile12_block_101_35	Tile12Check101.lean	251	
+Selection.tile12_block_102_00	Tile12Check102.lean	145	
+Selection.tile12_block_102_01	Tile12Check102.lean	148	
+Selection.tile12_block_102_02	Tile12Check102.lean	151	
+Selection.tile12_block_102_03	Tile12Check102.lean	154	
+Selection.tile12_block_102_04	Tile12Check102.lean	157	
+Selection.tile12_block_102_05	Tile12Check102.lean	160	
+Selection.tile12_block_102_06	Tile12Check102.lean	163	
+Selection.tile12_block_102_07	Tile12Check102.lean	166	
+Selection.tile12_block_102_08	Tile12Check102.lean	169	
+Selection.tile12_block_102_09	Tile12Check102.lean	172	
+Selection.tile12_block_102_10	Tile12Check102.lean	175	
+Selection.tile12_block_102_11	Tile12Check102.lean	178	
+Selection.tile12_block_102_12	Tile12Check102.lean	181	
+Selection.tile12_block_102_13	Tile12Check102.lean	184	
+Selection.tile12_block_102_14	Tile12Check102.lean	187	
+Selection.tile12_block_102_15	Tile12Check102.lean	190	
+Selection.tile12_block_102_16	Tile12Check102.lean	193	
+Selection.tile12_block_102_17	Tile12Check102.lean	196	
+Selection.tile12_block_102_18	Tile12Check102.lean	199	
+Selection.tile12_block_102_19	Tile12Check102.lean	202	
+Selection.tile12_block_102_20	Tile12Check102.lean	205	
+Selection.tile12_block_102_21	Tile12Check102.lean	208	
+Selection.tile12_block_102_22	Tile12Check102.lean	211	
+Selection.tile12_block_102_23	Tile12Check102.lean	214	
+Selection.tile12_block_102_24	Tile12Check102.lean	217	
+Selection.tile12_block_102_25	Tile12Check102.lean	220	
+Selection.tile12_block_102_26	Tile12Check102.lean	223	
+Selection.tile12_block_102_27	Tile12Check102.lean	226	
+Selection.tile12_block_102_28	Tile12Check102.lean	229	
+Selection.tile12_block_102_29	Tile12Check102.lean	232	
+Selection.tile12_block_102_30	Tile12Check102.lean	235	
+Selection.tile12_block_102_31	Tile12Check102.lean	238	
+Selection.tile12_block_102_32	Tile12Check102.lean	241	
+Selection.tile12_block_102_33	Tile12Check102.lean	244	
+Selection.tile12_block_102_34	Tile12Check102.lean	247	
+Selection.tile12_block_102_35	Tile12Check102.lean	250	
+Selection.tile12_block_103_00	Tile12Check103.lean	144	
+Selection.tile12_block_103_01	Tile12Check103.lean	147	
+Selection.tile12_block_103_02	Tile12Check103.lean	150	
+Selection.tile12_block_103_03	Tile12Check103.lean	153	
+Selection.tile12_block_103_04	Tile12Check103.lean	156	
+Selection.tile12_block_103_05	Tile12Check103.lean	159	
+Selection.tile12_block_103_06	Tile12Check103.lean	162	
+Selection.tile12_block_103_07	Tile12Check103.lean	165	
+Selection.tile12_block_103_08	Tile12Check103.lean	168	
+Selection.tile12_block_103_09	Tile12Check103.lean	171	
+Selection.tile12_block_103_10	Tile12Check103.lean	174	
+Selection.tile12_block_103_11	Tile12Check103.lean	177	
+Selection.tile12_block_103_12	Tile12Check103.lean	180	
+Selection.tile12_block_103_13	Tile12Check103.lean	183	
+Selection.tile12_block_103_14	Tile12Check103.lean	186	
+Selection.tile12_block_103_15	Tile12Check103.lean	189	
+Selection.tile12_block_103_16	Tile12Check103.lean	192	
+Selection.tile12_block_103_17	Tile12Check103.lean	195	
+Selection.tile12_block_103_18	Tile12Check103.lean	198	
+Selection.tile12_block_103_19	Tile12Check103.lean	201	
+Selection.tile12_block_103_20	Tile12Check103.lean	204	
+Selection.tile12_block_103_21	Tile12Check103.lean	207	
+Selection.tile12_block_103_22	Tile12Check103.lean	210	
+Selection.tile12_block_103_23	Tile12Check103.lean	213	
+Selection.tile12_block_103_24	Tile12Check103.lean	216	
+Selection.tile12_block_103_25	Tile12Check103.lean	219	
+Selection.tile12_block_103_26	Tile12Check103.lean	222	
+Selection.tile12_block_103_27	Tile12Check103.lean	225	
+Selection.tile12_block_103_28	Tile12Check103.lean	228	
+Selection.tile12_block_103_29	Tile12Check103.lean	231	
+Selection.tile12_block_103_30	Tile12Check103.lean	234	
+Selection.tile12_block_103_31	Tile12Check103.lean	237	
+Selection.tile12_block_103_32	Tile12Check103.lean	240	
+Selection.tile12_block_103_33	Tile12Check103.lean	243	
+Selection.tile12_block_103_34	Tile12Check103.lean	246	
+Selection.tile12_block_103_35	Tile12Check103.lean	249	
+Selection.tile12_block_104_00	Tile12Check104.lean	143	
+Selection.tile12_block_104_01	Tile12Check104.lean	146	
+Selection.tile12_block_104_02	Tile12Check104.lean	149	
+Selection.tile12_block_104_03	Tile12Check104.lean	152	
+Selection.tile12_block_104_04	Tile12Check104.lean	155	
+Selection.tile12_block_104_05	Tile12Check104.lean	158	
+Selection.tile12_block_104_06	Tile12Check104.lean	161	
+Selection.tile12_block_104_07	Tile12Check104.lean	164	
+Selection.tile12_block_104_08	Tile12Check104.lean	167	
+Selection.tile12_block_104_09	Tile12Check104.lean	170	
+Selection.tile12_block_104_10	Tile12Check104.lean	173	
+Selection.tile12_block_104_11	Tile12Check104.lean	176	
+Selection.tile12_block_104_12	Tile12Check104.lean	179	
+Selection.tile12_block_104_13	Tile12Check104.lean	182	
+Selection.tile12_block_104_14	Tile12Check104.lean	185	
+Selection.tile12_block_104_15	Tile12Check104.lean	188	
+Selection.tile12_block_104_16	Tile12Check104.lean	191	
+Selection.tile12_block_104_17	Tile12Check104.lean	194	
+Selection.tile12_block_104_18	Tile12Check104.lean	197	
+Selection.tile12_block_104_19	Tile12Check104.lean	200	
+Selection.tile12_block_104_20	Tile12Check104.lean	203	
+Selection.tile12_block_104_21	Tile12Check104.lean	206	
+Selection.tile12_block_104_22	Tile12Check104.lean	209	
+Selection.tile12_block_104_23	Tile12Check104.lean	212	
+Selection.tile12_block_104_24	Tile12Check104.lean	215	
+Selection.tile12_block_104_25	Tile12Check104.lean	218	
+Selection.tile12_block_104_26	Tile12Check104.lean	221	
+Selection.tile12_block_104_27	Tile12Check104.lean	224	
+Selection.tile12_block_104_28	Tile12Check104.lean	227	
+Selection.tile12_block_104_29	Tile12Check104.lean	230	
+Selection.tile12_block_104_30	Tile12Check104.lean	233	
+Selection.tile12_block_104_31	Tile12Check104.lean	236	
+Selection.tile12_block_104_32	Tile12Check104.lean	239	
+Selection.tile12_block_104_33	Tile12Check104.lean	242	
+Selection.tile12_block_104_34	Tile12Check104.lean	245	
+Selection.tile12_block_104_35	Tile12Check104.lean	248	
+Selection.tile12_pass_100	Tile12Check100.lean	255	propext
+Selection.tile12_pass_101	Tile12Check101.lean	254	propext
+Selection.tile12_pass_102	Tile12Check102.lean	253	propext
+Selection.tile12_pass_103	Tile12Check103.lean	252	propext
+Selection.tile12_pass_104	Tile12Check104.lean	251	propext
+Selection.tile15_part_20	Tile15Part20.lean	14	propext
+Selection.tile15_values_20	Tile15Part20.lean	22	Classical.choice, Quot.sound, propext

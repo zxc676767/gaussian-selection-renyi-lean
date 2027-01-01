@@ -188,3 +188,12 @@ roots = [
   "Tile15Part18", "Tile12Check095", "Tile12Check096", "Tile12Check097", "Tile12Check098",
   "Tile12Check099", "Tile15Part19", "Midpoint15Audit"
 ]
+
+[[lean_lib]]
+name = "Continuation15"
+roots = [
+  "Lift15Box", "Lift15Param", "Lift15Kernel", "Lift15Identity", "Lift15Good",
+  "Phase15Balance", "Mid15Bounds", "Mid15Closed", "Fill15Rule", "Fill15Table",
+  "Tile12Check100", "Tile12Check101", "Tile12Check102", "Tile12Check103", "Tile12Check104",
+  "Tile15Part20", "Continuation15Audit"
+]

@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 复解析延拓证明完成
+
+[Selection.mid15_analytic](Mid15Closed.lean) 已无条件证明 `Node12Analytic`。在 [Gauss15Zone](Gauss15Zone.lean) 上，记 c 为 a、b、b−a 三个虚部的平方和除以六。复概率模长严格大于实部参数给出的概率乘 exp(c) 再除以 12。由此得到两条相邻复边权模长之和严格小于复概率模长的 320 倍。
+
+[积分恒等式](Lift15Identity.lean) 将实轴上的平移公式延拓到复平面。[共同平移](Lift15Good.lean) 降低了三个平移量的平方和，再用[相位平衡](Phase15Balance.lean)和[中点估计](Mid15Bounds.lean)推出下界。这一步补齐了早期记录中的复边权假设。
+
+[第 100–104 行](Tile15Part20.lean) 合并后达到 19,254 个节点。[有限端点表](Fill15Table.lean) 仍以延拓和全网格误差界为输入。运行 `lake build Continuation15` 可核对 16 个模块和 [226 条声明](Continuation15.tsv)。
+
 ## 复概率下界所需的两项估计
 
 [Gauss15Compare](Gauss15Compare.lean) 给出了复边权与实概率之间的定量比较。设 c 等于 a、b、b−a 三个虚部的平方和除以六。只要复概率模长严格大于实部参数给出的概率乘 exp(c) 再除以 12，就能推出上一批的边权比值不等式。
