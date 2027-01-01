@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## First exact layer and permanent stopping layer for all maximizers
+
+For $n\ge1$, $\alpha>1$ and $0<h<\log n$, use left-closed, right-open bins $[j/d,(j+1)/d)$. The [boundary test](Upper17Pick.lean) keeps a winning left endpoint with positive angle before selecting from the open bin. With $L$ the input-defined length in [Upper17Length](Upper17Length.lean), the new sufficient bound is
+
+$$D=\left\lceil\frac{1}{2L}\right\rceil=\left\lceil\frac{d_0}{2}\right\rceil.$$
+
+[upper17_disjoint](Upper17Tight.lean) recovers all maximizers at every $d\ge D$. This halves the earlier sufficient bound up to rounding. Let $N_d$ be the number of distinct distributions after expanding all permutations and removing duplicates. Every reported distribution is an actual maximizer at every layer. [The size criterion](Upper17Roster.lean) therefore gives exact recovery precisely when $N_d=N_D$.
+
+* The [first exact layer](Upper17First.lean) is the least $1\le d\le D$ with $N_d=N_D$.
+* The [permanent stopping layer](Upper17Stable.lean) is one plus the largest $1\le d\le D$ with $N_d\ne N_D$, taking the maximum of the empty set to be zero.
+
+Both are proved minimal for this mesh. No nesting assumption is needed. Before permutations, the first exact layer $d$ uses at most $2(\lceil e^h\rceil-1)d$ representatives. These formulas use exact integrals and equality tests on real numbers. They do not provide a certified floating-point algorithm. [Finiteness](Upper17Finite.lean) also covers the endpoints and infeasible entropy levels.
+
+Run `lake build UpperStopping17` for 7 proof modules, [25 statements](UpperStopping17.tsv) and [the audit](UpperStopping17Audit.lean).
+
 ## All 1,792 Gaussian weight bounds
 
 [weight17_error](Weight17Actual.lean) proves an absolute error at most $10^{-36}$ for every one of the 28 × 64 **actual** fixed-point weights, with no table assumptions. Seven source modules verify 224 blocks of eight weights by kernel reduction and combine them into 28 rows. Both 672-step recurrences are checked at each weight. The [integer tests](Fx17Nat.lean) reject any calculation in which a state reaches zero.

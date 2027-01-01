@@ -336,3 +336,10 @@ roots = [
   "Fx17CheckW000", "Fx17CheckW001", "Fx17CheckW002", "Fx17CheckW003", "Fx17CheckW004",
   "Fx17CheckW005", "Fx17CheckW006", "Weight17Actual", "DiagonalWeights17Audit"
 ]
+
+[[lean_lib]]
+name = "UpperStopping17"
+roots = [
+  "Upper17Bins", "Upper17Pick", "Upper17Sweep", "Upper17Tight", "Upper17Roster",
+  "Upper17First", "Upper17Stable", "UpperStopping17Audit"
+]

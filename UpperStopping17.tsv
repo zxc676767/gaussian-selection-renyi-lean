@@ -1,0 +1,26 @@
+declaration	module	line	axioms
+Selection.upper17_bad_layer	Upper17First.lean	48	Classical.choice, Quot.sound, propext
+Selection.upper17_bin_bounds	Upper17Bins.lean	27	Classical.choice, Quot.sound, propext
+Selection.upper17_bin_cover	Upper17Bins.lean	35	Classical.choice, Quot.sound, propext
+Selection.upper17_bin_dist	Upper17Bins.lean	44	Classical.choice, Quot.sound, propext
+Selection.upper17_bin_point	Upper17Sweep.lean	41	Classical.choice, Quot.sound, propext
+Selection.upper17_bins_mem	Upper17Sweep.lean	36	Classical.choice, Quot.sound, propext
+Selection.upper17_card	Upper17Roster.lean	14	Classical.choice, Quot.sound, propext
+Selection.upper17_complete_after	Upper17First.lean	24	Classical.choice, Quot.sound, propext
+Selection.upper17_cut_iff	Upper17Tight.lean	15	Classical.choice, Quot.sound, propext
+Selection.upper17_cut_pos	Upper17Tight.lean	28	Classical.choice, Quot.sound, propext
+Selection.upper17_disjoint	Upper17Tight.lean	32	Classical.choice, Quot.sound, propext
+Selection.upper17_first_exact	Upper17First.lean	37	Classical.choice, Quot.sound, propext
+Selection.upper17_first_hit	Upper17First.lean	28	Classical.choice, Quot.sound, propext
+Selection.upper17_first_list	Upper17Stable.lean	44	Classical.choice, Quot.sound, propext
+Selection.upper17_half_layer	Upper17Tight.lean	22	Classical.choice, Quot.sound, propext
+Selection.upper17_net_size	Upper17Sweep.lean	26	Classical.choice, Quot.sound, propext
+Selection.upper17_pick_exists	Upper17Pick.lean	25	Classical.choice, Quot.sound, propext
+Selection.upper17_pick_ok	Upper17Pick.lean	8	Classical.choice, Quot.sound, propext
+Selection.upper17_roster	Upper17Roster.lean	37	Classical.choice, Quot.sound, propext
+Selection.upper17_roster_mem	Upper17Roster.lean	24	Classical.choice, Quot.sound, propext
+Selection.upper17_size_iff	Upper17Roster.lean	55	Classical.choice, Quot.sound, propext
+Selection.upper17_sound	Upper17Sweep.lean	48	Classical.choice, Quot.sound, propext
+Selection.upper17_stable	Upper17Stable.lean	12	Classical.choice, Quot.sound, propext
+Selection.upper17_stops	Upper17Stable.lean	33	Classical.choice, Quot.sound, propext
+Selection.upper17_subset	Upper17Roster.lean	45	Classical.choice, Quot.sound, propext

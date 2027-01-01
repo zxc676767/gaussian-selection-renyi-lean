@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 任意有限维极大值的首次完整层与永久停止层
+
+取 $n\ge1$、$\alpha>1$、$0<h<\log n$。对每一行使用左闭右开分格 $[j/d,(j+1)/d)$。[边界检验](Upper17Pick.lean) 优先保留正角度的最优左端点，否则用开区间内的积分检验选取。[Upper17Length](Upper17Length.lean) 定义仅由输入确定的长度 $L$。新的充分停止层为
+
+$$D=\left\lceil\frac{1}{2L}\right\rceil=\left\lceil\frac{d_0}{2}\right\rceil.$$
+
+[upper17_disjoint](Upper17Tight.lean) 证明每个 $d\ge D$ 均能找全解。令 $N_d$ 表示第 $d$ 层展开全部置换并去重后的分布数。每层列出的分布均为真解，因此[计数判据](Upper17Roster.lean)证明完整恢复等价于 $N_d=N_D$。
+
+* [首次完整层](Upper17First.lean)是 $1\le d\le D$ 中满足 $N_d=N_D$ 的最小整数。
+* [永久停止层](Upper17Stable.lean)等于 $1\le d\le D$ 中满足 $N_d\ne N_D$ 的最大整数加一。若无这样的整数，最大值按零计算。
+
+两个层数分别满足相应的最小性，不需要各层嵌套。首次完整层 $d$ 在置换前的代表数至多为 $2(\lceil e^h\rceil-1)d$。公式使用精确定积分与实数判等，尚无经证明的浮点停止算法。[解集有限性](Upper17Finite.lean)还覆盖熵端点与不可行输入。
+
+构建目标为 `lake build UpperStopping17`，含 7 个证明模块、[25 条声明](UpperStopping17.tsv)和[公理审计](UpperStopping17Audit.lean)。
+
 ## 1,792 个高斯权重的完整核验
 
 [weight17_error](Weight17Actual.lean) 无条件证明 28 × 64 个实际权重的绝对误差全部不超过 $10^{-36}$。七个数值模块由内核检查 224 个分块，每块八个权重，再合并为 28 行。每个权重都需要计算两次 672 步递推。[整数检验](Fx17Nat.lean) 拒绝任何中途归零的计算。
