@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 任意有限维的全局极大值解集有限，停止层数由输入决定
+
+[upper17_finite](Upper17Finite.lean) 已证明，对任意正整数维数、$\alpha>1$ 和实数熵水平，含全部并列与坐标置换的全局极大值解集有限。不可行时解集为空。上一批留下的正则性和三维两项条件现已消去。
+
+在 $0<h<\log n$ 时，令 $H_r(a,b)$ 为[三值行开区间上的正深度检验](Upper17Split.lean)。下列长度均限于 $(0,1)$。对给定 $s$，先取满足 $H_r(a,b)$ 且 $H_r(b,\min(1,a+s))$ 的 $b$ 的长度，再取该长度为正的 $a$ 的长度。若有一行的外层长度为正，记 $B(s)$ 成立。[upper17_detect](Upper17Detect.lean) 证明这恰好检出同行一对距离小于 $s$ 的不同获胜角度。
+
+取 $L$ 为使 $B(2t)$ 不成立的 $t$ 的长度，$d_0=\lceil 1/L\rceil$。[upper17_length](Upper17Length.lean) 给出 $2L=\Delta$。[upper17_all、upper17_list](Upper17Final.lean) 证明 $L>0$，每层 $d\ge d_0$ 都取全所有解。第 $d_0$ 层在置换前至多 $2(\lceil e^h\rceil-1)d_0$ 项。公式只依赖 $(n,\alpha,h)$，含定积分和精确实数比较。没有证明这是最早的停止层，也没有将积分是否为零的判断替换成浮点算法。
+
+[平移高斯分布函数的解析性](Upper17Shift.lean)导出[概率幂和与宽度的解析性](Upper17Analytic.lean)。[径向偏导严格为正](Upper17Radial.lean)也覆盖两处重合点。若同一行有无穷多个获胜角度，解析延拓将迫使两端重合后进入中间的块都是单点，故只能是三维。此时两个端点都达到最大值，与[三维内部严格比较](Upper17Three.lean)矛盾。
+
+该结果没有界定所有非获胜驻点的根数，定理 20 仍有未核定内容。运行 `lake build UpperFinite17` 可重建 19 个证明模块和[审计文件](UpperFinite17Audit.lean)。[索引](UpperFinite17.tsv)含 61 个声明。全量空目录重建仍在继续。
+
 ## 极大值解集的有限性和停止层数
 
 对 $\alpha>1$、$0<h<\log n$，去掉二值行中重复的角度表示。取每个三值行内不同获胜角度的距离，合并各行的这些距离，再加入常数 2，记下确界为 $\Delta$。[upper17_finite_iff、upper17_explicit](Upper17Stop.lean) 证明，含全部置换的极大值解集有限当且仅当 $\Delta>0$。若已证同行间距至少为 $\delta>0$，则每个 $d\ge\lceil2/\delta\rceil$ 的网格都取全解集。一般情形仍需确定间距。

@@ -7,6 +7,32 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## All global maximizers form a finite set
+
+**[upper17_finite](Upper17Finite.lean)** proves finiteness in every nonempty finite dimension, at every order $\alpha>1$ and real entropy level $h$. The set includes all permutations and all ties. It is empty for infeasible levels. This closes the regularity and three-label cases left open in the earlier stopping criterion below.
+
+### Exact recovery from the input
+
+For $0<h<\log n$ the following construction uses bounded-interval indicator integrals in addition to the Gaussian integrals in the original scores. Write $H_r(a,b)$ for [upper17Hit](Upper17Split.lean), the positive-depth test on a three-level row. All intervals in this test are open. Let $|P|$ denote the length of the part of $(0,1)$ where predicate $P$ holds. Compute
+
+$$
+B(s) = \left[ \exists r:\ \left|a\mapsto
+    \left|b\mapsto H_r(a,b)\land H_r(b,\min(1,a+s))\right|>0\right|>0\right],
+\quad L=\left|t\mapsto\neg B(2t)\right|,\quad d_0=\lceil1/L\rceil.
+$$
+
+The row search is finite. By [upper17_detect](Upper17Detect.lean), $B(s)$ detects two distinct winning angles less than $s$ apart in the same row. [upper17_length](Upper17Length.lean) gives $2L=\Delta$ including the default value $\Delta=2$ when no such pair exists. [upper17_all and upper17_list](Upper17Final.lean) prove $L>0$ and exact recovery at every integer layer $d\ge d_0$. The list at $d_0$ needs at most $2(\lceil e^h\rceil-1)d_0$ entries before permutations. The definition of $d_0$ takes only $(n,\alpha,h)$, with no input oracle for maximizers or lower bound on separation.
+
+This is an exact-real formula. In particular it compares lengths to zero. It provides a sufficient layer, with no claim of minimality or of a certified floating-point stopping test. Finiteness here concerns global maximizers. It supplies no bound on the number of nonwinning stationary roots in Theorem 20.
+
+### Proof outline and audit
+
+1. [A uniform Taylor estimate](Upper17Taylor.lean) makes the translated Gaussian CDF an [analytic curve in the space of bounded continuous functions](Upper17Shift.lean). Integrating products of these translates against two fixed weights gives [analytic power and width functions](Upper17Analytic.lean).
+2. Along a ray the largest mass increases with positive derivative and the smallest decreases with negative derivative. Differentiating total mass eliminates the middle derivative. [The radial power derivative](Upper17Radial.lean) is positive even at the two ties, so the [regularity theorem](Upper17Smooth.lean) is unconditional.
+3. [Compactness and the identity theorem](Upper17Extend.lean) would continue an infinite winning row past both ties. [The multiplicity restriction](Upper17Cross.lean) then forces all three blocks to be singletons. In dimension three the two endpoint widths would both attain the maximum. [Strict comparison to the smaller endpoint](Upper17Three.lean) contradicts this.
+
+Run `lake build UpperFinite17` for 19 proof modules and [the audit](UpperFinite17Audit.lean). The [index](UpperFinite17.tsv) lists 61 statements. The full-project clean rebuild remains in progress.
+
 ## Finite maximizer sets and an explicit stopping criterion
 
 For $1<\alpha$ and $0<h<\log n$, remove the redundant angular coordinate on two-level rows. On each remaining row, take distances between distinct winning angles. Define $\Delta$ as the infimum of the union of those distances and $\{2\}$. [upper17_finite_iff and upper17_explicit](Upper17Stop.lean) prove that the maximizers, including all label permutations, form a finite set exactly when $\Delta>0$. A certified same-row separation $\delta>0$ suffices for exact recovery on every mesh with $d\ge\lceil 2/\delta\rceil$. This criterion still depends on separation information.

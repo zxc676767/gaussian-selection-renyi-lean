@@ -259,3 +259,12 @@ roots = [
   "Upper17Stop", "Upper17Region", "Upper17Rank", "Upper17Cross", "Upper17Model",
   "Upper17Project", "Upper17Extend", "Upper17Rigidity", "UpperAngles17Audit"
 ]
+
+[[lean_lib]]
+name = "UpperFinite17"
+roots = [
+  "Upper17Taylor", "Upper17Shift", "Upper17Eval", "Upper17Mix", "Upper17Formula",
+  "Upper17Law", "Upper17Analytic", "Upper17Balance", "Upper17Point", "Upper17Integrate",
+  "Upper17Radial", "Upper17Smooth", "Upper17Ties", "Upper17Three", "Upper17Finite",
+  "Upper17Split", "Upper17Detect", "Upper17Length", "Upper17Final", "UpperFinite17Audit"
+]
