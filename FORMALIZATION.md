@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 合并相同的高斯自变量
+
+[Fold17Join](Fold17Join.lean) 把区间编号 $k$ 和带符号的平移量 $m$ 合成 $c=2592-192k-m$。所有实际使用的 $c$ 都不能被四整除。[平移与反射](Fold17Table.lean) 合并重复自变量，[尾界](Fold17Tail.lean) 保证左侧远端可以直接使用零编码。只需保留小于 2,592 且不是四的倍数的 1,944 个正整数，共 $1944\times64=124416$ 个分布函数值。
+
+[fold17_rounding](Fold17Join.lean) 有明确前提。缩小后的表仍须通过有理数检验，并重建全部编码向量。权重、点积、端点残差三组核验要求不变。构建目标为 `lake build DiagonalFold17`，含 3 个证明模块、[10 条声明](DiagonalFold17.tsv)及[公理审计](DiagonalFold17Audit.lean)。
+
 ## 对角检验的有限算术判据
 
 [rat17_interval 和 rat17_exclude](Rat17Final.lean) 将解析取值前提化为五个有限算术条件。[两个高斯多项式](Rat17Gauss.lean)各取 672 项，使用[小数点后 60 位的有理常数](Rat17Constant.lean)。在 $|x|\le20$ 上，两个绝对误差均不超过 $10^{-57}$。在 $|t|\le14$ 上，由[分母下界](Rat17Ratio.lean)和[消去恒等式](Rat17Weight.lean)得到权重误差上界 $10^{-54}$。[Rat17Cast](Rat17Cast.lean) 将结果转为有理数检验。

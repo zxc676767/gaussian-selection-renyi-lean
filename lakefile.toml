@@ -309,3 +309,9 @@ roots = [
   "Rat17Constant", "Rat17Gauss", "Rat17Cast", "Rat17Ratio", "Rat17Weight",
   "Rat17Samples", "Rat17Columns", "Rat17Final", "DiagonalRational17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalFold17"
+roots = [
+  "Fold17Tail", "Fold17Table", "Fold17Join", "DiagonalFold17Audit"
+]

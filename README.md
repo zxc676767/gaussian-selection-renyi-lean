@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Removing repeated Gaussian arguments
+
+[Fold17Join](Fold17Join.lean) combines the interval number $k$ and signed shift $m$ into $c=2592-192k-m$. In every case $c$ is nonzero modulo four. [Reflection and translation](Fold17Table.lean) identify coincident arguments, and [the tail bound](Fold17Tail.lean) permits the zero code in the left tail. Only the 1,944 positive indices below 2,592 that are not multiples of four require rows. This leaves $1944\times64=124416$ CDF entries.
+
+[fold17_rounding](Fold17Join.lean) is conditional. The reduced table must still satisfy the rational tests and reproduce all packed operands. The weight, product and endpoint tests are unchanged. Run `lake build DiagonalFold17` for 3 proof modules, [10 statements](DiagonalFold17.tsv) and [their audit](DiagonalFold17Audit.lean).
+
 ## A finite arithmetic criterion for the diagonal test
 
 [rat17_interval and rat17_exclude](Rat17Final.lean) replace the analytic sampling hypothesis by five finite conditions. [The two Gaussian polynomials](Rat17Gauss.lean) have 672 terms each and use a [60-place rational normalizer](Rat17Constant.lean). Both errors are at most $10^{-57}$ for $|x|\le20$. For $|t|\le14$, [a denominator bound](Rat17Ratio.lean) and [a cancellation identity](Rat17Weight.lean) give a $10^{-54}$ weight error. [Rat17Cast](Rat17Cast.lean) transfers the estimates to tests over the rationals.

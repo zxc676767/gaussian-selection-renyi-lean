@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.fold17_band	Fold17Join.lean	22	Classical.choice, Quot.sound, propext
+Selection.fold17_column	Fold17Join.lean	10	Classical.choice, Quot.sound, propext
+Selection.fold17_columns	Fold17Join.lean	29	Classical.choice, Quot.sound, propext
+Selection.fold17_complement	Fold17Tail.lean	48	Classical.choice, Quot.sound, propext
+Selection.fold17_flip	Fold17Tail.lean	43	Classical.choice, Quot.sound, propext
+Selection.fold17_gaussian	Fold17Tail.lean	9	Classical.choice, Quot.sound, propext
+Selection.fold17_left	Fold17Table.lean	18	Classical.choice, Quot.sound, propext
+Selection.fold17_rounding	Fold17Join.lean	43	Classical.choice, Quot.sound, propext
+Selection.fold17_signed	Fold17Table.lean	44	Classical.choice, Quot.sound, propext
+Selection.fold17_tail	Fold17Tail.lean	32	Classical.choice, Quot.sound, propext
