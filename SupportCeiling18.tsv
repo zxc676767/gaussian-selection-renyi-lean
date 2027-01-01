@@ -1,0 +1,26 @@
+declaration	module	line	axioms
+Selection.Dagger18Point.bounds	Run18DaggerBounds.lean	18	Classical.choice, Quot.sound, propext
+Selection.Dagger18Point.spec	Run18DaggerUnique.lean	22	Classical.choice, Quot.sound, propext
+Selection.Dagger18Point.tangent	Run18DaggerTangent.lean	17	Classical.choice, Quot.sound, propext
+Selection.Dagger18Spec.unique	Run18DaggerUnique.lean	11	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.dagger18_rate	Run18DaggerSecant.lean	17	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.dagger18_score	Run18DaggerScore.lean	14	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.dagger18_upper	Run18DaggerUpper.lean	12	Classical.choice, Quot.sound, propext
+Selection.dagger18_bdd	Run18DaggerMaximum.lean	17	Classical.choice, Quot.sound, propext
+Selection.dagger18_bracket	Run18DaggerBracket.lean	10	Classical.choice, Quot.sound, propext
+Selection.dagger18_entropy	Run18DaggerMaximum.lean	31	Classical.choice, Quot.sound, propext
+Selection.dagger18_exists	Run18DaggerStationary.lean	14	Classical.choice, Quot.sound, propext
+Selection.dagger18_identity	Run18DaggerSecant.lean	10	Classical.choice, Quot.sound, propext
+Selection.dagger18_labels	Run18DaggerLabels.lean	8	Classical.choice, Quot.sound, propext
+Selection.dagger18_log	Run18DaggerTangent.lean	12	Classical.choice, Quot.sound, propext
+Selection.dagger18_max	Run18DaggerMaximum.lean	25	Classical.choice, Quot.sound, propext
+Selection.dagger18_mono	Run18DaggerTangent.lean	30	Classical.choice, Quot.sound, propext
+Selection.dagger18_obstruction	Run18DaggerObstruction.lean	8	Classical.choice, Quot.sound, propext
+Selection.dagger18_one	Run18DaggerMaximum.lean	28	Classical.choice, Quot.sound, propext
+Selection.dagger18_point	Run18DaggerUnique.lean	43	Classical.choice, Quot.sound, propext
+Selection.dagger18_residual	Run18DaggerResidual.lean	9	Classical.choice, Quot.sound, propext
+Selection.dagger18_rough	Run18DaggerResidual.lean	23	Classical.choice, Quot.sound, propext
+Selection.dagger18_score	Run18DaggerScore.lean	34	Classical.choice, Quot.sound, propext
+Selection.dagger18_size	Run18DaggerSize.lean	12	Classical.choice, Quot.sound, propext
+Selection.dagger18_three	Run18DaggerBounds.lean	8	Classical.choice, Quot.sound, propext
+Selection.dagger18_window	Run18DaggerSize.lean	28	Classical.choice, Quot.sound, propext

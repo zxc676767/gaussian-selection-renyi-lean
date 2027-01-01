@@ -550,3 +550,11 @@ roots = [
   "Run18FloorSpan", "Run18FloorNecessary", "Run18FloorTransfer", "Run18FloorReduction", "Run18FloorStar",
   "LowerProfile18Audit"
 ]
+
+[[lean_lib]]
+name = "SupportCeiling18"
+roots = [
+  "Run18DaggerMaximum", "Run18DaggerBracket", "Run18DaggerStationary", "Run18DaggerTangent", "Run18DaggerBounds",
+  "Run18DaggerUnique", "Run18DaggerResidual", "Run18DaggerLabels", "Run18DaggerObstruction", "Run18DaggerSecant",
+  "Run18DaggerUpper", "Run18DaggerScore", "Run18DaggerSize", "SupportCeiling18Audit"
+]

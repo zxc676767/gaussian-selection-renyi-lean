@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Exceptional support in Theorem 36 · upper bound
+
+Let $S_\beta$ be the [largest support size](Run18DaggerMaximum.lean) among all non-$P$ global minima of order $1+\beta$, allowing all finite dimensions and entropy levels. The default is 1. For every $\beta>0$,
+
+$$2\beta H^*_\beta\le 2\beta\log S_\beta \le \max\{0,z^\dagger+\beta\log(2\pi z^\dagger/\beta)\}.$$
+
+Here $z^\dagger\in(z_*,3)$ is the [unique parameter above $z_*$](Run18DaggerUnique.lean) for which the minimum of $z(1+(v-1)^2)/2-\log(1+zv)$ on $1\le v\le2$ is zero. Its minimizer $1+d$ is unique, with $d(1+z^\dagger(1+d))=1$ and $0<z^\dagger d^2<1/4$.
+
+The proof [splits a secant at the crossing of two affine bounds](Run18DaggerSecant.lean), then [uses the repeated minor masses](Run18DaggerScore.lean). The [finite bound and asymptotic window](Run18DaggerSize.lean) place all limit points in $[z_*,z^\dagger]$. Attainment of the upper limit at the exponentially small entropy in Theorem 36 is still open in this formalization. [25 declarations](SupportCeiling18.tsv) · [audit](SupportCeiling18Audit.lean).
+
 ## Theorem 35 · The minimum and the last exceptional entropy
 
 Put $\beta=\alpha-1>0$ and let $z_*$ be the [unique positive solution](Run18FloorRoot.lean) of $e^{z/2}=1+z$. A $P$ law is uniform on its support or has equal larger masses and a single smaller positive mass. Let $H^*_\beta$ be the supremum of the entropies at which at least one minimizer in some finite dimension is outside this class, with zero included. Then
@@ -603,7 +613,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 23 whose statements are covered. Another 48 have checks for part of the argument or for special cases. The other 144 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 23 whose statements are covered. Another 49 have checks for part of the argument or for special cases. The other 143 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
