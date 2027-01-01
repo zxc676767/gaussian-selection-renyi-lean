@@ -268,3 +268,9 @@ roots = [
   "Upper17Radial", "Upper17Smooth", "Upper17Ties", "Upper17Three", "Upper17Finite",
   "Upper17Split", "Upper17Detect", "Upper17Length", "Upper17Final", "UpperFinite17Audit"
 ]
+
+[[lean_lib]]
+name = "FaceExclusions17"
+roots = [
+  "Paper17Faces", "FaceExclusions17Audit"
+]

@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.lemmas44_45_51_113	Paper17Faces.lean	35	Classical.choice, Quot.sound, propext
+Selection.paper17_offsets	Paper17Faces.lean	12	Classical.choice, Quot.sound, propext
+Selection.theorem170	Paper17Faces.lean	53	Classical.choice, Quot.sound, propext

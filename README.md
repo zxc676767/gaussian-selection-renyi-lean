@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Manuscript cross-check
+
+The [all-dimensional finiteness theorem](Upper17Finite.lean) and [stopping formula](Upper17Final.lean) below are unconditional. [Theorem 198](D17Reduction.lean) still needs real bounds for the diagonal grid. Earlier sections below record the progress at each stage.
+
+[Paper17Faces](Paper17Faces.lean) matches Lemmas 44, 45, 51, 113 and Theorem 170 by specialization of the stronger fixed-face theorem. If three active offsets are strictly ordered, so are the corresponding masses, and the law cannot be a constrained local minimum. This covers offsets $(x,0^m,-y)$ for every $x,y>0$, positive integer $m$ and order $\alpha>1$. A common translation puts the offsets in the coordinates $(0,(-x)^m,-(x+y))$ used by the formalization. Theorem 170 follows in every support size. These are implications of a single stronger result. They do not independently validate the older numerical arguments in the manuscript.
+
+Run `lake build FaceExclusions17` for the [three declarations](FaceExclusions17.tsv) and [audit](FaceExclusions17Audit.lean). In the 215-item comparison, 21 statements are now matched in full, 44 in part and 150 still await verification. This count concerns the correspondence with the paper, including stronger proofs. The separate clean rebuild remains in progress.
+
 ## All global maximizers form a finite set
 
 **[upper17_finite](Upper17Finite.lean)** proves finiteness in every nonempty finite dimension, at every order $\alpha>1$ and real entropy level $h$. The set includes all permutations and all ties. It is empty for infeasible levels. This closes the regularity and three-label cases left open in the earlier stopping criterion below.
