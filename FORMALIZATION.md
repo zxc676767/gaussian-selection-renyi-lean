@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+综合稿 215 项中，已核对完整陈述 22 项，部分对应 48 项，未核定 145 项，合计 193 项尚未完全核定。见[论文对照表](README.md)。下文保留各批次记录，早期数字只适用于相应版本。第 44、45、51、113、170 项由更强结论推出，原数值推导未逐行复核。
+
+## 熵为 log 2 时的阶数必要条件
+
+令 $n\ge3$，$m=n-1$，$k=\sqrt{2\log m}$，$\lambda=1/(\sqrt\pi\log 2)$，$c=1/\sqrt{2\pi}$。若阶数 $\alpha>1$、熵为 $\log 2$ 时存在一个大质量和 $m$ 个相等正小质量组成的极大解，则对**每个** $z\ge0$ 都有
+$$\alpha-1>\frac{\lambda-(c/\log 2)(e^{-z^2/2}/(1+z^2)+1/(1+k^2))}{k+z}-\frac{2}{k^2}.$$
+[排除定理](Run18BarrierExclude.lean)表明，任一参数违反这个严格界时，极大解集非空且其中没有该形状。[单坐标估计](Run18BarrierProfile.lean)还给出任意概率向量在指定一个内点质量时的宽度上界。
+
+取 $K_n=\sqrt{2\log n}$。在同一熵水平上，对所有使该形状最优的阶数，一致成立
+$$\frac{1}{\alpha-1}\le\frac{K_n+\sqrt{2\log K_n}}{\lambda}-1-\frac{\log 2}{2}+o(1).$$
+[有限维界](Run18BarrierConstant.lean) · [显式趋零余项](Run18BarrierSpeed.lean) · [一致极限](Run18BarrierLimit.lean)。这给出定理 212 展开式相关的单侧估计。匹配的反向界、共存及位置结论仍待形式化。
+
+[本批 63 条声明](OrderObstruction18.tsv)可用 `lake build OrderObstruction18` 和 `lake env lean OrderObstruction18Audit.lean` 复核。
+
 ## 高斯选择的分组不等式与香农熵最优常数
 
 任取两个长度可以不同的有限概率向量 $q,r$ 和 $0<b<1$，[双组定理](Run18MixAppend.lean)给出
@@ -21,7 +35,7 @@ $$\mathbb E(X-\mathbb EX-z)_+ < \varphi(z)-z\Phi(-z).$$
 
 取 $G(p)=\varphi(\Phi^{-1}(p))$ 且端点值为零。[二元熵弦界](Run18BinaryProfile.lean)在 $[0,1]$ 上给出
 $$\sqrt 2\,G(p)\le\frac{-p\log p-(1-p)\log(1-p)}{\sqrt\pi\log 2},$$
-恰在 $0,1/2,1$ 取等。引理 211 仍需完成双组比较与一般的香农熵界。
+恰在 $0,1/2,1$ 取等。双组比较与一般香农熵界见 [Shannon18](Shannon18.tsv)。
 
 [本批 68 条声明](GroupBounds18.tsv)可用 `lake build GroupBounds18` 和 `lake env lean GroupBounds18Audit.lean` 复核。
 
@@ -518,7 +532,7 @@ GitHub 公开代码检索还核对了 `gaussian15_global`、`mid15_analytic`、`
 
 ## 先前的角向残差核验
 
-本次完成角向网格的 **11,904 项残差** 和合并定理 [`Selection.cert8_closed`](Cert8Closed.lean)。[论文](PowerBounds.pdf)仍为部分形式化的研究预印本。仓库首页的 [16 项论文对照表](README.md)另行统计。每个数值格点都服务于同一组证明，不能按论文定理计数。
+本次完成角向网格的 **11,904 项残差** 和合并定理 [`Selection.cert8_closed`](Cert8Closed.lean)。[论文](PowerBounds.pdf)仍为部分形式化的研究预印本。仓库首页的 [论文对照表](README.md)另行统计。每个数值格点都服务于同一组证明，不能按论文定理计数。
 
 ### 角向结果
 

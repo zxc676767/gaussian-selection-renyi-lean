@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A necessary condition at entropy log 2
+
+Let $n\ge3$, $m=n-1$, $k=\sqrt{2\log m}$, $\lambda=1/(\sqrt\pi\log 2)$ and $c=1/\sqrt{2\pi}$. At entropy $\log 2$, a maximizer with one larger and $m$ equal smaller positive masses can exist at order $\alpha>1$ only if, for **every** $z\ge0$,
+$$\alpha-1>\frac{\lambda-(c/\log 2)(e^{-z^2/2}/(1+z^2)+1/(1+k^2))}{k+z}-\frac{2}{k^2}.$$
+[barrier18_exclude](Run18BarrierExclude.lean) proves that violating this strict bound excludes that shape from a nonempty maximizing set. [barrier18_profile](Run18BarrierProfile.lean) gives a separate upper bound on the width of any law from one specified mass in $(0,1)$.
+
+With $K_n=\sqrt{2\log n}$, the same necessary condition on the maximizing shape implies the following one-sided estimate, uniformly over the orders for which the shape is optimal at that level.
+$$\frac{1}{\alpha-1}\le\frac{K_n+\sqrt{2\log K_n}}{\lambda}-1-\frac{\log 2}{2}+o(1).$$
+[Finite bound](Run18BarrierConstant.lean) · [explicit vanishing remainder](Run18BarrierSpeed.lean) · [uniform limit](Run18BarrierLimit.lean). This verifies one direction relevant to the expansion in Theorem 212. The matching bound and the coexistence assertion remain open in this formalization.
+
+[63 checked statements](OrderObstruction18.tsv). Run `lake build OrderObstruction18` and `lake env lean OrderObstruction18Audit.lean`.
+
 ## Gaussian grouping and the sharp Shannon bound
 
 The [two-group theorem](Run18MixAppend.lean) applies to arbitrary finite probability vectors $q,r$, with possibly different lengths, and $0<b<1$. It gives
@@ -28,7 +40,7 @@ $$\mathbb E(X-\mathbb EX-z)_+ < \varphi(z)-z\Phi(-z).$$
 
 For $G(p)=\varphi(\Phi^{-1}(p))$ with zero endpoint values, [bin18_chord](Run18BinaryProfile.lean) proves
 $$\sqrt 2\,G(p)\le\frac{-p\log p-(1-p)\log(1-p)}{\sqrt\pi\log 2}$$
-on $[0,1]$, with equality exactly at $0,1/2,1$. These are parts of Lemma 211. The two-group comparison and the general Shannon bound require further steps.
+on $[0,1]$, with equality exactly at $0,1/2,1$. These are parts of Lemma 211. The two-group comparison and the general Shannon bound are now proved in [Shannon18](Shannon18.tsv).
 
 [68 checked statements](GroupBounds18.tsv). Run `lake build GroupBounds18` and `lake env lean GroupBounds18Audit.lean`.
 
@@ -563,7 +575,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. The table lists sixteen results by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 22 whose statements are covered. Another 48 have checks for part of the argument or for special cases. The other 145 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -574,14 +586,20 @@ The Lean code is a verified subset of a larger research project. The table lists
 | 10 | Normal ratios | [Selection.lemma10](NormalRatios.lean) |
 | 19 | Bounds on exceptional laws, uniqueness at high entropy, and stabilization up to zero coordinates | [Rank limits](Rank8Global.lean), [large-entropy minimum](Rank8Min.lean), [maximizer](Rank8Max.lean) and [stabilization](Rank8Stable.lean) |
 | 21 | At most three positive levels at fixed-face stationary points and multiplicities at local extrema for every order above one | [Selection.theorem21](Full10Closed.lean) |
+| 44 | Exclusion at large gaps, via the stronger result for all positive gaps | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
+| 45 | Compact gap exclusion by the same fixed-face argument | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
+| 51 | Fixed-face exclusion for all positive middle multiplicities | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 71 | Endpoint families for sorted minimizing laws in every finite dimension, including both original uniform-threshold statements | [Selection.theorem71_uniform and paper16_local](Paper16Ends.lean) |
+| 113 | Three active offset blocks with arbitrary positive gaps and middle multiplicity | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 140 | Largest third moment for monotone Gaussian contractions at fixed variance | [Selection.lemma140](Clip10All.lean) |
+| 170 | At most two positive levels at global minima, and no three-level fixed-face local minima | [Selection.theorem170](Paper17Faces.lean) |
 | 180 | No three positive levels at a local minimum on its positive face for 0 < α−1 ≤ 1/4, and at most two positive levels at every global minimum for α > 1 | [Selection.theorem180](Fill15Paper.lean) |
 | 194 | Strict weighted four-offset comparison at β ≥ 0.23 | [Selection.lemma194](Bound11Closed.lean) |
 | 195 | Monotonicity and limiting values of an envelope | [Selection.lemma195](TiltHull.lean) |
 | 196 | Triple-mean comparison, secants with ties, and the two-level property at α ≥ 1.25 | [Selection.lemma196](Quarter11Final.lean) |
 | 197 | Curvature on the offset hull | [Selection.lemma197](FisherHull.lean) |
 | 209 | Strict differential inequality on normalized rays for mean score at most five | [Selection.theorem209](Full10Closed.lean) |
+| 211 | Grouping, the sharp Shannon constant with all equality cases, and the single-group bound | [Grouping](Run18MixAppend.lean), [sharp bound](Run18MixSharp.lean), [one group](Run18BinarySingle.lean) |
 | 215 | Strict convexity and a four-zero bound for normal ratios | [Selection.lemma215](Wr9Finish.lean) |
 
 For item 19 take a positive entropy level for the full-support maximum. At entropy zero all feasible laws are point masses. The exceptional cases in [Rank8Global](Rank8Global.lean) are expressed by excluding the endpoint patterns. The rank threshold uses [the expectation formula](Rank8Expectation.lean) and [the integer maximum](Rank8Index.lean). The stabilization result matches every minimizing law across dimensions by a bijection of the positive coordinates.

@@ -516,3 +516,13 @@ roots = [
   "Run18MixChain", "Run18MixVertex", "Run18MixRemove", "Run18MixStep", "Run18MixTangent",
   "Run18MixTwo", "Run18MixSharp", "Run18MixInject", "Run18MixAppend", "Shannon18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderObstruction18"
+roots = [
+  "Run18BarrierTail", "Run18BarrierChoice", "Run18BarrierMass", "Run18BarrierPair", "Run18BarrierPrices",
+  "Run18BarrierProfile", "Run18BarrierRace", "Run18BarrierDirect", "Run18BarrierWindow", "Run18BarrierGap",
+  "Run18BarrierRoot", "Run18BarrierHalf", "Run18BarrierRefine", "Run18BarrierPinch", "Run18BarrierRange",
+  "Run18BarrierLog", "Run18BarrierSpeed", "Run18BarrierConstant", "Run18BarrierLimit", "Run18BarrierExclude",
+  "Run18BarrierReciprocal", "OrderObstruction18Audit"
+]
