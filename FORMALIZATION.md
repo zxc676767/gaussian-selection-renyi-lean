@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 复延拓的约化和第 010–014 行
+
+[Ties15Triple](Ties15Triple.lean) 和 [Ties15Chart](Ties15Chart.lean) 证明了在给定正则性和消失条件时，三个三次因子可同时消去，包括三条直线的公共交点。[Data15](Tube15Data.lean) 还要求实际函数满足正则性、等值处的导数恒等式、实轴一致性和模长估计。[二阶矩判据](Tube15Apply.lean) 说明如何结合质量与边权估计控制分母。应用于实际高斯函数所需的条件仍有待逐项证明。
+
+[第 010–014 行](Tile15Part02.lean) 新增 1,075 个节点。至此累计 3,225 个节点，两端共 6,450 个实数误差界。[低阶约化](Class15Bridge.lean) 在这一阶段仍以标量证书为前提。运行 `lake build Extension15` 可复核新增的 50 个模块及 [335 条声明](Extension15.tsv)，依赖公理均在 `propext`、`Classical.choice`、`Quot.sound` 范围内。
+
 ## 有限维分类和实数误差界
 
 本批次以 Lean 4.16.0 严格编译，新增 149 个证明模块。逐条检查了 [1,040 条命名声明](Grid15.tsv)，公理并集仅含 `propext`、`Classical.choice` 和 `Quot.sound`。完整工程的空目录重建另行进行。本批核验复用已编译的固定版本依赖。

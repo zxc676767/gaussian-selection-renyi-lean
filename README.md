@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## Removing the singularities at ties
+
+[Ties15Triple](Ties15Triple.lean) and [Ties15Chart](Ties15Chart.lean) handle division by the three cubed linear factors, including their common zero. [Tube15Data](Tube15Data.lean) reduces the analytic input to regularity, identities at ties, agreement on the real slice and bounds on the entries. [Tube15Apply](Tube15Apply.lean) gives a sufficient second-moment test for the bounds with additional edge and mass estimates. Applying this reduction to the Gaussian functions still requires proofs of its hypotheses.
+
+[Rows 010–014](Tile15Part02.lean) bring the cumulative total to **3,225 sites** with both endpoint bounds. The [low-order reduction](Class15Bridge.lean) at this stage takes the scalar certificate as a hypothesis. Run `lake build Extension15` for these 50 modules and their [335-declaration audit](Extension15.tsv).
+
 ## Finite-dimensional extrema and Hessian checks
 
 For every finite dimension and order α > 1, [list12_raw_reversal](List12Raw.lean) characterizes the existence of a decrease in the support of a minimizing distribution. The two versions ask whether *some* pair of minimizers exhibits a decrease or *every* pair does at the same two entropy values. The criterion uses one integral test per intermediate support size. [list12_decision_iff](List12Decision.lean) and [list12_upper_all](List12Finite.lean) give optimizer tests up to permutation. They still involve real-valued comparisons and a continuous parameter.

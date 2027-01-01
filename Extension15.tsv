@@ -1,0 +1,336 @@
+declaration	module	line	axioms
+Selection.Data15Row.bound	Tube15Data.lean	16	Classical.choice, Quot.sound, propext
+Selection.Entries15.numerator	Ties15Entries.lean	28	Classical.choice, Quot.sound, propext
+Selection.Jets15.chart	Ties15Chart.lean	43	Classical.choice, Quot.sound, propext
+Selection.Jets15.remove	Ties15Hessian.lean	21	Classical.choice, Quot.sound, propext
+Selection.Order15.cancel	Ties15Cancel.lean	11	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.triad12_odds_le	Triad12Compare.lean	64	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.triad12_wide_exclusion	Triad12Wide.lean	66	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.triad12_wide_test	Triad12Wide.lean	14	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.triad12_window	Triad12Window.lean	58	Classical.choice, Quot.sound, propext
+Selection.Regular15.add	Ties15Entries.lean	8	Classical.choice, Quot.sound, propext
+Selection.Regular15.diagonal	Ties15Chart.lean	27	Classical.choice, Quot.sound, propext
+Selection.Regular15.disk	Ties15Chart.lean	19	Classical.choice, Quot.sound, propext
+Selection.Regular15.div	Ties15Regular.lean	14	Classical.choice, Quot.sound, propext
+Selection.Regular15.mul	Ties15Regular.lean	34	Classical.choice, Quot.sound, propext
+Selection.Regular15.neg	Ties15Entries.lean	12	Classical.choice, Quot.sound, propext
+Selection.Regular15.pow	Ties15Entries.lean	15	Classical.choice, Quot.sound, propext
+Selection.Regular15.sub	Ties15Regular.lean	38	Classical.choice, Quot.sound, propext
+Selection.Split15.deriv_zero	Ties15Jet.lean	44	Classical.choice, Quot.sound, propext
+Selection.Split15.odd	Ties15Jet.lean	76	Classical.choice, Quot.sound, propext
+Selection.Triad12Hit.span	Triad12Rate.lean	54	Classical.choice, Quot.sound, propext
+Selection.Triad12Node.read	Triad12Read.lean	33	Classical.choice, Quot.sound, propext
+Selection.Triad12Span.join	Triad12Rate.lean	47	Classical.choice, Quot.sound, propext
+Selection.Vanish15.divide	Ties15Factor.lean	10	Classical.choice, Quot.sound, propext
+Selection.Vanish15.remove	Ties15Factor.lean	20	Classical.choice, Quot.sound, propext
+Selection.Vanish15.step	Ties15Cancel.lean	52	Classical.choice, Quot.sound, propext
+Selection.Vanish15.tie	Ties15Cancel.lean	32	Classical.choice, Quot.sound, propext
+Selection.along15_center	Ties15Divide.lean	21	Classical.choice, Quot.sound, propext
+Selection.cap15_lower	Class15Cap.lean	16	Classical.choice, Quot.sound, propext
+Selection.cap15_necessary	Class15Cap.lean	39	Classical.choice, Quot.sound, propext
+Selection.cap15_pos	Class15Cap.lean	12	Classical.choice, Quot.sound, propext
+Selection.cap15_stable	Class15Cap.lean	47	Classical.choice, Quot.sound, propext
+Selection.cap15_three	Class15Cap.lean	14	Classical.choice, Quot.sound, propext
+Selection.class15_exception	Class15Bridge.lean	18	Classical.choice, Quot.sound, propext
+Selection.class15_pure	Class15Bridge.lean	34	Classical.choice, Quot.sound, propext
+Selection.cone15_integrable	Tube15Cone.lean	14	Classical.choice, Quot.sound, propext
+Selection.cone15_lower	Tube15Cone.lean	27	Classical.choice, Quot.sound, propext
+Selection.cone15_norm	Tube15Cone.lean	22	Classical.choice, Quot.sound, propext
+Selection.cone15_row	Tube15Apply.lean	9	Classical.choice, Quot.sound, propext
+Selection.cone15_strict	Tube15Cone.lean	40	Classical.choice, Quot.sound, propext
+Selection.data15_extension	Tube15Data.lean	31	Classical.choice, Quot.sound, propext
+Selection.div15_along	Ties15Divide.lean	46	Classical.choice, Quot.sound, propext
+Selection.div15_away	Ties15Parallel.lean	40	Classical.choice, Quot.sound, propext
+Selection.div15_cont	Ties15Divide.lean	73	Classical.choice, Quot.sound, propext
+Selection.div15_eq	Ties15Divide.lean	35	Classical.choice, Quot.sound, propext
+Selection.div15_off	Ties15Divide.lean	32	Classical.choice, Quot.sound, propext
+Selection.div15_off_cont	Ties15Divide.lean	40	Classical.choice, Quot.sound, propext
+Selection.div15_parallel	Ties15Parallel.lean	51	Classical.choice, Quot.sound, propext
+Selection.jet15_eq	Ties15Jet.lean	28	Classical.choice, Quot.sound, propext
+Selection.jet15_zero	Ties15Jet.lean	34	Classical.choice, Quot.sound, propext
+Selection.line15_cont	Ties15Plane.lean	13	Classical.choice, Quot.sound, propext
+Selection.line15_converge	Ties15Parallel.lean	20	Classical.choice, Quot.sound, propext
+Selection.line15_disk	Ties15Parallel.lean	11	Classical.choice, Quot.sound, propext
+Selection.line15_map	Ties15Divide.lean	14	Classical.choice, Quot.sound, propext
+Selection.line15_pre	Ties15Plane.lean	23	Classical.choice, Quot.sound, propext
+Selection.line15_restore	Ties15Plane.lean	42	Classical.choice, Quot.sound, propext
+Selection.line15_slide	Ties15Plane.lean	19	Classical.choice, Quot.sound, propext
+Selection.line15_uniform	Ties15Plane.lean	27	Classical.choice, Quot.sound, propext
+Selection.line15_zero	Ties15Plane.lean	17	Classical.choice, Quot.sound, propext
+Selection.odd15_cube	Ties15Odd.lean	24	Classical.choice, Quot.sound, propext
+Selection.odd15_even	Ties15Odd.lean	13	Classical.choice, Quot.sound, propext
+Selection.regular15_const	Ties15Entries.lean	18	Classical.choice, Quot.sound, propext
+Selection.regular15_cube	Ties15Factor.lean	36	Classical.choice, Quot.sound, propext
+Selection.regular15_form	Ties15Regular.lean	42	Classical.choice, Quot.sound, propext
+Selection.ties15_cycle	Ties15Symmetry.lean	18	Classical.choice, Quot.sound, propext
+Selection.ties15_flip	Ties15Symmetry.lean	24	Classical.choice, Quot.sound, propext
+Selection.ties15_swap	Ties15Symmetry.lean	12	Classical.choice, Quot.sound, propext
+Selection.ties15_triple	Ties15Triple.lean	17	Classical.choice, Quot.sound, propext
+Selection.tile12_block_010_00	Tile12Check010.lean	224	
+Selection.tile12_block_010_01	Tile12Check010.lean	227	
+Selection.tile12_block_010_02	Tile12Check010.lean	230	
+Selection.tile12_block_010_03	Tile12Check010.lean	233	
+Selection.tile12_block_010_04	Tile12Check010.lean	236	
+Selection.tile12_block_010_05	Tile12Check010.lean	239	
+Selection.tile12_block_010_06	Tile12Check010.lean	242	
+Selection.tile12_block_010_07	Tile12Check010.lean	245	
+Selection.tile12_block_010_08	Tile12Check010.lean	248	
+Selection.tile12_block_010_09	Tile12Check010.lean	251	
+Selection.tile12_block_010_10	Tile12Check010.lean	254	
+Selection.tile12_block_010_11	Tile12Check010.lean	257	
+Selection.tile12_block_010_12	Tile12Check010.lean	260	
+Selection.tile12_block_010_13	Tile12Check010.lean	263	
+Selection.tile12_block_010_14	Tile12Check010.lean	266	
+Selection.tile12_block_010_15	Tile12Check010.lean	269	
+Selection.tile12_block_010_16	Tile12Check010.lean	272	
+Selection.tile12_block_010_17	Tile12Check010.lean	275	
+Selection.tile12_block_010_18	Tile12Check010.lean	278	
+Selection.tile12_block_010_19	Tile12Check010.lean	281	
+Selection.tile12_block_010_20	Tile12Check010.lean	284	
+Selection.tile12_block_010_21	Tile12Check010.lean	287	
+Selection.tile12_block_010_22	Tile12Check010.lean	290	
+Selection.tile12_block_010_23	Tile12Check010.lean	293	
+Selection.tile12_block_010_24	Tile12Check010.lean	296	
+Selection.tile12_block_010_25	Tile12Check010.lean	299	
+Selection.tile12_block_010_26	Tile12Check010.lean	302	
+Selection.tile12_block_010_27	Tile12Check010.lean	305	
+Selection.tile12_block_010_28	Tile12Check010.lean	308	
+Selection.tile12_block_010_29	Tile12Check010.lean	311	
+Selection.tile12_block_010_30	Tile12Check010.lean	314	
+Selection.tile12_block_010_31	Tile12Check010.lean	317	
+Selection.tile12_block_010_32	Tile12Check010.lean	320	
+Selection.tile12_block_010_33	Tile12Check010.lean	323	
+Selection.tile12_block_010_34	Tile12Check010.lean	326	
+Selection.tile12_block_010_35	Tile12Check010.lean	329	
+Selection.tile12_block_011_00	Tile12Check011.lean	224	
+Selection.tile12_block_011_01	Tile12Check011.lean	227	
+Selection.tile12_block_011_02	Tile12Check011.lean	230	
+Selection.tile12_block_011_03	Tile12Check011.lean	233	
+Selection.tile12_block_011_04	Tile12Check011.lean	236	
+Selection.tile12_block_011_05	Tile12Check011.lean	239	
+Selection.tile12_block_011_06	Tile12Check011.lean	242	
+Selection.tile12_block_011_07	Tile12Check011.lean	245	
+Selection.tile12_block_011_08	Tile12Check011.lean	248	
+Selection.tile12_block_011_09	Tile12Check011.lean	251	
+Selection.tile12_block_011_10	Tile12Check011.lean	254	
+Selection.tile12_block_011_11	Tile12Check011.lean	257	
+Selection.tile12_block_011_12	Tile12Check011.lean	260	
+Selection.tile12_block_011_13	Tile12Check011.lean	263	
+Selection.tile12_block_011_14	Tile12Check011.lean	266	
+Selection.tile12_block_011_15	Tile12Check011.lean	269	
+Selection.tile12_block_011_16	Tile12Check011.lean	272	
+Selection.tile12_block_011_17	Tile12Check011.lean	275	
+Selection.tile12_block_011_18	Tile12Check011.lean	278	
+Selection.tile12_block_011_19	Tile12Check011.lean	281	
+Selection.tile12_block_011_20	Tile12Check011.lean	284	
+Selection.tile12_block_011_21	Tile12Check011.lean	287	
+Selection.tile12_block_011_22	Tile12Check011.lean	290	
+Selection.tile12_block_011_23	Tile12Check011.lean	293	
+Selection.tile12_block_011_24	Tile12Check011.lean	296	
+Selection.tile12_block_011_25	Tile12Check011.lean	299	
+Selection.tile12_block_011_26	Tile12Check011.lean	302	
+Selection.tile12_block_011_27	Tile12Check011.lean	305	
+Selection.tile12_block_011_28	Tile12Check011.lean	308	
+Selection.tile12_block_011_29	Tile12Check011.lean	311	
+Selection.tile12_block_011_30	Tile12Check011.lean	314	
+Selection.tile12_block_011_31	Tile12Check011.lean	317	
+Selection.tile12_block_011_32	Tile12Check011.lean	320	
+Selection.tile12_block_011_33	Tile12Check011.lean	323	
+Selection.tile12_block_011_34	Tile12Check011.lean	326	
+Selection.tile12_block_011_35	Tile12Check011.lean	329	
+Selection.tile12_block_012_00	Tile12Check012.lean	224	
+Selection.tile12_block_012_01	Tile12Check012.lean	227	
+Selection.tile12_block_012_02	Tile12Check012.lean	230	
+Selection.tile12_block_012_03	Tile12Check012.lean	233	
+Selection.tile12_block_012_04	Tile12Check012.lean	236	
+Selection.tile12_block_012_05	Tile12Check012.lean	239	
+Selection.tile12_block_012_06	Tile12Check012.lean	242	
+Selection.tile12_block_012_07	Tile12Check012.lean	245	
+Selection.tile12_block_012_08	Tile12Check012.lean	248	
+Selection.tile12_block_012_09	Tile12Check012.lean	251	
+Selection.tile12_block_012_10	Tile12Check012.lean	254	
+Selection.tile12_block_012_11	Tile12Check012.lean	257	
+Selection.tile12_block_012_12	Tile12Check012.lean	260	
+Selection.tile12_block_012_13	Tile12Check012.lean	263	
+Selection.tile12_block_012_14	Tile12Check012.lean	266	
+Selection.tile12_block_012_15	Tile12Check012.lean	269	
+Selection.tile12_block_012_16	Tile12Check012.lean	272	
+Selection.tile12_block_012_17	Tile12Check012.lean	275	
+Selection.tile12_block_012_18	Tile12Check012.lean	278	
+Selection.tile12_block_012_19	Tile12Check012.lean	281	
+Selection.tile12_block_012_20	Tile12Check012.lean	284	
+Selection.tile12_block_012_21	Tile12Check012.lean	287	
+Selection.tile12_block_012_22	Tile12Check012.lean	290	
+Selection.tile12_block_012_23	Tile12Check012.lean	293	
+Selection.tile12_block_012_24	Tile12Check012.lean	296	
+Selection.tile12_block_012_25	Tile12Check012.lean	299	
+Selection.tile12_block_012_26	Tile12Check012.lean	302	
+Selection.tile12_block_012_27	Tile12Check012.lean	305	
+Selection.tile12_block_012_28	Tile12Check012.lean	308	
+Selection.tile12_block_012_29	Tile12Check012.lean	311	
+Selection.tile12_block_012_30	Tile12Check012.lean	314	
+Selection.tile12_block_012_31	Tile12Check012.lean	317	
+Selection.tile12_block_012_32	Tile12Check012.lean	320	
+Selection.tile12_block_012_33	Tile12Check012.lean	323	
+Selection.tile12_block_012_34	Tile12Check012.lean	326	
+Selection.tile12_block_012_35	Tile12Check012.lean	329	
+Selection.tile12_block_013_00	Tile12Check013.lean	224	
+Selection.tile12_block_013_01	Tile12Check013.lean	227	
+Selection.tile12_block_013_02	Tile12Check013.lean	230	
+Selection.tile12_block_013_03	Tile12Check013.lean	233	
+Selection.tile12_block_013_04	Tile12Check013.lean	236	
+Selection.tile12_block_013_05	Tile12Check013.lean	239	
+Selection.tile12_block_013_06	Tile12Check013.lean	242	
+Selection.tile12_block_013_07	Tile12Check013.lean	245	
+Selection.tile12_block_013_08	Tile12Check013.lean	248	
+Selection.tile12_block_013_09	Tile12Check013.lean	251	
+Selection.tile12_block_013_10	Tile12Check013.lean	254	
+Selection.tile12_block_013_11	Tile12Check013.lean	257	
+Selection.tile12_block_013_12	Tile12Check013.lean	260	
+Selection.tile12_block_013_13	Tile12Check013.lean	263	
+Selection.tile12_block_013_14	Tile12Check013.lean	266	
+Selection.tile12_block_013_15	Tile12Check013.lean	269	
+Selection.tile12_block_013_16	Tile12Check013.lean	272	
+Selection.tile12_block_013_17	Tile12Check013.lean	275	
+Selection.tile12_block_013_18	Tile12Check013.lean	278	
+Selection.tile12_block_013_19	Tile12Check013.lean	281	
+Selection.tile12_block_013_20	Tile12Check013.lean	284	
+Selection.tile12_block_013_21	Tile12Check013.lean	287	
+Selection.tile12_block_013_22	Tile12Check013.lean	290	
+Selection.tile12_block_013_23	Tile12Check013.lean	293	
+Selection.tile12_block_013_24	Tile12Check013.lean	296	
+Selection.tile12_block_013_25	Tile12Check013.lean	299	
+Selection.tile12_block_013_26	Tile12Check013.lean	302	
+Selection.tile12_block_013_27	Tile12Check013.lean	305	
+Selection.tile12_block_013_28	Tile12Check013.lean	308	
+Selection.tile12_block_013_29	Tile12Check013.lean	311	
+Selection.tile12_block_013_30	Tile12Check013.lean	314	
+Selection.tile12_block_013_31	Tile12Check013.lean	317	
+Selection.tile12_block_013_32	Tile12Check013.lean	320	
+Selection.tile12_block_013_33	Tile12Check013.lean	323	
+Selection.tile12_block_013_34	Tile12Check013.lean	326	
+Selection.tile12_block_013_35	Tile12Check013.lean	329	
+Selection.tile12_block_014_00	Tile12Check014.lean	224	
+Selection.tile12_block_014_01	Tile12Check014.lean	227	
+Selection.tile12_block_014_02	Tile12Check014.lean	230	
+Selection.tile12_block_014_03	Tile12Check014.lean	233	
+Selection.tile12_block_014_04	Tile12Check014.lean	236	
+Selection.tile12_block_014_05	Tile12Check014.lean	239	
+Selection.tile12_block_014_06	Tile12Check014.lean	242	
+Selection.tile12_block_014_07	Tile12Check014.lean	245	
+Selection.tile12_block_014_08	Tile12Check014.lean	248	
+Selection.tile12_block_014_09	Tile12Check014.lean	251	
+Selection.tile12_block_014_10	Tile12Check014.lean	254	
+Selection.tile12_block_014_11	Tile12Check014.lean	257	
+Selection.tile12_block_014_12	Tile12Check014.lean	260	
+Selection.tile12_block_014_13	Tile12Check014.lean	263	
+Selection.tile12_block_014_14	Tile12Check014.lean	266	
+Selection.tile12_block_014_15	Tile12Check014.lean	269	
+Selection.tile12_block_014_16	Tile12Check014.lean	272	
+Selection.tile12_block_014_17	Tile12Check014.lean	275	
+Selection.tile12_block_014_18	Tile12Check014.lean	278	
+Selection.tile12_block_014_19	Tile12Check014.lean	281	
+Selection.tile12_block_014_20	Tile12Check014.lean	284	
+Selection.tile12_block_014_21	Tile12Check014.lean	287	
+Selection.tile12_block_014_22	Tile12Check014.lean	290	
+Selection.tile12_block_014_23	Tile12Check014.lean	293	
+Selection.tile12_block_014_24	Tile12Check014.lean	296	
+Selection.tile12_block_014_25	Tile12Check014.lean	299	
+Selection.tile12_block_014_26	Tile12Check014.lean	302	
+Selection.tile12_block_014_27	Tile12Check014.lean	305	
+Selection.tile12_block_014_28	Tile12Check014.lean	308	
+Selection.tile12_block_014_29	Tile12Check014.lean	311	
+Selection.tile12_block_014_30	Tile12Check014.lean	314	
+Selection.tile12_block_014_31	Tile12Check014.lean	317	
+Selection.tile12_block_014_32	Tile12Check014.lean	320	
+Selection.tile12_block_014_33	Tile12Check014.lean	323	
+Selection.tile12_block_014_34	Tile12Check014.lean	326	
+Selection.tile12_block_014_35	Tile12Check014.lean	329	
+Selection.tile12_pass_010	Tile12Check010.lean	332	propext
+Selection.tile12_pass_011	Tile12Check011.lean	332	propext
+Selection.tile12_pass_012	Tile12Check012.lean	332	propext
+Selection.tile12_pass_013	Tile12Check013.lean	332	propext
+Selection.tile12_pass_014	Tile12Check014.lean	332	propext
+Selection.tile15_part_02	Tile15Part02.lean	14	propext
+Selection.tile15_values_02	Tile15Part02.lean	22	Classical.choice, Quot.sound, propext
+Selection.trace15_clear	Ties15Real.lean	20	Classical.choice, Quot.sound, propext
+Selection.triad12_arc	Triad12Moments.lean	21	Classical.choice, Quot.sound, propext
+Selection.triad12_bands	Triad12Bands.lean	16	Classical.choice, Quot.sound, propext
+Selection.triad12_bell	Triad12Taylor.lean	23	Classical.choice, Quot.sound, propext
+Selection.triad12_bernoulli	Triad12Pade.lean	11	Classical.choice, Quot.sound, propext
+Selection.triad12_boost	Triad12Shift.lean	56	Classical.choice, Quot.sound, propext
+Selection.triad12_chord_cap	Triad12Caps.lean	45	Classical.choice, Quot.sound, propext
+Selection.triad12_clear	Triad12Read.lean	9	Classical.choice, Quot.sound, propext
+Selection.triad12_curve	Triad12Window.lean	14	Classical.choice, Quot.sound, propext
+Selection.triad12_e_lower	Triad12Taylor.lean	37	Classical.choice, Quot.sound, propext
+Selection.triad12_edge	Triad12Ray.lean	34	Classical.choice, Quot.sound, propext
+Selection.triad12_el_2	Triad12Caps.lean	11	Classical.choice, Quot.sound, propext
+Selection.triad12_el_3	Triad12Caps.lean	19	Classical.choice, Quot.sound, propext
+Selection.triad12_el_4	Triad12Caps.lean	27	Classical.choice, Quot.sound, propext
+Selection.triad12_el_5	Triad12Caps.lean	35	Classical.choice, Quot.sound, propext
+Selection.triad12_g_lower	Triad12Scalar.lean	14	Classical.choice, Quot.sound, propext
+Selection.triad12_g_mono	Triad12Scalar.lean	20	Classical.choice, Quot.sound, propext
+Selection.triad12_g_sign	Triad12Scalar.lean	24	Classical.choice, Quot.sound, propext
+Selection.triad12_gain	Triad12Reverse.lean	95	Classical.choice, Quot.sound, propext
+Selection.triad12_group_eq	Triad12Quad.lean	11	Classical.choice, Quot.sound, propext
+Selection.triad12_high	Triad12Pade.lean	20	Classical.choice, Quot.sound, propext
+Selection.triad12_impossible	Triad12Scalar.lean	63	Classical.choice, Quot.sound, propext
+Selection.triad12_in	Triad12Quad.lean	30	Classical.choice, Quot.sound, propext
+Selection.triad12_inputs	Triad12Moments.lean	41	Classical.choice, Quot.sound, propext
+Selection.triad12_j_pos	Triad12Shift.lean	43	Classical.choice, Quot.sound, propext
+Selection.triad12_line_force	Triad12Line.lean	52	Classical.choice, Quot.sound, propext
+Selection.triad12_line_join	Triad12Line.lean	42	Classical.choice, Quot.sound, propext
+Selection.triad12_line_le	Triad12Line.lean	14	Classical.choice, Quot.sound, propext
+Selection.triad12_line_scale	Triad12Line.lean	36	Classical.choice, Quot.sound, propext
+Selection.triad12_logistic	Triad12Logistic.lean	46	Classical.choice, Quot.sound, propext
+Selection.triad12_m_pos	Triad12Moments.lean	17	Classical.choice, Quot.sound, propext
+Selection.triad12_mass	Triad12Compare.lean	16	Classical.choice, Quot.sound, propext
+Selection.triad12_negative_cubic	Triad12Reverse.lean	52	Classical.choice, Quot.sound, propext
+Selection.triad12_node	Triad12Kernel.lean	48	Classical.choice, Quot.sound, propext
+Selection.triad12_odds	Triad12Compare.lean	38	Classical.choice, Quot.sound, propext
+Selection.triad12_ones	Triad12Moments.lean	15	Classical.choice, Quot.sound, propext
+Selection.triad12_p_pos	Triad12Moments.lean	19	Classical.choice, Quot.sound, propext
+Selection.triad12_pair_cap	Triad12Caps.lean	68	Classical.choice, Quot.sound, propext
+Selection.triad12_phi	Triad12Ray.lean	12	Classical.choice, Quot.sound, propext
+Selection.triad12_rate_deriv	Triad12Rate.lean	12	Classical.choice, Quot.sound, propext
+Selection.triad12_rate_down	Triad12Rate.lean	23	Classical.choice, Quot.sound, propext
+Selection.triad12_raw	Triad12Quad.lean	46	Classical.choice, Quot.sound, propext
+Selection.triad12_ray_exp	Triad12Ray.lean	83	Classical.choice, Quot.sound, propext
+Selection.triad12_ray_le	Triad12Ray.lean	69	Classical.choice, Quot.sound, propext
+Selection.triad12_ray_sum	Triad12Ray.lean	51	Classical.choice, Quot.sound, propext
+Selection.triad12_ray_top	Triad12Ray.lean	47	Classical.choice, Quot.sound, propext
+Selection.triad12_reverse	Triad12Reverse.lean	12	Classical.choice, Quot.sound, propext
+Selection.triad12_reverse_scalar	Triad12Reverse.lean	77	Classical.choice, Quot.sound, propext
+Selection.triad12_secant_left	Triad12Shift.lean	29	Classical.choice, Quot.sound, propext
+Selection.triad12_secant_right	Triad12Shift.lean	12	Classical.choice, Quot.sound, propext
+Selection.triad12_seven	Triad12Window.lean	28	Classical.choice, Quot.sound, propext
+Selection.triad12_shift	Triad12Shift.lean	47	Classical.choice, Quot.sound, propext
+Selection.triad12_slope_left	Triad12Pade.lean	54	Classical.choice, Quot.sound, propext
+Selection.triad12_slope_right	Triad12Pade.lean	37	Classical.choice, Quot.sound, propext
+Selection.triad12_steady	Triad12Window.lean	32	Classical.choice, Quot.sound, propext
+Selection.triad12_step	Triad12Kernel.lean	44	Classical.choice, Quot.sound, propext
+Selection.triad12_strip_1	Triad12Strip1.lean	9	Classical.choice, Quot.sound, propext
+Selection.triad12_strip_2	Triad12Strip2.lean	9	Classical.choice, Quot.sound, propext
+Selection.triad12_strip_3	Triad12Strip3.lean	9	Classical.choice, Quot.sound, propext
+Selection.triad12_strip_4	Triad12Strip4.lean	9	Classical.choice, Quot.sound, propext
+Selection.triad12_strip_5	Triad12Strip5.lean	9	Classical.choice, Quot.sound, propext
+Selection.triad12_sum_eq	Triad12Quad.lean	19	Classical.choice, Quot.sound, propext
+Selection.triad12_t_force	Triad12Scalar.lean	52	Classical.choice, Quot.sound, propext
+Selection.triad12_t_large	Triad12Scalar.lean	43	Classical.choice, Quot.sound, propext
+Selection.triad12_t_small	Triad12Scalar.lean	34	Classical.choice, Quot.sound, propext
+Selection.triad12_tilt	Triad12Logistic.lean	15	Classical.choice, Quot.sound, propext
+Selection.triad12_upper_deriv	Triad12Taylor.lean	66	Classical.choice, Quot.sound, propext
+Selection.triad12_upper_sign	Triad12Taylor.lean	43	Classical.choice, Quot.sound, propext
+Selection.triad12_values	Triad12Moments.lean	32	Classical.choice, Quot.sound, propext
+Selection.triad12_weight_inc	Triad12Compare.lean	23	Classical.choice, Quot.sound, propext
+Selection.triad12_weight_int	Triad12Compare.lean	13	Classical.choice, Quot.sound, propext
+Selection.triad12_zero	Triad12Kernel.lean	42	Classical.choice, Quot.sound, propext
+Selection.tube15_cover	Ties15Tube.lean	49	Classical.choice, Quot.sound, propext
+Selection.tube15_deriv	Tube15Bounds.lean	23	Classical.choice, Quot.sound, propext
+Selection.tube15_det	Tube15Bounds.lean	16	Classical.choice, Quot.sound, propext
+Selection.tube15_enter	Ties15Tube.lean	24	Classical.choice, Quot.sound, propext
+Selection.tube15_minimum	Tube15Apply.lean	31	Classical.choice, Quot.sound, propext
+Selection.tube15_open	Ties15Tube.lean	10	Classical.choice, Quot.sound, propext
+Selection.tube15_root	Tube15Bounds.lean	7	Classical.choice, Quot.sound, propext
+Selection.tube15_support	Tube15Apply.lean	37	Classical.choice, Quot.sound, propext
+Selection.tube15_swap	Ties15Tube.lean	20	Classical.choice, Quot.sound, propext

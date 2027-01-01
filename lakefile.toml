@@ -109,3 +109,19 @@ roots = [
   "Tile12Check003", "Tile12Check004", "Tile15Part00", "Tile12Check005", "Tile12Check006",
   "Tile12Check007", "Tile12Check008", "Tile12Check009", "Tile15Part01", "Grid15Audit"
 ]
+
+[[lean_lib]]
+name = "Extension15"
+roots = [
+  "Triad12Pade", "Triad12Scalar", "Triad12Shift", "Triad12Taylor", "Triad12Caps",
+  "Triad12Line", "Triad12Strip1", "Triad12Strip2", "Triad12Strip3", "Triad12Strip4",
+  "Triad12Strip5", "Triad12Bands", "Triad12Ray", "Triad12Compare", "Triad12Kernel",
+  "Triad12Quad", "Triad12Moments", "Triad12Read", "Triad12Rate", "Triad12Window",
+  "Triad12Logistic", "Triad12Reverse", "Triad12Wide", "Class15Bridge", "Class15Cap",
+  "Tube15Cone", "Ties15Real", "Ties15Plane", "Ties15Odd", "Ties15Symmetry",
+  "Ties15Jet", "Ties15Divide", "Ties15Parallel", "Ties15Regular", "Ties15Cancel",
+  "Ties15Factor", "Ties15Triple", "Ties15Hessian", "Ties15Chart", "Ties15Tube",
+  "Ties15Entries", "Tube15Bounds", "Tube15Data", "Tube15Apply", "Tile12Check010",
+  "Tile12Check011", "Tile12Check012", "Tile12Check013", "Tile12Check014", "Tile15Part02",
+  "Extension15Audit"
+]
