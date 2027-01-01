@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Reflection halves the Gaussian table
+
+[half17_rounding](Half17Fill.lean) requires direct CDF estimates only on the first 14 quadrature intervals. The identity $\Phi(-x)=1-\Phi(x)$, the symmetry of the nodes, and the pairing of opposite shifts reconstruct the other 14. This leaves 772,352 direct CDF checks and 1,792 weight checks. [Word17Connect](Word17Connect.lean) requires all six families of packed integers to use these same samples.
+
+The full numerical hypotheses are still open. Run `lake build DiagonalMirror17` for 4 proof modules and [the audit](DiagonalMirror17Audit.lean). The [index](DiagonalMirror17.tsv) lists 15 statements.
+
 ## Certifying the finite sums with integer dot products
 
 [dot17_rounding](Dot17Table.lean) reduces the sample part of the proof to 1,792 weight bounds, a shared set of univariate Gaussian CDF bounds and 61,617 dot products. The formulas use only 862 distinct shifts, so the CDF table has 1,544,704 entries. With scale $10^{36}$, [the product error](Dot17Error.lean) is at most $41\cdot10^{-36}$ per summand.

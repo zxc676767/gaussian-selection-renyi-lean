@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.half17_columns	Half17Fill.lean	40	Classical.choice, Quot.sound, propext
+Selection.half17_fill	Half17Fill.lean	28	Classical.choice, Quot.sound, propext
+Selection.half17_flip	Half17Phi.lean	30	Quot.sound, propext
+Selection.half17_le	Half17Fill.lean	18	Classical.choice, Quot.sound, propext
+Selection.half17_lift	Half17Fill.lean	24	Classical.choice, Quot.sound, propext
+Selection.half17_nodes	Half17Phi.lean	10	propext
+Selection.half17_pair	Half17Phi.lean	53	Classical.choice, Quot.sound, propext
+Selection.half17_phi	Half17Phi.lean	36	Classical.choice, Quot.sound, propext
+Selection.half17_point	Half17Phi.lean	14	Classical.choice, Quot.sound, propext
+Selection.half17_rounding	Half17Fill.lean	45	Classical.choice, Quot.sound, propext
+Selection.word17_entry	Word17Connect.lean	24	Quot.sound, propext
+Selection.word17_list	Word17Core.lean	34	
+Selection.word17_products	Word17Connect.lean	41	Quot.sound, propext
+Selection.word17_rounding	Word17Connect.lean	51	Classical.choice, Quot.sound, propext
+Selection.word17_test	Word17Connect.lean	34	propext

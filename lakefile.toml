@@ -296,3 +296,9 @@ roots = [
   "Dot17Error", "Dot17Sum", "Dot17Table", "Pack17Split", "Pack17Digit",
   "Pack17Apply", "Pack17Grid", "DiagonalProducts17Audit"
 ]
+
+[[lean_lib]]
+name = "DiagonalMirror17"
+roots = [
+  "Half17Phi", "Word17Core", "Word17Connect", "Half17Fill", "DiagonalMirror17Audit"
+]

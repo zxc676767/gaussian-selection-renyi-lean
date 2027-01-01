@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 用反射公式减少一半高斯样值核验
+
+[half17_rounding](Half17Fill.lean) 只需直接估计前 14 个求积区间的分布函数值。利用 $\Phi(-x)=1-\Phi(x)$、节点对称性和正负平移配对重建其余 14 个区间。剩余 772,352 个分布函数值和 1,792 个权重需要直接核验。[Word17Connect](Word17Connect.lean) 要求六组编码整数全部使用这同一份样值。
+
+整表数值前提尚待证明。构建目标为 `lake build DiagonalMirror17`，含 4 个证明模块、[15 条声明](DiagonalMirror17.tsv)和[公理审计](DiagonalMirror17Audit.lean)。
+
 ## 61,617 个有限和的整数点积判据
 
 [dot17_rounding](Dot17Table.lean) 将有限和部分分成 1,792 个权重的误差界、单变量高斯分布函数值的误差界和 61,617 个整数点积。三个矩阵共用 862 个不同平移量，共需核验 1,544,704 个分布函数样值。取 $10^{36}$ 为定点比例时，[单项误差上界](Dot17Error.lean)为 $41\times10^{-36}$。
