@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 复概率下界所需的两项估计
+
+[Gauss15Compare](Gauss15Compare.lean) 给出了复边权与实概率之间的定量比较。设 c 等于 a、b、b−a 三个虚部的平方和除以六。只要复概率模长严格大于实部参数给出的概率乘 exp(c) 再除以 12，就能推出上一批的边权比值不等式。
+
+[Shift15Hessian](Shift15Hessian.lean) 在任意实直线上证明了三点概率的对数中点不等式。[Phase15Base](Phase15Base.lean) 的标量余弦估计经过[截断高斯积分](Phase15Cdf.lean) 后继续成立。上述估计都独立于网格证明。
+
+[第 090–094 行](Tile15Part18.lean) 和[第 095–099 行](Tile15Part19.lean) 合并后，累计覆盖 18,574 个节点，两个阶数共 37,148 项实数绝对误差界。运行 `lake build Midpoint15` 可复核 22 个新增模块及 [420 条声明](Midpoint15.tsv)。
+
 ## 实际高斯数据的复延拓
 
 [Gauss15Pack](Gauss15Pack.lean) 核对了三种概率、三条边权及导数项与原实数公式的一致性。[Gauss15Jets](Gauss15Jets.lean) 在无零点条件下证明了三条等值线上的消去恒等式。在 [Gauss15Zone](Gauss15Zone.lean) 区域内，无条件得到[复边权模长至多 1](Gauss15Norm.lean) 和[复概率模长至多 2.8](Gauss15Mass.lean)。

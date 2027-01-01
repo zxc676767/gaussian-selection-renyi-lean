@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## Two estimates for the remaining complex lower bound
+
+[Gauss15Compare](Gauss15Compare.lean) proves that the sum of the two incident edge norms is at most 80/3 times the real three-label probability multiplied by exp(c), where c is the sum of the squared imaginary parts of a, b and b−a divided by six. Thus it suffices to prove that the complex probability has norm strictly greater than one twelfth of that scaled real probability.
+
+[Shift15Hessian](Shift15Hessian.lean) proves the midpoint inequality for the real probability along **every** real line. [Phase15Base](Phase15Base.lean) proves a cosine bound and [Phase15Cdf](Phase15Cdf.lean) proves its preservation under integration against truncated Gaussian densities. Both arguments are independent of the node computations.
+
+Through [rows 090–094](Tile15Part18.lean) and [095–099](Tile15Part19.lean), the cumulative count is **18,574 sites**. Run `lake build Midpoint15` for these 22 modules and their [420-declaration audit](Midpoint15.tsv).
+
 ## A single sufficient inequality for the complex extension
 
 [Gauss15Pack](Gauss15Pack.lean) matches the actual Gaussian data on the real slice. [Gauss15Jets](Gauss15Jets.lean) verifies the cancellation conditions at the three ties assuming zero avoidance. The [complex edge bound](Gauss15Norm.lean) of 1 and [probability bound](Gauss15Mass.lean) of 2.8 hold throughout [the region](Gauss15Zone.lean).

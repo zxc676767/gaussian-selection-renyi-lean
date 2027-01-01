@@ -178,3 +178,13 @@ roots = [
   "Gauss15Tail", "Tile12Check085", "Tile12Check086", "Tile12Check087", "Tile12Check088",
   "Tile12Check089", "Tile15Part17", "Gaussian15Audit"
 ]
+
+[[lean_lib]]
+name = "Midpoint15"
+roots = [
+  "Shift15Real", "Shift15Limit", "Shift15Order", "Shift15Hessian", "Gauss15RealEdge",
+  "Gauss15Tilt", "Gauss15Compare", "Phase15Base", "Phase15Integral", "Phase15Cdf",
+  "Tile12Check090", "Tile12Check091", "Tile12Check092", "Tile12Check093", "Tile12Check094",
+  "Tile15Part18", "Tile12Check095", "Tile12Check096", "Tile12Check097", "Tile12Check098",
+  "Tile12Check099", "Tile15Part19", "Midpoint15Audit"
+]
