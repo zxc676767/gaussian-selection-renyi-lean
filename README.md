@@ -7,6 +7,22 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A common entropy pair and the onset of permanent drops
+
+[The stronger comparison](Run18ForcedPair.lean) uses the same two entropy levels in every dimension, one depending on $\beta=\alpha-1$ and one equal to $(\log 2)/2$. Fix $0<c<z^\dagger-z_*$. Consider the target support ratio $\exp(c/(2\beta))$ between a lower and a higher positive entropy level.
+
+[The first-dimension limits](Run18ForcedLimit.lean) hold for each of these tests.
+
+* Some level pair forces the target for every choice of the two minimizers, with either a strict or a weak comparison.
+* The designated pair forces the strict comparison.
+* The chosen test holds at every dimension from the specified dimension onward. This also covers permanent attainment for the existential test of Corollary 38.
+
+For each test, the first dimension $m$ exists for all sufficiently small $\beta>0$, and $2\beta\log m\to z_*+c$. [The error estimate](Run18ForcedUniform.lean) is uniform in $c$ on compact subintervals of the indicated range. This does not assert monotonicity of the finite-dimensional tests.
+
+[Unscaled reversals](Run18ForcedFirst.lean) have a separate one-sided result. For any $t>z_*$, all dimensions with $2\beta\log n\ge t$ have a forced reversal for sufficiently small $\beta$. This leaves the sharper equivalent in Theorem 41 unresolved.
+
+[15 declarations](ForcedDrop18.tsv) · [audit](ForcedDrop18Audit.lean). Run `lake build ForcedDrop18` and `lake env lean ForcedDrop18Audit.lean`.
+
 ## When one more label can cause a reversal
 
 [The transfer lemma](Orbit12Transfer.lean) already proves Lemma 67, including a tie between a uniform law and a new law of full support. The old dimension is called $n$ in Lean. [Iteration](Run18RelayChain.lean) now keeps track of which uniform endpoint witnesses the reversal after any number of extensions satisfying the strict endpoint comparisons.

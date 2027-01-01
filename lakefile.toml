@@ -634,3 +634,10 @@ roots = [
   "Run18RelayRise", "Run18RelayStep", "Run18RelayInduction", "Run18RelayPeak", "Run18RelayEquivalence",
   "ReversalTransfer18Audit"
 ]
+
+[[lean_lib]]
+name = "ForcedDrop18"
+roots = [
+  "Run18ForcedSet", "Run18ForcedPair", "Run18ForcedBracket", "Run18ForcedUniform", "Run18ForcedLimit",
+  "Run18ForcedJump", "Run18ForcedFirst", "ForcedDrop18Audit"
+]

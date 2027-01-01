@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.Drop18Window.bracket	Run18ForcedBracket.lean	12	Classical.choice, Quot.sound, propext
+Selection.Drop18Window.force	Run18ForcedPair.lean	13	Classical.choice, Quot.sound, propext
+Selection.Drop18Window.tail	Run18ForcedPair.lean	29	Classical.choice, Quot.sound, propext
+Selection.Forced18Range.permanent	Run18ForcedUniform.lean	41	Classical.choice, Quot.sound, propext
+Selection.forced18_after	Run18ForcedJump.lean	32	Classical.choice, Quot.sound, propext
+Selection.forced18_all	Run18ForcedLimit.lean	32	Classical.choice, Quot.sound, propext
+Selection.forced18_first	Run18ForcedFirst.lean	12	Classical.choice, Quot.sound, propext
+Selection.forced18_fixed	Run18ForcedUniform.lean	45	Classical.choice, Quot.sound, propext
+Selection.forced18_incl	Run18ForcedSet.lean	27	Classical.choice, Quot.sound, propext
+Selection.forced18_jump	Run18ForcedJump.lean	13	Classical.choice, Quot.sound, propext
+Selection.forced18_limit	Run18ForcedLimit.lean	17	Classical.choice, Quot.sound, propext
+Selection.forced18_possible	Run18ForcedUniform.lean	50	Classical.choice, Quot.sound, propext
+Selection.forced18_tail	Run18ForcedSet.lean	42	
+Selection.forced18_uniform	Run18ForcedUniform.lean	16	Classical.choice, Quot.sound, propext
+Selection.forced18_valid	Run18ForcedUniform.lean	33	Classical.choice, Quot.sound, propext
