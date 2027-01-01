@@ -7,6 +7,22 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Computing and bounding the critical order for maxima
+
+Write $q(z)=(z,(1-z)/(n-1),\ldots)$ with $1/n<z<1$. For order $a$ let $F_n(a)$ consist of the $z$ for which $W(q(z))$ is strictly less than the [upper profile](Orbit11Quadrature.lean) at its own entropy. The [strict gap set](Run18ScanDefect.lean) is open. [The threshold formula](Run18ScanTau.lean) gives, for $n\ge2$,
+
+$$\tau_n=1+\int_1^2{\bf1}\{|F_n(a)|>0\}\,da.$$
+
+Here $|F_n(a)|$ is length. This test only uses strict failure and permits ties at the critical order.
+
+For $n\ge3$ put $K_n=\sqrt{2\log n}$, $b_n=\tau_n-1$, $\lambda_*=1/(\sqrt\pi\log 2)$ and $Z_n=\sqrt{2\log K_n}$. [The lower comparison](Run18ScanPoint.lean) gives, for every $\epsilon>0$ and all sufficiently large $n$,
+
+$$1/b_n < (K_n+Z_n)/\lambda_*-1-(\log 2)/2+\epsilon.$$
+
+On the other side the [explicit bound](Run18ScanAbove.lean) holds for $n\ge4$. It yields $K_nb_n<\sqrt\pi/2+C b_n$ eventually for every $C>2/\sqrt\pi$. In particular, for every $L<\lambda_*$ and $U>\sqrt\pi/2$, the [two-sided comparison](Run18ScanBand.lean) gives $L<K_nb_n<U$ eventually. The lower and upper constants still differ.
+
+[26 declarations](MaximumScale18.tsv) · [audit](MaximumScale18Audit.lean). Run `lake build MaximumScale18` and `lake env lean MaximumScale18Audit.lean`.
+
 ## The all-entropy threshold for maxima
 
 For $n\ge3$ let $Q$ have one large coordinate and $n-1$ equal smaller coordinates. [The phase theorem](Run18RayLimit.lean) gives an order $\tau_n>1$ such that $Q$ is optimal at every interior entropy level exactly for $\alpha\ge\tau_n$. This includes the critical order. [Above it](Run18RayExact.lean), every maximizer belongs to that orbit, the labeled count is exactly $n$, and both least stopping layers are 1. At entropy 0 and $\log n$, the constraints alone determine the sorted law.

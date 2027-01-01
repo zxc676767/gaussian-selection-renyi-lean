@@ -680,3 +680,11 @@ roots = [
   "Run18RaySlope", "Run18RayWitness", "Run18RayBounds", "Run18RayExact", "Run18RayLower",
   "Run18RayLimit", "MaximumRay18Audit"
 ]
+
+[[lean_lib]]
+name = "MaximumScale18"
+roots = [
+  "Run18ScanNecessary", "Run18ScanAbove", "Run18ScanLaw", "Run18ScanDefect", "Run18ScanFail",
+  "Run18ScanTau", "Run18ScanPoint", "Run18ScanScale", "Run18ScanBelow", "Run18ScanBand",
+  "MaximumScale18Audit"
+]

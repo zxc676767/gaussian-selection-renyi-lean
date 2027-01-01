@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 极大值临界阶数的积分式与缩放界
+
+在内部单大质量路径 $q(z)$ 上，取本身宽度严格小于同熵最优值的参数集 $F_n(a)$。若某一点失败，则在整个小区间上都失败。[门槛积分式](Run18ScanTau.lean)给出 $\tau_n=1+\int_1^2{\bf1}\{|F_n(a)|>0\}\,da$，其中内层长度也由积分给出。
+
+令 $K_n=\sqrt{2\log n}$，这里用 $b_n$ 表示 $\tau_n-1$。由[临界阶数的必要条件](Run18ScanPoint.lean)和[充分维数估计的反推](Run18ScanNecessary.lean)，对任意 $L<1/(\sqrt\pi\log 2)$、$U>\sqrt\pi/2$，[严格双边界](Run18ScanBand.lean) $L<K_nb_n<U$ 在充分大维数均成立。两端的极限常数仍有差距。新增 10 个模块、[26 条声明](MaximumScale18.tsv)及[审计入口](MaximumScale18Audit.lean)。
+
 ## 各维数下极大值的全熵门槛
 
 对 $n\ge3$，[定理 17 的阶数部分](Run18RayLimit.lean)给出 $\tau_n>1$，一个大质量和 $n-1$ 个等小质量组成的 $Q$ 在全部内部熵水平最优，当且仅当 $\alpha\ge\tau_n$。在[严格高于门槛](Run18RayExact.lean)时，所有极大解都是它的排列，标号解恰有 $n$ 个，首次和永久停止层均为 1。临界阶数处保留并列的可能。

@@ -1,0 +1,27 @@
+declaration	module	line	axioms
+Selection.scan18_band	Run18ScanBand.lean	33	Classical.choice, Quot.sound, propext
+Selection.scan18_before	Run18ScanNecessary.lean	15	Classical.choice, Quot.sound, propext
+Selection.scan18_below	Run18ScanBelow.lean	10	Classical.choice, Quot.sound, propext
+Selection.scan18_cont	Run18ScanLaw.lean	20	Classical.choice, Quot.sound, propext
+Selection.scan18_fail	Run18ScanFail.lean	13	Classical.choice, Quot.sound, propext
+Selection.scan18_gap	Run18ScanDefect.lean	24	Classical.choice, Quot.sound, propext
+Selection.scan18_increment	Run18ScanBand.lean	12	Classical.choice, Quot.sound, propext
+Selection.scan18_index	Run18ScanLaw.lean	40	Classical.choice, Quot.sound, propext
+Selection.scan18_linear	Run18ScanAbove.lean	19	Classical.choice, Quot.sound, propext
+Selection.scan18_lower	Run18ScanPoint.lean	21	Classical.choice, Quot.sound, propext
+Selection.scan18_mass	Run18ScanLaw.lean	26	Classical.choice, Quot.sound, propext
+Selection.scan18_necessary	Run18ScanNecessary.lean	33	Classical.choice, Quot.sound, propext
+Selection.scan18_nonneg	Run18ScanDefect.lean	20	Classical.choice, Quot.sound, propext
+Selection.scan18_open	Run18ScanDefect.lean	32	Classical.choice, Quot.sound, propext
+Selection.scan18_order	Run18ScanTau.lean	20	Classical.choice, Quot.sound, propext
+Selection.scan18_orders	Run18ScanTau.lean	24	Classical.choice, Quot.sound, propext
+Selection.scan18_r	Run18ScanAbove.lean	14	Classical.choice, Quot.sound, propext
+Selection.scan18_race	Run18ScanPoint.lean	15	Classical.choice, Quot.sound, propext
+Selection.scan18_reciprocal	Run18ScanPoint.lean	25	Classical.choice, Quot.sound, propext
+Selection.scan18_scaled	Run18ScanScale.lean	26	Classical.choice, Quot.sound, propext
+Selection.scan18_second	Run18ScanBand.lean	23	Classical.choice, Quot.sound, propext
+Selection.scan18_slope	Run18ScanBand.lean	16	Classical.choice, Quot.sound, propext
+Selection.scan18_speed	Run18ScanScale.lean	10	Classical.choice, Quot.sound, propext
+Selection.scan18_tau	Run18ScanTau.lean	33	Classical.choice, Quot.sound, propext
+Selection.scan18_test	Run18ScanFail.lean	30	Classical.choice, Quot.sound, propext
+Selection.scan18_upper	Run18ScanAbove.lean	41	Classical.choice, Quot.sound, propext
