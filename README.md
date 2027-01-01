@@ -5,7 +5,15 @@
 > Only selected results have been verified. The full text has not undergone peer review.  
 > **研究预印本，尚未完全形式化。** 下表列出已逐项对照的结果。全文仍需独立审查。
 
-**Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The new proof below uses a separate grid with verified numerical and analytic bounds.
+**Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
+
+## Theorem 71 holds without either threshold
+
+For every finite dimension and Rényi order $\alpha>1$, a sorted global minimizer, or a sorted local minimizer on its fixed support, belongs to $P$ or $Q_r$. Here $r$ is its actual support size. The $P$ branch has support $\lceil e^h\rceil$, with at most one smaller positive entry. The strict $Q_r$ branch has one large entry and $r-1$ equal smaller entries. All unused coordinates vanish. Uniform laws and support sizes one and two are accounted for by $P$ whenever the alternatives overlap.
+
+The earlier [Selection.theorem71](List12Endpoint.lean) already supplied sufficient thresholds and was missing from the correspondence table. [paper16_local, paper16_global and theorem71_uniform](Paper16Ends.lean) give the unrestricted version, the sorted block formulas, and the original quantifiers. Uniqueness within each family at fixed entropy and index still permits ties between families.
+
+Run `lake build Ends16` for the [four results](Ends16.tsv) and [audit](Ends16Audit.lean). The table below now has 16 matched items out of 215. Theorem 198 is still partial.
 
 ## Theorem 198 reduces to two tests in the gap variables
 
@@ -173,7 +181,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. The table lists fifteen results by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. The table lists sixteen results by their working manuscript numbers. Further restricted results are described below. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -184,6 +192,7 @@ The Lean code is a verified subset of a larger research project. The table lists
 | 10 | Normal ratios | [Selection.lemma10](NormalRatios.lean) |
 | 19 | Bounds on exceptional laws, uniqueness at high entropy, and stabilization up to zero coordinates | [Rank limits](Rank8Global.lean), [large-entropy minimum](Rank8Min.lean), [maximizer](Rank8Max.lean) and [stabilization](Rank8Stable.lean) |
 | 21 | At most three positive levels at fixed-face stationary points and multiplicities at local extrema for every order above one | [Selection.theorem21](Full10Closed.lean) |
+| 71 | Endpoint families for sorted minimizing laws in every finite dimension, including both original uniform-threshold statements | [Selection.theorem71_uniform and paper16_local](Paper16Ends.lean) |
 | 140 | Largest third moment for monotone Gaussian contractions at fixed variance | [Selection.lemma140](Clip10All.lean) |
 | 180 | No three positive levels at a local minimum on its positive face for 0 < α−1 ≤ 1/4, and at most two positive levels at every global minimum for α > 1 | [Selection.theorem180](Fill15Paper.lean) |
 | 194 | Strict weighted four-offset comparison at β ≥ 0.23 | [Selection.lemma194](Bound11Closed.lean) |
@@ -197,7 +206,7 @@ For item 19 take a positive entropy level for the full-support maximum. At entro
 
 For item 21, [stationarity](Full10Stationary.lean) uses two-sided differentiable feasible paths in the positive face. The [multiplicity statements](Full10Levels.lean) concern distinct positive probabilities. A three-level local maximum has a single middle entry. A three-level local minimum has a single entry at each extreme, and a two-level local minimum has at least one singleton. The full-order proof uses kernel-checked interval arithmetic. For 1 < α ≤ 36/35, [a separate argument](Full10Direct.lean) avoids the 161 cutoff integrals. It does not formalize a separate purely analytic derivation over the entire low-order interval in the manuscript.
 
-For item 180 (p. 330), the local theorem holds for every order above one, without a stationarity assumption. It implies the statement on stationary points in the manuscript. Theorem 198 (p. 352) asks for a contradiction under stationarity and the diagonal condition alone. The new argument uses the local minimum condition. The stronger diagonal assertion remains open in this formalization.
+For item 180 (p. 330), the local theorem holds for every order above one, without a stationarity assumption. It implies the statement on stationary points in the manuscript. Theorem 198 (p. 352) asks for a contradiction under stationarity and the diagonal condition alone. [The diagonal reduction](D16Window.lean) leaves two positivity checks open in this formalization.
 
 For item 209, take the density proportional to ω(t) Φ(t − x) on a right ray or on the real line, with x ≥ 0 and ω = φ/Φ. Write m = E(t + ω), Q = E(ω″/ω), R = E(−ω‴/ω). If m ≤ 5, the conclusion is R + mQ − 2Q²/m < 0. The [finite comparison](Arc10Grid.lean) uses sixteen intervals. The [quadrature bound](Quad10Rule.lean) includes truncation and integration error. The 161 integral signs are checked in 2,576 panels, with 64 nodes each. [The final assembly](Quad10Closed.lean) uses all 40 groups and the initial integral. No external numeric oracle is assumed.
 

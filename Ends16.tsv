@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.paper16_block	Paper16Ends.lean	15	Classical.choice, Quot.sound, propext
+Selection.paper16_global	Paper16Ends.lean	42	Classical.choice, Quot.sound, propext
+Selection.paper16_local	Paper16Ends.lean	29	Classical.choice, Quot.sound, propext
+Selection.theorem71_uniform	Paper16Ends.lean	50	Classical.choice, Quot.sound, propext

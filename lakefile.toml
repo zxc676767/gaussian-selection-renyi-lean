@@ -234,3 +234,9 @@ roots = [
   "D16Z", "D16Fail", "D16Kernel", "D16Bridge", "D16Window",
   "D16Polynomial", "D16Eighth", "Diagonal16Audit"
 ]
+
+[[lean_lib]]
+name = "Ends16"
+roots = [
+  "Paper16Ends", "Ends16Audit"
+]
