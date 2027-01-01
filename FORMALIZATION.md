@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+## 定理 37 的支撑极限与分支形状
+
+在 $0\le d\le z_*/2$ 上，令 $U(d)$ 为方程
+
+$$I(d,u)=\exp((d+u)/2)-1-u-\sqrt{d}\sqrt{u}=0$$
+
+在 $[z_*/2,z^\dagger]$ 上的唯一根。在 $d\ge z_*/2$ 时取 $U(d)=\max(z_*-d,0)$，两种定义在接点一致。$U$ 在非负轴上[连续](Run18CrestContinuous.lean)，在根分支的闭区间上[严格凹](Run18CrestConcave.lean)，在 $[0,D_*]$ 上严格递增，在 $[D_*,z_*]$ 上严格递减，[峰值](Run18CrestShape.lean)为 $U(D_*)=z^\dagger$。证明使用 $I$ 的联合严格凸性和[接触点的二次下界](Run18CrestContact.lean)，无需对隐式根求导。
+
+在 $D\to D_0\in(0,\infty)$，$2\beta\log n\to T\in[0,\infty]$ 时，令 $u_*=\min(T,U(D_0))$，若 $T=\infty$ 则取 $u_*=U(D_0)$。对任意选取的全局极小值，实际支撑数 $r$ 与极小值满足[联合极限](Run18CrestResult.lean)
+
+$$2\beta\log r\longrightarrow u_*,\qquad \frac{W}{h\sqrt\beta}\longrightarrow g_{D_0}(u_*).$$
+
+[标量极小点唯一性](Run18CrestMinimum.lean)已解除上一批中的条件。全尺度一致律仍待证明。共 [47 条声明](SupportCurve18.tsv)和[审计入口](SupportCurve18Audit.lean)。
+
 ## 定理 37 的正有限衰减率与极小值
 
 设 $\beta\downarrow0$，$h>0$，$D=(-2\beta\log h)_+\to D_0\in(0,\infty)$，$2\beta\log n\to T\in[0,\infty]$。每次任取全局极小值 $p$，有
@@ -7,7 +21,7 @@
 $$\frac{W(p)}{h\sqrt{\beta}}\longrightarrow \min_{0\le u\le T} g_{D_0}(u),\qquad
 g_d(u)=\frac{\sqrt{(\sqrt d+\sqrt u)^2+(\sqrt d-\sqrt u)_+^2}}{1-\exp(-(d+u)/2)}.$$
 
-当 $T=\infty$ 时在所有非负实数上取最小值。[两种极限](Run18RaceResult.lean)都证明了最小值取到。若 $r$ 表示实际支撑数，则 $2\beta\log(r-1)$ 的[每个聚点](Run18RaceCluster.lean)均达到此最小值。由此推出 $2\beta\log r$ 收敛的引理仍假设标量极小点唯一。本批只核定了定理 37 的极小值极限部分。
+当 $T=\infty$ 时在所有非负实数上取最小值。[两种极限](Run18RaceResult.lean)都证明了最小值取到。若 $r$ 表示实际支撑数，则 $2\beta\log(r-1)$ 的[每个聚点](Run18RaceCluster.lean)均达到此最小值。收敛引理以标量极小点唯一为前提，该前提现已证明。本批只核定了定理 37 的极小值极限部分。
 
 对一个原子质量为 $1-\delta\ge1/2$、其余 $m\ge1$ 个正质量相等的分布，令 $y=-2\beta\log\delta$，$u=2\beta\log m$，以 $N(y,u)$ 表示 $g_y(u)$ 的分子。[有限维误差](Run18RaceBand.lean)满足
 

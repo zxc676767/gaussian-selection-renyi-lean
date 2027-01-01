@@ -579,3 +579,12 @@ roots = [
   "Run18RaceRound", "Run18RaceCap", "Run18RaceMove", "Run18RacePlan", "Run18RaceLeast",
   "Run18RaceCluster", "Run18RaceResult", "RareCost18Audit"
 ]
+
+[[lean_lib]]
+name = "SupportCurve18"
+roots = [
+  "Run18CrestMean", "Run18CrestJoint", "Run18CrestDerivative", "Run18CrestContact", "Run18CrestDiagonal",
+  "Run18CrestInner", "Run18CrestRoot", "Run18CrestProfile", "Run18CrestSlope", "Run18CrestCompare",
+  "Run18CrestMinimum", "Run18CrestConcave", "Run18CrestShape", "Run18CrestResult", "Run18CrestContinuous",
+  "SupportCurve18Audit"
+]

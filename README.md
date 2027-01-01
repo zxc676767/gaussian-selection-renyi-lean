@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Theorem 37 · location and shape of the support limit
+
+For $0\le d\le z_*/2$, let $U(d)$ be the unique root in $[z_*/2,z^\dagger]$ of
+
+$$I(d,u)=\exp((d+u)/2)-1-u-\sqrt{d}\sqrt{u}=0.$$
+
+For $d\ge z_*/2$, $U(d)=\max(z_*-d,0)$. The two definitions agree. The function is [continuous](Run18CrestContinuous.lean) on the nonnegative axis, [strictly concave](Run18CrestConcave.lean) on the closed root branch, and [strictly increasing to its peak and strictly decreasing to zero](Run18CrestShape.lean). The peak is $U(D_*)=z^\dagger$. The proof uses joint strict convexity of $I$ and a [quadratic lower bound at contact](Run18CrestContact.lean), without differentiating the implicit root.
+
+In the positive finite depth regime below, set $u_*=\min(T,U(D_0))$, with $u_*=U(D_0)$ when $T=\infty$. For any choice of minimizing laws with support size $r$, the [two limits](Run18CrestResult.lean) are
+
+$$2\beta\log r\longrightarrow u_*,\qquad \frac{W}{h\sqrt\beta}\longrightarrow g_{D_0}(u_*).$$
+
+[Uniqueness of the clipped optimum](Run18CrestMinimum.lean) · [47 declarations](SupportCurve18.tsv) · [audit](SupportCurve18Audit.lean). This resolves the scalar uniqueness condition in the preceding release. Uniformity across all scales still requires further work.
+
 ## Theorem 37 · minimum at positive finite depth
 
 Let $\beta\downarrow0$, $h>0$, $D=(-2\beta\log h)_+\to D_0\in(0,\infty)$ and $2\beta\log n\to T\in[0,\infty]$. For any choice of global minimizers $p$ at these inputs,
@@ -14,7 +28,7 @@ Let $\beta\downarrow0$, $h>0$, $D=(-2\beta\log h)_+\to D_0\in(0,\infty)$ and $2\
 $$\frac{W(p)}{h\sqrt{\beta}}\longrightarrow \min_{0\le u\le T} g_{D_0}(u),\qquad
 g_d(u)=\frac{\sqrt{(\sqrt d+\sqrt u)^2+(\sqrt d-\sqrt u)_+^2}}{1-\exp(-(d+u)/2)}.$$
 
-For $T=\infty$ the domain is all nonnegative reals. [Both limits](Run18RaceResult.lean) include attainment of the infimum. [Every cluster point](Run18RaceCluster.lean) of $2\beta\log(r-1)$ for support size $r$ minimizes this cost. The support limit there assumes uniqueness of the scalar minimizer. The full uniform support law remains open in this formalization.
+For $T=\infty$ the domain is all nonnegative reals. [Both limits](Run18RaceResult.lean) include attainment of the infimum. [Every cluster point](Run18RaceCluster.lean) of $2\beta\log(r-1)$ for support size $r$ minimizes this cost. The support limit there uses scalar uniqueness, now proved above. The full uniform support law remains open in this formalization.
 
 The [finite error bound](Run18RaceBand.lean) holds for a law with one mass $1-\delta\ge1/2$ and $m\ge1$ equal positive tail masses. With $y=-2\beta\log\delta$, $u=2\beta\log m$, and $N(y,u)$ the numerator of $g_y(u)$, one has
 
