@@ -1,0 +1,24 @@
+declaration	module	line	axioms
+Selection.PriceSolution.peak18_gap	Run18OddsCut.lean	13	Classical.choice, Quot.sound, propext
+Selection.peak18_all	Run18OddsFinal.lean	11	Classical.choice, Quot.sound, propext
+Selection.peak18_cost_le	Run18OddsScale.lean	40	Classical.choice, Quot.sound, propext
+Selection.peak18_cost_limit	Run18OddsLog.lean	29	Classical.choice, Quot.sound, propext
+Selection.peak18_elementary_id	Run18OddsSeries.lean	27	Classical.choice, Quot.sound, propext
+Selection.peak18_expansion	Run18OddsSeries.lean	45	Classical.choice, Quot.sound, propext
+Selection.peak18_floor_pos	Run18Odds.lean	14	Classical.choice, Quot.sound, propext
+Selection.peak18_improved	Run18OddsLog.lean	40	Classical.choice, Quot.sound, propext
+Selection.peak18_improved_limit	Run18OddsFinal.lean	34	Classical.choice, Quot.sound, propext
+Selection.peak18_joint	Run18OddsLaw.lean	11	Classical.choice, Quot.sound, propext
+Selection.peak18_joint_log	Run18OddsLog.lean	13	Classical.choice, Quot.sound, propext
+Selection.peak18_joint_prefactor	Run18OddsScale.lean	45	Classical.choice, Quot.sound, propext
+Selection.peak18_joint_scale	Run18OddsScale.lean	28	Classical.choice, Quot.sound, propext
+Selection.peak18_joint_test	Run18OddsLaw.lean	41	Classical.choice, Quot.sound, propext
+Selection.peak18_max_bound	Run18OddsCut.lean	52	Classical.choice, Quot.sound, propext
+Selection.peak18_odds	Run18Odds.lean	16	Classical.choice, Quot.sound, propext
+Selection.peak18_pretest	Run18OddsBounds.lean	32	Classical.choice, Quot.sound, propext
+Selection.peak18_radius	Run18Odds.lean	48	Classical.choice, Quot.sound, propext
+Selection.peak18_remainder	Run18OddsBounds.lean	11	Classical.choice, Quot.sound, propext
+Selection.peak18_remainder_limit	Run18OddsBounds.lean	19	Classical.choice, Quot.sound, propext
+Selection.peak18_rescale	Run18OddsScale.lean	16	Classical.choice, Quot.sound, propext
+Selection.peak18_side	Run18Odds.lean	39	Classical.choice, Quot.sound, propext
+Selection.peak18_small_radius	Run18OddsSeries.lean	13	Classical.choice, Quot.sound, propext

@@ -438,3 +438,10 @@ roots = [
   "Run18Scale", "Run18Log", "Run18Peak", "Run18PeakLaw", "Run18Dimension",
   "Run18Delta", "Run18Rate", "Peak18Audit"
 ]
+
+[[lean_lib]]
+name = "Odds18"
+roots = [
+  "Run18Odds", "Run18OddsCut", "Run18OddsLaw", "Run18OddsScale", "Run18OddsLog",
+  "Run18OddsFinal", "Run18OddsSeries", "Run18OddsBounds", "Odds18Audit"
+]

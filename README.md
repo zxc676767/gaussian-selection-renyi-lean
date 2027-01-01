@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A sharper dimension bound from two-label odds
+
+Let $b=a-1>0$. [peak18_all](Run18OddsFinal.lean) improves the sufficient condition for exactly $n$ one-heavy maximizers and both stopping depths equal to one, uniformly for $0<h<\log n$, to
+$$b^2\log n\ge 2.01.$$
+For each $C>\pi/8$, [peak18_improved_limit](Run18OddsFinal.lean) allows $C$ in place of $2.01$ in all sufficiently large dimensions, uniformly in $a$. These sufficient bounds strengthen the earlier $4$ and $\pi/4$ estimates. No converse for the optimizers is claimed.
+
+The proof uses the [lower bound on pairwise odds](Run18Odds.lean) and two slope estimates for the **same** pair of positive labels. [peak18_max_bound](Run18OddsCut.lean) applies if a maximizing law fails the one-heavy shape. [peak18_joint_test](Run18OddsLaw.lean) gives the explicit sufficient test $n>E$, where
+$$x=\max\{6/\sqrt{\pi}+\sqrt{\pi}/(2b),4/\sqrt b\},\qquad E=x\sqrt{2\pi}\exp(x^2/2).$$
+For $0<b\le1/25$, [peak18_expansion](Run18OddsSeries.lean) gives
+$$\log E=\frac{\pi}{8b^2}+\frac3b-\log b+\frac{18}\pi+\log(\pi/\sqrt2)+\log(1+12b/\pi).$$
+[The remainder](Run18OddsBounds.lean) is positive and at most $12b/\pi$. Check [23 declarations](Odds18.tsv) with `lake build Odds18` and `lake env lean Odds18Audit.lean`.
+
 ## Six vector families for the diagonal estimate
 
 [bind17_all](Bind17All.lean) proves the identities between 1,136 packed vectors and the sample and weight tables, including the reflected entries and padding. The [audit](Bind17Audit.lean) covers [5,691 statements](Vectors17.tsv). This proves the representation step. The analytic sample bounds and dot products still have to be joined before the real-valued conclusion for Theorem 198 follows.

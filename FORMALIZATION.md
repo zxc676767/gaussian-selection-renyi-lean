@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 用两个标签的概率比改进维数界
+
+设 $b=a-1>0$。[peak18_all](Run18OddsFinal.lean) 把所有内部熵 $0<h<\log n$ 的统一充分条件改进为
+$$b^2\log n\ge2.01.$$
+此时极大值分布恰有 $n$ 个，均为一个大质量、其余质量相等，首次和永久停止层均为 1。对任意 $C>\pi/8$，[peak18_improved_limit](Run18OddsFinal.lean) 证明在充分大的维数下可统一把 $2.01$ 换为 $C$。这两条充分条件改进了先前的 $4$ 和 $\pi/4$。尚未证明原极值问题的最优常数。
+
+证明将[两个标签的对数概率比下界](Run18Odds.lean)与同一对标签的两条斜率估计结合。[peak18_max_bound](Run18OddsCut.lean) 限制例外极大值出现的维数。[peak18_joint_test](Run18OddsLaw.lean) 给出显式充分条件 $n>E$，其中
+$$x=\max\{6/\sqrt{\pi}+\sqrt{\pi}/(2b),4/\sqrt b\},\qquad E=x\sqrt{2\pi}\exp(x^2/2).$$
+若 $0<b\le1/25$，[peak18_expansion](Run18OddsSeries.lean) 给出精确展开
+$$\log E=\frac{\pi}{8b^2}+\frac3b-\log b+\frac{18}\pi+\log(\pi/\sqrt2)+\log(1+12b/\pi).$$
+[最后一项](Run18OddsBounds.lean)严格为正且至多为 $12b/\pi$。共 8 个模块和 [23 条声明](Odds18.tsv)，可用 `lake build Odds18` 及 `lake env lean Odds18Audit.lean` 复核。
+
 ## 定理 198 的六组向量对应关系
 
 [bind17_all](Bind17All.lean) 已证明全部 1,136 个向量与样值、权重表的对应关系，包括反射项及补零。[公理审计](Bind17Audit.lean)逐条检查了 [5,691 条声明](Vectors17.tsv)。这一步核定了整数的编码。要得到实数区域的结论，仍须合并样值误差及点积的证明。
