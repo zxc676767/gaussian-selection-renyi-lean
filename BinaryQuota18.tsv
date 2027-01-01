@@ -1,0 +1,25 @@
+declaration	module	line	axioms
+Selection.quota18_G	Run18QuotaProfile.lean	13	Classical.choice, Quot.sound, propext
+Selection.quota18_approx	Run18QuotaApprox.lean	17	Classical.choice, Quot.sound, propext
+Selection.quota18_best	Run18QuotaValue.lean	25	Classical.choice, Quot.sound, propext
+Selection.quota18_budget	Run18QuotaCompare.lean	13	Classical.choice, Quot.sound, propext
+Selection.quota18_cap	Run18QuotaHead.lean	17	Classical.choice, Quot.sound, propext
+Selection.quota18_capture	Run18QuotaCompare.lean	22	Classical.choice, Quot.sound, propext
+Selection.quota18_decay	Run18QuotaSmall.lean	13	Classical.choice, Quot.sound, propext
+Selection.quota18_distance	Run18QuotaDistance.lean	13	Classical.choice, Quot.sound, propext
+Selection.quota18_factor	Run18QuotaHead.lean	13	Classical.choice, Quot.sound, propext
+Selection.quota18_front	Run18QuotaTwo.lean	15	Classical.choice, Quot.sound, propext
+Selection.quota18_head	Run18QuotaHead.lean	38	Classical.choice, Quot.sound, propext
+Selection.quota18_labels	Run18QuotaTail.lean	14	Classical.choice, Quot.sound, propext
+Selection.quota18_merge	Run18QuotaHead.lean	27	Classical.choice, Quot.sound, propext
+Selection.quota18_pair_entropy	Run18QuotaPair.lean	29	Classical.choice, Quot.sound, propext
+Selection.quota18_pair_sum	Run18QuotaPair.lean	20	Classical.choice, Quot.sound, propext
+Selection.quota18_power	Run18QuotaChord.lean	30	Classical.choice, Quot.sound, propext
+Selection.quota18_small	Run18QuotaSmall.lean	25	Classical.choice, Quot.sound, propext
+Selection.quota18_strict	Run18QuotaChord.lean	20	Classical.choice, Quot.sound, propext
+Selection.quota18_tail	Run18QuotaTail.lean	34	Classical.choice, Quot.sound, propext
+Selection.quota18_value	Run18QuotaValue.lean	12	Classical.choice, Quot.sound, propext
+Selection.quota18_values	Run18QuotaPair.lean	13	Classical.choice, Quot.sound, propext
+Selection.quota18_vec_law	Run18QuotaProfile.lean	33	Classical.choice, Quot.sound, propext
+Selection.quota18_vec_width	Run18QuotaProfile.lean	37	Classical.choice, Quot.sound, propext
+Selection.quota18_weights	Run18QuotaChord.lean	12	Classical.choice, Quot.sound, propext

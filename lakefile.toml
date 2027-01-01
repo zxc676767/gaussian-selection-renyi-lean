@@ -736,3 +736,11 @@ roots = [
   "Run18BridgeRoster", "Run18OrdersLaws", "Run18OrdersPhase", "Run18OrdersStatement", "Run18OrdersGaussian",
   "Run18OrdersTotal", "GaussianChoice18Audit"
 ]
+
+[[lean_lib]]
+name = "BinaryQuota18"
+roots = [
+  "Run18QuotaChord", "Run18QuotaHead", "Run18QuotaProfile", "Run18QuotaPair", "Run18QuotaSmall",
+  "Run18QuotaCompare", "Run18QuotaTail", "Run18QuotaDistance", "Run18QuotaTwo", "Run18QuotaApprox",
+  "Run18QuotaValue", "BinaryQuota18Audit"
+]

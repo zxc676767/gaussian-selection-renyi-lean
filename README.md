@@ -7,6 +7,19 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A sharp upper bound from power sums near order one
+
+Take $n\ge2$ and $0<u<1/2$. Impose on a probability vector $p$ the constraints
+
+$$\sum_i p_i^a\ge u^a+(1-u)^a
+\quad\text{for } 1<a\le 1+\frac{1}{400(1+\log n)}.$$
+
+[The largest independent Gaussian width](Run18QuotaValue.lean) under these constraints is $\sqrt2\,\varphi(\Phi^{-1}(u))$. The law with masses $1-u,u$ and all other entries zero attains the bound.
+
+The proof uses only one order for each error tolerance. [The largest atom](Run18QuotaHead.lean) is at least $1-u$. Choose [a small positive order gap](Run18QuotaSmall.lean) and optimize at the binary Rényi level. [The two leading labels](Run18QuotaTwo.lean) carry all but a controlled remainder. [Merging this remainder](Run18QuotaDistance.lean) gives a binary law near the optimizer with smaller mass at most $u$. [Uniform continuity](Run18QuotaValue.lean) finishes the estimate without differentiating an optimal value with respect to the order. Extending the test to trace entropies requires a separate implication from their curvature assumptions.
+
+[24 declarations](BinaryQuota18.tsv) · [audit](BinaryQuota18Audit.lean). Run `lake build BinaryQuota18` and `lake env lean BinaryQuota18Audit.lean`.
+
 ## Theorem 17 and sharp Gaussian selection
 
 [Theorem 17](Run18OrdersTotal.lean) combines [the independent case](Run18OrdersStatement.lean) with the selection result below. It covers full support of maximizers, the universal order boundary with strict reversal in dimension three below it, the all-level threshold in each dimension, its limiting constant and the fixed positive entropy expansion. The two endpoint entropies are handled separately. [The selection threshold](Run18OrdersGaussian.lean) is the same. Strictly above it there are exactly $n$ maximizing probability vectors at each interior entropy for $n\ge 3$.
