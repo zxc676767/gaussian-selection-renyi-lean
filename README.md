@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## Grid coverage through row 084
+
+The [first](Tile15Part05.lean) and [last](Tile15Part16.lean) groups in this batch span rows 025–084. They add **11,010 sites**. Cumulative coverage is **16,384 of 20,539 sites**, or **32,768 real endpoint bounds**. Both orders use the same absolute error limit of 10⁻¹⁶. The last rows of the grid are shorter, so the site counts use [the actual index set](Node12Rows.lean). This batch leaves 4,155 sites outside the published proofs.
+
+Run `lake build Rows15` for the 72 additional modules and their [2,244-declaration audit](Rows15.tsv). Earlier stages follow in reverse order.
+
 ## Which dimensions admit a given minimizing support?
 
 Fix α > 1 and entropy h. [Class15All](Class15All.lean) defines a finite bound D independent of the ambient dimension. For each eligible support r ≤ D, let s be the first index in the same table with **strictly lower** cost than r. Use D + 1 if none exists. Then r occurs among the minimizing supports in dimension n exactly when
