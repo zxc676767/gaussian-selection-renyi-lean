@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Theorem 37 · uniform support law
+
+[Selection.law18_uniform](Run18LawUniform.lean) establishes the uniform error in Theorem 37. For every $\varepsilon>0$ and all sufficiently small $\beta>0$, every minimizing law at every positive feasible entropy in every finite dimension satisfies
+
+$$\left|2\beta\log r-\min\{2\beta\log n,\max\{2\beta h,U((-2\beta\log h)_+)\}\}\right|<\varepsilon.$$
+
+Here $r$ counts the positive coordinates. The quantifier over $\beta$ precedes those over dimension, level and minimizer. This proof does not provide a numerical modulus for the entire range.
+
+[Unique root and monotonicity](Run18LawProfile.lean) · [all varying inputs](Run18LawLimit.lean) · [cost and support at positive limiting depth](Run18CrestResult.lean) · [strict comparison with all other limiting supports](Run18CrestMinimum.lean). The results cover both finite and diverging dimension scales. The last two links give the minimum in the second assertion of Theorem 37.
+
+[14 declarations](UniformLaw18.tsv) · [audit](UniformLaw18Audit.lean). Run `lake build UniformLaw18` and `lake env lean UniformLaw18Audit.lean`.
+
 ## Theorem 37 · matching the two vanishing scales
 
 Let $\beta\downarrow 0$, $h>0$, $t=2\beta h\to0$ and $D=(-2\beta\log h)_+\to0$. Suppose only that $\min(z_*,2\beta\log n)\to v$. Then every choice of a global minimizer with support size $r$ satisfies
@@ -693,7 +705,7 @@ The [application theorems](Cert8Application.lean) establish the grid tests throu
 
 ## Manuscript correspondence
 
-The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 24 whose statements are covered. Another 49 have checks for part of the argument or for special cases. The other 142 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
+The Lean code is a verified subset of a larger research project. Of the 215 manuscript items, the table lists 25 whose statements are covered. Another 48 have checks for part of the argument or for special cases. The other 142 have no established full correspondence. These counts include results obtained from stronger statements. They do not certify every derivation in the preprint. The source files give the exact domains, hypotheses, normalizations and conclusions. The correspondence to the manuscript was checked manually.
 
 | Item | Scope | Lean declaration |
 | --- | --- | --- |
@@ -706,6 +718,7 @@ The Lean code is a verified subset of a larger research project. Of the 215 manu
 | 21 | At most three positive levels at fixed-face stationary points and multiplicities at local extrema for every order above one | [Selection.theorem21](Full10Closed.lean) |
 | 35 | Lower profile, support and largest atom, exceptional entropy | [finite and infinite scales](Run18FloorProfiles.lean) · [threshold](Run18FloorStar.lean) |
 | 36 | Largest exceptional support and uniform realization at the prescribed levels | [limits](Run18RareResult.lean) · [uniform estimate](Run18RareUniform.lean) |
+| 37 | Uniform support law, shape of the support curve and limiting minimum | [uniform](Run18LawUniform.lean) · [curve](Run18LawProfile.lean) · [minimum](Run18CrestResult.lean) |
 | 44 | Exclusion at large gaps, via the stronger result for all positive gaps | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 45 | Compact gap exclusion by the same fixed-face argument | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |
 | 51 | Fixed-face exclusion for all positive middle multiplicities | [Selection.lemmas44_45_51_113](Paper17Faces.lean) |

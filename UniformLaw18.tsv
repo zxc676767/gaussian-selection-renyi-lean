@@ -1,0 +1,15 @@
+declaration	module	line	axioms
+Selection.Law18Plan.bopt	Run18LawPlan.lean	20	Classical.choice, Quot.sound, propext
+Selection.Law18Plan.error	Run18LawError.lean	24	Classical.choice, Quot.sound, propext
+Selection.Law18Plan.finite	Run18LawCases.lean	12	Classical.choice, Quot.sound, propext
+Selection.Law18Plan.infinite	Run18LawCases.lean	30	Classical.choice, Quot.sound, propext
+Selection.Law18Plan.split	Run18LawPlan.lean	28	Classical.choice, Quot.sound, propext
+Selection.Law18Plan.target	Run18LawPlan.lean	24	Classical.choice, Quot.sound, propext
+Selection.law18_alternative	Run18LawCompact.lean	21	Classical.choice, Quot.sound, propext
+Selection.law18_bounded	Run18LawCompact.lean	14	Classical.choice, Quot.sound, propext
+Selection.law18_crest	Run18LawCompact.lean	32	Classical.choice, Quot.sound, propext
+Selection.law18_equation	Run18LawProfile.lean	10	Classical.choice, Quot.sound, propext
+Selection.law18_far	Run18LawError.lean	14	Classical.choice, Quot.sound, propext
+Selection.law18_limit	Run18LawLimit.lean	13	Classical.choice, Quot.sound, propext
+Selection.law18_shape	Run18LawProfile.lean	24	Classical.choice, Quot.sound, propext
+Selection.law18_uniform	Run18LawUniform.lean	17	Classical.choice, Quot.sound, propext

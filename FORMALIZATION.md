@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 37 的一致支撑律已完成
+
+[统一误差公式](Run18LawUniform.lean)先固定任意正误差，再选同一个充分小的阶数范围，最后量化所有有限维、正可行熵及任意全局极小值。这允许维数变化、熵变化和极小值并列。此结论没有给出全区间的数值收敛速度。
+
+[根方程与分段曲线](Run18LawProfile.lean)证明了整个 $u>D$ 上的唯一性、两段严格单调、峰值和线性段。正有限衰减率下的[极小值和支撑数联合极限](Run18CrestResult.lean)配合[严格最小性](Run18CrestMinimum.lean)，覆盖定理的第二项。证明另有[有限与无穷尺度分类](Run18LawCases.lean)和[任意变化输入](Run18LawLimit.lean)的收敛结论。本批共 7 个模块、[14 条声明](UniformLaw18.tsv)及[审计入口](UniformLaw18Audit.lean)。
+
 ## 定理 37 的双零极限
 
 设 $\beta\downarrow0$，$h>0$，$2\beta h\to0$，$(-2\beta\log h)_+\to0$，且 $\min(z_*,2\beta\log n)\to v$。允许维数、正熵和全局极小值随参数同时变化，允许并列极小值。则支撑数满足 $2\beta\log r\to v$，包括 $v=0$。若 $v>0$，还得到 $W/(h\sqrt{\beta})\to\sqrt v/(1-e^{-v/2})$。只要求截断后的环境尺度收敛。
