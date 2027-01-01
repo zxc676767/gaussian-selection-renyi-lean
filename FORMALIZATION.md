@@ -1,5 +1,9 @@
 # Lean 形式化进度
 
+## 极大值的分组排除判据
+
+将一个内点熵水平的极大值分布写成支撑互不相交的两组 $bp+(1-b)q$。主组 $p$ 的正质量满足 $-\log p_i\le R$。令 $k=\sqrt{2\log(n-1)}$、$T=(1-b)^a\sum_i q_i^a/(ab^{a-1})$。[有限维必要条件](Run18GroupScreen.lean)结合[截断误差](Run18GroupRemove.lean)，得到[一致排除定理](Run18GroupUniform.lean)。若 $k\to\infty$、$a\to1$、$(a-1)k\to L>\lambda_*$、$(a-1)R\to0$ 且 $kT\to0$，则 $bH_1(p)\to0$，主组不能同时含两个质量有统一正下界的标签。此处允许熵水平和两组标签随维数变化，主组与尾组的尺度条件仍需验证。新增 14 个模块、[30 条声明](GroupTest18.tsv)及[审计入口](GroupTest18Audit.lean)。
+
 ## 极大值临界阶数的积分式与缩放界
 
 在内部单大质量路径 $q(z)$ 上，取本身宽度严格小于同熵最优值的参数集 $F_n(a)$。若某一点失败，则在整个小区间上都失败。[门槛积分式](Run18ScanTau.lean)给出 $\tau_n=1+\int_1^2{\bf1}\{|F_n(a)|>0\}\,da$，其中内层长度也由积分给出。

@@ -688,3 +688,11 @@ roots = [
   "Run18ScanTau", "Run18ScanPoint", "Run18ScanScale", "Run18ScanBelow", "Run18ScanBand",
   "MaximumScale18Audit"
 ]
+
+[[lean_lib]]
+name = "GroupTest18"
+roots = [
+  "Run18GroupMajor", "Run18GroupCost", "Run18GroupError", "Run18GroupCompare", "Run18GroupProfile",
+  "Run18GroupAtom", "Run18GroupPower", "Run18GroupTangent", "Run18GroupRemove", "Run18GroupScreen",
+  "Run18GroupScale", "Run18GroupLimit", "Run18GroupPair", "Run18GroupUniform", "GroupTest18Audit"
+]

@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A uniform comparison for two groups of labels
+
+Consider a law $bp+(1-b)q$ on $n\ge3$ labels with disjoint supports, $0<b<1$. For any truncation level $v$, [the group bound](Run18GroupCost.lean) gives
+
+$$W(bp+(1-b)q)\le bW(p)+(1-b)v+G(b)+nU(v),$$
+
+where $G$ is the binary Gaussian profile and $U(v)=\mathbb E[(Z-v)_+]$ for a standard normal $Z$. Write $k=\sqrt{2\log(n-1)}$, $C=1/\sqrt{2\pi}$ and $V=\sqrt{k^2-2\log k}-t\ge0$ for $t\ge0$. Suppose $-\log p_i\le R$ on the support of $p$, $a>1$, $R\ge0$. Put $S=(a-1)/(a(1+(a-1)R))$ and $T=(1-b)^a\sum_i q_i^a/(ab^{a-1})$. At an interior entropy level a maximizing mixture [must satisfy](Run18GroupScreen.lean)
+
+$$(SV-\lambda_*)bH_1(p)\le TV+4C/k+1/(Ck)+U(t).$$
+
+If $k\to\infty$, $a\to1$, $(a-1)k\to L>\lambda_*$, $(a-1)R\to0$ and $kT\to0$, then [uniformly in the entropy level](Run18GroupUniform.lean), $bH_1(p)\to0$. This [rules out](Run18GroupPair.lean) two distinct labels in that block both carrying mass bounded away from zero. The scale conditions on the block and the tail are hypotheses of this result.
+
+[30 declarations](GroupTest18.tsv) · [audit](GroupTest18Audit.lean). Run `lake build GroupTest18` and `lake env lean GroupTest18Audit.lean`.
+
 ## Computing and bounding the critical order for maxima
 
 Write $q(z)=(z,(1-z)/(n-1),\ldots)$ with $1/n<z<1$. For order $a$ let $F_n(a)$ consist of the $z$ for which $W(q(z))$ is strictly less than the [upper profile](Orbit11Quadrature.lean) at its own entropy. The [strict gap set](Run18ScanDefect.lean) is open. [The threshold formula](Run18ScanTau.lean) gives, for $n\ge2$,
