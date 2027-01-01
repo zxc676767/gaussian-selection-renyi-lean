@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 极大值的全维充分常数降到 1.14
+
+令 $b=\alpha-1>0$ 且 $0<h<\log n$。若
+$$b^2\log n\ge1.14,$$
+则 [sharp18_all](Run18SharpFinal.lean) 证明极大值分布恰好是 [full18Law](Full18Formula.lean) 的 $n$ 种排列，均为一大其余相等。两个最小层数都是 1。此前的充分常数为 2.01，尚未证明 1.14 最优。
+
+还可以直接检验 $n>E_b$，其中
+$$R_b=4/\sqrt\pi+\sqrt\pi/(2b),\qquad E_b=R_b\sqrt{2\pi}\exp(R_b^2/2).$$
+以旧半径 `peak18Radius` 得到的初等维数截断记为 $E_{\rm old}$。[取整前的比较](Run18SharpSave.lean)给出 $\log E_{\rm old}-\log E_b>1/b+10/\pi$。对所有 $b>0$，有
+$$\log E_b=\pi/(8b^2)+2/b-\log b+8/\pi+\log(\pi/\sqrt2)+\log(1+8b/\pi).$$
+
+证明的关键是[联合使用两个间隙](Run18Pair.lean)。对两个非负间隙 $d,e$ 和上段割线率 $U$，令 $c=bU$。例外分裂条件推出 $ec(1+cd/2)<1$。[加强的割线估计](Run18Rise.lean)给出中间斜率 $S$ 的限制 $bS^2<9/2$。在 $2bU^2=1$ 处分段，得到[总位移的统一上界](Run18Large.lean)。将此界[用于极大值的必要条件](Run18SharpCut.lean)就得到新半径。
+
+若 $C>\pi/8$，则[显式维数截断](Run18SharpScreen.lean)在 $C\ge1.14$ 时为零。其余情形取 $\lfloor E_\delta\rfloor$，其中 $\delta$ 是 0.23 和方程 $(1.8+8/\pi)\delta^2+2.23\delta=C-\pi/8$ 的正根中较小者。[序列判据](Run18SharpInputs.lean)把改进传递到[共同最小正层数及最小加法常数](Run18SharpTransfer.lean)。共 15 个模块和 [35 条声明](SharpBounds18.tsv)，可用 `lake build SharpBounds18` 和 `lake env lean SharpBounds18Audit.lean` 复核。
+
 ## 任意给定序列的共同最小停止层数
 
 给定 $a_n>1$、$h_n\in\mathbb R$，若所有 $n>D$ 都满足[初等充分判据](Run18AllInputs.lean)，则[同时分类定理](Run18Sequence.lean)给出适用于全部正整数维数的首次完整正层数、永久完整的最小正层数，以及使带标签的极大值解数始终不超过 $n+K$ 的最小非负整数 $K$。

@@ -472,3 +472,12 @@ roots = [
   "Run18Envelope", "Run18Family", "Run18Joint", "Run18Simul", "Run18Budget",
   "Run18Quadratic", "Run18Screen", "Run18Sequence", "Sequence18Audit"
 ]
+
+[[lean_lib]]
+name = "SharpBounds18"
+roots = [
+  "Run18Rise", "Run18Pair", "Run18Small", "Run18SharpFactor", "Run18SharpCost",
+  "Run18SharpSave", "Run18Middle", "Run18Large", "Run18SharpCut", "Run18SharpLaw",
+  "Run18SharpFinal", "Run18SharpScreen", "Run18SharpTail", "Run18SharpTransfer", "Run18SharpInputs",
+  "SharpBounds18Audit"
+]

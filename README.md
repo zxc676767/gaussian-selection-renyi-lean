@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A smaller all-dimensional sufficient bound for the maximum
+
+Let $b=\alpha-1>0$ and $0<h<\log n$. If
+$$ b^2\log n\ge 1.14,$$
+then [sharp18_all](Run18SharpFinal.lean) gives precisely the $n$ permutations of the one-large distribution [full18Law](Full18Formula.lean). Both least layer indices are 1. This improves the earlier sufficient constant 2.01. No optimality of 1.14 is asserted.
+
+A second test is $n>E_b$, where
+$$R_b=4/\sqrt\pi+\sqrt\pi/(2b),\qquad E_b=R_b\sqrt{2\pi}\exp(R_b^2/2).$$
+[The comparison before integer rounding](Run18SharpSave.lean) gives $\log E_{\rm old}-\log E_b>1/b+10/\pi$ for the elementary cutoff based on `peak18Radius`. For every $b>0$,
+$$\log E_b=\pi/(8b^2)+2/b-\log b+8/\pi+\log(\pi/\sqrt2)+\log(1+8b/\pi).$$
+
+The key step [couples the two gaps](Run18Pair.lean). For gaps $d,e\ge0$ and upper secant rate $U$, put $c=bU$. The exceptional split implies $ec(1+cd/2)<1$. A [stronger rising secant estimate](Run18Rise.lean) gives $bS^2<9/2$ for the middle slope $S$. Splitting at $2bU^2=1$ yields [one bound on the total displacement](Run18Large.lean). [Applying it at a maximizing law](Run18SharpCut.lean) leads to the new radius.
+
+For $C>\pi/8$, the [explicit dimension cutoff](Run18SharpScreen.lean) is now zero for $C\ge1.14$. Otherwise use $\lfloor E_\delta\rfloor$, where $\delta$ is the smaller of 0.23 and the positive root of $(1.8+8/\pi)\delta^2+2.23\delta=C-\pi/8$. [The sequence tests](Run18SharpInputs.lean) transfer this improvement to the [least common depths and optimal count excess](Run18SharpTransfer.lean). Check the [35 declarations](SharpBounds18.tsv) with `lake build SharpBounds18` and `lake env lean SharpBounds18Audit.lean`.
+
 ## Least common depths for a sequence of dimensions
 
 Take any prescribed sequences $a_n>1$ and $h_n\in\mathbb R$. Suppose that the [elementary test](Run18AllInputs.lean) holds for every $n>D$. The [simultaneous theorem](Run18Sequence.lean) determines the first positive layer complete in **every** positive dimension, the least positive layer from which all subsequent layers work in every dimension, and the least integer $K\ge0$ bounding the number of labeled maximizers by $n+K$ everywhere.
