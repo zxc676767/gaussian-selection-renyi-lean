@@ -445,3 +445,10 @@ roots = [
   "Run18Odds", "Run18OddsCut", "Run18OddsLaw", "Run18OddsScale", "Run18OddsLog",
   "Run18OddsFinal", "Run18OddsSeries", "Run18OddsBounds", "Odds18Audit"
 ]
+
+[[lean_lib]]
+name = "Interval18"
+roots = [
+  "Run18Bend", "Run18Interpolation", "Run18GapSystem", "Run18Barrier", "Run18Margin",
+  "Run18Levels", "Run18Applications", "Interval18Audit"
+]

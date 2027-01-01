@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 端点下界无损传递与正水平集
+
+固定 $x,y>0$，记 $K(t)$ 为 [d16Kernel](D16Kernel.lean)。若 $0<r<s\le1$ 且两个端点值均为正，则
+$$K(t)>\min\{K(r),K(s)\}\quad(r<t<s).$$
+[arc18_minimum](Run18Margin.lean) 给出闭区间内的精确最小值。[arc18_peak 和 arc18_level](Run18Levels.lean) 证明该函数在峰值之前严格递增，之后严格递减，峰值可在端点。每个正水平在整个 $(0,1]$ 上至多取到两次。
+
+插值步骤使用纯解析论证。对 $0<c<b<a\le1$，向量 $(a^t-b^t,b^t-c^t)$ 是两端相应向量的线性组合，且[系数和严格大于 1](Run18GapSystem.lean)。对插值误差应用罗尔定理，控制它在三个节点外侧的符号。[arc18_strict](Run18Barrier.lean) 再利用核函数比较中的两个自由系数传递任意正下界。
+
+应用到定理 198 时，[arc18_margin](Run18Margin.lean) 在 $1/8\le t\le1/4$ 上保留归一化检验的全部端点下界 $3.7\cdot10^{-7}$。这条应用仍以实数网格条件 `D17Rounding` 为前提。插值和形状定理本身无需网格。共 7 个模块和 [21 条声明](Interval18.tsv)，可用 `lake build Interval18` 及 `lake env lean Interval18Audit.lean` 复核。
+
 ## 用两个标签的概率比改进维数界
 
 设 $b=a-1>0$。[peak18_all](Run18OddsFinal.lean) 把所有内部熵 $0<h<\log n$ 的统一充分条件改进为

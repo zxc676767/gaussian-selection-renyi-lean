@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Endpoint interpolation with no loss of the lower bound
+
+For fixed $x,y>0$ write $K(t)$ for [d16Kernel](D16Kernel.lean). If $0<r<s\le1$ and both endpoint values are positive, then
+$$K(t)>\min\{K(r),K(s)\}\quad(r<t<s).$$
+[arc18_minimum](Run18Margin.lean) identifies the exact minimum on the closed interval. [arc18_peak and arc18_level](Run18Levels.lean) show strict increase up to one peak and strict decrease afterwards, allowing the peak at an endpoint. Each positive level is attained at most twice on $(0,1]$.
+
+The interpolation step is analytic. For $0<c<b<a\le1$, the vector $(a^t-b^t,b^t-c^t)$ is a linear combination of the analogous vectors at $r$ and $s$ with [coefficient sum strictly greater than one](Run18GapSystem.lean). Rolle's theorem applied to the interpolation error controls its values outside the three nodes. [arc18_strict](Run18Barrier.lean) uses the two free coefficients of the kernel comparison to transfer an arbitrary positive margin.
+
+For Theorem 198, [arc18_margin](Run18Margin.lean) keeps the full endpoint bound $3.7\cdot10^{-7}$ for the normalized test on $1/8\le t\le1/4$. The application **requires** `D17Rounding` on the real grid. The [21 declarations](Interval18.tsv) include this conditional result. The interpolation and shape theorems themselves use no numerical grid. Check with `lake build Interval18` and `lake env lean Interval18Audit.lean`.
+
 ## A sharper dimension bound from two-label odds
 
 Let $b=a-1>0$. [peak18_all](Run18OddsFinal.lean) improves the sufficient condition for exactly $n$ one-heavy maximizers and both stopping depths equal to one, uniformly for $0<h<\log n$, to

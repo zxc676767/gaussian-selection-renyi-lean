@@ -1,0 +1,22 @@
+declaration	module	line	axioms
+Selection.arc18_between	Run18Interpolation.lean	37	Classical.choice, Quot.sound, propext
+Selection.arc18_continuous	Run18Levels.lean	38	Classical.choice, Quot.sound, propext
+Selection.arc18_det	Run18GapSystem.lean	11	Classical.choice, Quot.sound, propext
+Selection.arc18_diff	Run18Interpolation.lean	15	Classical.choice, Quot.sound, propext
+Selection.arc18_exact	Run18Applications.lean	10	Classical.choice, Quot.sound, propext
+Selection.arc18_gaps	Run18GapSystem.lean	45	Classical.choice, Quot.sound, propext
+Selection.arc18_interval	Run18Barrier.lean	40	Classical.choice, Quot.sound, propext
+Selection.arc18_kernel	Run18Barrier.lean	31	Classical.choice, Quot.sound, propext
+Selection.arc18_level	Run18Levels.lean	10	Classical.choice, Quot.sound, propext
+Selection.arc18_margin	Run18Margin.lean	39	Classical.choice, Quot.sound, propext
+Selection.arc18_margin_iff	Run18Margin.lean	29	Classical.choice, Quot.sound, propext
+Selection.arc18_mean	Run18Interpolation.lean	26	Classical.choice, Quot.sound, propext
+Selection.arc18_minimum	Run18Margin.lean	11	Classical.choice, Quot.sound, propext
+Selection.arc18_mvt	Run18Bend.lean	25	Classical.choice, Quot.sound, propext
+Selection.arc18_outside	Run18Bend.lean	33	Classical.choice, Quot.sound, propext
+Selection.arc18_peak	Run18Levels.lean	46	Classical.choice, Quot.sound, propext
+Selection.arc18_slope	Run18Bend.lean	15	Classical.choice, Quot.sound, propext
+Selection.arc18_solve	Run18GapSystem.lean	37	Classical.choice, Quot.sound, propext
+Selection.arc18_strict	Run18Barrier.lean	15	Classical.choice, Quot.sound, propext
+Selection.arc18_total	Run18Interpolation.lean	46	Classical.choice, Quot.sound, propext
+Selection.arc18_unique_peak	Run18Applications.lean	20	Classical.choice, Quot.sound, propext
