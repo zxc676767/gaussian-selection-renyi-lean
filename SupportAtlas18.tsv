@@ -1,0 +1,20 @@
+declaration	module	line	axioms
+Selection.atlas18_bounds	Run18AtlasBase.lean	38	Classical.choice, Quot.sound, propext
+Selection.atlas18_ceiling	Run18AtlasScore.lean	18	Classical.choice, Quot.sound, propext
+Selection.atlas18_density	Run18AtlasBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.atlas18_dichotomy	Run18AtlasSupport.lean	12	Classical.choice, Quot.sound, propext
+Selection.atlas18_exception	Run18AtlasLimit.lean	12	Classical.choice, Quot.sound, propext
+Selection.atlas18_finite_test	Run18AtlasTest.lean	34	Classical.choice, Quot.sound, propext
+Selection.atlas18_first	Run18AtlasReverse.lean	27	Classical.choice, Quot.sound, propext
+Selection.atlas18_greatest	Run18AtlasBase.lean	34	Classical.choice, Quot.sound, propext
+Selection.atlas18_limit	Run18AtlasLimit.lean	33	Classical.choice, Quot.sound, propext
+Selection.atlas18_pair	Run18AtlasPair.lean	10	Classical.choice, Quot.sound, propext
+Selection.atlas18_return	Run18AtlasPair.lean	23	Classical.choice, Quot.sound, propext
+Selection.atlas18_reverse	Run18AtlasReverse.lean	10	Classical.choice, Quot.sound, propext
+Selection.atlas18_score	Run18AtlasScore.lean	23	Classical.choice, Quot.sound, propext
+Selection.atlas18_stable	Run18AtlasStable.lean	17	Classical.choice, Quot.sound, propext
+Selection.atlas18_subset	Run18AtlasBase.lean	25	Classical.choice, Quot.sound, propext
+Selection.atlas18_support	Run18AtlasScore.lean	34	Classical.choice, Quot.sound, propext
+Selection.atlas18_supports	Run18AtlasSupport.lean	41	Classical.choice, Quot.sound, propext
+Selection.atlas18_test	Run18AtlasTest.lean	14	Classical.choice, Quot.sound, propext
+Selection.atlas18_wins	Run18AtlasSupport.lean	25	Classical.choice, Quot.sound, propext

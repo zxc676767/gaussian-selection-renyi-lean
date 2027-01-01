@@ -619,3 +619,10 @@ roots = [
   "Run18DropCompare", "Run18DropThreshold", "Run18DropFirst", "Run18DropUniform", "Run18DropResult",
   "LargestDrop18Audit"
 ]
+
+[[lean_lib]]
+name = "SupportAtlas18"
+roots = [
+  "Run18AtlasScore", "Run18AtlasBase", "Run18AtlasTest", "Run18AtlasSupport", "Run18AtlasStable",
+  "Run18AtlasPair", "Run18AtlasReverse", "Run18AtlasLimit", "SupportAtlas18Audit"
+]

@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## How far the support table has to be computed
+
+Let $b=\alpha-1>0$, $v=\sqrt{z^\dagger/b}$ and let $\varphi$ be the standard normal density. [The explicit cutoff](Run18AtlasBase.lean) in Theorem 39 is $R=1+\lceil v/\varphi(v)\rceil$. The proofs also give the smaller sufficient cutoff $K=\max(1,\lfloor v/\varphi(v)\rfloor)$.
+
+[The least cutoff](Run18AtlasStable.lean) $d$ is the maximum of 1 and the support sizes $r$ of minimizers satisfying $r>\lceil e^h\rceil$ at some entropy $h$ in some dimension. For every $n\ge d$, all winning sizes including ties agree with dimension $d$ through $\log d$. Above that entropy the size set is $\{\lceil e^h\rceil\}$. No smaller positive integer satisfies both assertions for all subsequent dimensions.
+
+* [Test for an exception](Run18AtlasTest.lean). Only $2\le r\le K$ need be considered. It suffices to check dimension $r$ at some $0<h\le\log(r-1)$.
+* [Sharp rate](Run18AtlasLimit.lean). As $b\downarrow0$, the least cutoff satisfies $2b\log d\to z^\dagger$.
+* [Reversals](Run18AtlasReverse.lean). The existence of an ordinary or forced reversal stabilizes at $d$. If one occurs at all, its first dimension is at most $d$.
+
+The test still quantifies over entropy. This batch proves the dimension reduction in Theorem 39. The full ordered enumeration of transition levels, including isolated ties, remains open in Lean.
+
+[19 declarations](SupportAtlas18.tsv) · [audit](SupportAtlas18Audit.lean). Run `lake build SupportAtlas18` and `lake env lean SupportAtlas18Audit.lean`.
+
 ## Theorem 198 · both endpoint inequalities and the diagonal exclusion
 
 [Selection.diagonal17_endpoints and PriceSolution.diagonal17_exclude](Diagonal17Conclusion.lean) close the numerical premise of the diagonal argument. The proof uses three strictly ordered positive masses, support size three, a price solution, the affine power stationarity equation with positive coefficient and the single specified diagonal test. It works for $\alpha>1$ without assuming local minimality. The theorem excludes that combination of hypotheses. It makes no assertion of nonexistence from stationarity alone.

@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 定理 39 的维数截断与最小稳定维数
+
+[截断公式](Run18AtlasBase.lean)核验原稿常数 $R=1+\lceil v/\varphi(v)\rceil$，其中 $v=\sqrt{z^\dagger/\beta}$。更小的 $K=\max(1,\lfloor v/\varphi(v)\rfloor)$ 也足够。
+
+[最小稳定维数](Run18AtlasStable.lean) $d$ 等于 1 与所有超过熵下界 $\lceil e^h\rceil$ 的最优支撑数中的最大值。对每个 $n\ge d$，直至 $\log d$ 的全部最优支撑数集合与 $d$ 维相同，超过这一熵后恰为单元素集 $\{\lceil e^h\rceil\}$。两个要求同时成立的最小正整数恰好是 $d$。
+
+[维数测试](Run18AtlasTest.lean)只需在 $2\le r\le K$ 内判断 $r$ 维的满支撑解是否在某个 $0<h\le\log(r-1)$ 时取到极小值。[精确指数尺度](Run18AtlasLimit.lean)为 $2\beta\log d\to z^\dagger$。[普通与强制下降](Run18AtlasReverse.lean)若存在，首次出现的维数均不超过 $d$。
+
+本批 8 个证明模块、[19 条声明](SupportAtlas18.tsv)及[公理审计](SupportAtlas18Audit.lean)。测试仍有关于熵的存在量词，含孤立并列点的全部转折熵有序枚举尚未完成。
+
 ## 定理 198 的端点、三标签排除与扩大区域均已核验
 
 [最终合并](Diagonal17Conclusion.lean)在 Lean 内构造了整张表的实数误差界。两个端点正性与三标签排除已经解除额外数值前提。排除结论要求三个正质量严格有序、支撑数为三、满足价格解方程以及系数为正的仿射幂驻点关系，推出指定方向的对角检验不能成立。覆盖所有 $\alpha>1$，不需要局部极小假设。
