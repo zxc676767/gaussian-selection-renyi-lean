@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 三个导数积分已有统一的有限求积误差界
+
+[quad17_approx 和 quad17_profile](Quad17Final.lean) 对每一对实数平移量证明了 $10^{-30}$ 的绝对误差界，不依赖网格舍入假设。对角判据所需的三个导数都适用。
+
+将 $[-14,14]$ 分成 28 个单位区间，每段使用同一组 [64 个有理节点和权重](Quad17Data.lean)。Lean 内核通过整数运算确认 0 到 127 次的各阶矩误差不超过 $10^{-40}$。[复平面水平带内的相对下界](Quad17Strip.lean) 排除了分母零点。[柯西估计](Quad17Series.lean) 和[误差传递](Quad17Transfer.lean) 给出每段 $10^{-32}$ 的误差界，[两端尾部](Quad17Tail.lean)合计至多 $3\times10^{-40}$。
+
+每次求积共 1,792 项，仍需包围实际的高斯密度和分布函数值。定理 198 的整张对角表舍入误差尚未完成核验。本批包含 11 个证明模块、[39 条命名声明](ProfileQuadrature17.tsv)和[公理审计](ProfileQuadrature17Audit.lean)，构建目标为 `lake build ProfileQuadrature17`。全量独立重建仍在运行。
+
 ## 论文条目与形式化结果的对应
 
 [任意有限维极大值解集的有限性](Upper17Finite.lean)和[精确停止层数](Upper17Final.lean)已无额外解析前提。[定理 198](D17Reduction.lean) 仍需证明对角检验新表的实数误差界。下文按时间倒序保留各阶段记录。

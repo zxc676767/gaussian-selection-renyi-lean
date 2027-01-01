@@ -7,6 +7,19 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A certified finite quadrature for the three profile derivatives
+
+[quad17_approx and quad17_profile](Quad17Final.lean) prove a uniform absolute error of $10^{-30}$ for every real pair of shifts, with no grid hypothesis. The three derivatives in the diagonal test reduce to evaluations of
+
+$$g(a,b)=\int_{\mathbb R}\varphi(t)
+  \left(t+\frac{\varphi(t)}{\Phi(t)}\right)\Phi(t+a)\Phi(t+b)\,dt.$$
+
+The [fixed sum](Quad17Mesh.lean) uses 28 intervals of length one on $[-14,14]$ and the same 64 [rational nodes and weights](Quad17Data.lean) on each. Lean checks the 128 moment errors for degrees 0 through 127 by integer arithmetic in the kernel, with a bound of $10^{-40}$ each. [The relative lower bound](Quad17Strip.lean) excludes zeros of the CDF on $|\Im z|\le 1$. [Cauchy estimates](Quad17Series.lean) and the [local integration bound](Quad17Transfer.lean) give error at most $10^{-32}$ per interval. [Both infinite tails together](Quad17Tail.lean) cost at most $3\cdot10^{-40}$.
+
+The 1,792 terms still use real density and CDF values. This result certifies the quadrature rule. The table of rounded diagonal test values in Theorem 198 still needs its own proof.
+
+Run `lake build ProfileQuadrature17` for 11 proof modules and [the audit](ProfileQuadrature17Audit.lean). The [index](ProfileQuadrature17.tsv) lists 39 declarations. The full-project rebuild remains in progress.
+
 ## Manuscript cross-check
 
 The [all-dimensional finiteness theorem](Upper17Finite.lean) and [stopping formula](Upper17Final.lean) below are unconditional. [Theorem 198](D17Reduction.lean) still needs real bounds for the diagonal grid. Earlier sections below record the progress at each stage.

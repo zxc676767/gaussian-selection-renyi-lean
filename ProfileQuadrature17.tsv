@@ -1,0 +1,40 @@
+declaration	module	line	axioms
+Selection.quad17_acc	Quad17Exact.lean	22	Classical.choice, Quot.sound, propext
+Selection.quad17_approx	Quad17Final.lean	12	Classical.choice, Quot.sound, propext
+Selection.quad17_base	Quad17Exact.lean	10	Classical.choice, Quot.sound, propext
+Selection.quad17_bound	Quad17Integrand.lean	51	Classical.choice, Quot.sound, propext
+Selection.quad17_coeff	Quad17Series.lean	12	Classical.choice, Quot.sound, propext
+Selection.quad17_cont	Quad17Transfer.lean	29	Classical.choice, Quot.sound, propext
+Selection.quad17_diff	Quad17Integrand.lean	43	Classical.choice, Quot.sound, propext
+Selection.quad17_disk	Quad17Transfer.lean	39	Classical.choice, Quot.sound, propext
+Selection.quad17_error_real	Quad17Exact.lean	37	Classical.choice, Quot.sound, propext
+Selection.quad17_exact	Quad17Exact.lean	53	Classical.choice, Quot.sound, propext
+Selection.quad17_exp	Quad17Integrand.lean	16	Classical.choice, Quot.sound, propext
+Selection.quad17_first	Quad17Tail.lean	24	Classical.choice, Quot.sound, propext
+Selection.quad17_global	Quad17Global.lean	8	Classical.choice, Quot.sound, propext
+Selection.quad17_int_error	Quad17Rule.lean	31	Classical.choice, Quot.sound, propext
+Selection.quad17_int_poly	Quad17Rule.lean	43	Classical.choice, Quot.sound, propext
+Selection.quad17_left	Quad17Tail.lean	34	Classical.choice, Quot.sound, propext
+Selection.quad17_local	Quad17Transfer.lean	50	Classical.choice, Quot.sound, propext
+Selection.quad17_mesh	Quad17Mesh.lean	13	Classical.choice, Quot.sound, propext
+Selection.quad17_mid	Quad17Strip.lean	9	Classical.choice, Quot.sound, propext
+Selection.quad17_moment_eq	Quad17Exact.lean	31	Classical.choice, Quot.sound, propext
+Selection.quad17_moments	Quad17Data.lean	100	propext
+Selection.quad17_ne	Quad17Strip.lean	62	Classical.choice, Quot.sound, propext
+Selection.quad17_omega	Quad17Integrand.lean	8	Classical.choice, Quot.sound, propext
+Selection.quad17_pair	Quad17Strip.lean	25	Classical.choice, Quot.sound, propext
+Selection.quad17_pdf	Quad17Tail.lean	9	Classical.choice, Quot.sound, propext
+Selection.quad17_poly_error	Quad17Rule.lean	60	Classical.choice, Quot.sound, propext
+Selection.quad17_profile	Quad17Final.lean	15	Classical.choice, Quot.sound, propext
+Selection.quad17_real	Quad17Integrand.lean	37	Classical.choice, Quot.sound, propext
+Selection.quad17_series	Quad17Series.lean	25	Classical.choice, Quot.sound, propext
+Selection.quad17_sites	Quad17Data.lean	97	propext
+Selection.quad17_sites_real	Quad17Exact.lean	12	Classical.choice, Quot.sound, propext
+Selection.quad17_small	Quad17Integrand.lean	21	Classical.choice, Quot.sound, propext
+Selection.quad17_strip	Quad17Strip.lean	39	Classical.choice, Quot.sound, propext
+Selection.quad17_sum_error	Quad17Rule.lean	21	Classical.choice, Quot.sound, propext
+Selection.quad17_sum_poly	Quad17Rule.lean	53	Classical.choice, Quot.sound, propext
+Selection.quad17_tails	Quad17Tail.lean	44	Classical.choice, Quot.sound, propext
+Selection.quad17_taylor	Quad17Series.lean	43	Classical.choice, Quot.sound, propext
+Selection.quad17_transfer	Quad17Transfer.lean	10	Classical.choice, Quot.sound, propext
+Selection.quad17_value	Quad17Strip.lean	20	Classical.choice, Quot.sound, propext

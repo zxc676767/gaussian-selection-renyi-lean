@@ -274,3 +274,11 @@ name = "FaceExclusions17"
 roots = [
   "Paper17Faces", "FaceExclusions17Audit"
 ]
+
+[[lean_lib]]
+name = "ProfileQuadrature17"
+roots = [
+  "Quad17Data", "Quad17Series", "Quad17Rule", "Quad17Exact", "Quad17Strip",
+  "Quad17Integrand", "Quad17Transfer", "Quad17Mesh", "Quad17Tail", "Quad17Global",
+  "Quad17Final", "ProfileQuadrature17Audit"
+]
