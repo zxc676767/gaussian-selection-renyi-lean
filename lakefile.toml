@@ -672,3 +672,11 @@ roots = [
   "Run18ValleyExact", "Run18ValleyLevel", "Run18ValleyContact", "Run18ValleyGate", "Run18ValleyIntegral",
   "Run18ValleyScalar", "Run18ValleyUniform", "InversionArea18Audit"
 ]
+
+[[lean_lib]]
+name = "MaximumRay18"
+roots = [
+  "Run18RayLaw", "Run18RayLead", "Run18RayMove", "Run18RayOrder", "Run18RayPrice",
+  "Run18RaySlope", "Run18RayWitness", "Run18RayBounds", "Run18RayExact", "Run18RayLower",
+  "Run18RayLimit", "MaximumRay18Audit"
+]

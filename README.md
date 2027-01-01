@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The all-entropy threshold for maxima
+
+For $n\ge3$ let $Q$ have one large coordinate and $n-1$ equal smaller coordinates. [The phase theorem](Run18RayLimit.lean) gives an order $\tau_n>1$ such that $Q$ is optimal at every interior entropy level exactly for $\alpha\ge\tau_n$. This includes the critical order. [Above it](Run18RayExact.lean), every maximizer belongs to that orbit, the labeled count is exactly $n$, and both least stopping layers are 1. At entropy 0 and $\log n$, the constraints alone determine the sorted law.
+
+[Monotonicity](Run18RayMove.lean) follows by holding width fixed, increasing the order and applying the exchange theorem to the leading mass. [Closedness](Run18RayOrder.lean) follows by comparing power sums of fixed laws. A [strict lower bound](Run18RayLower.lean) comes from any full one-leader test law with masses $x>y>0$ and offset gap $g$. Set $L=\log(x/y)$ and $D=gJ'(v)/y$, with $v$ the offset at the smaller mass. Strict log concavity gives $D>L$. A [necessary condition](Run18RaySlope.lean) for local optimality gives $\alpha-1\ge(D-L)/(DL)$. The same prices work at every order after changing the two affine coefficients.
+
+[Dimension bounds](Run18RayBounds.lean) give $\tau_3=2-4/(3\sqrt3)$ and $\tau_n\le1.23$ for $n\ge4$. The estimate $\tau_n\le1+\sqrt{0.92/\log n}$ implies convergence to one. The precise scaled limit in Theorem 17 and the classification of critical ties remain open in this formalization.
+
+[33 declarations](MaximumRay18.tsv) · [audit](MaximumRay18Audit.lean). Run `lake build MaximumRay18` and `lake env lean MaximumRay18Audit.lean`.
+
 ## Integral formula for the common reversal threshold
 
 For a continuous cut $f$ on $[0,W]$ let $A_f(t)$ be the area of pairs $0\le x<y\le W$ with $f(y)<t$ and $f(y)\le f(x)$. [Positivity](Run18ValleyExact.lean) is equivalent to existence of a single such pair. In the equality case, either the curve is constant between the points, or a strict inversion ends below $t$. [Measurability](Run18ValleyIntegral.lean) only uses continuity on the stated interval.

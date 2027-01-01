@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 各维数下极大值的全熵门槛
+
+对 $n\ge3$，[定理 17 的阶数部分](Run18RayLimit.lean)给出 $\tau_n>1$，一个大质量和 $n-1$ 个等小质量组成的 $Q$ 在全部内部熵水平最优，当且仅当 $\alpha\ge\tau_n$。在[严格高于门槛](Run18RayExact.lean)时，所有极大解都是它的排列，标号解恰有 $n$ 个，首次和永久停止层均为 1。临界阶数处保留并列的可能。
+
+[正下界](Run18RayLower.lean)使用任意一个固定的 $Q$。在两种质量为 $x>y$、对应偏移量之差为 $g$、小质量偏移量为 $v$ 时，令 $L=\log(x/y)$、$D=gJ'(v)/y$，则 $D>L$ 且 $\tau_n-1\ge(D-L)/(DL)$。[维数界](Run18RayBounds.lean)给出 $\tau_3=2-4/(3\sqrt3)$，$n\ge4$ 时 $\tau_n\le1.23$。还证明了 $\tau_n\to1$。以 $K_n$ 缩放后的极限常数仍待核验。新增 11 个模块、[33 条声明](MaximumRay18.tsv)及[审计入口](MaximumRay18Audit.lean)。
+
 ## 用面积计算统一支撑下降门槛
 
 连续曲线 $f$ 上，取 $0\le x<y\le W$、$f(y)<t$、$f(y)\le f(x)$ 的点对面积 $A_f(t)$。[正面积判据](Run18ValleyExact.lean)与存在一对这样的点等价。两个高度相等时，中间或者整段为常值，或者能找到严格下降的点对。
