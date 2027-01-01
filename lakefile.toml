@@ -626,3 +626,11 @@ roots = [
   "Run18AtlasScore", "Run18AtlasBase", "Run18AtlasTest", "Run18AtlasSupport", "Run18AtlasStable",
   "Run18AtlasPair", "Run18AtlasReverse", "Run18AtlasLimit", "SupportAtlas18Audit"
 ]
+
+[[lean_lib]]
+name = "ReversalTransfer18"
+roots = [
+  "Run18RelayCross", "Run18RelayEnds", "Run18RelayMark", "Run18RelayChain", "Run18RelaySplit",
+  "Run18RelayRise", "Run18RelayStep", "Run18RelayInduction", "Run18RelayPeak", "Run18RelayEquivalence",
+  "ReversalTransfer18Audit"
+]

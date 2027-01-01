@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 引理 67 的对照与命题 68 的递推判据
+
+复核发现[引理 67](Orbit12Transfer.lean)已在 [Grid15 清单](Grid15.tsv)中，旧维数在代码里记为 $n$。证明包括新增满支撑解与均匀解并列的情形。[跨多维传递](Run18RelayChain.lean)可以记录见证强制下降的均匀端点。
+
+[单步充要判据](Run18RelayEquivalence.lean)使用包含偏移量 1 的阶数。假设旧维数已有普通及强制下降规则，强制下降可由均匀端点见证，旧门槛 $b$ 位于所测开区间 $(1,c)$ 内，新增分界曲线 $F$ 的端点高度 $e$ 低于 $b$。则新维数两种下降规则同时成立，当且仅当曲线每次取到低于 $e$ 的值时均严格高于此前所有值，且某处严格超过 $b$。后一项的必要性来自旧门槛上的[最后一条分界曲线判据](Run18RelaySplit.lean)。
+
+[有限区间归纳](Run18RelayInduction.lean)及[单个候选分布的充分检验](Run18RelayPeak.lean)已通过。本批 10 个模块、[24 条声明](ReversalTransfer18.tsv)及[审计入口](ReversalTransfer18Audit.lean)。命题 68 所用低维初始结论和数值输入仍需独立证明。
+
 ## 定理 39 的维数截断与最小稳定维数
 
 [截断公式](Run18AtlasBase.lean)核验原稿常数 $R=1+\lceil v/\varphi(v)\rceil$，其中 $v=\sqrt{z^\dagger/\beta}$。更小的 $K=\max(1,\lfloor v/\varphi(v)\rfloor)$ 也足够。

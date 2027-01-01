@@ -1,0 +1,25 @@
+declaration	module	line	axioms
+Selection.Relay18Mark.chain	Run18RelayChain.lean	15	Classical.choice, Quot.sound, propext
+Selection.Relay18Mark.jump	Run18RelayMark.lean	18	Classical.choice, Quot.sound, propext
+Selection.Relay18Mark.transfer	Run18RelayMark.lean	26	Classical.choice, Quot.sound, propext
+Selection.Relay18Rise.lower	Run18RelayRise.lean	20	Classical.choice, Quot.sound, propext
+Selection.Relay18Rule.iff_test	Run18RelayEquivalence.lean	35	Classical.choice, Quot.sound, propext
+Selection.Relay18Rule.next_mark	Run18RelayStep.lean	31	Classical.choice, Quot.sound, propext
+Selection.Relay18Rule.step	Run18RelayStep.lean	41	Classical.choice, Quot.sound, propext
+Selection.Relay18Signs.test	Run18RelayEquivalence.lean	23	Classical.choice, Quot.sound, propext
+Selection.Relay18Test.peak	Run18RelayStep.lean	23	Classical.choice, Quot.sound, propext
+Selection.relay18_above	Run18RelayEnds.lean	19	Classical.choice, Quot.sound, propext
+Selection.relay18_chain	Run18RelayChain.lean	33	Classical.choice, Quot.sound, propext
+Selection.relay18_cross	Run18RelayCross.lean	18	Classical.choice, Quot.sound, propext
+Selection.relay18_from_last	Run18RelayCross.lean	29	Classical.choice, Quot.sound, propext
+Selection.relay18_induct	Run18RelayInduction.lean	13	Classical.choice, Quot.sound, propext
+Selection.relay18_interval	Run18RelayInduction.lean	30	Classical.choice, Quot.sound, propext
+Selection.relay18_last	Run18RelaySplit.lean	41	Classical.choice, Quot.sound, propext
+Selection.relay18_necessary	Run18RelayRise.lean	41	Classical.choice, Quot.sound, propext
+Selection.relay18_only	Run18RelayEnds.lean	29	Classical.choice, Quot.sound, propext
+Selection.relay18_peak	Run18RelayPeak.lean	14	Classical.choice, Quot.sound, propext
+Selection.relay18_peak_necessary	Run18RelayEquivalence.lean	17	Classical.choice, Quot.sound, propext
+Selection.relay18_reduce	Run18RelaySplit.lean	30	Classical.choice, Quot.sound, propext
+Selection.relay18_rise_iff	Run18RelayRise.lean	31	Classical.choice, Quot.sound, propext
+Selection.relay18_split	Run18RelaySplit.lean	14	Classical.choice, Quot.sound, propext
+Selection.relay18_width	Run18RelayEnds.lean	14	Classical.choice, Quot.sound, propext

@@ -7,6 +7,19 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## When one more label can cause a reversal
+
+[The transfer lemma](Orbit12Transfer.lean) already proves Lemma 67, including a tie between a uniform law and a new law of full support. The old dimension is called $n$ in Lean. [Iteration](Run18RelayChain.lean) now keeps track of which uniform endpoint witnesses the reversal after any number of extensions satisfying the strict endpoint comparisons.
+
+[The one-step equivalence](Run18RelayEquivalence.lean) strengthens the induction in Proposition 68. The vertical coordinate is the order $\alpha$, including the shift by one. Write $b$ for the old threshold, $c$ for the ceiling, $F$ for the last cut in dimension $n+1$ and $e=F(w_n)$. Assume $1<b<c$, $e<b$ and the old reversal rule with its uniform witnesses. The two new signs on $(1,c)$, ordinary reversal iff $e\le\alpha$ and forced reversal iff $e<\alpha$, hold together exactly when
+
+1. $F(u)<F(v)$ whenever $0\le u<v\le w_n$ and $F(v)<e$.
+2. $F(u)>b$ at some $u\le w_n$ in the domain.
+
+In particular the strict peak condition is necessary under these hypotheses. At order $b$ a new forced reversal cannot come from the old dimension. [The last-cut reduction](Run18RelaySplit.lean) then supplies the strict peak.
+
+[Interval induction](Run18RelayInduction.lean) · [one feasible competitor as a peak certificate](Run18RelayPeak.lean) · [24 declarations](ReversalTransfer18.tsv) · [audit](ReversalTransfer18Audit.lean). These results require the displayed inputs. The low-dimensional initialization and the numerical hypotheses of the manuscript have not all been verified. Run `lake build ReversalTransfer18` and `lake env lean ReversalTransfer18Audit.lean`.
+
 ## How far the support table has to be computed
 
 Let $b=\alpha-1>0$, $v=\sqrt{z^\dagger/b}$ and let $\varphi$ be the standard normal density. [The explicit cutoff](Run18AtlasBase.lean) in Theorem 39 is $R=1+\lceil v/\varphi(v)\rceil$. The proofs also give the smaller sufficient cutoff $K=\max(1,\lfloor v/\varphi(v)\rfloor)$.
