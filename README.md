@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A larger domain and a stronger conditional margin for Theorem 198
+
+For the present 23-by-23 interpolation stencils, [cell18_optimal](Run18CellSharp.lean) gives an exact geometric criterion. Given $A>1/64$ and $B\ge 2$, the whole region $x,y>0$, $x\le A$, $x+y\le B$ can be covered precisely when
+$$A\le371/192,\qquad B\le385/96.$$
+This concerns stencil coverage. No failure of positivity outside this domain is asserted. The proof chooses the smaller admissible center at ties.
+
+Conditional on the same two real grid enclosures `D17Rounding`, [cell18_region](Run18CellRegion.lean) proves on this enlarged region for every $1/8\le t\le1/4$ that
+$$K(x,y,t)>2.3\cdot10^{-6}\,[xy(x+y)]^2.$$
+The bound applies also to every covered positive pair. At the two endpoint orders the real part of the analytic continuation of the quotient exceeds the same margin on every covered real point, even on ties. The quotient itself is used only away from the tie lines. [Paired knots](Run18CellProduct.lean) and [new weights](Run18CellWeights.lean) reduce the one-dimensional remainder to $9.12\cdot10^{-8}$.
+
+The [34 checked theorems](CellBounds18.tsv) include both the unconditional geometric statements and the conditional two-dimensional estimate. The remaining table and product checks are separate. Run `lake build CellBounds18` and `lake env lean CellBounds18Audit.lean`.
+
 ## A dimension test below one for the maximum
 
 For $b=\alpha-1>0$ and $0<h<\log n$, [poly18_all](Run18PolyFinal.lean) proves that

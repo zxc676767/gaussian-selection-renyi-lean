@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 定理 198 的扩大区域与更强条件下界
+
+[网格覆盖的充要条件](Run18CellSharp.lean)已无条件通过。采用现有 $23\times23$ 插值模板，给定 $A>1/64$、$B\ge2$，整个区域 $x,y>0$、$x\le A$、$x+y\le B$ 可以覆盖，当且仅当
+$$A\le371/192,\qquad B\le385/96.$$
+上限刻画这些模板的覆盖能力。未由此推断外部函数会变号。两个可用中心并列时，证明选取编号较小者。
+
+保留两端实数网格的包围前提 `D17Rounding`，[cell18_region](Run18CellRegion.lean) 在扩大的区域上对所有 $1/8\le t\le1/4$ 证明
+$$K(x,y,t)>2.3\cdot10^{-6}\,[xy(x+y)]^2.$$
+该下界对每个被覆盖的正坐标点也成立。两个端点阶数下，归一化商的解析延拓在被覆盖的实点上实部大于 $2.3\times10^{-6}$，包括重合线上的实点。原商只在分母非零处使用。[配对节点](Run18CellProduct.lean)和[改进权重](Run18CellWeights.lean)将单次插值余项上界降到 $9.12\times10^{-8}$。
+
+[本批 34 条定理](CellBounds18.tsv)含无条件的覆盖结论和带前提的二维估计。样值与点积的完整合并另行核验。可执行 `lake build CellBounds18` 和 `lake env lean CellBounds18Audit.lean` 复核。
+
 ## 充分常数降至 0.92，改进维数截断的次项
 
 令 $b=\alpha-1>0$，$0<h<\log n$。[poly18_all](Run18PolyFinal.lean) 给出新的充分判据

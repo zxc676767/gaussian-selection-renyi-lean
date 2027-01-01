@@ -489,3 +489,11 @@ roots = [
   "Run18PolyBound", "Run18PolyCut", "Run18PolyLaw", "Run18PolyFinal", "Run18PolySeries",
   "Run18PolyWindow", "FifthBounds18Audit"
 ]
+
+[[lean_lib]]
+name = "CellBounds18"
+roots = [
+  "Run18CellCover", "Run18CellNodes", "Run18CellProduct", "Run18CellWeights", "Run18CellLagrange",
+  "Run18CellSlice", "Run18CellDisk", "Run18CellSharp", "Run18CellExtension", "Run18CellRegion",
+  "CellBounds18Audit"
+]
