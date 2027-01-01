@@ -251,3 +251,11 @@ roots = [
   "D17Table5", "D17Rows", "D17Control", "D17Positive", "D17Reduction",
   "DiagonalGrid17Audit"
 ]
+
+[[lean_lib]]
+name = "UpperAngles17"
+roots = [
+  "Upper17Chart", "Upper17Branch", "Upper17Edge", "Upper17Angle", "Upper17Gap",
+  "Upper17Stop", "Upper17Region", "Upper17Rank", "Upper17Cross", "Upper17Model",
+  "Upper17Project", "Upper17Extend", "Upper17Rigidity", "UpperAngles17Audit"
+]

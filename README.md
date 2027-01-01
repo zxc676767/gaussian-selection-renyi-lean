@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## Finite maximizer sets and an explicit stopping criterion
+
+For $1<\alpha$ and $0<h<\log n$, remove the redundant angular coordinate on two-level rows. On each remaining row, take distances between distinct winning angles. Define $\Delta$ as the infimum of the union of those distances and $\{2\}$. [upper17_finite_iff and upper17_explicit](Upper17Stop.lean) prove that the maximizers, including all label permutations, form a finite set exactly when $\Delta>0$. A certified same-row separation $\delta>0$ suffices for exact recovery on every mesh with $d\ge\lceil 2/\delta\rceil$. This criterion still depends on separation information.
+
+[The first mesh suffices](Upper17Region.lean) if $n\le 2$, $\alpha\ge 2-4/(3\sqrt3)$, $n\ne3$ and $\alpha\ge1.23$ together, or in the specified high-entropy windows. [Upper17Rank](Upper17Rank.lean) adds $n>N(U(\alpha-1))$ and gives an elementary upper bound for that cutoff. [Entropy endpoints](Upper17Edge.lean) are finite separately.
+
+[upper17_rigidity](Upper17Rigidity.lean) proves a conditional result. Assuming continuity, real analyticity and a nonvanishing radial derivative as in [Upper17Smooth](Upper17Extend.lean), an infinite row forces $n=3$ and all three multiplicities to equal one. The proof uses analytic continuation past both ties. This batch does not establish these assumptions for every Gaussian row or settle the remaining three-label case.
+
+Run `lake build UpperAngles17`. The [index](UpperAngles17.tsv) and [audit](UpperAngles17Audit.lean) cover 40 statements in 13 proof modules.
+
 ## Theorem 198 now reduces to real enclosures at 20,539 grid sites
 
 **Partial proof.** Put $V=xy(x+y)$ and $Z_t=\mathtt{d16Kernel}(x,y,t)/V^2$ off the three tie lines. For both $t=1/8$ and $t=1/4$, [d17_analytic](D17Analytic.lean) proves the bounded complex extension used for interpolation. The new argument includes [a Gaussian second moment](D17Moment.lean), [the real derivative formula for signed gaps](D17Trace.lean) and [complex norm estimates](D17Bound.lean). These results have no grid accuracy assumption.

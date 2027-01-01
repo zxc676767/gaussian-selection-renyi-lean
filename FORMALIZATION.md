@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 极大值解集的有限性和停止层数
+
+对 $\alpha>1$、$0<h<\log n$，去掉二值行中重复的角度表示。取每个三值行内不同获胜角度的距离，合并各行的这些距离，再加入常数 2，记下确界为 $\Delta$。[upper17_finite_iff、upper17_explicit](Upper17Stop.lean) 证明，含全部置换的极大值解集有限当且仅当 $\Delta>0$。若已证同行间距至少为 $\delta>0$，则每个 $d\ge\lceil2/\delta\rceil$ 的网格都取全解集。一般情形仍需确定间距。
+
+[第一层即可取全](Upper17Region.lean)的范围包括 $n\le2$、$\alpha\ge2-4/(3\sqrt3)$、$n\ne3$ 且 $\alpha\ge1.23$，以及文中给出的高熵窗口。另有[大维数条件](Upper17Rank.lean) $n>N(U(\alpha-1))$ 和相应的初等上界。[熵端点](Upper17Edge.lean)另证有限。
+
+[upper17_rigidity](Upper17Rigidity.lean) 在 [Upper17Smooth](Upper17Extend.lean) 指定的连续性、实解析性和径向偏导非零条件下证明，若一行含无穷多个获胜角度，则 $n=3$，三个重数均为 1。证明将等值曲线延拓过两处重合点。这一批尚未证明所有高斯行的上述条件，也没有排除三维余案。
+
+运行 `lake build UpperAngles17`。[索引](UpperAngles17.tsv)和[审计](UpperAngles17Audit.lean)涵盖 13 个证明模块、40 个声明。
+
 ## 定理 198 已归约到 20,539 个网格点上的实数误差界
 
 取 $V=xy(x+y)$。离开三条重合直线时，$Z_t=\mathtt{d16Kernel}(x,y,t)/V^2$。[d17_analytic](D17Analytic.lean) 已无条件证明 $t=1/8,1/4$ 插值所需的有界复解析延拓，包括[高斯二阶矩](D17Moment.lean)、[带符号间隙的导数公式](D17Trace.lean)和[复数模长界](D17Bound.lean)。
