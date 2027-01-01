@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. The diagonal argument below is partial.
 
+## A dimension test below one for the maximum
+
+For $b=\alpha-1>0$ and $0<h<\log n$, [poly18_all](Run18PolyFinal.lean) proves that
+$$ b^2\log n\ge 0.92$$
+suffices for the maximizers to be exactly the $n$ permutations of the one-large law. The first complete and permanent stopping depths are both 1. This improves 1.14. Optimality of 0.92 is open here.
+
+For $0<b\le0.23$, put $f=2/\sqrt\pi$, $R=f+1/(bf)+4bf^3/3$, $E=R\sqrt{2\pi}\exp(R^2/2)$. The [direct test](Run18PolyLaw.lean) is $n>E$. The [exact expansion](Run18PolySeries.lean) implies
+$$0<\log E-\left(\frac{\pi}{8b^2}+\frac{1}{b}-\log b+C_0\right)<4.5b,\qquad C_0=11f^2/6+\log(\sqrt{2\pi}/f).$$
+The coefficient of $1/b$ in this sufficient threshold has fallen from 2 to 1. This expansion describes the sufficient test. It does not determine the true transition. The [varying-order criterion](Run18PolyWindow.lean) allows the two tests to alternate within one sequence.
+
+The proof combines the [fifth-order exponential estimate](Run18PolyFifth.lean) with a [quadratic displacement bound](Run18PolyTransit.lean). The same bound handles a zero gap. The [scaled middle interval](Run18PolyScale.lean) has matching endpoint bounds. See [30 checked statements](FifthBounds18.tsv). To reproduce this batch run `lake build FifthBounds18` and `lake env lean FifthBounds18Audit.lean`.
+
 ## A bound for actual normal CDF samples
 
 [Selection.sample18_real](Sample18Real.lean) applies to $0\le i<64$ and signed integers $c$ satisfying

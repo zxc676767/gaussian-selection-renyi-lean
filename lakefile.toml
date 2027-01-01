@@ -481,3 +481,11 @@ roots = [
   "Run18SharpFinal", "Run18SharpScreen", "Run18SharpTail", "Run18SharpTransfer", "Run18SharpInputs",
   "SharpBounds18Audit"
 ]
+
+[[lean_lib]]
+name = "FifthBounds18"
+roots = [
+  "Run18PolyFifth", "Run18PolyFloor", "Run18PolyCost", "Run18PolyTransit", "Run18PolyScale",
+  "Run18PolyBound", "Run18PolyCut", "Run18PolyLaw", "Run18PolyFinal", "Run18PolySeries",
+  "Run18PolyWindow", "FifthBounds18Audit"
+]

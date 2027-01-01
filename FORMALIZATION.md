@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 充分常数降至 0.92，改进维数截断的次项
+
+令 $b=\alpha-1>0$，$0<h<\log n$。[poly18_all](Run18PolyFinal.lean) 给出新的充分判据
+$$b^2\log n\ge 0.92.$$
+在这个范围内，极大值分布恰为一大其余相等分布的 $n$ 种排列，首次完整层和永久停止层的最小值均为 1。旧充分常数为 1.14，尚未证明 0.92 最优。
+
+当 $0<b\le0.23$ 时，另令 $f=2/\sqrt\pi$，$R=f+1/(bf)+4bf^3/3$，$E=R\sqrt{2\pi}\exp(R^2/2)$。[直接判据](Run18PolyLaw.lean)为 $n>E$。[精确展开与余项](Run18PolySeries.lean)给出
+$$0<\log E-\left(\frac{\pi}{8b^2}+\frac{1}{b}-\log b+C_0\right)<4.5b,\qquad C_0=11f^2/6+\log(\sqrt{2\pi}/f).$$
+这将充分截断对数的 $1/b$ 项系数从 2 降到 1。实际相变维数的次项仍待确定。[阶数序列判据](Run18PolyWindow.lean)允许上述两类充分条件交替使用。
+
+证明以[五次展开](Run18PolyFifth.lean)和[联合位移的二次上界](Run18PolyTransit.lean)处理两个间隙，包含零间隙。[中间区间的缩放比较](Run18PolyScale.lean)在两端有相同上界。本批 [30 条定理](FifthBounds18.tsv)可通过 `lake build FifthBounds18` 及 `lake env lean FifthBounds18Audit.lean` 复核。
+
 ## 定理 198 的实数样值误差界
 
 对 $i=0,\ldots,63$，取整数 $c$，假设 $4\nmid c$、$|c|\le3552$，且 $|c|<1664$ 或 $2592\le |c|$。令 $x_i$ 为经核验的求积节点，$m$ 为查表并按符号对称处理后的非负整数。[sample18_real](Sample18Real.lean) 无条件给出
