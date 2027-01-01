@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 极小分布的整数编号
+
+[Fill15Keys](Fill15Keys.lean) 将正编号解释为支撑数。对应分布为均匀分布或只有一个较大的正概率。零号专供首个可行支撑数 $B=\lceil e^h\rceil$ 上只有一个较小正概率的另一种分布。它只有在 $B\ge3$、$h<\log B$ 且支撑数 B 获胜时才有可能出现。
+
+[Fill15Orbits](Fill15Orbits.lean) 给出编号个数上界。[Fill15Canon](Fill15Canon.lean) 证明不同编号不能靠坐标置换互相得到，并在网格的两项输入下证明每个极小分布有唯一编号。置换本身可以不唯一。
+
+[第 105–109 行](Tile15Part21.lean) 使已合并节点达到 19,909 个。执行 `lake build OrbitCodes15` 可核查 9 个模块和 [200 条声明](OrbitCodes15.tsv)。
+
 ## 复解析延拓证明完成
 
 [Selection.mid15_analytic](Mid15Closed.lean) 已无条件证明 `Node12Analytic`。在 [Gauss15Zone](Gauss15Zone.lean) 上，记 c 为 a、b、b−a 三个虚部的平方和除以六。复概率模长严格大于实部参数给出的概率乘 exp(c) 再除以 12。由此得到两条相邻复边权模长之和严格小于复概率模长的 320 倍。

@@ -197,3 +197,10 @@ roots = [
   "Tile12Check100", "Tile12Check101", "Tile12Check102", "Tile12Check103", "Tile12Check104",
   "Tile15Part20", "Continuation15Audit"
 ]
+
+[[lean_lib]]
+name = "OrbitCodes15"
+roots = [
+  "Fill15Keys", "Fill15Orbits", "Fill15Canon", "Tile12Check105", "Tile12Check106",
+  "Tile12Check107", "Tile12Check108", "Tile12Check109", "Tile15Part21", "OrbitCodes15Audit"
+]

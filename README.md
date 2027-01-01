@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. The analytic inputs have not all been formalized.
 
+## An integer code for each minimizing orbit
+
+[Fill15Keys](Fill15Keys.lean) decodes a positive index as a support size with either a uniform law or a single larger probability. Index zero is reserved for a single smaller probability at the first admissible support $B=\lceil e^h\rceil$. This extra index requires $B\ge 3$ and $h<\log B$. It can occur only if $B$ wins the endpoint comparison.
+
+[Fill15Orbits](Fill15Orbits.lean) bounds the number of codes for $h>0$ by the number of integers from $B$ to $\min(n,\mathrm{band15Cap}(\alpha,h))$ inclusive, plus at most one extra index under the conditions above. [Fill15Canon](Fill15Canon.lean) proves the codes distinguish permutation orbits and gives a unique-code criterion under the two grid inputs.
+
+[Rows 105–109](Tile15Part21.lean) bring the total to **19,909 sites**. Run `lake build OrbitCodes15` for nine modules and [200 declarations](OrbitCodes15.tsv).
+
 ## The complex continuation is proved
 
 [Selection.mid15_analytic](Mid15Closed.lean) proves `Node12Analytic` without any additional hypotheses. On [Gauss15Zone](Gauss15Zone.lean), set $c=((\Im a)^2+(\Im b)^2+(\Im(b-a))^2)/6$. The proof gives
