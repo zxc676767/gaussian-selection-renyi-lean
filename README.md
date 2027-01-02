@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Uniform tail mass, including growing alphabets
+
+Let $s=1-p_j$ after deleting a largest atom of a law on $n$ labels, and let $h$ be its Rényi entropy of order $1+\beta>1$. Write $\delta=1-e^{-\beta h}$. A [tangent bound at $\rho/n$](Run18TailMassRadius.lean) and [comparison with $h$](Run18TailMassNormalize.lean) give, for positive radius and denominators,
+
+$$\frac{\delta/\rho-\beta(\rho/n)^\beta}{1+\beta-(\rho/n)^\beta}\le\frac{s}{\rho}\le\frac{\delta/\rho}{1-h^\beta}.$$
+
+For the critical radius of Theorem 29, $\beta\to0^+$ and $M\to m>0$ imply [uniform convergence](Run18TailMassUniform.lean) of $s/\rho$ to $m$ over all feasible laws whenever $\beta\log n\to0$. The alphabet may grow and zero probabilities are allowed. In fixed dimension the [scaled tails have converging subsequences](Run18TailMassResult.lean) and every limit is nonnegative with sum $m$. These conclusions concern feasibility. The limiting objective comparison for optimizing Gaussian laws requires additional estimates.
+
+[30 declarations](TailMass18.tsv) · [audit](TailMass18Audit.lean). Run `lake build TailMass18` and `lake env lean TailMass18Audit.lean`.
+
 ## Entropy scaling in the critical window
 
 Use the [center and radius](Run18CenterLawBase.lean) of Theorem 29, with $\rho=e^{-k_0}$, $D=1+\beta-\rho^\beta$ and $M=(1-e^{-\beta h})/(D\rho)$. Along any filter with $\beta\to0^+$, for $m>0$ the following [two conditions are equivalent](Run18CenterLawConverse.lean).

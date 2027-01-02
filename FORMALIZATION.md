@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 允许维数增长的尾部总质量一致极限
+
+从 $n$ 个标签的概率向量中删去任一最大坐标，记 $s=1-p_j$，阶数为 $1+\beta>1$ 的 Rényi 熵为 $h$，$\delta=1-e^{-\beta h}$。[在 $\rho/n$ 处取切线](Run18TailMassRadius.lean)，并[用熵控制每个尾部坐标](Run18TailMassNormalize.lean)，在半径与两分母均为正时得到
+
+$$\frac{\delta/\rho-\beta(\rho/n)^\beta}{1+\beta-(\rho/n)^\beta}\le\frac{s}{\rho}\le\frac{\delta/\rho}{1-h^\beta}.$$
+
+对定理 29 的临界半径，若 $\beta\to0^+$、$M\to m>0$ 且 $\beta\log n\to0$，则 $s/\rho$ 在所有可行分布上[一致趋于 $m$](Run18TailMassUniform.lean)。维数可以增长，允许坐标为零。固定维数下，[缩放尾部存在收敛子列](Run18TailMassResult.lean)，任意极限点非负且总质量恰为 $m$。这些结论描述可行集，高斯目标的极值传递仍需进一步估计。
+
+新增 12 个模块、[30 条声明](TailMass18.tsv)及[审计入口](TailMass18Audit.lean)。
+
 ## 临界窗口的熵尺度
 
 采用定理 29 的[中心与半径](Run18CenterLawBase.lean)，令 $\rho=e^{-k_0}$、$D=1+\beta-\rho^\beta$、$M=(1-e^{-\beta h})/(D\rho)$。沿任意满足 $\beta\to0^+$ 的滤子，对 $m>0$ 有[双向等价](Run18CenterLawConverse.lean)

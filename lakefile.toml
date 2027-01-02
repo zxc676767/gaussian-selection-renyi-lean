@@ -902,3 +902,11 @@ roots = [
   "Run18CenterLawBase", "Run18CenterLawScale", "Run18CenterLawDenominator", "Run18CenterLawDeficit", "Run18CenterLawRatio",
   "Run18CenterLawLog", "Run18CenterLawConverse", "Run18CenterLawEntropy", "Run18CenterLawInvert", "CenterLaw18Audit"
 ]
+
+[[lean_lib]]
+name = "TailMass18"
+roots = [
+  "Run18TailMassAtom", "Run18TailMassLeader", "Run18TailMassSums", "Run18TailMassBounds", "Run18TailMassNormalize",
+  "Run18TailMassRadius", "Run18TailMassWindow", "Run18TailMassUniform", "Run18TailMassLimit", "Run18TailMassDelete",
+  "Run18TailMassCluster", "Run18TailMassResult", "TailMass18Audit"
+]
