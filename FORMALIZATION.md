@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 用泰勒系数判定最大候选值
+
+对含重复值的 $M$ 个实数，构造 $P(X)=\prod_i(X-f_i)$。在候选值 $z$ 处，[$P(X+z)$ 的第 $1$ 到第 $M$ 次系数全部非负，当且仅当 $z$ 是最大候选值](Run18SignTaylorResult.lean)。这是定理 24 符号判据中的初等多项式步骤。
+
+[7 条定理](SignTaylor18.tsv) · [公理审计](SignTaylor18Audit.lean)。运行 `lake build SignTaylor18` 和 `lake env lean SignTaylor18Audit.lean`。
+
 ## 每个最优置换类恰有一个获胜角度
 
 固定合法重数行和可行熵后，[该模式的每个最优分布在忽略坐标置换时对应唯一的获胜角度](Run18RootClassResult.lean)。反过来，该角度生成的所有标号分布都达到极值且具有指定重数。行积分由此计数最优分布的置换类。

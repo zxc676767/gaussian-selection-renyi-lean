@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Greatest candidate from Taylor coefficients
+
+For a finite real family of size $M$, form $P(X)=\prod_i(X-f_i)$ with repetitions. At a listed value $z$, [the coefficients of degrees $1$ through $M$ in $P(X+z)$ are all nonnegative exactly when $z$ is greatest](Run18SignTaylorResult.lean). This is the elementary polynomial step in the sign tests of Theorem 24.
+
+[7 theorems](SignTaylor18.tsv) · [audit](SignTaylor18Audit.lean). Run `lake build SignTaylor18` and `lake env lean SignTaylor18Audit.lean`.
+
 ## Exactly one winning angle per permutation class
 
 For a fixed admissible multiplicity row and feasible entropy, [an optimal law of that pattern is represented by a unique winning angle](Run18RootClassResult.lean) up to permutation. Conversely every labelling produced from such an angle is optimal and has that pattern. Thus the integral trace count for the row counts permutation classes.

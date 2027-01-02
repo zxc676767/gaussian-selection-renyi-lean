@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.signtaylor18_degree	Run18SignTaylorPoly.lean	23	Classical.choice, Quot.sound, propext
+Selection.signtaylor18_le	Run18SignTaylorPositive.lean	22	Classical.choice, Quot.sound, propext
+Selection.signtaylor18_monic	Run18SignTaylorPoly.lean	20	Classical.choice, Quot.sound, propext
+Selection.signtaylor18_nonneg	Run18SignTaylorNonneg.lean	14	Classical.choice, Quot.sound, propext
+Selection.signtaylor18_pos	Run18SignTaylorPositive.lean	14	Classical.choice, Quot.sound, propext
+Selection.signtaylor18_result	Run18SignTaylorResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.signtaylor18_zero	Run18SignTaylorPoly.lean	34	Classical.choice, Quot.sound, propext

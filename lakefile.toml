@@ -1848,3 +1848,9 @@ name = "RootClass18"
 roots = [
   "Run18RootClassUnique", "Run18RootClassBack", "Run18RootClassCover", "Run18RootClassResult", "RootClass18Audit"
 ]
+
+[[lean_lib]]
+name = "SignTaylor18"
+roots = [
+  "Run18SignTaylorPoly", "Run18SignTaylorNonneg", "Run18SignTaylorPositive", "Run18SignTaylorResult", "SignTaylor18Audit"
+]
