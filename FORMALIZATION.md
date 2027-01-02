@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 由单个尾部概率检验价格差
+
+取一个正质量坐标 $j$，设其他正坐标共 $d$ 个，各自概率都不超过 $x$。给定 $z\ge1$，令 $E=\exp(-2z^2/3)$。若 $x+dE<\Phi(-z)$，则[参考坐标与每个正尾部坐标的价格差](Run18ThinPriceGap.lean)至少为 $\sqrt2z$，[二点宽度之和减去真实宽度](Run18ThinPriceResult.lean)落在 $[0,2d^2E]$ 中。证明选取价格最高的尾部坐标，对同时超过阈值的事件作积分估计。
+
+[10 条定理](ThinPrice18.tsv) · [公理审计](ThinPrice18Audit.lean)。运行 `lake build ThinPrice18` 和 `lake env lean ThinPrice18Audit.lean`。
+
 ## 任意固定转折点的跨维存在唯一性
 
 固定 $r\ge0$ 和 $a<1/6$。对依赖这两个参数的充分小阶数增量，在**每个**满足 $r+3\le N\le\exp(aK(u))$ 的维数中，[同一正熵](Run18TinyEventResult.lean)都是支撑数 $r+2,r+3$ 唯一的共存点。该熵下[两个最优轨道](Run18TinyEventTie.lean)合计恰有 $N\binom N{r+2}$ 个带标签的最小值分布。允许 $r$ 增长的共同阶数门槛仍待证明。

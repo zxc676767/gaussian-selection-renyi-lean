@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A price gap test using individual follower probabilities
+
+Take a label $j$ of positive mass. Let $d$ count the other positive labels and bound each of their probabilities by $x$. For $z\ge1$ let $E=\exp(-2z^2/3)$. If $x+dE<\Phi(-z)$, [every active price gap from the reference](Run18ThinPriceGap.lean) is at least $\sqrt2z$. The [sum of binary widths minus the true width](Run18ThinPriceResult.lean) lies in $[0,2d^2E]$. The proof tests the follower with highest price and integrates a simultaneous-exceedance bound.
+
+[10 theorems](ThinPrice18.tsv) · [audit](ThinPrice18Audit.lean). Run `lake build ThinPrice18` and `lake env lean ThinPrice18Audit.lean`.
+
 ## Persistence and uniqueness of each fixed transition
 
 Fix $r\ge0$ and $a<1/6$. For sufficiently small order excess depending on these parameters, [the same positive entropy](Run18TinyEventResult.lean) is the unique coexistence point of support sizes $r+2,r+3$ in **every** dimension $r+3\le N\le\exp(aK(u))$. The [two orbits](Run18TinyEventTie.lean) at this entropy give exactly $N\binom N{r+2}$ labeled minimizers. The assertion does not supply a common order bound for growing $r$.

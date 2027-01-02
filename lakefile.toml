@@ -1561,3 +1561,10 @@ name = "TinyEvent18"
 roots = [
   "Run18TinyEventLimit", "Run18TinyEventTie", "Run18TinyEventResult", "TinyEvent18Audit"
 ]
+
+[[lean_lib]]
+name = "ThinPrice18"
+roots = [
+  "Run18ThinPriceTilt", "Run18ThinPriceWin", "Run18ThinPriceIndicator", "Run18ThinPriceSum", "Run18ThinPriceCompare",
+  "Run18ThinPriceGap", "Run18ThinPriceResult", "ThinPrice18Audit"
+]

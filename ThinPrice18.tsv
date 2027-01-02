@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.thinprice18_compare	Run18ThinPriceCompare.lean	12	Classical.choice, Quot.sound, propext
+Selection.thinprice18_cost	Run18ThinPriceResult.lean	11	Classical.choice, Quot.sound, propext
+Selection.thinprice18_gap	Run18ThinPriceGap.lean	11	Classical.choice, Quot.sound, propext
+Selection.thinprice18_indicator	Run18ThinPriceIndicator.lean	11	Classical.choice, Quot.sound, propext
+Selection.thinprice18_integral	Run18ThinPriceTilt.lean	26	Classical.choice, Quot.sound, propext
+Selection.thinprice18_nonneg	Run18ThinPriceTilt.lean	14	Classical.choice, Quot.sound, propext
+Selection.thinprice18_one	Run18ThinPriceTilt.lean	19	Classical.choice, Quot.sound, propext
+Selection.thinprice18_result	Run18ThinPriceResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.thinprice18_sum	Run18ThinPriceSum.lean	11	Classical.choice, Quot.sound, propext
+Selection.thinprice18_win	Run18ThinPriceWin.lean	14	Classical.choice, Quot.sound, propext
