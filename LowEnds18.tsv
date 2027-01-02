@@ -1,0 +1,18 @@
+declaration	module	line	axioms
+Selection.BandTest18Pair.remaining	Run18LowEndsThird.lean	14	Classical.choice, Quot.sound, propext
+Selection.BandTest18Pair.three	Run18LowEndsThree.lean	12	Classical.choice, Quot.sound, propext
+Selection.BandTest18Pair.two_max	Run18LowEndsTwo.lean	25	Classical.choice, Quot.sound, propext
+Selection.BandTest18Pair.two_min	Run18LowEndsTwo.lean	13	Classical.choice, Quot.sound, propext
+Selection.lowends18_card	Run18LowEndsLabels.lean	18	Classical.choice, Quot.sound, propext
+Selection.lowends18_classes	Run18LowEndsLabels.lean	23	Classical.choice, Quot.sound, propext
+Selection.lowends18_cover	Run18LowEndsThird.lean	21	Classical.choice, Quot.sound, propext
+Selection.lowends18_entropy	Run18LowEndsMax.lean	15	Classical.choice, Quot.sound, propext
+Selection.lowends18_injective	Run18LowEndsBijection.lean	13	Classical.choice, Quot.sound, propext
+Selection.lowends18_labels	Run18LowEndsBijection.lean	24	Classical.choice, Quot.sound, propext
+Selection.lowends18_max	Run18LowEndsMax.lean	22	Classical.choice, Quot.sound, propext
+Selection.lowends18_maximum	Run18LowEndsMaximum.lean	14	Classical.choice, Quot.sound, propext
+Selection.lowends18_min	Run18LowEndsMax.lean	34	Classical.choice, Quot.sound, propext
+Selection.lowends18_minimum	Run18LowEndsMinimum.lean	22	Classical.choice, Quot.sound, propext
+Selection.lowends18_model	Run18LowEndsLabels.lean	34	Classical.choice, Quot.sound, propext
+Selection.lowends18_root	Run18LowEndsRoot.lean	13	Classical.choice, Quot.sound, propext
+Selection.theorem27	Run18LowEndsResult.lean	14	Classical.choice, Quot.sound, propext

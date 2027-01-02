@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+## 定理 27 与带标签解的精确计数
+
+[Selection.theorem27](Run18LowEndsResult.lean) 在 $n\ge3$、$\alpha>1$、$0<h<\log2$ 时合并两条充分条件。沿用下文的 $K,U,\beta,G$。若
+
+$$G(\beta K)>2+\frac{2(2+\sqrt{2\log(n-1)})}{\sqrt K},$$
+
+则[极大分布](Run18LowEndsMaximum.lean)恰为一大其余相等的满支撑分布的 $n$ 个排列，两种最小停止层数均为 1。[极小分布](Run18LowEndsMinimum.lean)恰为把两个不同的正质量放到两个不同标签上的 $n(n-1)$ 个排列。两端都只有一个置换轨道。
+
+若
+$$G(\beta U)<2-\frac{2\log((n-1)\sqrt{2\pi}(1+\sqrt{2U}))}{K},$$
+则所有极大分布均有[三种正质量](Run18LowEndsMax.lean)，重数为 $(1,1,n-2)$。此处未断言三值极大轨道唯一，也未用严格判据处理取等边界。
+
+新增 10 个模块、[17 条声明](LowEnds18.tsv)及[审计入口](LowEnds18Audit.lean)。整稿形式化和全量空目录重建仍在进行。
+
 ## 从熵输入到严格的分裂符号
 
 设 $n\ge3$，$\alpha>1$，$0<h<\log 2$，$\beta=\alpha-1$。[最大与次大质量](Run18BandTestChoose.lean)的对数比落在 $[K,U]$ 内，其中

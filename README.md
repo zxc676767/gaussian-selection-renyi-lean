@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 27 and exact labeled counts
+
+[Selection.theorem27](Run18LowEndsResult.lean) combines both sufficient tests for $n\ge3$, $\alpha>1$, $0<h<\log2$. With $K,U,\beta,G$ as below, the first test is
+
+$$G(\beta K)>2+\frac{2(2+\sqrt{2\log(n-1)})}{\sqrt K}.$$
+
+Then the [maximizers](Run18LowEndsMaximum.lean) are exactly the $n$ permutations of the full-support law with a single largest mass and equal smaller masses. Both least stopping depths are 1. The [minimizers](Run18LowEndsMinimum.lean) are exactly the $n(n-1)$ assignments of the two distinct positive masses to an ordered pair of different labels. Thus both orbits are unique.
+
+The second test is
+$$G(\beta U)<2-\frac{2\log((n-1)\sqrt{2\pi}(1+\sqrt{2U}))}{K}.$$
+Every maximizer then has [three levels](Run18LowEndsMax.lean) of multiplicities $(1,1,n-2)$. This does not assert uniqueness of the maximizing orbit. Neither strict test alone decides its boundary.
+
+[17 declarations](LowEnds18.tsv) · [audit](LowEnds18Audit.lean). Run `lake build LowEnds18` and `lake env lean LowEnds18Audit.lean`. The manuscript as a whole and the clean replay remain incomplete.
+
 ## From entropy to a strict splitting sign
 
 For $n\ge3$, $\alpha>1$ and $0<h<\log 2$, the [leading pair](Run18BandTestChoose.lean) exists on every feasible support face. Its log odds belong to $[K,U]$, with $\beta=\alpha-1$,
