@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.twinslots18_branch	Run18TwinSlotsRay.lean	14	Classical.choice, Quot.sound, propext
+Selection.twinslots18_larger	Run18TwinSlotsResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.twinslots18_result	Run18TwinSlotsResult.lean	22	Classical.choice, Quot.sound, propext

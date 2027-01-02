@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 原支撑成本的两两交点
+
+[带符号偏移](Run18TwinSlotsRay.lean)覆盖较小支撑行的非均匀分支。对任意两个不同支撑数，[原成本表](Run18TwinSlotsResult.lean)在正熵下界以上的共同可行区间中只有有限多个相等点，包含较小支撑的均匀端点。
+
+[3 条定理](TwinSlots18.tsv) · [公理审计](TwinSlots18Audit.lean)。运行 `lake build TwinSlots18` 和 `lake env lean TwinSlots18Audit.lean`。
+
 ## 任意正熵下界以上的有限性
 
 [二点比较](Run18TwinAnchorBinary.lean)处理二标签端点，[反射和尾部分离](Run18TwinAnchorTail.lean)为所有情况提供非恒等的证明。[与更大支撑右分支相等的熵值](Run18TwinAnchorResult.lean)在任意正熵下界以上只有有限多个。

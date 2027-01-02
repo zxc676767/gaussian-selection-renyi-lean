@@ -2260,3 +2260,9 @@ name = "TwinAnchor18"
 roots = [
   "Run18TwinAnchorBinary", "Run18TwinAnchorTail", "Run18TwinAnchorResult", "TwinAnchor18Audit"
 ]
+
+[[lean_lib]]
+name = "TwinSlots18"
+roots = [
+  "Run18TwinSlotsRay", "Run18TwinSlotsResult", "TwinSlots18Audit"
+]
