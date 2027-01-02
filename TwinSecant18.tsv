@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.Orbit11Block.twinsecant18_dual	Run18TwinSecantDual.lean	18	Classical.choice, Quot.sound, propext
+Selection.Orbit11Block.twinsecant18_pair	Run18TwinSecantPair.lean	19	Classical.choice, Quot.sound, propext
+Selection.Orbit11Block.twinsecant18_width	Run18TwinSecantPair.lean	33	Classical.choice, Quot.sound, propext
+Selection.twinsecant18_bound	Run18TwinSecantResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.twinsecant18_result	Run18TwinSecantResult.lean	40	Classical.choice, Quot.sound, propext
+Selection.twinsecant18_total	Run18TwinSecantPair.lean	40	Classical.choice, Quot.sound, propext

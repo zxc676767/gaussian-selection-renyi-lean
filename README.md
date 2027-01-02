@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Secants of the binary reward
+
+[The supporting price](Run18TwinSecantDual.lean) gives [a multiplicity-independent comparison](Run18TwinSecantResult.lean) for nonnegative offsets x < y. The reward drop times α is at least x times the power-sum increase.
+
+[6 theorems](TwinSecant18.tsv) · [audit](TwinSecant18Audit.lean). Run `lake build TwinSecant18` and `lake env lean TwinSecant18Audit.lean`.
+
 ## Regular entropy coordinates on both orientations
 
 [Local analytic inversion](Run18TwinInverseLocal.lean) applies because [the entropy derivative is strictly negative](Run18TwinInverseEntropy.lean) for positive offsets. [The original binary track](Run18TwinInverseResult.lean) is real analytic on its whole open entropy range.

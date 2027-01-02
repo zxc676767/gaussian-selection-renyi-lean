@@ -2236,3 +2236,9 @@ name = "TwinInverse18"
 roots = [
   "Run18TwinInverseLocal", "Run18TwinInverseEntropy", "Run18TwinInverseResult", "TwinInverse18Audit"
 ]
+
+[[lean_lib]]
+name = "TwinSecant18"
+roots = [
+  "Run18TwinSecantPair", "Run18TwinSecantDual", "Run18TwinSecantResult", "TwinSecant18Audit"
+]

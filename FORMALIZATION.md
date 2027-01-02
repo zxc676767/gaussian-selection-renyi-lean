@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 二值收益的割线估计
+
+对非负偏移 x < y，[支撑价格](Run18TwinSecantDual.lean)给出[与重数无关的估计](Run18TwinSecantResult.lean)。收益下降量乘 α 至少等于幂和增量乘 x。
+
+[6 条定理](TwinSecant18.tsv) · [公理审计](TwinSecant18Audit.lean)。运行 `lake build TwinSecant18` 和 `lake env lean TwinSecant18Audit.lean`。
+
 ## 两种朝向的常规熵坐标
 
 偏移为正时，[熵的导数严格为负](Run18TwinInverseEntropy.lean)。结合[局部解析反演](Run18TwinInverseLocal.lean)，得到[原二值成本](Run18TwinInverseResult.lean)在整个开熵区间内实解析。
