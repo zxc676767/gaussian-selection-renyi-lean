@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 24 的宽度导数绝对可积性
+
+[宽度导数](Run18PhaseVarResult.lean)在整个单位区间上绝对可积，积分等于真实顶点宽度之差。低熵时，[初始区间的每个前缀](Run18PhaseVarWidth.lean)上导数的绝对值积分等于对应宽度增量，包括均匀端点。相位核仍单列。
+
+[8 条定理](PhaseVar18.tsv) · [公理审计](PhaseVar18Audit.lean)。运行 `lake build PhaseVar18` 和 `lake env lean PhaseVar18Audit.lean`。
+
 ## 定理 24 的弧上严格单调性
 
 [单调性定理](Run18PhaseOrderResult.lean)证明在驻点残差严格同号的区间上，目标值随角度严格增减。低熵弧有显式初始递增区间。[两点判据](Run18PhaseOrderRise.lean)来自高斯对偶和凸函数切线，还给出[半开区间符号条件下的端点比较](Run18PhaseOrderSegments.lean)。

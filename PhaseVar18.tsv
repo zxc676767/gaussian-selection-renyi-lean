@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.phasevar18_extend	Run18PhaseVarWidth.lean	28	Classical.choice, Quot.sound, propext
+Selection.phasevar18_germ	Run18PhaseVarLeft.lean	16	Classical.choice, Quot.sound, propext
+Selection.phasevar18_initial	Run18PhaseVarInitial.lean	14	Classical.choice, Quot.sound, propext
+Selection.phasevar18_integrable	Run18PhaseVarResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.phasevar18_left	Run18PhaseVarLeft.lean	21	Classical.choice, Quot.sound, propext
+Selection.phasevar18_result	Run18PhaseVarResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.phasevar18_tail	Run18PhaseVarTail.lean	14	Classical.choice, Quot.sound, propext
+Selection.phasevar18_width	Run18PhaseVarWidth.lean	15	Classical.choice, Quot.sound, propext

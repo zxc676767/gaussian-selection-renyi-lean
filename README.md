@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 24 in progress · absolute integrability of the width derivative
+
+[The width derivative](Run18PhaseVarResult.lean) is absolutely integrable on the full unit interval. The integral is the difference of the actual vertex widths. At low entropy the [absolute integral on every prefix](Run18PhaseVarWidth.lean) up to the explicit cutoff equals its width increment, including at the uniform anchor. The phase density requires a separate argument.
+
+[8 theorems](PhaseVar18.tsv) · [audit](PhaseVar18Audit.lean). Run `lake build PhaseVar18` and `lake env lean PhaseVar18Audit.lean`.
+
 ## Theorem 24 in progress · strict order from the residual
 
 [Strict monotonicity](Run18PhaseOrderResult.lean) holds on every interval with constant nonzero residual sign. In particular the low-entropy track increases on an explicit initial interval. A [two-angle inequality](Run18PhaseOrderRise.lean) follows from Gaussian duality and the convex entropy tangent. It also gives [endpoint comparisons](Run18PhaseOrderSegments.lean) under a sign condition on a half-open interval.
