@@ -1160,3 +1160,9 @@ roots = [
   "Run18TraceIntervalTie", "Run18TraceIntervalSafe", "Run18TraceIntervalMatch", "Run18TraceIntervalSet", "Run18TraceIntervalData",
   "Run18TraceIntervalResult", "TraceInterval18Audit"
 ]
+
+[[lean_lib]]
+name = "TraceSupport18"
+roots = [
+  "Run18TraceSupportSizes", "Run18TraceSupportOrder", "Run18TraceSupportExplicit", "Run18TraceSupportResult", "TraceSupport18Audit"
+]

@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 任意选取最优分布时的支撑数顺序
+
+对任意固定有限维 $n+1$，$n\ge1$，固定正的归一化质量紧集，当 $u>0$ 充分小时，[支撑数定理](Run18TraceSupportResult.lean)直接比较正概率支撑的基数。若 $h_1<h_2$，在 $h_1$ 处任取一个全局最小值解，它的支撑数都不超过 $h_2$ 处任意一个全局最小值解的支撑数。
+
+[全部支撑数](Run18TraceSupportExplicit.lean)由严格低于给定熵和不高于给定熵的转变点数分别加二得到。加二计入最大分量和第一个小分量。并列时无需指定优先选择哪个最优解。结论的范围为归一化质量的固定正紧集。
+
+[5 条定理](TraceSupport18.tsv) · [公理审计](TraceSupport18Audit.lean)。运行 `lake build TraceSupport18` 和 `lake env lean TraceSupport18Audit.lean`。
+
 ## 指定区间内下转变的精确数目
 
 固定维数 $n+1$ 和端点避开理论切点的闭区间 $[x,y]\subset(0,\infty)$。[事件集合](Run18TraceIntervalSet.lean)包含归一化质量落在该区间内、且存在两个支撑数不同的全局最小值解的全部熵值。

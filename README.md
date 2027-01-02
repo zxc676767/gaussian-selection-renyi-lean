@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Support order for arbitrary choices of minimizers
+
+For every fixed finite dimension $n+1$ with $n\ge1$, on a fixed compact set of positive normalized masses and for all sufficiently small $u>0$, the [support theorem](Run18TraceSupportResult.lean) works directly with cardinalities of positive supports. For $h_1<h_2$ every minimizing law at $h_1$ has support size at most that of every minimizing law at $h_2$.
+
+The [exact set of sizes](Run18TraceSupportExplicit.lean) is obtained by counting the ordered transition entropies strictly below and weakly below the input, then adding two. This includes the leader and the initial follower. There is no choice of a preferred optimizer at ties. This result is local to the compact range in normalized mass.
+
+[5 theorems](TraceSupport18.tsv) · [audit](TraceSupport18Audit.lean). Run `lake build TraceSupport18` and `lake env lean TraceSupport18Audit.lean`.
+
 ## Count lower transitions on a prescribed interval
 
 Fix a dimension $n+1$ and a closed interval $[x,y]\subset(0,\infty)$ whose endpoints avoid the limiting cuts. The [event set](Run18TraceIntervalSet.lean) consists of entropy values in that normalized range at which two global minimizers have different support sizes.

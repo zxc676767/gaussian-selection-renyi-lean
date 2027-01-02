@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.trsupp18_bound	Run18TraceSupportOrder.lean	19	Classical.choice, Quot.sound, propext
+Selection.trsupp18_explicit	Run18TraceSupportExplicit.lean	18	Classical.choice, Quot.sound, propext
+Selection.trsupp18_order	Run18TraceSupportOrder.lean	28	Classical.choice, Quot.sound, propext
+Selection.trsupp18_result	Run18TraceSupportResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.trsupp18_sizes	Run18TraceSupportSizes.lean	20	Classical.choice, Quot.sound, propext
