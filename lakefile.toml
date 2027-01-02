@@ -895,3 +895,10 @@ roots = [
   "Run18LimitPeakBase", "Run18LimitPeakCost", "Run18LimitPeakNecessary", "Run18LimitPeakCompare", "Run18LimitPeakSufficient",
   "Run18LimitPeakResult", "Run18LimitPeakCard", "Run18LimitPeakSize", "Run18LimitPeakCount", "LimitPeak18Audit"
 ]
+
+[[lean_lib]]
+name = "CenterLaw18"
+roots = [
+  "Run18CenterLawBase", "Run18CenterLawScale", "Run18CenterLawDenominator", "Run18CenterLawDeficit", "Run18CenterLawRatio",
+  "Run18CenterLawLog", "Run18CenterLawConverse", "Run18CenterLawEntropy", "Run18CenterLawInvert", "CenterLaw18Audit"
+]

@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 临界窗口的熵尺度
+
+采用定理 29 的[中心与半径](Run18CenterLawBase.lean)，令 $\rho=e^{-k_0}$、$D=1+\beta-\rho^\beta$、$M=(1-e^{-\beta h})/(D\rho)$。沿任意满足 $\beta\to0^+$ 的滤子，对 $m>0$ 有[双向等价](Run18CenterLawConverse.lean)
+
+$$M\to m\quad\Longleftrightarrow\quad \beta h/\rho\to m(1-e^{-\zeta}).$$
+
+[对数中心化](Run18CenterLawLog.lean)给出 $\log(1/h)-k_0-\log\beta\to-\log(m(1-e^{-\zeta}))$。由此推出[熵从正侧趋零](Run18CenterLawEntropy.lean)及 $h^\beta\to e^{-\zeta}$，无需另设熵为正或熵趋零。[显式反函数](Run18CenterLawInvert.lean)对任意趋于正有限值的质量路径给出最终唯一的熵参数。本批只处理归一化部分。
+
+新增 9 个模块、[29 条声明](CenterLaw18.tsv)及[审计入口](CenterLaw18Audit.lean)。
+
 ## 临界极限问题的全部极大解
 
 设尾部维数 $d=c+1\ge2$、总质量 $m>0$。[极大解的充要条件](Run18LimitPeakResult.lean)由唯一临界质量 $\theta(c)$ 决定。常数向量恰在 $m\le\theta(c)$ 时最优。若 $m\ge\theta(c)$，还要取 $(t,1/t,\ldots,1/t)$ 的全部排列，其中 $t=(m+\sqrt{m^2-4c})/2$。

@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Entropy scaling in the critical window
+
+Use the [center and radius](Run18CenterLawBase.lean) of Theorem 29, with $\rho=e^{-k_0}$, $D=1+\beta-\rho^\beta$ and $M=(1-e^{-\beta h})/(D\rho)$. Along any filter with $\beta\to0^+$, for $m>0$ the following [two conditions are equivalent](Run18CenterLawConverse.lean).
+
+* $M\to m$.
+* $\beta h/\rho\to m(1-e^{-\zeta})$.
+
+[Logarithmic centering](Run18CenterLawLog.lean) gives $\log(1/h)-k_0-\log\beta\to-\log(m(1-e^{-\zeta}))$. In particular [entropy tends to zero from above](Run18CenterLawEntropy.lean) and $h^\beta\to e^{-\zeta}$. No separate positivity or vanishing hypothesis on the entropy is used. The [explicit inverse](Run18CenterLawInvert.lean) realizes any mass path converging to a positive finite value, with a unique entropy parameter eventually. This part concerns the normalization alone.
+
+[29 declarations](CenterLaw18.tsv) · [audit](CenterLaw18Audit.lean). Run `lake build CenterLaw18` and `lake env lean CenterLaw18Audit.lean`.
+
 ## All maximizers in the critical limiting problem
 
 Let $d=c+1\ge2$ be the tail dimension and $m>0$ the total mass. [Exact membership](Run18LimitPeakResult.lean) is determined by the unique transition $\theta(c)$. The constant vector wins exactly when $m\le\theta(c)$. For $m\ge\theta(c)$ include all permutations of $(t,1/t,\ldots,1/t)$ with $t=(m+\sqrt{m^2-4c})/2$.
