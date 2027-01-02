@@ -2086,3 +2086,9 @@ name = "ScalePower18"
 roots = [
   "Run18ScalePowerDeriv", "Run18ScalePowerBound", "Run18ScalePowerResult", "ScalePower18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleMix18"
+roots = [
+  "Run18ScaleMixProb", "Run18ScaleMixResult", "ScaleMix18Audit"
+]

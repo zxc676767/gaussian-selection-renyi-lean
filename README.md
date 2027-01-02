@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Gaussian product probabilities in arbitrary directions
+
+[The power profile](Run18ScaleMixResult.lean) is real analytic with sixth-order decay of its first two derivatives. Directions may be any reals and multiplicities may vanish. The bound follows from a product of CDFs integrated against the standard normal density.
+
+[4 theorems](ScaleMix18.tsv) · [audit](ScaleMix18Audit.lean). Run `lake build ScaleMix18` and `lake env lean ScaleMix18Audit.lean`.
+
 ## Powers at orders arbitrarily close to one
 
 [The transfer](Run18ScalePowerResult.lean) preserves sixth-order decay of both derivatives for `p^α` at every real `α > 1` when `0 < p ≤ 1`. The second derivative uses a bound on `(p′)²/p` so no lower cutoff on `p` is required.

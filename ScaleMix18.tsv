@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.scalemix18_analytic	Run18ScaleMixProb.lean	20	Classical.choice, Quot.sound, propext
+Selection.scalemix18_le	Run18ScaleMixProb.lean	37	Classical.choice, Quot.sound, propext
+Selection.scalemix18_pos	Run18ScaleMixProb.lean	27	Classical.choice, Quot.sound, propext
+Selection.scalemix18_result	Run18ScaleMixResult.lean	22	Classical.choice, Quot.sound, propext

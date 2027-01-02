@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意实方向的高斯乘积概率
+
+[幂函数剖面](Run18ScaleMixResult.lean)在整条实线上解析，一阶、二阶导数具有六次幂衰减。允许任意实方向和零重数，概率由高斯分布函数乘积对标准正态密度的积分给出。
+
+[4 条定理](ScaleMix18.tsv) · [公理审计](ScaleMix18Audit.lean)。运行 `lake build ScaleMix18` 和 `lake env lean ScaleMix18Audit.lean`。
+
 ## 任意接近一的实数阶幂
 
 [衰减传递](Run18ScalePowerResult.lean)对每个 `α > 1` 证明 `0 < p ≤ 1` 下 `p^α` 的一阶与二阶导数均保持六次幂衰减。用 `(p′)²/p` 的估计处理小概率，无需设定正截断值。
