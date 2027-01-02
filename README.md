@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## One positive cutoff for every dimension at fixed order
+
+[The uniform bound](Run18AngleCutResult.lean) substitutes the established rank bound for the support size. For fixed `α > 1` it gives one positive left interval free of three-level stationary angles in every dimension at every `h ≤ log(k+l)`. It can be very small.
+
+[4 theorems](AngleCut18.tsv) · [audit](AngleCut18Audit.lean). Run `lake build AngleCut18` and `lake env lean AngleCut18Audit.lean`.
+
 ## An explicit interval containing no stationary triple
 
 [The positive lower cutoff](Run18AngleFloorResult.lean) is `δ(α,r) = min(α−1,1) Φ(−2U(α−1))^(r−1)/2` for `r=k+l+m`. Every three-level stationary ratio satisfies `u > m δ(α,r)` at `h ≤ log(k+l)`. The proof applies to all stationary candidates, including those that lose the comparison.

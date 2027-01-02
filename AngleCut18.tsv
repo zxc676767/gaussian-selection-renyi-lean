@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.anglecut18_anti	Run18AngleCutBase.lean	22	Classical.choice, Quot.sound, propext
+Selection.anglecut18_result	Run18AngleCutResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.anglecut18_row	Run18AngleCutResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.anglecut18_unit	Run18AngleCutBase.lean	11	Classical.choice, Quot.sound, propext

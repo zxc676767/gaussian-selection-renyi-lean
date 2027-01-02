@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 固定阶数的全维统一角度下界
+
+[统一下界](Run18AngleCutResult.lean)用已证秩上界代替实际支撑大小。固定 `α > 1` 后，所有维数及所有 `h ≤ log(k+l)` 的三值驻点都避开同一个正长度左端区间。该界可能很小。
+
+[4 条定理](AngleCut18.tsv) · [公理审计](AngleCut18Audit.lean)。运行 `lake build AngleCut18` 和 `lake env lean AngleCut18Audit.lean`。
+
 ## 无三值驻点的显式区间
 
 令 `r=k+l+m`。[显式下界](Run18AngleFloorResult.lean)给出 `δ(α,r) = min(α−1,1) Φ(−2U(α−1))^(r−1)/2`。当 `h ≤ log(k+l)` 时，每个三值驻点都满足 `u > m δ(α,r)`。此结论也适用于未获胜的候选解。
