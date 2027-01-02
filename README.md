@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A common support bound on compact mass sets
+
+Fix any compact subset of $(0,\infty)$ for the centered mass and $a<1/6$. For all sufficiently small $u>0$, a [single support bound](Run18TinyCompactResult.lean) holds simultaneously for all entropies in this range and all dimensions $N\le\exp(aK(u))$. The [compactness step](Run18TinyCompactUniform.lean) uses a product filter on order excess and integers.
+
+[2 theorems](TinyCompact18.tsv) · [audit](TinyCompact18Audit.lean). Run `lake build TinyCompact18` and `lake env lean TinyCompact18Audit.lean`.
+
 ## A dimension-independent support bound for minimizing laws
 
 Let $u\downarrow0$ along any filter with centered mass $M\to m\in(0,\infty)$. Fix $a<1/6$. There is an integer $d$ such that eventually [every minimizer](Run18TinyMinResult.lean) in every dimension $2\le N\le\exp(aK(u))$ has support at most $d+1$.

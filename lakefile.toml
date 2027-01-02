@@ -1531,3 +1531,9 @@ name = "TinyMin18"
 roots = [
   "Run18TinyMinBound", "Run18TinyMinCount", "Run18TinyMinResult", "TinyMin18Audit"
 ]
+
+[[lean_lib]]
+name = "TinyCompact18"
+roots = [
+  "Run18TinyCompactUniform", "Run18TinyCompactResult", "TinyCompact18Audit"
+]

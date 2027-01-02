@@ -1,0 +1,3 @@
+declaration	module	line	axioms
+Selection.tinycompact18_result	Run18TinyCompactResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.tinycompact18_uniform	Run18TinyCompactUniform.lean	17	Classical.choice, Quot.sound, propext

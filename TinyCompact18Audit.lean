@@ -1,0 +1,5 @@
+import Run18TinyCompactUniform
+import Run18TinyCompactResult
+
+#print axioms Selection.tinycompact18_result
+#print axioms Selection.tinycompact18_uniform
