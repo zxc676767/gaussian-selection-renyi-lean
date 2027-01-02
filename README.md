@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The two sign expressions count winning Gaussian patterns
+
+For every $n\ge1$, $\alpha>1$, $0\le h\le\log n$ and admissible multiplicity row, [the sum of the two sign expressions multiplied together](Run18SignRowsResult.lean) equals the number of winning angles, for either optimization direction. It is positive exactly when that pattern occurs among the optimizers. The count agrees with the indicator trace. This result still evaluates at the distinct row scores. The reduction to moment matrices is a separate step.
+
+[8 theorems](SignRows18.tsv) · [audit](SignRows18Audit.lean). Run `lake build SignRows18` and `lake env lean SignRows18Audit.lean`.
+
 ## Global ties inside a subfamily
 
 For a finite family of scores and any subset of indices, [sum the global sign indicator times the local multiplicity expression](Run18SignTiesResult.lean) over the distinct values of the subset. This gives the number of indices in the subset that attain the global maximum. It also holds for the empty subset.

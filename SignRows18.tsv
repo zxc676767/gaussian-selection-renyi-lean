@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.signrows18_angles	Run18SignRowsAngles.lean	16	Classical.choice, Quot.sound, propext
+Selection.signrows18_best	Run18SignRowsBest.lean	14	Classical.choice, Quot.sound, propext
+Selection.signrows18_count	Run18SignRowsCount.lean	19	Classical.choice, Quot.sound, propext
+Selection.signrows18_iff	Run18SignRowsResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.signrows18_result	Run18SignRowsResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.signrows18_signed	Run18SignRowsSigned.lean	17	Classical.choice, Quot.sound, propext
+Selection.signrows18_sub	Run18SignRowsSigned.lean	25	Classical.choice, Quot.sound, propext
+Selection.signrows18_trace	Run18SignRowsResult.lean	22	Classical.choice, Quot.sound, propext

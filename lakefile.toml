@@ -1872,3 +1872,10 @@ name = "SignTies18"
 roots = [
   "Run18SignTiesFiber", "Run18SignTiesResult", "SignTies18Audit"
 ]
+
+[[lean_lib]]
+name = "SignRows18"
+roots = [
+  "Run18SignRowsSigned", "Run18SignRowsBest", "Run18SignRowsCount", "Run18SignRowsAngles", "Run18SignRowsResult",
+  "SignRows18Audit"
+]

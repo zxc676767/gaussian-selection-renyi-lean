@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 符号公式计数高斯极值分布的获胜角度
+
+在 $n\ge1$、$\alpha>1$、$0\le h\le\log n$ 下，对每个合法重数模式，[两个符号表达式相乘求和](Run18SignRowsResult.lean)得到该模式的获胜角度数。这个数为正当且仅当有该模式的最优分布。极大、极小均成立，结果与示性函数积分一致。本步仍在各个不同的候选值处求值，化为矩阵计算需要另证。
+
+[8 条定理](SignRows18.tsv) · [公理审计](SignRows18Audit.lean)。运行 `lake build SignRows18` 和 `lake env lean SignRows18Audit.lean`。
+
 ## 子族内的全局并列计数
 
 对有限候选族和任意指标子集，在子集的各个不同取值处，[把全局最大值判别式乘以子集的重数表达式再求和](Run18SignTiesResult.lean)，得到子集中达到全局最大值的指标个数。空子集也适用。
