@@ -1,0 +1,22 @@
+import Run18ExchangeRateLog
+import Run18ExchangeRateMass
+import Run18ExchangeRateConvex
+import Run18ExchangeRateRate
+import Run18ExchangeRateLaw
+import Run18ExchangeRateBarrier
+import Run18ExchangeRateValues
+import Run18ExchangeRateResult
+
+#print axioms Selection.BandTest18Pair.exchangerate18_values
+#print axioms Selection.TwoMass.exchangerate18_power
+#print axioms Selection.TwoMass.exchangerate18_total
+#print axioms Selection.exchangerate18_barrier
+#print axioms Selection.exchangerate18_convex
+#print axioms Selection.exchangerate18_id
+#print axioms Selection.exchangerate18_law
+#print axioms Selection.exchangerate18_log
+#print axioms Selection.exchangerate18_logs
+#print axioms Selection.exchangerate18_obstruction
+#print axioms Selection.exchangerate18_pos
+#print axioms Selection.exchangerate18_rate
+#print axioms Selection.exchangerate18_tail

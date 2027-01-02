@@ -1,0 +1,14 @@
+declaration	module	line	axioms
+Selection.BandTest18Pair.exchangerate18_values	Run18ExchangeRateValues.lean	13	Classical.choice, Quot.sound, propext
+Selection.TwoMass.exchangerate18_power	Run18ExchangeRateMass.lean	20	Classical.choice, Quot.sound, propext
+Selection.TwoMass.exchangerate18_total	Run18ExchangeRateMass.lean	14	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_barrier	Run18ExchangeRateBarrier.lean	12	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_convex	Run18ExchangeRateConvex.lean	13	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_id	Run18ExchangeRateRate.lean	20	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_law	Run18ExchangeRateLaw.lean	13	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_log	Run18ExchangeRateLog.lean	12	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_logs	Run18ExchangeRateMass.lean	27	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_obstruction	Run18ExchangeRateResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_pos	Run18ExchangeRateRate.lean	16	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_rate	Run18ExchangeRateRate.lean	25	Classical.choice, Quot.sound, propext
+Selection.exchangerate18_tail	Run18ExchangeRateLog.lean	23	Classical.choice, Quot.sound, propext

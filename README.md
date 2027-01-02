@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The cost of increasing support at fixed entropy
+
+Take $\alpha>1$. Consider two laws of equal Rényi entropy, each with one larger mass and respectively $m$ and $l>m\ge1$ equal smaller masses. Write $r,u$ for their total tail masses and $w$ for the log ratio of the head to a single tail mass in the second law. Put $C=\alpha(\exp((\alpha-1)w)-1)/(\alpha-1)$. A [finite entropy comparison](Run18ExchangeRateLaw.lean) gives
+
+$$r>u,\qquad r\log(l/m)\le C(r-u).$$
+
+Under the ordered-pair hypotheses, if the first law minimizes Gaussian width, its [pricing solution must satisfy](Run18ExchangeRateResult.lean)
+
+$$x^2+2\log(l/m)\le 2C,$$
+
+where $x$ is the positive price gap. This obstruction combines the entropy comparison with the trial price on the larger support.
+
+[13 declarations](ExchangeRate18.tsv) · [audit](ExchangeRate18Audit.lean). Run `lake build ExchangeRate18` and `lake env lean ExchangeRate18Audit.lean`.
+
 ## A width comparison across supports
 
 Suppose a pricing solution for $p$ has one price at zero and $m\ge1$ other active prices equal to $-x$, where $x>0$. Let the mass at the first price be $p_i$. Choose any positive coordinate $q_j$ of another law with $1+l$ active labels, $l>m$. Then [the width strictly decreases](Run18OfferWidth.lean) under the condition

@@ -829,3 +829,10 @@ roots = [
   "Run18OfferCdf", "Run18OfferSurplus", "Run18OfferPrice", "Run18OfferAttain", "Run18OfferDiff",
   "Run18OfferWidth", "Run18OfferClass", "Run18OfferGap", "Run18OfferExclude", "Offer18Audit"
 ]
+
+[[lean_lib]]
+name = "ExchangeRate18"
+roots = [
+  "Run18ExchangeRateLog", "Run18ExchangeRateMass", "Run18ExchangeRateConvex", "Run18ExchangeRateRate", "Run18ExchangeRateLaw",
+  "Run18ExchangeRateBarrier", "Run18ExchangeRateValues", "Run18ExchangeRateResult", "ExchangeRate18Audit"
+]
