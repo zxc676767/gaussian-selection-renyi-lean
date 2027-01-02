@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A support gap in arbitrary ambient dimension
+
+Restrict centered mass to a fixed compact subset of $(0,\infty)$ and fix $a<1/2$. For sufficiently small order excess, [a common integer bound](Run18ThinBoundCompact.lean) applies to every minimizer with at most $\exp(aK(u))$ positive followers, regardless of how many coordinates are available. Hence any larger winning support must already have more than $\exp(aK(u))$ followers. Existence of such large minimizers is not asserted.
+
+[3 theorems](ThinBound18.tsv) · [audit](ThinBound18Audit.lean). Run `lake build ThinBound18` and `lake env lean ThinBound18Audit.lean`.
+
 ## A stronger approximation for all minimizing laws
 
 Along any filter with $u\downarrow0$ and $M\to m\in(0,\infty)$, fix $a<1/2$. Whenever the number of positive followers is at most $e^{aK(u)}$, [the normalized minimum width differs from the sum of the single-label costs](Run18ThinTailResult.lean) by $o(K^{-q})$ uniformly for each fixed nonnegative integer $q$. This uses the [exact equal-mass property](Run18ThinTailFlat.lean) and allows arbitrary ambient dimension.

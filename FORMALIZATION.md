@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意环境维数中的支撑间隙
+
+把中心质量限制在正半轴上一个固定紧集内，固定 $a<1/2$。充分小的阶数增量下，不论可用坐标有多少，正尾部坐标数不超过 $\exp(aK(u))$ 的每个最小值分布都满足[同一个整数上界](Run18ThinBoundCompact.lean)。因此超过这一上界的最优支撑必有多于 $\exp(aK(u))$ 个正尾部坐标。这里没有断言这类大支撑一定存在。
+
+[3 条定理](ThinBound18.tsv) · [公理审计](ThinBound18Audit.lean)。运行 `lake build ThinBound18` 和 `lake env lean ThinBound18Audit.lean`。
+
 ## 任意维数中最小值分布的加强近似
 
 沿任意滤子令 $u\downarrow0$、$M\to m\in(0,\infty)$，固定 $a<1/2$。当正尾部坐标数不超过 $e^{aK(u)}$ 时，对每个固定非负整数 $q$，[归一化最小宽度与单坐标代价之和的差](Run18ThinTailResult.lean)一致为 $o(K^{-q})$。这里用到[精确等质量性质](Run18ThinTailFlat.lean)，环境维数不限。

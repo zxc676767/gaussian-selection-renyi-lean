@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.thinbound18_atom	Run18ThinBoundAtom.lean	18	Classical.choice, Quot.sound, propext
+Selection.thinbound18_compact	Run18ThinBoundCompact.lean	18	Classical.choice, Quot.sound, propext
+Selection.thinbound18_result	Run18ThinBoundResult.lean	18	Classical.choice, Quot.sound, propext
