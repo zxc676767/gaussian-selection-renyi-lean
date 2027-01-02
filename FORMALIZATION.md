@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 驻点根无穷时的解析延拓
+
+固定正重数且 $\alpha>1$。若驻点间隙比有无限多个，则[闭单位区间的每一点](Run18RootArcResult.lean)都有一个开邻域，其中每个间隙比都对应一个同时满足幂和方程与驻点方程的正尺度。证明包含紧性与解析正则性，未假定最优性。
+
+[6 条定理](RootArc18.tsv) · [公理审计](RootArc18Audit.lean)。运行 `lake build RootArc18` 和 `lake env lean RootArc18Audit.lean`。
+
 ## 全部三值驻点根的尺度与重数上界
 
 设 $\alpha>1$ 且三种重数 $(k,l,m)$ 均为正。[每个驻点根](Run18RootBoxResult.lean)的半径至多为 $2U_{\alpha-1}$，总支撑数至多为 $N(U_{\alpha-1})$，且 $k+l\le N(R_{\alpha-1})$。割线斜率相等使上界在比较目标值之前就成立。这一步控制根所在的范围，根数需另证。

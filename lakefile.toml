@@ -1709,3 +1709,9 @@ name = "RootBox18"
 roots = [
   "Run18RootBoxCut", "Run18RootBoxBounds", "Run18RootBoxResult", "RootBox18Audit"
 ]
+
+[[lean_lib]]
+name = "RootArc18"
+roots = [
+  "Run18RootArcAnalytic", "Run18RootArcRoot", "Run18RootArcWindow", "Run18RootArcResult", "RootArc18Audit"
+]

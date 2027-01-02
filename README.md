@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A continuation test for infinite stationary root sets
+
+For positive multiplicities and $\alpha>1$, if the stationary gap ratios form an infinite set then [every point of the closed unit interval](Run18RootArcResult.lean) has an open neighborhood on which each ratio has a positive scale solving both the power and stationary equations. The proof includes the compactness and analytic regularity needed for this conclusion. No optimality premise is used.
+
+[6 theorems](RootArc18.tsv) · [audit](RootArc18Audit.lean). Run `lake build RootArc18` and `lake env lean RootArc18Audit.lean`.
+
 ## Scale and cardinality bounds for all three-level stationary roots
 
 For $\alpha>1$ and positive multiplicities $(k,l,m)$, [every root](Run18RootBoxResult.lean) has radius at most $2U_{\alpha-1}$, total support at most $N(U_{\alpha-1})$ and $k+l\le N(R_{\alpha-1})$. Equality of secant slopes gives the estimate before any objective comparison. This bounds the search domain. Counting its roots is a separate question.

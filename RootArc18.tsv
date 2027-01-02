@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.rootarc18_analytic	Run18RootArcAnalytic.lean	17	Classical.choice, Quot.sound, propext
+Selection.rootarc18_compact	Run18RootArcWindow.lean	15	Classical.choice, Quot.sound, propext
+Selection.rootarc18_front	Run18RootArcWindow.lean	24	Classical.choice, Quot.sound, propext
+Selection.rootarc18_point	Run18RootArcRoot.lean	14	Classical.choice, Quot.sound, propext
+Selection.rootarc18_result	Run18RootArcResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootarc18_root	Run18RootArcRoot.lean	18	Classical.choice, Quot.sound, propext
