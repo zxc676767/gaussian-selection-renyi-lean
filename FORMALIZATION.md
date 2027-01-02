@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 大支撑极小分布的必要不等式
+
+设全正支撑的极小分布满足 $M\to m>0$，去掉最大坐标后的归一化质量趋于 $s>0$，截断支撑尺度趋于 $w$。与[二点分布比较](Run18WideLowerResult.lean)给出 $\sqrt{2}\,s(1+w)\le 2m$。
+
+[3 条定理](WideLower18.tsv) · [公理审计](WideLower18Audit.lean)。运行 `lake build WideLower18` 和 `lake env lean WideLower18Audit.lean`。
+
 ## 熵约束给出的尾部质量下界
 
 设去掉一个指定坐标后的质量除以 $\rho$ 趋于 $s$，截断后的支撑尺度趋于 $w$。若 $M\to m$，则[熵亏损估计](Run18WideMassResult.lean)给出 $mL\le s A(w)$。在截断端点只用到 $mL\le s$。

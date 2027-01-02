@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Large supports and a necessary width inequality
+
+Along a full-support minimizing path with $M\to m>0$, write $s>0$ for the limiting normalized mass outside a largest coordinate and $w$ for the limiting truncated support scale. [Comparing with a binary law](Run18WideLowerResult.lean) yields $\sqrt{2}\,s(1+w)\le 2m$.
+
+[3 theorems](WideLower18.tsv) · [audit](WideLower18Audit.lean). Run `lake build WideLower18` and `lake env lean WideLower18Audit.lean`.
+
 ## Entropy forces a minimum tail mass
 
 Write $s$ for the limiting mass outside a chosen coordinate divided by $\rho$, and $w$ for the limiting truncated support scale. If $M\to m$, [the entropy deficit](Run18WideMassResult.lean) gives $mL\le s A(w)$. At the truncation endpoint this uses only $mL\le s$.
