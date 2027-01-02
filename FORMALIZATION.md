@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 24 的内部重根补值
+
+[连续延拓](Run18PhaseRemoveResult.lean)给出重数 r 的内部根上两个积分核的精确补值 1/(πr) 和 g(w)/(πr)。[对数导数的倒数](Run18PhaseRemoveInvert.lean)在此处斜率为 1/r，[目标函数沿弧的导数](Run18PhaseRemoveCritical.lean)为零。该结论覆盖每个连续可微权函数，奇异左端另计。
+
+[11 条定理](PhaseRemove18.tsv) · [公理审计](PhaseRemove18Audit.lean)。运行 `lake build PhaseRemove18` 和 `lake env lean PhaseRemove18Audit.lean`。
+
 ## 定理 24 的广义积分分类
 
 [分类定理](Run18PhaseExactResult.lean)以[广义积分计数](Run18PhaseExactAngles.lean)恢复全部带标签极值分布，以[广义积分矩](Run18PhaseExactMoment.lean)判定最优重数模式、每个有效标签的最优角度数和全部支撑数，含并列。使用精确实数比较。奇异左端的绝对收敛仍待证。

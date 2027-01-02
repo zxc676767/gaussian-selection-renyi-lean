@@ -1,0 +1,12 @@
+declaration	module	line	axioms
+Selection.phaseremove18_critical	Run18PhaseRemoveCritical.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_eq	Run18PhaseRemoveFill.lean	16	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_fill	Run18PhaseRemoveFill.lean	19	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_identity	Run18PhaseRemoveLimit.lean	14	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_invert	Run18PhaseRemoveInvert.lean	16	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_jump	Run18PhaseRemoveCritical.lean	27	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_limit	Run18PhaseRemoveLimit.lean	28	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_regular	Run18PhaseRemoveRegular.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_result	Run18PhaseRemoveResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_roots	Run18PhaseRemoveRoots.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseremove18_weight	Run18PhaseRemoveRegular.lean	33	Classical.choice, Quot.sound, propext

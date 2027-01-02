@@ -1,0 +1,19 @@
+import Run18PhaseRemoveInvert
+import Run18PhaseRemoveLimit
+import Run18PhaseRemoveCritical
+import Run18PhaseRemoveRoots
+import Run18PhaseRemoveFill
+import Run18PhaseRemoveRegular
+import Run18PhaseRemoveResult
+
+#print axioms Selection.phaseremove18_critical
+#print axioms Selection.phaseremove18_eq
+#print axioms Selection.phaseremove18_fill
+#print axioms Selection.phaseremove18_identity
+#print axioms Selection.phaseremove18_invert
+#print axioms Selection.phaseremove18_jump
+#print axioms Selection.phaseremove18_limit
+#print axioms Selection.phaseremove18_regular
+#print axioms Selection.phaseremove18_result
+#print axioms Selection.phaseremove18_roots
+#print axioms Selection.phaseremove18_weight

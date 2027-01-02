@@ -2428,3 +2428,10 @@ roots = [
   "Run18PhaseExactAngles", "Run18PhaseExactIndex", "Run18PhaseExactWinners", "Run18PhaseExactMoment", "Run18PhaseExactPower",
   "Run18PhaseExactCount", "Run18PhaseExactResult", "PhaseExact18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseRemove18"
+roots = [
+  "Run18PhaseRemoveInvert", "Run18PhaseRemoveLimit", "Run18PhaseRemoveCritical", "Run18PhaseRemoveRoots", "Run18PhaseRemoveFill",
+  "Run18PhaseRemoveRegular", "Run18PhaseRemoveResult", "PhaseRemove18Audit"
+]

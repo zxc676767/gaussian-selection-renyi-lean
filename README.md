@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 24 in progress · removable values at stationary angles
+
+[Continuous representatives](Run18PhaseRemoveResult.lean) of both densities exist on the open arc. At an interior zero of multiplicity r their exact values are 1/(πr) and g(w)/(πr). The [reciprocal logarithmic derivative](Run18PhaseRemoveInvert.lean) has slope 1/r there. The [stationary derivative](Run18PhaseRemoveCritical.lean) of width vanishes, removing the jump for every C¹ weight. This concerns interior points only.
+
+[11 theorems](PhaseRemove18.tsv) · [audit](PhaseRemove18Audit.lean). Run `lake build PhaseRemove18` and `lake env lean PhaseRemove18Audit.lean`.
+
 ## Theorem 24 in progress · direct decisions by improper integrals
 
 [Direct classification](Run18PhaseExactResult.lean) recovers all labelled maximizing and minimizing laws, the winning patterns, the count of winning angles at every valid label, and all support sizes. It uses [an improper count](Run18PhaseExactAngles.lean) for the ordered coordinates and [improper weighted moments](Run18PhaseExactMoment.lean) for the sign tests. These exact real expressions include ties. The singular left endpoint still needs a proof of absolute convergence.
