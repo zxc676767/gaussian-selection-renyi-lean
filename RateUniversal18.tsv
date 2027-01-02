@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.rateuniversal18_reduce	Run18RateUniversalBase.lean	25	Classical.choice, Quot.sound, propext
+Selection.rateuniversal18_relative	Run18RateUniversalUnique.lean	29	Classical.choice, Quot.sound, propext
+Selection.rateuniversal18_result	Run18RateUniversalResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.rateuniversal18_unique	Run18RateUniversalUnique.lean	17	Classical.choice, Quot.sound, propext

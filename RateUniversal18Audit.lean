@@ -1,0 +1,8 @@
+import Run18RateUniversalBase
+import Run18RateUniversalUnique
+import Run18RateUniversalResult
+
+#print axioms Selection.rateuniversal18_reduce
+#print axioms Selection.rateuniversal18_relative
+#print axioms Selection.rateuniversal18_result
+#print axioms Selection.rateuniversal18_unique

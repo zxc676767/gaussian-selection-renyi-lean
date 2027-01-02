@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A single possible coexistence entropy across arbitrarily large dimensions
+
+Fix $r\ge1$ and take the order excess sufficiently small depending on $r$. For the two support sizes $r+1,r+2$, **every** positive entropy of coexistence in **any** dimension must equal the [one in dimension $r+2$](Run18RateUniversalUnique.lean). Its relative displacement coefficient is $\kappa$.
+
+In any dimension $N\ge r+2$, [coexistence holds exactly](Run18RateUniversalResult.lean) at that entropy if the minimum value there agrees with the minimum in dimension $r+2$. The theorem allows loss of coexistence in large dimension.
+
+[4 theorems](RateUniversal18.tsv) · [audit](RateUniversal18Audit.lean). Run `lake build RateUniversal18` and `lake env lean RateUniversal18Audit.lean`.
+
 ## Transfer of all minimizing support sizes between dimensions
 
 For any order $\alpha>1$ and an entropy feasible in both dimensions, increasing the number of labels gives the following [dichotomy](Run18RateTransferResult.lean).

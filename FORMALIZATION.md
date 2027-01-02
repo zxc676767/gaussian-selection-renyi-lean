@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 任意高维中相邻支撑数共存熵的唯一性
+
+固定 $r\ge1$，阶数增量充分小的范围可依赖 $r$。在任意维数中，只要支撑数 $r+1,r+2$ 的最小分布在同一正熵值共存，该熵值就必定等于[维数 $r+2$ 下的共存熵](Run18RateUniversalUnique.lean)。首项相对位移系数为 $\kappa$。
+
+在任意 $N\ge r+2$ 中，[共存的充要条件](Run18RateUniversalResult.lean)是在该熵值处最小值与维数 $r+2$ 时相同。定理允许维数增加后共存消失。
+
+[4 条定理](RateUniversal18.tsv) · [公理审计](RateUniversal18Audit.lean)。运行 `lake build RateUniversal18` 和 `lake env lean RateUniversal18Audit.lean`。
+
 ## 最优支撑数集合在维数之间的传递
 
 对任意阶数 $\alpha>1$ 和两维数下都可行的熵值，增加标签个数后有以下[二择一定理](Run18RateTransferResult.lean)。
