@@ -1244,3 +1244,10 @@ name = "ScoreMean18"
 roots = [
   "Run18ScoreMeanShift", "Run18ScoreMeanPoint", "Run18ScoreMeanMoment", "Run18ScoreMeanResult", "ScoreMean18Audit"
 ]
+
+[[lean_lib]]
+name = "ScoreLimit18"
+roots = [
+  "Run18ScoreLimitError", "Run18ScoreLimitBound", "Run18ScoreLimitForce", "Run18ScoreLimitEscape", "Run18ScoreLimitTest",
+  "Run18ScoreLimitResult", "ScoreLimit18Audit"
+]

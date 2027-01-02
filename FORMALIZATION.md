@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 由得分不等式排除第三种正分量
+
+设首两名价格差为 $x=v_i-v_j$，$z=-\log p_j$。在 $1+u$ 阶，若还存在更小的正概率，则[必要条件](Run18ScoreLimitForce.lean)要求价格差乘得分严格超过 $T=(\exp(u\log(p_i/p_j))-1)/u$。这个乘积的[上界](Run18ScoreLimitBound.lean)是 $z$ 处二元正态分位数与相应风险率的乘积，加一个在 $x\to\infty$ 时趋于零的显式误差。
+
+[有限判据](Run18ScoreLimitTest.lean)直接比较两条界。固定维数至少为三，若驻点解沿 $u\downarrow0$ 的最大概率趋于一，且 $T$ 减去二元乘积的极限严格为正，则所有正小分量最终[完全相等](Run18ScoreLimitResult.lean)。本步以极限差为正作为前提。
+
+[7 条定理](ScoreLimit18.tsv) · [公理审计](ScoreLimit18Audit.lean)。运行 `lake build ScoreLimit18` 和 `lake env lean ScoreLimit18Audit.lean`。
+
 ## 第二名得分的精确主项上界
 
 设驻点价格解中两个不同正概率标签的价格差为 $x=v_i-v_j$，除 $i$ 外的概率都不超过 $p_j$。记 $s(x)=\varphi(-x/\sqrt2)/(\sqrt2\,\Phi(-x/\sqrt2))$。[得分估计](Run18ScoreMeanResult.lean)给出

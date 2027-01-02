@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.PriceSolution.scorelim18_bound	Run18ScoreLimitBound.lean	15	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.scorelim18_force	Run18ScoreLimitForce.lean	14	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.scorelim18_test	Run18ScoreLimitTest.lean	13	Classical.choice, Quot.sound, propext
+Selection.scorelim18_cap	Run18ScoreLimitError.lean	32	Classical.choice, Quot.sound, propext
+Selection.scorelim18_decay	Run18ScoreLimitError.lean	16	Classical.choice, Quot.sound, propext
+Selection.scorelim18_escape	Run18ScoreLimitEscape.lean	12	Classical.choice, Quot.sound, propext
+Selection.scorelim18_result	Run18ScoreLimitResult.lean	13	Classical.choice, Quot.sound, propext

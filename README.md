@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Excluding a third positive mass from a score inequality
+
+Write $x=v_i-v_j$ for the leader to runner-up gap and $z=-\log p_j$. At order $1+u$ a third, smaller positive probability [forces](Run18ScoreLimitForce.lean) the price gap times the score above $T=(\exp(u\log(p_i/p_j))-1)/u$. The [upper bound](Run18ScoreLimitBound.lean) for that product is the binary quantile times its hazard at $z$, plus an explicit error tending to zero as $x\to\infty$.
+
+The [finite test](Run18ScoreLimitTest.lean) compares these bounds directly. In fixed dimension at least three, along stationary solutions with $u\downarrow0$ and leading mass tending to one, a strictly positive limiting difference between $T$ and the binary product [forces exact equality](Run18ScoreLimitResult.lean) of all positive followers eventually. The limiting sign is a hypothesis of this step.
+
+[7 theorems](ScoreLimit18.tsv) · [audit](ScoreLimit18Audit.lean). Run `lake build ScoreLimit18` and `lake env lean ScoreLimit18Audit.lean`.
+
 ## Sharp leading term for the runner-up score
 
 With a stationary pricing solution, write $x=v_i-v_j$ and $s(x)=\varphi(-x/\sqrt2)/(\sqrt2\,\Phi(-x/\sqrt2))$. If the two labels have positive mass and every label other than $i$ has mass at most $p_j$, the [score estimate](Run18ScoreMeanResult.lean) gives
