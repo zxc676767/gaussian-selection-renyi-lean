@@ -851,3 +851,11 @@ roots = [
   "Run18SpreadPattern", "Run18SpreadFull", "Run18SpreadMinimum", "Run18SpreadConstant", "Run18SpreadResult",
   "Spread18Audit"
 ]
+
+[[lean_lib]]
+name = "Horizon18"
+roots = [
+  "Run18HorizonInput", "Run18HorizonSlope", "Run18HorizonNormalize", "Run18HorizonDeficit", "Run18HorizonEnds",
+  "Run18HorizonError", "Run18HorizonRoot", "Run18HorizonSmall", "Run18HorizonLimit", "Run18HorizonLarge",
+  "Run18HorizonResult", "Horizon18Audit"
+]

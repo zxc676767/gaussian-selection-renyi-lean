@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 命题 28 与临界值两侧的极值
+
+[Selection.proposition28](Run18HorizonResult.lean) 合并了下文的有限充分判据和临界值以下的渐近结论。固定 $n\ge3$，设 $\beta\to0^+$，最终 $h>0$ 且 $\beta\log(1/h)\to z>0$。以 $\zeta$ 表示 $e^\zeta=1+2\zeta$ 的[唯一正根](Run18HorizonRoot.lean)。证明适用于一般滤子，也适用于任意序列。
+
+* 若 $z<\zeta$，[最终](Run18HorizonLimit.lean)所有极大分布的重数均为 $(1,1,n-2)$，极小分布在置换意义下唯一，为满支撑分布 $Q$。
+* 若 $z>\zeta$，[最终](Run18HorizonLarge.lean)极大分布为 $Q$，极小分布为二点分布 $P$，各自在置换意义下唯一。极大值的两种最小停止层数均为 1。
+
+乘以 $\beta$ 后，[对数比区间的两个端点](Run18HorizonEnds.lean)均趋于 $z$，[相对误差](Run18HorizonError.lean)趋于零。等号情形 $z=\zeta$ 需要更细的尺度。整稿形式化仍在进行。
+
+新增 11 个模块、[22 条声明](Horizon18.tsv)及[审计入口](Horizon18Audit.lean)。
+
 ## 同时确定极大和极小分布的有限判据
 
 取 $n\ge3$、$\alpha=1+\beta>1$、$0<h<\log 2$，沿用下文的 $K,U,E$。当 $K\ge10$ 且 $E\le1/10$ 时，[命题 28 的有限部分](Run18SpreadResult.lean)可将原稿条件 $\beta U\le1/2$ 放宽为 $\beta U\le2/3$。每个极大分布的正质量重数均为 $(1,1,n-2)$。[全部极小分布](Run18SpreadMinimum.lean)恰为一个满支撑分布的 $n$ 个排列，其中一个质量较大，其余 $n-1$ 个质量相等。

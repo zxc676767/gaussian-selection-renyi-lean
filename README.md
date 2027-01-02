@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Proposition 28 and the two sides of the transition
+
+[Selection.proposition28](Run18HorizonResult.lean) combines the finite sufficient test below and the subcritical limit. In fixed dimension $n\ge3$, suppose $\beta\to0^+$, $h>0$ eventually and $\beta\log(1/h)\to z>0$. Let $\zeta$ be the [unique positive root](Run18HorizonRoot.lean) of $e^\zeta=1+2\zeta$. The proof allows general filters, in particular sequences.
+
+* For $z<\zeta$, [eventually](Run18HorizonLimit.lean) every maximum has multiplicities $(1,1,n-2)$, and the minimum is the full-support law $Q$ up to permutation.
+* For $z>\zeta$, [eventually](Run18HorizonLarge.lean) the maximum is $Q$, and the minimum is the binary law $P$, each up to permutation. The two least stopping depths for the maximum are one.
+
+Both [scaled log-odds endpoints](Run18HorizonEnds.lean) converge to $z$, and the [relative error](Run18HorizonError.lean) vanishes. The critical case $z=\zeta$ requires finer information. The manuscript as a whole remains partially formalized.
+
+[22 declarations](Horizon18.tsv) · [audit](Horizon18Audit.lean). Run `lake build Horizon18` and `lake env lean Horizon18Audit.lean`.
+
 ## Simultaneous classification with a wider finite window
 
 Take $n\ge3$, $\alpha=1+\beta>1$, $0<h<\log 2$ and use $K,U,E$ below. Under $K\ge10$ and $E\le1/10$, the [finite part of Proposition 28](Run18SpreadResult.lean) holds with the relaxed bound $\beta U\le2/3$ in place of $1/2$. Every maximizing law has multiplicities $(1,1,n-2)$. The [entire minimizing set](Run18SpreadMinimum.lean) consists of the $n$ permutations of one full-support law with one large entry and $n-1$ equal smaller ones.

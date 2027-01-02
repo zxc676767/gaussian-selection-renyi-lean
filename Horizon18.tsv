@@ -1,0 +1,23 @@
+declaration	module	line	axioms
+Selection.horizon18_bound	Run18HorizonError.lean	13	Classical.choice, Quot.sound, propext
+Selection.horizon18_ceiling	Run18HorizonEnds.lean	19	Classical.choice, Quot.sound, propext
+Selection.horizon18_compare	Run18HorizonRoot.lean	33	Classical.choice, Quot.sound, propext
+Selection.horizon18_deficit	Run18HorizonDeficit.lean	25	Classical.choice, Quot.sound, propext
+Selection.horizon18_delta	Run18HorizonDeficit.lean	13	Classical.choice, Quot.sound, propext
+Selection.horizon18_domain	Run18HorizonLimit.lean	12	Classical.choice, Quot.sound, propext
+Selection.horizon18_error	Run18HorizonError.lean	24	Classical.choice, Quot.sound, propext
+Selection.horizon18_escape	Run18HorizonInput.lean	14	Classical.choice, Quot.sound, propext
+Selection.horizon18_floor	Run18HorizonEnds.lean	13	Classical.choice, Quot.sound, propext
+Selection.horizon18_input	Run18HorizonInput.lean	23	Classical.choice, Quot.sound, propext
+Selection.horizon18_large	Run18HorizonLarge.lean	19	Classical.choice, Quot.sound, propext
+Selection.horizon18_log	Run18HorizonInput.lean	34	Classical.choice, Quot.sound, propext
+Selection.horizon18_neg	Run18HorizonSlope.lean	19	Classical.choice, Quot.sound, propext
+Selection.horizon18_normalize	Run18HorizonNormalize.lean	12	Classical.choice, Quot.sound, propext
+Selection.horizon18_pos	Run18HorizonSlope.lean	12	Classical.choice, Quot.sound, propext
+Selection.horizon18_product	Run18HorizonNormalize.lean	26	Classical.choice, Quot.sound, propext
+Selection.horizon18_root	Run18HorizonRoot.lean	15	Classical.choice, Quot.sound, propext
+Selection.horizon18_sqrt	Run18HorizonLarge.lean	14	Classical.choice, Quot.sound, propext
+Selection.horizon18_test	Run18HorizonSmall.lean	15	Classical.choice, Quot.sound, propext
+Selection.horizon18_unique	Run18HorizonRoot.lean	27	Classical.choice, Quot.sound, propext
+Selection.proposition28	Run18HorizonResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.proposition28_limit	Run18HorizonLimit.lean	21	Classical.choice, Quot.sound, propext
