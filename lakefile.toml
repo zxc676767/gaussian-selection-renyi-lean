@@ -1898,3 +1898,9 @@ name = "HermiteAlg18"
 roots = [
   "Run18HermiteAlgMap", "Run18HermiteAlgExpr", "Run18HermiteAlgSum", "Run18HermiteAlgResult", "HermiteAlg18Audit"
 ]
+
+[[lean_lib]]
+name = "NewtonPoly18"
+roots = [
+  "Run18NewtonPolyStep", "Run18NewtonPolyEval", "Run18NewtonPolyRow", "Run18NewtonPolyResult", "NewtonPoly18Audit"
+]

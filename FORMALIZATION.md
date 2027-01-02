@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 有限阶幂和恢复候选多项式
+
+对已知大小为 $M$ 的实数族，经过 $M$ 轮同时代入，[前 $M$ 个正阶幂和恢复首一候选多项式](Run18NewtonPolyResult.lean)，允许重复值和空族。本步使用 mathlib 中的 Newton 恒等式和韦达公式，相关已有应用见 [PhaseEncoding](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/Analysis/PlaneSpectrum/PhaseEncoding.lean)、[Powers385](https://github.com/JonahGao786/erdos-385-lean/blob/096050b24c6b0ed50f252cbc0f798e52fc46dd84/work/Atg385/Powers385/Newton.lean)、[Rhone](https://github.com/cenozoic-works/rhone-theory/blob/65eb9e0a2c9b56595d583f4b5403e9b354726ebd/Rhone/Statistics/SamplingFormulas/GeneDiversitySpectrum.lean)。
+
+[7 条定理](NewtonPoly18.tsv) · [公理审计](NewtonPoly18Audit.lean)。运行 `lake build NewtonPoly18` 和 `lake env lean NewtonPoly18Audit.lean`。
+
 ## 用有限个矩阵符号差计数
 
 [子族中全部获胜指标的个数](Run18HermiteAlgResult.lean)等于有限个带权矩阵符号差的线性组合。通过幺半群代数展开多项式符号的乘积，并合并相同的多项式。公式覆盖空族、并列和导数为零的情形。本步输入仍含全局与子族的候选多项式。

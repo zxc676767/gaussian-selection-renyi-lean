@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.newtonpoly18_all	Run18NewtonPolyRow.lean	26	Classical.choice, Quot.sound, propext
+Selection.newtonpoly18_eval	Run18NewtonPolyEval.lean	24	Classical.choice, Quot.sound, propext
+Selection.newtonpoly18_exact	Run18NewtonPolyResult.lean	28	Classical.choice, Quot.sound, propext
+Selection.newtonpoly18_result	Run18NewtonPolyResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.newtonpoly18_row	Run18NewtonPolyRow.lean	14	Classical.choice, Quot.sound, propext
+Selection.newtonpoly18_step	Run18NewtonPolyStep.lean	28	Classical.choice, Quot.sound, propext
+Selection.newtonpoly18_zero	Run18NewtonPolyEval.lean	21	Classical.choice, Quot.sound, propext
