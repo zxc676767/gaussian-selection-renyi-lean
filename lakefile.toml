@@ -1096,3 +1096,10 @@ roots = [
   "Run18SecantBase", "Run18SecantBend", "Run18SecantExtend", "Run18SecantCurvature", "Run18SecantBounds",
   "Run18SecantSmooth", "Run18SecantWindow", "Run18SecantResult", "Secant18Audit"
 ]
+
+[[lean_lib]]
+name = "TraceLaw18"
+roots = [
+  "Run18TraceLawBase", "Run18TraceLawShape", "Run18TraceLawMix", "Run18TraceLawCost", "Run18TraceLawConcave",
+  "Run18TraceLawDifference", "Run18TraceLawProfile", "Run18TraceLawRange", "Run18TraceLawResult", "TraceLaw18Audit"
+]

@@ -1,0 +1,23 @@
+declaration	module	line	axioms
+Selection.tailcurve18_K_nonneg	Run18TraceLawConcave.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_above	Run18TraceLawDifference.lean	34	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_charge	Run18TraceLawCost.lean	41	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_concave	Run18TraceLawConcave.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_convex	Run18TraceLawMix.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_gap	Run18TraceLawDifference.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_law	Run18TraceLawBase.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_leader	Run18TraceLawShape.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_mass	Run18TraceLawProfile.lean	37	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_mix	Run18TraceLawMix.lean	17	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_order	Run18TraceLawResult.lean	33	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_path	Run18TraceLawRange.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_pattern	Run18TraceLawShape.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_power	Run18TraceLawCost.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_range	Run18TraceLawRange.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_result	Run18TraceLawResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_star	Run18TraceLawDifference.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_strict	Run18TraceLawShape.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_succ	Run18TraceLawBase.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_value	Run18TraceLawProfile.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_width	Run18TraceLawProfile.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailcurve18_zero	Run18TraceLawBase.lean	23	Classical.choice, Quot.sound, propext

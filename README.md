@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact one-leader profiles in a common mass coordinate
+
+For $n$ followers of equal mass $\rho y$, put the remaining probability on a single leader. The [admissible interval](Run18TraceLawRange.lean) eventually contains every fixed compact subinterval of $(0,\infty)$ as the order tends to one from above. On that interval the [scaled width](Run18TraceLawCost.lean) before centering is concave. The [centered profile](Run18TraceLawResult.lean) lies below a binary approximation with an exact expression for the discrepancy.
+
+The [identities](Run18TraceLawProfile.lean) convert the charge per follower to the normalized entropy variable and the centered width per follower to the original branch value after a common affine transformation. For positive centering scale $K$, comparison at fixed entropy is preserved across different follower counts. No differentiability of the original width is assumed.
+
+[22 theorems](TraceLaw18.tsv) · [audit](TraceLaw18Audit.lean). Run `lake build TraceLaw18` and `lake env lean TraceLaw18Audit.lean`.
+
 ## A secant estimate for transferring a smooth approximation
 
 This is an auxiliary real analysis argument. Suppose $V=A-B$ with $A$ concave and $B''\ge-D$. Bound $V$ from above by a differentiable function $U$. On $x<y$, extend the interval by $\delta>0$ at one end at a time. The [two-sided estimate](Run18SecantBounds.lean) controls the slope of $V$ by the two longer secants of $U$, with errors bounded by $D\delta$ and the endpoint discrepancy divided by $\delta$. The estimate has no inverse power of $y-x$ on the error side.

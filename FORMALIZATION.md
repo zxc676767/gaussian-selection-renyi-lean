@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 用同一质量坐标表示单个最大分量的分布族
+
+设 $n$ 个小分量各有质量 $\rho y$，其余质量全部交给一个最大分量。当 Rényi 阶数从右侧趋于一时，任意固定的正紧区间最终都包含在[可行区间](Run18TraceLawRange.lean)内。中心化之前的[缩放宽度](Run18TraceLawCost.lean)关于 $y$ 是凹函数。[中心化宽度](Run18TraceLawResult.lean)有二元近似给出的上界，差值有精确表达式。
+
+[两条恒等式](Run18TraceLawProfile.lean)把每个小分量对应的量换算成归一化熵变量和中心化分支宽度。当 $K>0$ 时，固定熵下不同支撑数的分支经过同一仿射变换后次序保持不变。证明无需假设原宽度可微。
+
+[22 条定理](TraceLaw18.tsv) · [公理审计](TraceLaw18Audit.lean)。运行 `lake build TraceLaw18` 和 `lake env lean TraceLaw18Audit.lean`。
+
 ## 光滑近似的割线估计
 
 这是一组辅助实分析引理。设 $V=A-B$，其中 $A$ 为凹函数且 $B''\ge-D$，可微函数 $U$ 从上方逼近 $V$。分别把区间 $x<y$ 向右或向左延伸 $\delta>0$。[双边估计](Run18SecantBounds.lean)用 $U$ 的两条较长割线控制 $V$ 的斜率，误差由 $D\delta$ 和延伸端点处的误差除以 $\delta$ 控制，误差项无需除以 $y-x$。
