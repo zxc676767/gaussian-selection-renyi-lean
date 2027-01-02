@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 固定支撑数的闭熵区间
+
+记 $H_j$ 为支撑数 $j$ 与 $j+1$ 的并列熵值。固定 $k\ge3$，取充分小的 $u>0$。在每个 $N\ge k+1$ 中，[支撑数 $k$ 最优的范围](Run18WideBandResult.lean)恰为 $[H_{k-1},H_k]$，在[区间内部](Run18WideBandInterior.lean)只有这一种支撑数最优。两个端点都保留并列。
+
+[4 条定理](WideBand18.tsv) · [公理审计](WideBand18Audit.lean)。运行 `lake build WideBand18` 和 `lake env lean WideBand18Audit.lean`。
+
 ## 固定支撑上限下的全正熵分类
 
 固定 $k\ge2$。对充分小的 $u>0$ 和每个 $N\ge k+1$，[存在支撑不超过 $k$ 的最优分布](Run18WideWindowResult.lean)当且仅当正熵不超过 $k$ 和 $k+1$ 的并列阈值。在此范围内，前 $k-1$ 个阈值给出全部极小分布。在所有正熵上，这张表给出不超过 $k$ 的全部最优支撑数，超过该阈值后对应集合为空。

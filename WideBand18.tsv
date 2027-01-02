@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.wideband18_below	Run18WideBandBelow.lean	18	Classical.choice, Quot.sound, propext
+Selection.wideband18_interior	Run18WideBandInterior.lean	18	Classical.choice, Quot.sound, propext
+Selection.wideband18_order	Run18WideBandOrder.lean	18	Classical.choice, Quot.sound, propext
+Selection.wideband18_result	Run18WideBandResult.lean	17	Classical.choice, Quot.sound, propext
