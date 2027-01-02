@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Slopes and curvature of the entropy charge
+
+Write $u=\alpha-1$ and let $y$ denote the rescaled mass of each of $n\ge1$ followers. The [charge per follower](Run18TraceLawCost.lean) is [strictly increasing](Run18TraceChargeOrder.lean) on the physical mass interval for every $u>0$. Its derivative is $(1-n\rho y)^u-(\rho y)^u$. For $0<u\le1$ its [second derivative](Run18TraceChargeCurvature.lean) lies between $-2/y$ and zero.
+
+As $u\downarrow0$, for any two ordered mass parameters tending to the same positive number, the [secant slope](Run18TraceChargeResult.lean) converges to $1-\exp(-\zeta)>0$. There is no lower bound on their separation. The corresponding limit for the Gaussian objective requires additional estimates.
+
+[17 theorems](TraceCharge18.tsv) · [audit](TraceCharge18Audit.lean). Run `lake build TraceCharge18` and `lake env lean TraceCharge18Audit.lean`.
+
 ## Exact one-leader profiles in a common mass coordinate
 
 For $n$ followers of equal mass $\rho y$, put the remaining probability on a single leader. The [admissible interval](Run18TraceLawRange.lean) eventually contains every fixed compact subinterval of $(0,\infty)$ as the order tends to one from above. On that interval the [scaled width](Run18TraceLawCost.lean) before centering is concave. The [centered profile](Run18TraceLawResult.lean) lies below a binary approximation with an exact expression for the discrepancy.

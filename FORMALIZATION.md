@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 归一化熵函数的斜率和曲率
+
+令 $u=\alpha-1$，$y$ 为 $n\ge1$ 个小分量各自的缩放质量。对每个 $u>0$，[归一化熵函数](Run18TraceLawCost.lean)在可行区间上[严格递增](Run18TraceChargeOrder.lean)，导数为 $(1-n\rho y)^u-(\rho y)^u$。当 $0<u\le1$ 时，[二阶导数](Run18TraceChargeCurvature.lean)介于 $-2/y$ 与零之间。
+
+当 $u\downarrow0$ 且两个有序质量参数趋于同一正数时，[割线斜率](Run18TraceChargeResult.lean)趋于 $1-\exp(-\zeta)>0$。证明允许两点以任意速度靠近。高斯宽度对应的极限仍需另证。
+
+[17 条定理](TraceCharge18.tsv) · [公理审计](TraceCharge18Audit.lean)。运行 `lake build TraceCharge18` 和 `lake env lean TraceCharge18Audit.lean`。
+
 ## 用同一质量坐标表示单个最大分量的分布族
 
 设 $n$ 个小分量各有质量 $\rho y$，其余质量全部交给一个最大分量。当 Rényi 阶数从右侧趋于一时，任意固定的正紧区间最终都包含在[可行区间](Run18TraceLawRange.lean)内。中心化之前的[缩放宽度](Run18TraceLawCost.lean)关于 $y$ 是凹函数。[中心化宽度](Run18TraceLawResult.lean)有二元近似给出的上界，差值有精确表达式。

@@ -1,0 +1,18 @@
+declaration	module	line	axioms
+Selection.tracech18_bottom	Run18TraceChargePowers.lean	35	Classical.choice, Quot.sound, propext
+Selection.tracech18_curvature	Run18TraceChargeCurvature.lean	22	Classical.choice, Quot.sound, propext
+Selection.tracech18_d	Run18TraceChargeDerivative.lean	24	Classical.choice, Quot.sound, propext
+Selection.tracech18_dd	Run18TraceChargeDerivative.lean	37	Classical.choice, Quot.sound, propext
+Selection.tracech18_follower_limit	Run18TraceChargeLimit.lean	26	Classical.choice, Quot.sound, propext
+Selection.tracech18_increasing	Run18TraceChargeOrder.lean	24	Classical.choice, Quot.sound, propext
+Selection.tracech18_leader_limit	Run18TraceChargeLimit.lean	18	Classical.choice, Quot.sound, propext
+Selection.tracech18_limit	Run18TraceChargeLimit.lean	36	Classical.choice, Quot.sound, propext
+Selection.tracech18_pos	Run18TraceChargePowers.lean	19	Classical.choice, Quot.sound, propext
+Selection.tracech18_result	Run18TraceChargeResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.tracech18_scaled	Run18TraceChargeCurvature.lean	37	Classical.choice, Quot.sound, propext
+Selection.tracech18_segment	Run18TraceChargeOrder.lean	18	Classical.choice, Quot.sound, propext
+Selection.tracech18_sides	Run18TraceChargeBound.lean	30	Classical.choice, Quot.sound, propext
+Selection.tracech18_small	Run18TraceChargePowers.lean	23	Classical.choice, Quot.sound, propext
+Selection.tracech18_top	Run18TraceChargePowers.lean	26	Classical.choice, Quot.sound, propext
+Selection.tracech18_unit	Run18TraceChargeBound.lean	17	Classical.choice, Quot.sound, propext
+Selection.tracech18_up	Run18TraceChargeCurvature.lean	18	Classical.choice, Quot.sound, propext
