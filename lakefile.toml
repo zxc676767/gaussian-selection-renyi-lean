@@ -2031,3 +2031,9 @@ name = "PhaseMoment18"
 roots = [
   "Run18PhaseMomentKernel", "Run18PhaseMomentSum", "Run18PhaseMomentRow", "Run18PhaseMomentResult", "PhaseMoment18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseTrim18"
+roots = [
+  "Run18PhaseTrimCut", "Run18PhaseTrimRow", "Run18PhaseTrimTrace", "Run18PhaseTrimResult", "PhaseTrim18Audit"
+]

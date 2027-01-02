@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 全部熵值下的加权相位矩
+
+[任意阶带符号幂和](Run18PhaseTrimResult.lean)与有限驻点表相等。h ≤ log(k+l) 时，[正截点](Run18PhaseTrimRow.lean)取最小驻点角的一半，空行取 1/2。[尾区间积分](Run18PhaseTrimTrace.lean)加边值修正可计算任意 C¹ 测试函数的和。原文低熵时不截断的积分公式仍待形式化。
+
+[5 条定理](PhaseTrim18.tsv) · [公理审计](PhaseTrim18Audit.lean)。运行 `lake build PhaseTrim18` 和 `lake env lean PhaseTrim18Audit.lean`。
+
 ## 含两端高斯顶点修正的加权积分
 
 [原文加权公式](Run18PhaseMomentResult.lean)在 h > log(k+l) 时等于互异驻点角上的和，允许对目标值施加任意 C¹ 测试函数。证明包含绝对可积性、链式法则和两个合并顶点的取值。[截取尾区间的公式](Run18PhaseMomentRow.lean)也适用于位于全部驻点之前的正截点。

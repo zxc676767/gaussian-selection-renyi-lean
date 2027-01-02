@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.phasetrim18_cut	Run18PhaseTrimCut.lean	18	Classical.choice, Quot.sound, propext
+Selection.phasetrim18_moment	Run18PhaseTrimResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.phasetrim18_result	Run18PhaseTrimResult.lean	33	Classical.choice, Quot.sound, propext
+Selection.phasetrim18_row	Run18PhaseTrimRow.lean	17	Classical.choice, Quot.sound, propext
+Selection.phasetrim18_trace	Run18PhaseTrimTrace.lean	24	Classical.choice, Quot.sound, propext
