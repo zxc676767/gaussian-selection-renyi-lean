@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Pairwise transfers on the limiting simplex
+
+For $f(y)=y((\log y-1)^2+1)$ with $f(0)=0$, minimize or maximize $\sum_i f(y_i)$ subject to $y_i\ge0$ and $\sum_i y_i=m$. The [two-entry derivative](Run18ShiftPairDerivative.lean) has sign determined by the product of the varied entries when they are ordered.
+
+* [Every minimum](Run18ShiftPairFace.lean) is constant on its positive support. For unequal positive entries, merging them or averaging them strictly reduces the objective.
+* [Every nonconstant maximum](Run18ShiftPairLargest.lean) has one entry $t>1$ and all remaining entries equal to $1/t$. Transfers starting at zero are covered by [continuity at the origin](Run18ShiftPairContinuity.lean).
+
+This classifies necessary shapes in the limiting objective of Theorem 29. The choice between feasible shapes and the transfer from Gaussian width are separate questions.
+
+[22 declarations](ShiftPair18.tsv) · [audit](ShiftPair18Audit.lean). Run `lake build ShiftPair18` and `lake env lean ShiftPair18Audit.lean`.
+
 ## Limiting lower comparison in Theorem 29
 
 After deletion of the largest mass, let $d$ be the number of available labels and $m>0$ the total limiting mass. Among $1\le r\le d$, minimize $(\log(m/r)-1)^2$. The [smallest winning count](Run18RungFirst.lean) is

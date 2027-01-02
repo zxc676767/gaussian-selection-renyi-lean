@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 极限单纯形上的两坐标变分
+
+令 $f(y)=y((\log y-1)^2+1)$ 且 $f(0)=0$。在 $y_i\ge0$、$\sum_i y_i=m$ 下考察 $\sum_i f(y_i)$ 的极值。按大小排列两个变化的坐标后，[变分导数](Run18ShiftPairDerivative.lean)的符号由两坐标之积决定。
+
+* [任意极小向量](Run18ShiftPairFace.lean)在正支撑上等质量。若两个正坐标不等，合并或平均其中一种操作必严格降低目标。
+* [任意非常数极大向量](Run18ShiftPairLargest.lean)恰有一个坐标为 $t>1$，其余均为 $1/t$。[原点连续性](Run18ShiftPairContinuity.lean)允许从零坐标出发进行变分。
+
+这里给出定理 29 极限目标的必要形状。候选比较与从高斯宽度转移到极限问题还需分别处理。
+
+新增 9 个模块、[22 条声明](ShiftPair18.tsv)及[审计入口](ShiftPair18Audit.lean)。
+
 ## 定理 29 的极限极小值比较
 
 删除最大质量后，设可用标签数为 $d$，极限总质量为 $m>0$。在 $1\le r\le d$ 中最小化 $(\log(m/r)-1)^2$。[获胜的最小整数](Run18RungFirst.lean)为

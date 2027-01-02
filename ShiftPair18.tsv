@@ -1,0 +1,23 @@
+declaration	module	line	axioms
+Selection.shiftpair18_change	Run18ShiftPairVector.lean	48	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_cont	Run18ShiftPairDerivative.lean	14	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_continuous	Run18ShiftPairContinuity.lean	12	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_deriv	Run18ShiftPairBase.lean	17	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_diff	Run18ShiftPairDerivative.lean	18	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_down	Run18ShiftPairDerivative.lean	33	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_equal	Run18ShiftPairMin.lean	20	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_fall	Run18ShiftPairBand.lean	22	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_feasible	Run18ShiftPairVector.lean	35	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_inward	Run18ShiftPairMax.lean	12	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_largest	Run18ShiftPairLargest.lean	13	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_merge	Run18ShiftPairMin.lean	13	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_min	Run18ShiftPairMin.lean	27	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_outward	Run18ShiftPairMax.lean	27	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_product	Run18ShiftPairFace.lean	26	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_right	Run18ShiftPairBase.lean	24	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_rise	Run18ShiftPairBand.lean	12	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_shape	Run18ShiftPairLargest.lean	30	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_sum	Run18ShiftPairVector.lean	20	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_uniform	Run18ShiftPairFace.lean	14	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_up	Run18ShiftPairDerivative.lean	27	Classical.choice, Quot.sound, propext
+Selection.shiftpair18_zero	Run18ShiftPairBase.lean	15	Classical.choice, Quot.sound, propext

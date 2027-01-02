@@ -866,3 +866,10 @@ roots = [
   "Run18RungBase", "Run18RungCompare", "Run18RungOrder", "Run18RungRoot", "Run18RungWin",
   "Run18RungFirst", "Run18RungTie", "Run18RungResult", "Rung18Audit"
 ]
+
+[[lean_lib]]
+name = "ShiftPair18"
+roots = [
+  "Run18ShiftPairBase", "Run18ShiftPairContinuity", "Run18ShiftPairDerivative", "Run18ShiftPairBand", "Run18ShiftPairMin",
+  "Run18ShiftPairMax", "Run18ShiftPairVector", "Run18ShiftPairFace", "Run18ShiftPairLargest", "ShiftPair18Audit"
+]
