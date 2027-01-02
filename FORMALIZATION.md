@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意维数中最小值分布的加强近似
+
+沿任意滤子令 $u\downarrow0$、$M\to m\in(0,\infty)$，固定 $a<1/2$。当正尾部坐标数不超过 $e^{aK(u)}$ 时，对每个固定非负整数 $q$，[归一化最小宽度与单坐标代价之和的差](Run18ThinTailResult.lean)一致为 $o(K^{-q})$。这里用到[精确等质量性质](Run18ThinTailFlat.lean)，环境维数不限。
+
+[3 条定理](ThinTail18.tsv) · [公理审计](ThinTail18Audit.lean)。运行 `lake build ThinTail18` 和 `lake env lean ThinTail18Audit.lean`。
+
 ## 分散尾部的重叠误差
 
 固定 $a<1/2$ 和 $s\ge1$。除一个正参考坐标外，设其余正坐标共有 $1\le d\le e^{aK}$ 个，各自质量不超过 $s e^{-K}/d$。当 $K\to\infty$，对任意固定非负整数 $q$，[重叠误差](Run18ThinOverlapResult.lean)一致为 $o(e^{-K}K^{-q})$。环境维数不限，正尾部坐标的质量可以互不相等。

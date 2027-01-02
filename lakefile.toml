@@ -1580,3 +1580,9 @@ name = "ThinOverlap18"
 roots = [
   "Run18ThinOverlapAlgebra", "Run18ThinOverlapResult", "ThinOverlap18Audit"
 ]
+
+[[lean_lib]]
+name = "ThinTail18"
+roots = [
+  "Run18ThinTailFlat", "Run18ThinTailOverlap", "Run18ThinTailResult", "ThinTail18Audit"
+]

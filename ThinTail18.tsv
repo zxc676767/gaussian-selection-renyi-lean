@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.thintail18_flat	Run18ThinTailFlat.lean	18	Classical.choice, Quot.sound, propext
+Selection.thintail18_overlap	Run18ThinTailOverlap.lean	19	Classical.choice, Quot.sound, propext
+Selection.thintail18_result	Run18ThinTailResult.lean	18	Classical.choice, Quot.sound, propext

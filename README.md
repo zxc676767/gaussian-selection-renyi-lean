@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A stronger approximation for all minimizing laws
+
+Along any filter with $u\downarrow0$ and $M\to m\in(0,\infty)$, fix $a<1/2$. Whenever the number of positive followers is at most $e^{aK(u)}$, [the normalized minimum width differs from the sum of the single-label costs](Run18ThinTailResult.lean) by $o(K^{-q})$ uniformly for each fixed nonnegative integer $q$. This uses the [exact equal-mass property](Run18ThinTailFlat.lean) and allows arbitrary ambient dimension.
+
+[3 theorems](ThinTail18.tsv) · [audit](ThinTail18Audit.lean). Run `lake build ThinTail18` and `lake env lean ThinTail18Audit.lean`.
+
 ## Negligible overlap for dispersed tails
 
 For fixed $a<1/2$ and $s\ge1$, take a positive reference atom with $1\le d\le e^{aK}$ other positive atoms, each of mass at most $s e^{-K}/d$. The [overlap loss](Run18ThinOverlapResult.lean) is $o(e^{-K}K^{-q})$ for every fixed nonnegative integer $q$, uniformly as $K\to\infty$. The ambient dimension is unrestricted. The other positive masses may differ.
