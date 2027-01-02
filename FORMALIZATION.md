@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 从归一化宽度上界检出第二个原子
+
+设中心质量趋于有限的 $m>0$，固定 $a<1/6$ 并限制 $N\le\exp(aK(u))$。给定归一化宽度上界，对充分小的阶数增量，[满足上界的任意可行分布](Run18TinyWidthResult.lean)删去一个最大坐标后仍有一个坐标大于 $\delta\exp(-K(u))$，其中 $\delta>0$ 可统一选取。[尾部总质量下界](Run18TinyWidthFloor.lean)适用于任意维数和任意被删坐标。
+
+[3 条定理](TinyWidth18.tsv) · [公理审计](TinyWidth18Audit.lean)。运行 `lake build TinyWidth18` 和 `lake env lean TinyWidth18Audit.lean`。
+
 ## 零质量附近的统一下界
 
 给定任意实数 $A$，存在固定的 $\delta>0$，使充分小的 $u>0$ 和所有 $0\le y\le\delta$ 都满足[单坐标归一化代价](Run18TinyCostResult.lean)的不等式 $U_u(y)\ge Ay$。[中值定理证明](Run18TinyCostMean.lean)包括零端点。

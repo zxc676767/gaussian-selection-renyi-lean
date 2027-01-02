@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.tinywidth18_deficit	Run18TinyWidthFloor.lean	18	Classical.choice, Quot.sound, propext
+Selection.tinywidth18_floor	Run18TinyWidthFloor.lean	24	Classical.choice, Quot.sound, propext
+Selection.tinywidth18_result	Run18TinyWidthResult.lean	18	Classical.choice, Quot.sound, propext

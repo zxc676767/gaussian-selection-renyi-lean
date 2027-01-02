@@ -1519,3 +1519,9 @@ name = "TinyCost18"
 roots = [
   "Run18TinyCostMean", "Run18TinyCostResult", "TinyCost18Audit"
 ]
+
+[[lean_lib]]
+name = "TinyWidth18"
+roots = [
+  "Run18TinyWidthFloor", "Run18TinyWidthResult", "TinyWidth18Audit"
+]
