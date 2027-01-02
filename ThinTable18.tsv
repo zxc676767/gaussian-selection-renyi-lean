@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.thintable18_class	Run18ThinTableClass.lean	17	Classical.choice, Quot.sound, propext
+Selection.thintable18_gap	Run18ThinTableGap.lean	18	Classical.choice, Quot.sound, propext
+Selection.thintable18_restrict	Run18ThinTableRestrict.lean	17	Classical.choice, Quot.sound, propext
+Selection.thintable18_result	Run18ThinTableResult.lean	18	Classical.choice, Quot.sound, propext

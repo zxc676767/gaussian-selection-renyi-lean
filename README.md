@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Explicit support gap and full classification below exponent one half
+
+Fix $a<1/2$ and an integer $r\ge0$. On any positive compact mass set with $M\le e\sqrt{(r+1)(r+2)}$, for small enough order excess the [support gap theorem](Run18ThinTableGap.lean) applies in every dimension $N\ge2$. Each minimizer has support at most $r+2$ or more than $e^{aK(u)}$ positive followers.
+
+For $N-1\le e^{aK(u)}$ the [finite table](Run18ThinTableResult.lean) gives the exact value reduction, support sizes, all minimizers and their labeled count using at most $\min(N-2,r)$ thresholds. The smallness condition can depend on the compact set, $a$ and $r$.
+
+[4 theorems](ThinTable18.tsv) · [audit](ThinTable18Audit.lean). Run `lake build ThinTable18` and `lake env lean ThinTable18Audit.lean`.
+
 ## A support gap in arbitrary ambient dimension
 
 Restrict centered mass to a fixed compact subset of $(0,\infty)$ and fix $a<1/2$. For sufficiently small order excess, [a common integer bound](Run18ThinBoundCompact.lean) applies to every minimizer with at most $\exp(aK(u))$ positive followers, regardless of how many coordinates are available. Hence any larger winning support must already have more than $\exp(aK(u))$ followers. Existence of such large minimizers is not asserted.

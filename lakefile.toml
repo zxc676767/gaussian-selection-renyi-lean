@@ -1592,3 +1592,9 @@ name = "ThinBound18"
 roots = [
   "Run18ThinBoundAtom", "Run18ThinBoundResult", "Run18ThinBoundCompact", "ThinBound18Audit"
 ]
+
+[[lean_lib]]
+name = "ThinTable18"
+roots = [
+  "Run18ThinTableRestrict", "Run18ThinTableGap", "Run18ThinTableClass", "Run18ThinTableResult", "ThinTable18Audit"
+]

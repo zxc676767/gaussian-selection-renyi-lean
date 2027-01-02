@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 显式支撑间隙与指数系数小于二分之一的完整分类
+
+固定 $a<1/2$ 与整数 $r\ge0$，中心质量在满足 $M\le e\sqrt{(r+1)(r+2)}$ 的正紧集上变动。充分小的阶数增量下，[支撑间隙定理](Run18ThinTableGap.lean)适用于任意 $N\ge2$。每个最小值分布要么支撑数至多为 $r+2$，要么正尾部坐标数多于 $e^{aK(u)}$。
+
+若 $N-1\le e^{aK(u)}$，[有限表](Run18ThinTableResult.lean)至多使用 $\min(N-2,r)$ 个转折点，给出最小值降维、支撑数、最优分布及带标签解数。阶数门槛可依赖紧集、$a$ 和 $r$。
+
+[4 条定理](ThinTable18.tsv) · [公理审计](ThinTable18Audit.lean)。运行 `lake build ThinTable18` 和 `lake env lean ThinTable18Audit.lean`。
+
 ## 任意环境维数中的支撑间隙
 
 把中心质量限制在正半轴上一个固定紧集内，固定 $a<1/2$。充分小的阶数增量下，不论可用坐标有多少，正尾部坐标数不超过 $\exp(aK(u))$ 的每个最小值分布都满足[同一个整数上界](Run18ThinBoundCompact.lean)。因此超过这一上界的最优支撑必有多于 $\exp(aK(u))$ 个正尾部坐标。这里没有断言这类大支撑一定存在。
