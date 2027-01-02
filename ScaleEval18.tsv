@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.scaleeval18_bound	Run18ScaleEvalBound.lean	22	Classical.choice, Quot.sound, propext
+Selection.scaleeval18_deriv	Run18ScaleEvalLinear.lean	17	Classical.choice, Quot.sound, propext
+Selection.scaleeval18_nonneg	Run18ScaleEvalBound.lean	18	Classical.choice, Quot.sound, propext
+Selection.scaleeval18_result	Run18ScaleEvalResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.scaleeval18_second	Run18ScaleEvalLinear.lean	22	Classical.choice, Quot.sound, propext
+Selection.scaleeval18_transfer	Run18ScaleEvalTransfer.lean	20	Classical.choice, Quot.sound, propext

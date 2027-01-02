@@ -2068,3 +2068,9 @@ name = "ScaleShift18"
 roots = [
   "Run18ScaleShiftSlope", "Run18ScaleShiftBound", "Run18ScaleShiftFactor", "Run18ScaleShiftResult", "ScaleShift18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleEval18"
+roots = [
+  "Run18ScaleEvalLinear", "Run18ScaleEvalBound", "Run18ScaleEvalTransfer", "Run18ScaleEvalResult", "ScaleEval18Audit"
+]

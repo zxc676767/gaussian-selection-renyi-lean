@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 积分后的径向导数衰减
+
+[高斯乘积概率](Run18ScaleEvalResult.lean)的一阶与二阶径向导数在 d≠0 时绝对值均不超过 C/|d|⁶，常数依赖方向和重数。证明通过有界连续函数空间中的解析族及连续线性高斯积分完成。
+
+[6 条定理](ScaleEval18.tsv) · [公理审计](ScaleEval18Audit.lean)。运行 `lake build ScaleEval18` 和 `lake env lean ScaleEval18Audit.lean`。
+
 ## 任意方向上的平移高斯分布函数
 
 [三组因子的乘积](Run18ScaleShiftResult.lean)满足 `ScaleJet18` 的估计，含一阶和二阶径向导数的六次幂衰减。方向分量允许正、负及零。固定方向和重数后，估计对全部半径一致。

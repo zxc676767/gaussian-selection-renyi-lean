@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Decay of integrated radial derivatives
+
+[Gaussian product probabilities](Run18ScaleEvalResult.lean) have first and second radial derivatives bounded in absolute value by C/|d|⁶ for nonzero d. The proof passes through the analytic bounded-continuous-function family and its continuous linear Gaussian integral. The constant depends on the direction and multiplicities.
+
+[6 theorems](ScaleEval18.tsv) · [audit](ScaleEval18Audit.lean). Run `lake build ScaleEval18` and `lake env lean ScaleEval18Audit.lean`.
+
 ## Shifted Gaussian distribution factors in every direction
 
 [All three factors](Run18ScaleShiftResult.lean) satisfy the product estimates and sixth-order decay bounds for the two radial derivatives as specified in `ScaleJet18`. The direction components may have either sign or vanish. The estimate is uniform in radius for each fixed direction and multiplicity triple.
