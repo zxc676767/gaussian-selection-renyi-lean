@@ -2128,3 +2128,9 @@ name = "ScaleChain18"
 roots = [
   "Run18ScaleChainFirst", "Run18ScaleChainResult", "ScaleChain18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleCompact18"
+roots = [
+  "Run18ScaleCompactResult", "Run18ScaleCompactSlope", "ScaleCompact18Audit"
+]

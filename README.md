@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Twice continuously differentiable extension across infinity
+
+[The compactified profile](Run18ScaleCompactResult.lean) and its derivative are continuously differentiable across `t=1`, with both derivatives zero there. [The slope formulas](Run18ScaleCompactSlope.lean) preserve the slope at zero and give strict monotonicity on the closed interval from positive derivative at every positive radius.
+
+[7 theorems](ScaleCompact18.tsv) · [audit](ScaleCompact18Audit.lean). Run `lake build ScaleCompact18` and `lake env lean ScaleCompact18Audit.lean`.
+
 ## Chain rule in the open chart
 
 [The formulas](Run18ScaleChainFirst.lean) give `p′(d)(1+d)²` and `p″(d)(1+d)⁴ + 2p′(d)(1+d)³`. The second expression is [continuous](Run18ScaleChainResult.lean) wherever the chart is regular to the left of the endpoint.

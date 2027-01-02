@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.scalecompact18_at	Run18ScaleCompactSlope.lean	14	Classical.choice, Quot.sound, propext
+Selection.scalecompact18_first	Run18ScaleCompactResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.scalecompact18_mono	Run18ScaleCompactSlope.lean	32	Classical.choice, Quot.sound, propext
+Selection.scalecompact18_pos	Run18ScaleCompactSlope.lean	25	Classical.choice, Quot.sound, propext
+Selection.scalecompact18_result	Run18ScaleCompactResult.lean	31	Classical.choice, Quot.sound, propext
+Selection.scalecompact18_second	Run18ScaleCompactResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.scalecompact18_zero	Run18ScaleCompactSlope.lean	20	Classical.choice, Quot.sound, propext

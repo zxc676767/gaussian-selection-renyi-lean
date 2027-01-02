@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 跨过无穷远的二阶连续可微延拓
+
+[紧化剖面](Run18ScaleCompactResult.lean)及其导数在 `t=1` 处连续可微，两阶导数在此为零。[斜率公式](Run18ScaleCompactSlope.lean)保留原点斜率，并从正半径处的导数严格正性推出闭区间上的严格单调性。
+
+[7 条定理](ScaleCompact18.tsv) · [公理审计](ScaleCompact18Audit.lean)。运行 `lake build ScaleCompact18` 和 `lake env lean ScaleCompact18Audit.lean`。
+
 ## 开区间内的链式法则
 
 [两阶导数](Run18ScaleChainFirst.lean)分别为 `p′(d)(1+d)²` 和 `p″(d)(1+d)⁴ + 2p′(d)(1+d)³`，后者在 `t < 1` 时[连续](Run18ScaleChainResult.lean)。
