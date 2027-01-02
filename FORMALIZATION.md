@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 三组驻点处的宽度导数
+
+三组均非空时，每个驻点根处的[归一化宽度导数为零](Run18RootPathResult.lean)。熵方程的正尺度解可在两个合并端点处解析延拓，在开区间内局部等于归一化半径。
+
+[5 条定理](RootPath18.tsv) · [公理审计](RootPath18Audit.lean)。运行 `lake build RootPath18` 和 `lake env lean RootPath18Audit.lean`。
+
 ## 最大合并熵以下所有排列的驻点根有限性
 
 设 $r=k+l+m$，$\alpha>1$，三组重数均正。若 $h\le\log(r-\min(k,l,m))$，[全部驻点根有限](Run18RootRowsResult.lean)。根集无穷会传递给全部六种排列。对包含单点组的论文模式，仅剩 $\log(r-1)<h<\log r$ 需要排查。本结论未给出根数的数值上界。

@@ -1733,3 +1733,9 @@ name = "RootRows18"
 roots = [
   "Run18RootRowsLift", "Run18RootRowsLeft", "Run18RootRowsRight", "Run18RootRowsResult", "RootRows18Audit"
 ]
+
+[[lean_lib]]
+name = "RootPath18"
+roots = [
+  "Run18RootPathDeriv", "Run18RootPathChart", "Run18RootPathRay", "Run18RootPathResult", "RootPath18Audit"
+]

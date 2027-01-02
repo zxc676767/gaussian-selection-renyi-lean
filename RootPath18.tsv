@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.Orbit11Block.rootpath18_ray	Run18RootPathRay.lean	11	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.rootpath18_deriv	Run18RootPathDeriv.lean	11	Classical.choice, Quot.sound, propext
+Selection.rootpath18_chart	Run18RootPathChart.lean	11	Classical.choice, Quot.sound, propext
+Selection.rootpath18_radius	Run18RootPathChart.lean	32	Classical.choice, Quot.sound, propext
+Selection.rootpath18_result	Run18RootPathResult.lean	14	Classical.choice, Quot.sound, propext
