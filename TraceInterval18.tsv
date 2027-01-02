@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.trint18_clear	Run18TraceIntervalSafe.lean	17	Classical.choice, Quot.sound, propext
+Selection.trint18_data	Run18TraceIntervalData.lean	25	Classical.choice, Quot.sound, propext
+Selection.trint18_match	Run18TraceIntervalMatch.lean	17	Classical.choice, Quot.sound, propext
+Selection.trint18_result	Run18TraceIntervalResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.trint18_safe	Run18TraceIntervalSafe.lean	24	Classical.choice, Quot.sound, propext
+Selection.trint18_set	Run18TraceIntervalSet.lean	26	Classical.choice, Quot.sound, propext
+Selection.trint18_tie	Run18TraceIntervalTie.lean	21	Classical.choice, Quot.sound, propext

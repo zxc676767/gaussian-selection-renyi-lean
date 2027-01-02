@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 指定区间内下转变的精确数目
+
+固定维数 $n+1$ 和端点避开理论切点的闭区间 $[x,y]\subset(0,\infty)$。[事件集合](Run18TraceIntervalSet.lean)包含归一化质量落在该区间内、且存在两个支撑数不同的全局最小值解的全部熵值。
+
+任给 $\varepsilon>0$，当 $u>0$ 充分小时，[双射定理](Run18TraceIntervalResult.lean)将这个集合与满足 $x<e\sqrt{j(j+1)}<y$ 的所有 $1\le j<n$ 一一对应。实际归一化质量严格位于区间内部，距对应理论切点小于 $\varepsilon$。证明同时控制[两个端点的间隔](Run18TraceIntervalSafe.lean)，并保留并列时的两个相邻最优形状。本节尚未给出位移速率。
+
+[7 条定理](TraceInterval18.tsv) · [公理审计](TraceInterval18Audit.lean)。运行 `lake build TraceInterval18` 和 `lake env lean TraceInterval18Audit.lean`。
+
 ## 临界尺度下最小值的精确转变顺序
 
 固定 $n\ge1$ 和归一化质量的紧集 $J\subset (0,\infty)$。给定 $\varepsilon>0$，当 $u=\alpha-1>0$ 充分小时，[分类定理](Run18TraceStairResult.lean)在 $n+1$ 维给出同一组严格递增的实际并列熵 $H_1,\ldots,H_{n-1}$。每个 $M(u,H_j)$ 距离 $e\sqrt{j(j+1)}$ 小于 $\varepsilon$。在 $M(u,h)\in J$ 的每个熵值处，最小值的所有**支撑数**为
