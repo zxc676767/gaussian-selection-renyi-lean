@@ -1323,3 +1323,9 @@ name = "PeakFit18"
 roots = [
   "Run18PeakFitWidth", "Run18PeakFitRatio", "Run18PeakFitResult", "PeakFit18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakSingle18"
+roots = [
+  "Run18PeakSingleChoose", "Run18PeakSingleExclude", "Run18PeakSingleOrder", "Run18PeakSingleResult", "PeakSingle18Audit"
+]

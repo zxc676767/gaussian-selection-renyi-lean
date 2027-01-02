@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Order of maximizing shapes near the Shannon limit
+
+Fix $N=c+2\ge4$. For every sufficiently small $u=\alpha-1>0$, the [ordering theorem](Run18PeakSingleResult.lean) applies simultaneously to all $0<h_1<h_2\le\log 2$. A split winner at $h_1$ forces all winners at $h_2$ to be split. An equal-tail winner at $h_2$ forces exactly one winner per leading label at $h_1$. In particular, at most one entropy can admit both shapes.
+
+The [exclusion proof](Run18PeakSingleExclude.lean) compares limiting slopes even for arbitrarily close entropy levels. It gives no uniqueness assertion for the parameter within the split family.
+
+[5 theorems](PeakSingle18.tsv) · [audit](PeakSingle18Audit.lean). Run `lake build PeakSingle18` and `lake env lean PeakSingle18Audit.lean`.
+
 ## Realizing the exact normalized slope
 
 Let the two prescribed entropy levels $h_1<h_2$ have the same positive normalized mass limit. Start from a law at $h_1$ with a designated nonleading mass asymptotic to $t\rho$, $t>0$. The [existence theorem](Run18PeakFitResult.lean) gives feasible comparison laws at $h_2$ for which the exact secant in normalized mass converges to $\lambda(\log t)^2$.

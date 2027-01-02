@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.peaksingle18_choose	Run18PeakSingleChoose.lean	20	Classical.choice, Quot.sound, propext
+Selection.peaksingle18_exclude	Run18PeakSingleExclude.lean	21	Classical.choice, Quot.sound, propext
+Selection.peaksingle18_order	Run18PeakSingleOrder.lean	22	Classical.choice, Quot.sound, propext
+Selection.peaksingle18_result	Run18PeakSingleResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.peaksingle18_ties	Run18PeakSingleOrder.lean	34	Classical.choice, Quot.sound, propext

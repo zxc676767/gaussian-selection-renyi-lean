@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 阶数趋于一时的极大值形状次序
+
+固定 $N=c+2\ge4$。对充分小的 $u=\alpha-1>0$，[次序定理](Run18PeakSingleResult.lean)同时适用于所有 $0<h_1<h_2\le\log 2$。若较低熵处有三值最优解，则较高熵处全部最优解都是三值。若较高熵处有等尾最优解，则较低熵处每个首位标签恰好对应一个最优解。因此至多有一个熵值能使两种形状同时最优。
+
+[排除证明](Run18PeakSingleExclude.lean)比较极限斜率，允许两个熵值任意接近。三值族内部的最优参数唯一性仍待证明。
+
+[5 条定理](PeakSingle18.tsv) · [公理审计](PeakSingle18Audit.lean)。运行 `lake build PeakSingle18` 和 `lake env lean PeakSingle18Audit.lean`。
+
 ## 精确实现归一化割线斜率
 
 设 $h_1<h_2$ 对应同一正的归一化质量极限。在 $h_1$ 处取一个指定非首位概率渐近为 $t\rho$ 的分布，其中 $t>0$。[存在定理](Run18PeakFitResult.lean)给出熵为 $h_2$ 的可行分布，使中心化宽度对归一化质量的真实割线斜率趋于 $\lambda(\log t)^2$。
