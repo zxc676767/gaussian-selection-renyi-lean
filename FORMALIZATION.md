@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 命题 34 及熵区间交界点
+
+[Selection.proposition34](Run18FaceLimitTotal.lean) 合并了极值形状、极限质量与偏移的唯一性，以及任意选取的极大分布族的衰减率。固定 $2\le k<n$，当 $h=\log k$ 时，第一偏移差和两项质量的对数差同时趋于零。记 $m_k$ 为均匀分布的高斯分数，末组质量为 $z_\alpha$。此时
+
+$$\lim_{\alpha\downarrow1}(\alpha-1)^2\log z_\alpha=-\frac{k}{2(k+1)m_k^2}.$$
+
+证明先用[控制收敛](Run18FaceLimitValue.lean)得到固定点极限，再用[凹性](Run18FaceLimitShape.lean)从左右夹住[移动割线](Run18FaceLimitSlope.lean)。没有假设导数在积分号下收敛。结论逐个固定维数和熵值成立，三值时不主张极大轨道唯一。
+
+新增 8 个模块、[14 条声明](FaceLimit18.tsv)及[审计入口](FaceLimit18Audit.lean)。下文保留各阶段的历史记录。全稿形式化和全量空目录重建仍在进行。
+
 ## 开熵区间内的精确衰减率
 
 固定 $2\le k<n$，取 $\log(k-1)<h<\log k$。记 Shannon 极限质量为 $a=(1-u)/(k-1)$ 和 $0<u<1/k$，$D>0$ 由 $\int\varphi(t)\Phi(t-D)^{k-1}\,dt=u$ 唯一确定。对任取极大分布的末组质量 $z_\alpha$，[精确极限](Run18ThresholdInterior.lean)为

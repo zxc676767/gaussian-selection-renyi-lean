@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Proposition 34 including the entropy thresholds
+
+[Selection.proposition34](Run18FaceLimitTotal.lean) combines the eventual shapes, the uniqueness of the limiting mass and gap, and the logarithmic rate for every choice of maximizing distributions as $\alpha\downarrow1$. For $2\le k<n$ and $\log(k-1)<h\le\log k$, write $z_\alpha$ for the smallest mass. At $h=\log k$ the gap tends to zero. If $m_k$ is the [uniform Gaussian score](Rank8Mean.lean), then
+
+$$\lim_{\alpha\downarrow1}(\alpha-1)^2\log z_\alpha=-\frac{k}{2(k+1)m_k^2}.$$
+
+The proof uses [pointwise convergence](Run18FaceLimitValue.lean) of the log integrals and [concavity](Run18FaceLimitShape.lean). A [lower](Run18FaceLimitLower.lean) and an [upper](Run18FaceLimitUpper.lean) secant comparison at fixed exterior points determine the [moving slope](Run18FaceLimitSlope.lean) even when both arguments coalesce. No derivative limit under the integral is assumed. The result is pointwise in dimension and entropy. It makes no assertion of a unique maximizing orbit in the three-level case.
+
+[14 declarations](FaceLimit18.tsv) · [audit](FaceLimit18Audit.lean). Run `lake build FaceLimit18` and `lake env lean FaceLimit18Audit.lean`. Earlier entries record intermediate results. The full manuscript and the clean replay remain in progress.
+
 ## The vanishing probability in open entropy bands
 
 Fix $2\le k<n$ and $\log(k-1)<h<\log k$. Let the Shannon boundary masses be $a=(1-u)/(k-1)$ and $0<u<1/k$. Let $D$ be the unique positive number with

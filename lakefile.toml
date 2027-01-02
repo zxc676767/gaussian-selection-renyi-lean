@@ -784,3 +784,10 @@ roots = [
   "Run18ThresholdGaps", "Run18ThresholdExp", "Run18ThresholdMultiplier", "Run18ThresholdLift", "Run18ThresholdSecant",
   "Run18ThresholdInterior", "ThresholdMass18Audit"
 ]
+
+[[lean_lib]]
+name = "FaceLimit18"
+roots = [
+  "Run18FaceLimitLower", "Run18FaceLimitUpper", "Run18FaceLimitKernel", "Run18FaceLimitValue", "Run18FaceLimitShape",
+  "Run18FaceLimitSlope", "Run18FaceLimitEdge", "Run18FaceLimitTotal", "FaceLimit18Audit"
+]

@@ -1,0 +1,15 @@
+declaration	module	line	axioms
+Selection.facelimit18_center	Run18FaceLimitSlope.lean	16	Classical.choice, Quot.sound, propext
+Selection.facelimit18_concave	Run18FaceLimitShape.lean	11	Classical.choice, Quot.sound, propext
+Selection.facelimit18_cont	Run18FaceLimitKernel.lean	25	Classical.choice, Quot.sound, propext
+Selection.facelimit18_deriv	Run18FaceLimitValue.lean	33	Classical.choice, Quot.sound, propext
+Selection.facelimit18_dom	Run18FaceLimitKernel.lean	11	Classical.choice, Quot.sound, propext
+Selection.facelimit18_edge	Run18FaceLimitEdge.lean	14	Classical.choice, Quot.sound, propext
+Selection.facelimit18_kernel	Run18FaceLimitKernel.lean	33	Classical.choice, Quot.sound, propext
+Selection.facelimit18_log	Run18FaceLimitValue.lean	26	Classical.choice, Quot.sound, propext
+Selection.facelimit18_lower	Run18FaceLimitLower.lean	16	Classical.choice, Quot.sound, propext
+Selection.facelimit18_rate	Run18FaceLimitEdge.lean	36	Classical.choice, Quot.sound, propext
+Selection.facelimit18_slope	Run18FaceLimitSlope.lean	21	Classical.choice, Quot.sound, propext
+Selection.facelimit18_upper	Run18FaceLimitUpper.lean	15	Classical.choice, Quot.sound, propext
+Selection.facelimit18_value	Run18FaceLimitValue.lean	13	Classical.choice, Quot.sound, propext
+Selection.proposition34	Run18FaceLimitTotal.lean	12	Classical.choice, Quot.sound, propext
