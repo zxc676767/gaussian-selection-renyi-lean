@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Counting copies with derivative signs
+
+At a listed value, the [sum of prefix products of derivative zero tests](Run18SignMultResult.lean) gives exactly its number of occurrences. The proof includes the case in which every value coincides. The first nonzero derivative has order equal to the size of the fiber.
+
+[6 theorems](SignMult18.tsv) · [audit](SignMult18Audit.lean). Run `lake build SignMult18` and `lake env lean SignMult18Audit.lean`.
+
 ## A derivative sign test for greatest scores
 
 At each listed score the [product of the scalar sign factors](Run18SignIndicatorResult.lean) equals one precisely for a greatest score and zero otherwise. All ties survive. The auxiliary factorial relation between ordinary derivatives and Taylor coefficients is standard. Related Lean implementations appear in [LeanCanny](https://github.com/edemaine/lean-canny/blob/970f28a5ecefc1327402ade16c068aa4b1b2c183/LeanCanny/Algebra/PolynomialLocalSign.lean), [Hex](https://github.com/kim-em/hex-dev/blob/692c9889ecc496da52cdeedc5632a2b9b8463e84/HexRealClosureTheory/LocalSigns.lean), [NumericalCertificates](https://github.com/lemma-farm/numerical-certificates/blob/b4c28aa0b3b4db894a941c60f2185e21670f77a1/NumericalCertificates/Auxiliary.lean). We use mathlib directly.

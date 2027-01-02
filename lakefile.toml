@@ -1860,3 +1860,9 @@ name = "SignIndicator18"
 roots = [
   "Run18SignIndicatorDeriv", "Run18SignIndicatorBit", "Run18SignIndicatorResult", "SignIndicator18Audit"
 ]
+
+[[lean_lib]]
+name = "SignMult18"
+roots = [
+  "Run18SignMultFactor", "Run18SignMultDeriv", "Run18SignMultProd", "Run18SignMultResult", "SignMult18Audit"
+]

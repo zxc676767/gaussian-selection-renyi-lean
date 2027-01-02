@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.signmult18_factor	Run18SignMultFactor.lean	17	Classical.choice, Quot.sound, propext
+Selection.signmult18_factorbit	Run18SignMultProd.lean	18	Classical.choice, Quot.sound, propext
+Selection.signmult18_first	Run18SignMultDeriv.lean	21	Classical.choice, Quot.sound, propext
+Selection.signmult18_result	Run18SignMultResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.signmult18_term	Run18SignMultProd.lean	23	Classical.choice, Quot.sound, propext
+Selection.signmult18_vanish	Run18SignMultDeriv.lean	15	Classical.choice, Quot.sound, propext
