@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 25 的三维唯一性推广到全部阶数
+
+三维下对每个 α > 1 及全部可行熵值，[极大分布除排列外唯一](Run18ThreeLevelResult.lean)。更强地，[宽度作为最大概率的函数严格拟凹](Run18ThreeLevelStrict.lean)。证明先[构造中间最大概率](Run18ThreeLevelInterpolate.lean)，再由定理 180 排除任一子区间的内部极小值。依赖已核验的解析与数值证书。端点符号判据及高维条款另计。
+
+[18 条定理](ThreeLevel18.tsv) · [公理审计](ThreeLevel18Audit.lean)。运行 `lake build ThreeLevel18` 和 `lake env lean ThreeLevel18Audit.lean`。
+
 ## 定理 24 的逐弧并列上界
 
 每条有效三值弧有 N 个不同驻点时，[最优角度数至多为 ⌈N/2⌉](Run18PhaseHalfResult.lean)，两侧均成立，不计排列。[相同宽度的两个角度之间必有驻点](Run18PhaseHalfBetween.lean)，所以连续两个驻点至多一个最优。该结果没有给出独立于输入的驻点数上界。

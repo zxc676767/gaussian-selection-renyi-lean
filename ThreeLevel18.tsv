@@ -1,0 +1,19 @@
+declaration	module	line	axioms
+Selection.ThreeLevel18.inject	Run18ThreeLevelOrder.lean	13	Classical.choice, Quot.sound, propext
+Selection.ThreeLevel18.interior	Run18ThreeLevelOrder.lean	26	Classical.choice, Quot.sound, propext
+Selection.ThreeLevel18.order	Run18ThreeLevelOrder.lean	19	Classical.choice, Quot.sound, propext
+Selection.ThreeLevel18.power	Run18ThreeLevelBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.ThreeLevel18.rigid	Run18ThreeLevelBase.lean	29	Classical.choice, Quot.sound, propext
+Selection.ThreeLevel18.total	Run18ThreeLevelBase.lean	17	Classical.choice, Quot.sound, propext
+Selection.threelevel18_bracket	Run18ThreeLevelBracket.lean	14	Classical.choice, Quot.sound, propext
+Selection.threelevel18_compact	Run18ThreeLevelCompact.lean	16	Classical.choice, Quot.sound, propext
+Selection.threelevel18_cont	Run18ThreeLevelTransfer.lean	25	Classical.choice, Quot.sound, propext
+Selection.threelevel18_distinct	Run18ThreeLevelLocal.lean	14	Classical.choice, Quot.sound, propext
+Selection.threelevel18_interpolate	Run18ThreeLevelInterpolate.lean	13	Classical.choice, Quot.sound, propext
+Selection.threelevel18_minimum	Run18ThreeLevelCompact.lean	28	Classical.choice, Quot.sound, propext
+Selection.threelevel18_open	Run18ThreeLevelLocal.lean	28	Classical.choice, Quot.sound, propext
+Selection.threelevel18_result	Run18ThreeLevelResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.threelevel18_sort	Run18ThreeLevelBase.lean	24	Classical.choice, Quot.sound, propext
+Selection.threelevel18_strict	Run18ThreeLevelStrict.lean	14	Classical.choice, Quot.sound, propext
+Selection.threelevel18_transfer	Run18ThreeLevelTransfer.lean	13	Classical.choice, Quot.sound, propext
+Selection.threelevel18_unique	Run18ThreeLevelUnique.lean	14	Classical.choice, Quot.sound, propext

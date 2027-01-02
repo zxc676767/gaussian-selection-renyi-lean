@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Beyond the uniqueness clause of Theorem 25 · all ternary orders
+
+For n = 3, **every α > 1 and every feasible h** give [one maximizing law up to permutation](Run18ThreeLevelResult.lean). More strongly, [the width is strictly quasiconcave](Run18ThreeLevelStrict.lean) in the leading probability on the sorted entropy level. The proof fills [every intermediate leading mass](Run18ThreeLevelInterpolate.lean) and rules out a minimum in the interior of any subinterval using the local exclusion of Theorem 180. This uses the existing certified analytic and numerical lemmas. The endpoint sign test and the higher-dimensional clauses are separate.
+
+[18 theorems](ThreeLevel18.tsv) · [audit](ThreeLevel18Audit.lean). Run `lake build ThreeLevel18` and `lake env lean ThreeLevel18Audit.lean`.
+
 ## A bound on ties from Theorem 24
 
 For a valid three-level row with N distinct stationary angles, [at most ⌈N/2⌉ angles can win](Run18PhaseHalfResult.lean). This applies on either path and excludes permutations from the count. A stationary angle must [intervene between equal-width levels](Run18PhaseHalfBetween.lean). Pairing consecutive ranks then gives the bound. This does not bound N independently of the input.

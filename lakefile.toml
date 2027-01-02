@@ -2468,3 +2468,11 @@ roots = [
   "Run18PhaseHalfClosure", "Run18PhaseHalfBetween", "Run18PhaseHalfRank", "Run18PhaseHalfWinners", "Run18PhaseHalfResult",
   "PhaseHalf18Audit"
 ]
+
+[[lean_lib]]
+name = "ThreeLevel18"
+roots = [
+  "Run18ThreeLevelBase", "Run18ThreeLevelOrder", "Run18ThreeLevelTransfer", "Run18ThreeLevelBracket", "Run18ThreeLevelInterpolate",
+  "Run18ThreeLevelCompact", "Run18ThreeLevelLocal", "Run18ThreeLevelStrict", "Run18ThreeLevelUnique", "Run18ThreeLevelResult",
+  "ThreeLevel18Audit"
+]
