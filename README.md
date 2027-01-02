@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Ordered extraction by phase thresholds
+
+[Rank formula](Run18PhaseRankResult.lean). Suppose F is analytic on (0,1], F(1)=0 and the open zero set is finite. For j starting at 1, the length of {v ∈ (0,1) | ∫ᵥ¹ R > j} is the unique zero with j−1 larger zeros whenever 1 ≤ j ≤ N. The outputs strictly decrease. This ranking argument needs no regularity at zero.
+
+[9 theorems](PhaseRank18.tsv) · [audit](PhaseRank18Audit.lean). Run `lake build PhaseRank18` and `lake env lean PhaseRank18Audit.lean`.
+
 ## Integral count and weighted trace of distinct real zeros
 
 Suppose F is analytic on a neighborhood of [a,b], vanishes at both ends, and is nonzero somewhere on [a,b]. [The integral of R minus one](Run18PhaseSumCount.lean) counts distinct interior zeros. For any C¹ weight g, [the weighted integral](Run18PhaseSumTrace.lean) minus the endpoint average is the sum of g over these zeros. The proof includes finiteness and integrability. The count follows [Hungerbühler and Wasem, Theorem 2.4](https://arxiv.org/abs/1808.09690). A singular left endpoint needs separate analysis.

@@ -1987,3 +1987,9 @@ name = "PhaseSum18"
 roots = [
   "Run18PhaseSumFinite", "Run18PhaseSumSum", "Run18PhaseSumTrace", "Run18PhaseSumCount", "PhaseSum18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseRank18"
+roots = [
+  "Run18PhaseRankTail", "Run18PhaseRankCut", "Run18PhaseRankAt", "Run18PhaseRankResult", "PhaseRank18Audit"
+]

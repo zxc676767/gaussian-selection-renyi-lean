@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 相位阈值积分按降序取出零点
+
+[排序公式](Run18PhaseRankResult.lean)。设 F 在 (0,1] 上解析，F(1)=0，内部零点有限。对 1 ≤ j ≤ N，集合 {v ∈ (0,1) | ∫ᵥ¹ R > j} 的长度就是恰有 j−1 个更大零点的唯一零点，结果严格递减。排序步骤无需左端点的正则性。
+
+[9 条定理](PhaseRank18.tsv) · [公理审计](PhaseRank18Audit.lean)。运行 `lake build PhaseRank18` 和 `lake env lean PhaseRank18Audit.lean`。
+
 ## 实零点的积分计数与加权求和
 
 设 F 在 [a,b] 的邻域解析，两端为零，并在区间内某点非零。[R 的积分减一](Run18PhaseSumCount.lean)给出互异内部零点数。对任意 C¹ 权函数 g，[加权积分](Run18PhaseSumTrace.lean)减去端点权重的平均值等于所有内部零点处 g 值之和。证明包含有限性与可积性。计数方法见 [Hungerbühler 和 Wasem 定理 2.4](https://arxiv.org/abs/1808.09690)。左端奇异时仍需额外分析。
