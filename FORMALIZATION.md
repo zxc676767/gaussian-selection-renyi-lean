@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 连续两次跳变之间的常值性
+
+[左右邻近的支撑数](Run18TwinPlateauWindow.lean)决定孤立并列点附近的支撑。[右侧支撑数](Run18TwinPlateauResult.lean)在没有实际跳变的连通区间内保持不变。
+
+[4 条定理](TwinPlateau18.tsv) · [公理审计](TwinPlateau18Audit.lean)。运行 `lake build TwinPlateau18` 和 `lake env lean TwinPlateau18Audit.lean`。
+
 ## 指定熵处的支撑跳变量与方向
 
 [直接变化点集有限](Run18TwinJumpIndex.lean)。[两个加权积分和之差](Run18TwinJumpResult.lean)等于左侧支撑数减右侧支撑数。正值表示下降，负值表示上升，没有实际变化的孤立并列给出零。

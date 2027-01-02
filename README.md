@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Constancy between consecutive direct changes
+
+[The neighboring indices](Run18TwinPlateauWindow.lean) determine the support away from an isolated tie. [The right index is constant](Run18TwinPlateauResult.lean) on each connected interval free of actual changes.
+
+[4 theorems](TwinPlateau18.tsv) · [audit](TwinPlateau18Audit.lean). Run `lake build TwinPlateau18` and `lake env lean TwinPlateau18Audit.lean`.
+
 ## Signed jump and direction at a prescribed entropy
 
 [The set of changes is finite](Run18TwinJumpIndex.lean). [The difference of two weighted integral sums](Run18TwinJumpResult.lean) is exactly the left support size minus the right. Positive means a decrease, negative an increase, and zero includes isolated ties with no change.

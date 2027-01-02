@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.twinplateau18_inner	Run18TwinPlateauWindow.lean	30	Classical.choice, Quot.sound, propext
+Selection.twinplateau18_local	Run18TwinPlateauResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.twinplateau18_result	Run18TwinPlateauResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.twinplateau18_window	Run18TwinPlateauWindow.lean	16	Classical.choice, Quot.sound, propext
