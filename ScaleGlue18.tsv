@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.scaleglue18_below	Run18ScaleGlueDeriv.lean	13	Classical.choice, Quot.sound, propext
+Selection.scaleglue18_cont	Run18ScaleGlueBase.lean	34	Classical.choice, Quot.sound, propext
+Selection.scaleglue18_continuous	Run18ScaleGlueResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.scaleglue18_deriv	Run18ScaleGlueDeriv.lean	34	Classical.choice, Quot.sound, propext
+Selection.scaleglue18_join	Run18ScaleGlueDeriv.lean	17	Classical.choice, Quot.sound, propext
+Selection.scaleglue18_left	Run18ScaleGlueBase.lean	18	Classical.choice, Quot.sound, propext
+Selection.scaleglue18_limit	Run18ScaleGlueBase.lean	28	Classical.choice, Quot.sound, propext
+Selection.scaleglue18_result	Run18ScaleGlueResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.scaleglue18_right	Run18ScaleGlueBase.lean	23	Classical.choice, Quot.sound, propext

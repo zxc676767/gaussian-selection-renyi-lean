@@ -2116,3 +2116,9 @@ name = "ScaleLimit18"
 roots = [
   "Run18ScaleLimitWeight", "Run18ScaleLimitLift", "Run18ScaleLimitResult", "ScaleLimit18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleGlue18"
+roots = [
+  "Run18ScaleGlueBase", "Run18ScaleGlueDeriv", "Run18ScaleGlueResult", "ScaleGlue18Audit"
+]

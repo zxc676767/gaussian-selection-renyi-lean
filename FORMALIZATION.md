@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 平坦端点的常值延拓
+
+[常值延拓](Run18ScaleGlueResult.lean)在导数趋于零时连续可微，并给出导数函数的明确表达，便于再次延拓。此法属于经典分析，[已有更一般的分段拼接论证](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/Analysis/Calculus/Derivative/Gluing.lean)也使用 Mathlib 的单侧延拓定理。
+
+[9 条定理](ScaleGlue18.tsv) · [公理审计](ScaleGlue18Audit.lean)。运行 `lake build ScaleGlue18` 和 `lake env lean ScaleGlue18Audit.lean`。
+
 ## 紧化右端的导数极限
 
 [端点估计](Run18ScaleLimitResult.lean)证明 `d = t/(1-t)` 时，两阶导数的链式法则表达式在 `t ↑ 1` 时都趋于零。六次幂衰减乘以 `(1+d)^k` 后仍趋于零，其中 `k` 为任意不超过 5 的自然数。
