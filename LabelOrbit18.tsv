@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.labelorbit18_disjoint	Run18LabelOrbitRow.lean	25	Classical.choice, Quot.sound, propext
+Selection.labelorbit18_empty	Run18LabelOrbitResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.labelorbit18_levels	Run18LabelOrbitLevels.lean	13	Classical.choice, Quot.sound, propext
+Selection.labelorbit18_mem	Run18LabelOrbitRow.lean	18	Classical.choice, Quot.sound, propext
+Selection.labelorbit18_one	Run18LabelOrbitSize.lean	15	Classical.choice, Quot.sound, propext
+Selection.labelorbit18_result	Run18LabelOrbitResult.lean	30	Classical.choice, Quot.sound, propext
+Selection.labelorbit18_separate	Run18LabelOrbitUnion.lean	31	Classical.choice, Quot.sound, propext
+Selection.labelorbit18_size	Run18LabelOrbitSize.lean	21	Classical.choice, Quot.sound, propext
+Selection.labelorbit18_union	Run18LabelOrbitUnion.lean	15	Classical.choice, Quot.sound, propext

@@ -1948,3 +1948,10 @@ roots = [
   "Run18LabelBlockTriple", "Run18LabelBlockDecode", "Run18LabelBlockClass", "Run18LabelBlockImage", "Run18LabelBlockResult",
   "LabelBlock18Audit"
 ]
+
+[[lean_lib]]
+name = "LabelOrbit18"
+roots = [
+  "Run18LabelOrbitLevels", "Run18LabelOrbitRow", "Run18LabelOrbitUnion", "Run18LabelOrbitSize", "Run18LabelOrbitResult",
+  "LabelOrbit18Audit"
+]

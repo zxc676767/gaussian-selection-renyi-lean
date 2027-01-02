@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Labelled optimizer counts in any row
+
+[Each row count](Run18LabelOrbitResult.lean) equals the integral count of winning angles times the product of three binomial coefficients. This includes the flat case with two empty blocks and every inadmissible row. The proof identifies a disjoint union of permutation orbits.
+
+[9 theorems](LabelOrbit18.tsv) · [audit](LabelOrbit18Audit.lean). Run `lake build LabelOrbit18` and `lake env lean LabelOrbit18Audit.lean`.
+
 ## Distinct assignments to three ordered blocks
 
 For three strictly ordered positive levels with block sizes $k,l,m$, [the number of distinct permutations](Run18LabelBlockResult.lean) is $\binom nk\binom{n-k}l\binom{n-k-l}m$. Each coordinate outside these blocks is zero. The elementary count allows empty blocks and counts each law once.

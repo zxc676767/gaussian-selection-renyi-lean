@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意模式的带标号最优分布数
+
+[每行的带标号最优分布数](Run18LabelOrbitResult.lean)等于积分得到的获胜角度数乘三个组合数的乘积。证明把该行分为互不相交的置换轨道，也覆盖只有一个正质量的均匀分布和所有不合法的行。
+
+[9 条定理](LabelOrbit18.tsv) · [公理审计](LabelOrbit18Audit.lean)。运行 `lake build LabelOrbit18` 和 `lake env lean LabelOrbit18Audit.lean`。
+
 ## 三组有序质量的标号数
 
 三个严格有序的正质量分别占 $k,l,m$ 个坐标，其余坐标为零。[不同的标号分布数](Run18LabelBlockResult.lean)为 $\binom nk\binom{n-k}l\binom{n-k-l}m$。这是初等组合计数，允许空组，每个分布只计一次。
