@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 覆盖所有环境维数及恰好满支撑的边界
+
+固定 $k\ge2$，取充分小的 $u>0$，可对任意正熵与任意维数 $N$ 判定支撑数 $k$ 是否最优。若 $N<k$ 则不可行。否则左端点为 $k-1$ 和 $k$ 的并列熵值，[二点情形](Run18WideRankBinary.lean)从零的右侧开始。若 $N>k$，[右端点](Run18WideRankResult.lean)为 $k$ 和 $k+1$ 的并列熵值，若 $N=k$ 则为 $\log k$。所有正端点均包含在内。
+
+[5 条定理](WideRank18.tsv) · [公理审计](WideRank18Audit.lean)。运行 `lake build WideRank18` 和 `lake env lean WideRank18Audit.lean`。
+
 ## 固定支撑数的闭熵区间
 
 记 $H_j$ 为支撑数 $j$ 与 $j+1$ 的并列熵值。固定 $k\ge3$，取充分小的 $u>0$。在每个 $N\ge k+1$ 中，[支撑数 $k$ 最优的范围](Run18WideBandResult.lean)恰为 $[H_{k-1},H_k]$，在[区间内部](Run18WideBandInterior.lean)只有这一种支撑数最优。两个端点都保留并列。

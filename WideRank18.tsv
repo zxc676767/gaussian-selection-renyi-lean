@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.widerank18_binary	Run18WideRankBinary.lean	18	Classical.choice, Quot.sound, propext
+Selection.widerank18_bounds	Run18WideRankBounds.lean	18	Classical.choice, Quot.sound, propext
+Selection.widerank18_exists	Run18WideRankBounds.lean	33	Classical.choice, Quot.sound, propext
+Selection.widerank18_full	Run18WideRankFull.lean	19	Classical.choice, Quot.sound, propext
+Selection.widerank18_result	Run18WideRankResult.lean	18	Classical.choice, Quot.sound, propext

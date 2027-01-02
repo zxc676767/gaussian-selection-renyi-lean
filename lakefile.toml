@@ -1671,3 +1671,9 @@ name = "WideBand18"
 roots = [
   "Run18WideBandOrder", "Run18WideBandBelow", "Run18WideBandInterior", "Run18WideBandResult", "WideBand18Audit"
 ]
+
+[[lean_lib]]
+name = "WideRank18"
+roots = [
+  "Run18WideRankBounds", "Run18WideRankFull", "Run18WideRankBinary", "Run18WideRankResult", "WideRank18Audit"
+]
