@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.phaseexact18_angles	Run18PhaseExactAngles.lean	40	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_count	Run18PhaseExactCount.lean	19	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_global	Run18PhaseExactPower.lean	32	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_index	Run18PhaseExactIndex.lean	25	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_laws	Run18PhaseExactWinners.lean	26	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_moment	Run18PhaseExactMoment.lean	20	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_moment_power	Run18PhaseExactMoment.lean	30	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_n	Run18PhaseExactAngles.lean	27	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_number	Run18PhaseExactAngles.lean	33	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_opt_angles	Run18PhaseExactCount.lean	25	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_pattern	Run18PhaseExactCount.lean	30	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_power	Run18PhaseExactPower.lean	23	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_result	Run18PhaseExactResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_support	Run18PhaseExactResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.phaseexact18_winners	Run18PhaseExactWinners.lean	31	Classical.choice, Quot.sound, propext

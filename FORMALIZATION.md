@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 24 的广义积分分类
+
+[分类定理](Run18PhaseExactResult.lean)以[广义积分计数](Run18PhaseExactAngles.lean)恢复全部带标签极值分布，以[广义积分矩](Run18PhaseExactMoment.lean)判定最优重数模式、每个有效标签的最优角度数和全部支撑数，含并列。使用精确实数比较。奇异左端的绝对收敛仍待证。
+
+[15 条定理](PhaseExact18.tsv) · [公理审计](PhaseExact18Audit.lean)。运行 `lake build PhaseExact18` 和 `lake env lean PhaseExact18Audit.lean`。
+
 ## 定理 24 的全熵带权广义积分公式
 
 对任意连续可微测试函数，[带权广义积分](Run18PhaseTraceResult.lean)等于所有不同内部驻点上的求和，也等于已核验的固定截点计算。证明确定了[原维度极限向量](Run18PhaseVertexConverge.lean)及[对应高斯宽度](Run18PhaseVertexResult.lean)，包括低熵两值顶点与临界熵均匀顶点。低熵端点相位核的绝对收敛仍待证。

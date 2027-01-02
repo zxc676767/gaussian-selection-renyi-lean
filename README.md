@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 24 in progress · direct decisions by improper integrals
+
+[Direct classification](Run18PhaseExactResult.lean) recovers all labelled maximizing and minimizing laws, the winning patterns, the count of winning angles at every valid label, and all support sizes. It uses [an improper count](Run18PhaseExactAngles.lean) for the ordered coordinates and [improper weighted moments](Run18PhaseExactMoment.lean) for the sign tests. These exact real expressions include ties. The singular left endpoint still needs a proof of absolute convergence.
+
+[15 theorems](PhaseExact18.tsv) · [audit](PhaseExact18Audit.lean). Run `lake build PhaseExact18` and `lake env lean PhaseExact18Audit.lean`.
+
 ## Theorem 24 in progress · weighted trace at the singular vertex
 
 [The weighted trace](Run18PhaseTraceResult.lean) now has the stated improper limit for every C¹ test and at every admissible entropy. The proof identifies [the limiting probability vector](Run18PhaseVertexConverge.lean) in its original dimension and [its Gaussian width](Run18PhaseVertexResult.lean), including the uniform case. The trace equals the finite stationary sum and the certified fixed-cut calculation. Absolute convergence of the singular phase kernel remains open in this development.

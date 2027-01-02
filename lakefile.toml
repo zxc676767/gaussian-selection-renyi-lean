@@ -2421,3 +2421,10 @@ roots = [
   "Run18PhaseVertexLaw", "Run18PhaseVertexConverge", "Run18PhaseVertexResult", "Run18PhaseTraceTail", "Run18PhaseTraceLimit",
   "Run18PhaseTraceResult", "PhaseTrace18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseExact18"
+roots = [
+  "Run18PhaseExactAngles", "Run18PhaseExactIndex", "Run18PhaseExactWinners", "Run18PhaseExactMoment", "Run18PhaseExactPower",
+  "Run18PhaseExactCount", "Run18PhaseExactResult", "PhaseExact18Audit"
+]
