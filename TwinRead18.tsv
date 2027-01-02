@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.twinread18_at	Run18TwinReadSide.lean	16	Classical.choice, Quot.sound, propext
+Selection.twinread18_cont	Run18TwinReadSide.lean	25	Classical.choice, Quot.sound, propext
+Selection.twinread18_index	Run18TwinReadResult.lean	32	Classical.choice, Quot.sound, propext
+Selection.twinread18_local	Run18TwinReadSide.lean	30	Classical.choice, Quot.sound, propext
+Selection.twinread18_result	Run18TwinReadResult.lean	20	Classical.choice, Quot.sound, propext

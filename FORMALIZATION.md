@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 用积分读出相邻支撑数
+
+[单侧指示函数](Run18TwinReadSide.lean)在足够小的正距离内稳定。[两层积分和有限加权和](Run18TwinReadResult.lean)分别给出任意内部熵点左右的最优支撑数。
+
+[5 条定理](TwinRead18.tsv) · [公理审计](TwinRead18Audit.lean)。运行 `lake build TwinRead18` 和 `lake env lean TwinRead18Audit.lean`。
+
 ## 可测的单侧判据
 
 [某一支撑数未获胜的熵集合是 Borel 可测的](Run18TwinMeasureBasic.lean)。[两层指示函数积分](Run18TwinMeasureResult.lean)恢复所有在足够小的正距离内保持不变的判断。

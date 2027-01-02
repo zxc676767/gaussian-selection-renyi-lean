@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Read both adjacent indices by integration
+
+[The side indicator](Run18TwinReadSide.lean) is stable for small positive lags. [The two integrals and a finite weighted sum](Run18TwinReadResult.lean) identify each adjacent support size at every interior entropy.
+
+[5 theorems](TwinRead18.tsv) · [audit](TwinRead18Audit.lean). Run `lake build TwinRead18` and `lake env lean TwinRead18Audit.lean`.
+
 ## A measurable one-sided test
 
 [The missing-support set is Borel](Run18TwinMeasureBasic.lean). [Two nested indicator integrals](Run18TwinMeasureResult.lean) recover any one-sided decision that is locally constant for positive lags.
