@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 有限零点集的首次与永久停止层数
+
+定义 $D$ 为相邻层计数首次相等时的前一层。若零点集有限且有 $r$ 个元素，[第 $j$ 层完整当且仅当 $j\ge D$](Run18RootDepthResult.lean)，且 $D\le r$。定义使用精确判据，无需预先输入根数。
+
+[4 条定理](RootDepth18.tsv) · [公理审计](RootDepth18Audit.lean)。运行 `lake build RootDepth18` 和 `lake env lean RootDepth18Audit.lean`。
+
 ## 相邻层计数相等的精确停止判据
 
 对开单位区间上的连续实函数，[第 $j$ 和 $j+1$ 层根数相等，当且仅当第 $j$ 层已提取给定开子区间内的全部零点](Run18RootStopResult.lean)。若有遗漏，下一层必会新增至少一个根。判据依赖 `orbit11Hits` 的精确积分测试，涵盖不变号的根。

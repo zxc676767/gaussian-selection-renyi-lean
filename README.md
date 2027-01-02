@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## First and permanent stopping depth for a finite zero set
+
+The first equality of successive counts defines a depth $D$. For a finite zero set of size $r$, [depth $j$ is complete precisely for $j\ge D$](Run18RootDepthResult.lean), and $D\le r$. The definition uses exact tests and takes no root count as input.
+
+[4 theorems](RootDepth18.tsv) · [audit](RootDepth18Audit.lean). Run `lake build RootDepth18` and `lake env lean RootDepth18Audit.lean`.
+
 ## Exact stopping by comparing two successive counts
 
 For a continuous real function on the open unit interval, [the counts at depths $j$ and $j+1$ agree exactly when depth $j$ has extracted every zero](Run18RootStopResult.lean) in the specified open subinterval. Any missed zero forces a new one at the next depth. This uses the exact integral tests defining `orbit11Hits` and allows zeros without a sign change.

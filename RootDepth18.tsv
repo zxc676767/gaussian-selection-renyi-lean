@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.rootdepth18_bound	Run18RootDepthBound.lean	15	Classical.choice, Quot.sound, propext
+Selection.rootdepth18_count	Run18RootDepthResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.rootdepth18_first	Run18RootDepthFirst.lean	19	Classical.choice, Quot.sound, propext
+Selection.rootdepth18_result	Run18RootDepthResult.lean	13	Classical.choice, Quot.sound, propext
