@@ -1,0 +1,14 @@
+declaration	module	line	axioms
+Selection.masscut18_anti	Run18MassCutPower.lean	21	Classical.choice, Quot.sound, propext
+Selection.masscut18_bounds	Run18MassCutRoot.lean	15	Classical.choice, Quot.sound, propext
+Selection.masscut18_eq	Run18MassCutRoot.lean	34	Classical.choice, Quot.sound, propext
+Selection.masscut18_expand	Run18MassCutPower.lean	38	Classical.choice, Quot.sound, propext
+Selection.masscut18_left	Run18MassCutLength.lean	22	Classical.choice, Quot.sound, propext
+Selection.masscut18_mono	Run18MassCutPower.lean	34	Classical.choice, Quot.sound, propext
+Selection.masscut18_nonneg	Run18MassCutResult.lean	28	Classical.choice, Quot.sound, propext
+Selection.masscut18_nonpos	Run18MassCutResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.masscut18_power	Run18MassCutRoot.lean	24	Classical.choice, Quot.sound, propext
+Selection.masscut18_result	Run18MassCutResult.lean	34	Classical.choice, Quot.sound, propext
+Selection.masscut18_right	Run18MassCutLength.lean	39	Classical.choice, Quot.sound, propext
+Selection.masscut18_swap	Run18MassCutPower.lean	17	Classical.choice, Quot.sound, propext
+Selection.masscut18_zero	Run18MassCutResult.lean	15	Classical.choice, Quot.sound, propext

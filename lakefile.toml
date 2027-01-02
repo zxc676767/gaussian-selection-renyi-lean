@@ -2353,3 +2353,9 @@ roots = [
   "Run18MassCostKernel", "Run18MassCostEnvelope", "Run18MassCostArea", "Run18MassCostSigned", "Run18MassCostResult",
   "MassCost18Audit"
 ]
+
+[[lean_lib]]
+name = "MassCut18"
+roots = [
+  "Run18MassCutPower", "Run18MassCutLength", "Run18MassCutRoot", "Run18MassCutResult", "MassCut18Audit"
+]

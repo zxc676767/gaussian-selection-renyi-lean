@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 给定熵下两个端点质量的长度公式
+
+[左右超水平集长度](Run18MassCutLength.lean)分别恢复两支的质量，覆盖[均匀点处两支相合](Run18MassCutResult.lean)的情形。[幂和](Run18MassCutPower.lean)另按阶数 1+b 展开。
+
+[13 条定理](MassCut18.tsv) · [公理审计](MassCut18Audit.lean)。运行 `lake build MassCut18` 和 `lake env lean MassCut18Audit.lean`。
+
 ## 高斯成本的正部积分公式
 
 [成本公式](Run18MassCostResult.lean)对所有有限实偏移量绝对可积。[支撑价格处的接触条件](Run18MassCostEnvelope.lean)给出导数。超过偏移量的绝对值后被积函数恒为零。公式覆盖正负两支及均匀点。
