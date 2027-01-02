@@ -1,0 +1,14 @@
+declaration	module	line	axioms
+Selection.orderfinal18_eq	Run18OrderFinalArea.lean	23	Classical.choice, Quot.sound, propext
+Selection.orderfinal18_inputs	Run18OrderFinalScan.lean	17	Classical.choice, Quot.sound, propext
+Selection.orderfinal18_queries	Run18OrderFinalArea.lean	31	Classical.choice, Quot.sound, propext
+Selection.orderfinal18_scan	Run18OrderFinalScan.lean	34	Classical.choice, Quot.sound, propext
+Selection.orderfinal18_sum	Run18OrderFinalArea.lean	26	Classical.choice, Quot.sound, propext
+Selection.orderscan18_best	Run18OrderScanBest.lean	13	Classical.choice, Quot.sound, propext
+Selection.orderscan18_cost	Run18OrderScanCode.lean	42	Classical.choice, Quot.sound, propext
+Selection.orderscan18_eval	Run18OrderScanResult.lean	26	Classical.choice, Quot.sound, propext
+Selection.orderscan18_prefix	Run18OrderScanPrefix.lean	13	Classical.choice, Quot.sound, propext
+Selection.orderscan18_result	Run18OrderScanResult.lean	45	Classical.choice, Quot.sound, propext
+Selection.orderscan18_step	Run18OrderScanCode.lean	54	Classical.choice, Quot.sound, propext
+Selection.orderscan18_valid	Run18OrderScanResult.lean	20	
+Selection.theorem183	Run18OrderFinalResult.lean	18	Classical.choice, Quot.sound, propext

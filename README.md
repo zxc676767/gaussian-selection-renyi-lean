@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 183 · an all-dimensional integer test
+
+[The combined theorem](Run18OrderFinalResult.lean) proves the interval criterion, including empty data and edge minimizers, the maximum direct drop over all orders, its indicator sum and the bisection bound using the actual iterated integrals. For `1 ≤ D ≤ n−2`, the [pair scan](Run18OrderScanResult.lean) takes exactly `n−D−1` additions and `2(n−D−2)` comparisons after the input costs are available. The theorem counts exact operations. Evaluation of an integral and exact comparison of real numbers may themselves be expensive.
+
+[13 theorems](OrderFinal18.tsv) · [audit](OrderFinal18Audit.lean). Run `lake build OrderFinal18` and `lake env lean OrderFinal18Audit.lean`.
+
 ## Theorem 183 in progress · actual nested minima and iterated quadrature
 
 [The literal area test](Run18OrderMinResult.lean) uses the minimum over admissible pairs inside the minimum on the closed rectangle. Both minima are attained for nonempty data. An empty pair set gives zero area. [Iterated quadrature](Run18OrderQuadResult.lean) computes the minimum clipped at one on a nondegenerate rectangle, even for a unique corner minimizer. This justifies the zero test without finding its minimizers.

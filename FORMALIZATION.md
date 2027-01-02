@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 183 的任意有限维整数检验
+
+[合并定理](Run18OrderFinalResult.lean)覆盖闭区间面积判据、空集合和边界极小点、全阶数最大直接下降幅度、指标求和式及二分查询上界，使用实际逐次积分。取得区间成本后，阈值 1 ≤ D ≤ n−2 时，[有序对扫描](Run18OrderScanResult.lean)恰用 n−D−1 次加法和 2(n−D−2) 次比较。计数采用精确实数运算，积分求值与实数判等本身的计算成本未计入。
+
+[13 条定理](OrderFinal18.tsv) · [公理审计](OrderFinal18Audit.lean)。运行 `lake build OrderFinal18` 和 `lake env lean OrderFinal18Audit.lean`。
+
 ## 定理 183 的嵌套最小值和积分检验
 
 [面积判据](Run18OrderMinResult.lean)逐层取有序对的最小值和闭矩形上的最小值，非空时两者均取到。空有序对集合的面积为零。[逐次积分](Run18OrderQuadResult.lean)在非退化矩形上算出最小值与 1 中较小者，即使唯一极小点是角点也成立。零值检验无需找出极小点。

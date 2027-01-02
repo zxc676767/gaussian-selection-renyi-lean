@@ -2398,3 +2398,10 @@ roots = [
   "Run18OrderMinPair", "Run18OrderMinContinuous", "Run18OrderMinZero", "Run18OrderMinResult", "Run18OrderQuadOpen",
   "Run18OrderQuadInner", "Run18OrderQuadThreshold", "Run18OrderQuadFubini", "Run18OrderQuadResult", "OrderQuad18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderFinal18"
+roots = [
+  "Run18OrderScanCode", "Run18OrderScanPrefix", "Run18OrderScanBest", "Run18OrderScanResult", "Run18OrderFinalArea",
+  "Run18OrderFinalScan", "Run18OrderFinalResult", "OrderFinal18Audit"
+]
