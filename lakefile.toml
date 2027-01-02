@@ -2043,3 +2043,9 @@ name = "PhasePivot18"
 roots = [
   "Run18PhasePivotPower", "Run18PhasePivotCount", "Run18PhasePivotResult", "PhasePivot18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleSign18"
+roots = [
+  "Run18ScaleSignCells", "Run18ScaleSignJoin", "Run18ScaleSignCorrection", "Run18ScaleSignResult", "ScaleSign18Audit"
+]

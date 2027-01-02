@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Corrected signed radial integral under explicit hypotheses
+
+[The signed integral](Run18ScaleSignResult.lean) returns the unique simple zero of a strictly increasing residual on [0,1] when the residual and its derivative are C¹ and the endpoint derivatives vanish. The proof verifies integrability and a zero derivative of the correction at the crossing. Applying these hypotheses to the compactified Gaussian power still requires endpoint estimates.
+
+[7 theorems](ScaleSign18.tsv) · [audit](ScaleSign18Audit.lean). Run `lake build ScaleSign18` and `lake env lean ScaleSign18Audit.lean`.
+
 ## Optimal patterns and supports from phase power sums
 
 [Row counts](Run18PhasePivotCount.lean) and [the full set of support sizes](Run18PhasePivotResult.lean) for either extremum follow from the phase moments and finite symmetric elimination. This includes inactive rows, every tie, and the entropy endpoints. The low-entropy trace uses the positive cut.

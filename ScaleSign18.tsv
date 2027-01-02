@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.scalesign18_fixed	Run18ScaleSignCorrection.lean	16	Classical.choice, Quot.sound, propext
+Selection.scalesign18_flat	Run18ScaleSignCorrection.lean	28	Classical.choice, Quot.sound, propext
+Selection.scalesign18_join	Run18ScaleSignJoin.lean	13	Classical.choice, Quot.sound, propext
+Selection.scalesign18_left	Run18ScaleSignCells.lean	16	Classical.choice, Quot.sound, propext
+Selection.scalesign18_result	Run18ScaleSignResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.scalesign18_right	Run18ScaleSignCells.lean	24	Classical.choice, Quot.sound, propext
+Selection.scalesign18_smooth	Run18ScaleSignCorrection.lean	19	Classical.choice, Quot.sound, propext

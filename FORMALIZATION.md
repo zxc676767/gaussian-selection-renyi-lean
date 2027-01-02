@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 带明确前提的修正径向积分
+
+[符号积分](Run18ScaleSignResult.lean)给出 [0,1] 上严格递增残差的唯一简单零点，假设残差及其导数均为 C¹ 且端点导数为零。证明包括可积性与修正函数在过零点处导数为零。对紧化高斯幂和应用该定理还需验证端点估计。
+
+[7 条定理](ScaleSign18.tsv) · [公理审计](ScaleSign18Audit.lean)。运行 `lake build ScaleSign18` 和 `lake env lean ScaleSign18Audit.lean`。
+
 ## 由相位矩判定最优重数和支撑数
 
 [每行获胜角的个数](Run18PhasePivotCount.lean)以及[全部最优支撑数](Run18PhasePivotResult.lean)由相位矩和有限次对称消元给出，覆盖两端极值、不可行行、并列和熵端点。低熵时用正截点计算加权矩。
