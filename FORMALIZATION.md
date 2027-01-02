@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 极大分布形状可能逆转的区域
+
+固定 $N=c+2\ge3$。任意大于一的阶数和 $0<h\le\log 2$ 下，[两种形状](Run18PeakPinBase.lean)中至少一种给出极大值。沿 $u\downarrow0$，若 $0<h_1\le h_2\le\log 2$，在 $h_1$ 处有三值极大分布，在 $h_2$ 处有等尾极大分布，则[两处的归一化质量均趋向极限临界值](Run18PeakPinResult.lean)。这涵盖 $h_1=h_2$ 时并列取胜的情形，无需预设归一化质量收敛或有界。
+
+该结论缩小了可能发生逆转的范围，转折唯一性仍待证明。
+
+[5 条定理](PeakPin18.tsv) · [公理审计](PeakPin18Audit.lean)。运行 `lake build PeakPin18` 和 `lake env lean PeakPin18Audit.lean`。
+
 ## 次临界区间直至零附近的极大值全集与停止层
 
 固定 $N=c+2\ge3$，取严格低于极限临界值的 $m>0$。存在 $\delta>0$，对 $0<u\le\delta$ 和满足 $M(u,h)\le m$ 的**每个** $h>0$，[极值分类](Run18OrderFlatResult.lean)均成立，无需为 $M$ 规定正下界。此时 $h<\log 2$，极大分布恰有 $N$ 个，每个首位标签对应一个，[首位概率有显式表示，其他正概率相等](Run18PeakLaw.lean)。首次完整层和永久稳定层均为第 1 层。

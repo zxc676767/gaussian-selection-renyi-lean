@@ -1271,3 +1271,9 @@ roots = [
   "Run18OrderFlatPropagate", "Run18OrderFlatExact", "Run18OrderFlatLevel", "Run18OrderFlatMove", "Run18OrderFlatResult",
   "OrderFlat18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakPin18"
+roots = [
+  "Run18PeakPinBase", "Run18PeakPinUpper", "Run18PeakPinLower", "Run18PeakPinResult", "PeakPin18Audit"
+]

@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Where a reversal of maximizing shapes could occur
+
+Fix $N=c+2\ge3$. On $0<h\le\log 2$ at least one of the [two shapes](Run18PeakPinBase.lean) is maximizing for each order above one. Suppose that along $u\downarrow0$, a split law wins at $h_1$ and an equal-tail law wins at $h_2$ with $0<h_1\le h_2\le\log 2$. Both [normalized masses converge](Run18PeakPinResult.lean) to the same limiting threshold. This includes a possible tie at $h_1=h_2$. No convergence or boundedness of the normalized masses is assumed.
+
+This localizes any possible reversal. The argument alone does not prove a single transition.
+
+[5 theorems](PeakPin18.tsv) · [audit](PeakPin18Audit.lean). Run `lake build PeakPin18` and `lake env lean PeakPin18Audit.lean`.
+
 ## Whole subcritical range and stopping at the first layer
 
 Fix $N=c+2\ge3$ and $0<m$ strictly below the limiting split threshold for $c$. There is $\delta>0$ such that whenever $0<u\le\delta$, the [classification](Run18OrderFlatResult.lean) holds for **every** $h>0$ with $M(u,h)\le m$. No positive lower bound on $M$ is needed. The entropy is below $\log 2$. There are exactly $N$ maximizing laws, one per leading label, with [explicit head and equal positive followers](Run18PeakLaw.lean). The first complete layer and the first permanently complete layer both equal one.

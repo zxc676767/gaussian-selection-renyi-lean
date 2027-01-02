@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.peakpin18_exists	Run18PeakPinBase.lean	29	Classical.choice, Quot.sound, propext
+Selection.peakpin18_lower	Run18PeakPinLower.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakpin18_positive	Run18PeakPinBase.lean	25	Classical.choice, Quot.sound, propext
+Selection.peakpin18_result	Run18PeakPinResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakpin18_upper	Run18PeakPinUpper.lean	19	Classical.choice, Quot.sound, propext
