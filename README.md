@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Weighted phase integral between consecutive zeros
+
+[Cell identity](Run18PhaseCellResult.lean). On [a,b] assume F is analytic, with no zeros in (a,b), and g is C¹. The integral of gR − g′θ exists and equals g(a)θ(a+) − g(b)θ(b−), even when either endpoint is a multiple zero.
+
+[7 theorems](PhaseCell18.tsv) · [audit](PhaseCell18Audit.lean). Run `lake build PhaseCell18` and `lake env lean PhaseCell18Audit.lean`.
+
 ## Phase traces and differentiation
 
 [Two one-sided C¹ extensions](Run18PhaseArcResult.lean) give traces −1/2 and 1/2 at each isolated real analytic zero. [Off the zeros](Run18PhaseArcDiff.lean), the derivative is exactly −R. This formalizes the local phase step of [Hungerbühler and Wasem, Theorem 2.4](https://arxiv.org/abs/1808.09690).

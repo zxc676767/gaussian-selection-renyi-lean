@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 相邻零点之间的加权相位积分
+
+[分段恒等式](Run18PhaseCellResult.lean)适用于闭区间 [a,b] 上解析且在开区间内无零点的 F 和任意 C¹ 权函数 g。被积函数 gR − g′θ 可积，积分为 g(a)θ(a+) − g(b)θ(b−)，允许任一端点为重零点。
+
+[7 条定理](PhaseCell18.tsv) · [公理审计](PhaseCell18Audit.lean)。运行 `lake build PhaseCell18` 和 `lake env lean PhaseCell18Audit.lean`。
+
 ## 相位的单侧边值和求导
 
 [两侧 C¹ 延拓](Run18PhaseArcResult.lean)在每个孤立实解析零点分别给出 −1/2、1/2。[在非零点](Run18PhaseArcDiff.lean)相位导数恰为 −R。这一步形式化了 [Hungerbühler 和 Wasem 定理 2.4](https://arxiv.org/abs/1808.09690) 的局部相位论证。

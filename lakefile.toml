@@ -1974,3 +1974,10 @@ roots = [
   "Run18PhaseArcBounds", "Run18PhaseArcJump", "Run18PhaseArcSmooth", "Run18PhaseArcDiff", "Run18PhaseArcResult",
   "PhaseArc18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseCell18"
+roots = [
+  "Run18PhaseCellGlue", "Run18PhaseCellFtc", "Run18PhaseCellExtend", "Run18PhaseCellWeight", "Run18PhaseCellResult",
+  "PhaseCell18Audit"
+]
