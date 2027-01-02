@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Signed moments and winning angle counts from a single trace
+
+Each admissible row now has an [integral formula for every signed power sum and every indicator count](Run18RootMomentPower.lean). With the optimal value given by `orbit11Answer`, [one indicator trace equals the number of globally winning angles](Run18RootMomentResult.lean). Equal values from distinct angles are counted separately. This formula uses exact tests inside integrals.
+
+[5 theorems](RootMoment18.tsv) · [audit](RootMoment18Audit.lean). Run `lake build RootMoment18` and `lake env lean RootMoment18Audit.lean`.
+
 ## A zero trace for arbitrary real weights
 
 For continuous $F$ on $(0,1)$ with finitely many zeros, weight each component by the value of $g$ at its right endpoint. The [integral with its final endpoint term removed](Run18RootTraceResult.lean) is exactly the sum of $g$ over distinct zeros. It is integrable for any real-valued $g$. Taking an indicator counts every zero satisfying the specified predicate.

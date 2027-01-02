@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 统一计算带符号幂和与获胜角度数
+
+每个允许行均有[所有带符号幂和及指示函数计数的积分公式](Run18RootMomentPower.lean)。将 `orbit11Answer` 给出的最优值代入，[一个指示函数积分恰好给出全局获胜的角度个数](Run18RootMomentResult.lean)。不同角度即使取值相同也分别计数。公式需要在积分内使用精确判据。
+
+[5 条定理](RootMoment18.tsv) · [公理审计](RootMoment18Audit.lean)。运行 `lake build RootMoment18` 和 `lake env lean RootMoment18Audit.lean`。
+
 ## 任意实权重的零点求和公式
 
 对在 $(0,1)$ 上连续且只有有限个零点的 $F$，用 $g$ 在每个分支右端点处的值加权。[扣除最右端点贡献后的积分](Run18RootTraceResult.lean)恰为 $g$ 在所有不同零点上的和。证明覆盖任意实值 $g$ 的被积函数可积性。取指示函数即可统计满足给定条件的零点数。
