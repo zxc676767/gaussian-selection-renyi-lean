@@ -1,0 +1,22 @@
+declaration	module	line	axioms
+Selection.centererr18_cancel	Run18CenterErrorIdentity.lean	15	Classical.choice, Quot.sound, propext
+Selection.centererr18_curve	Run18CenterErrorCurve.lean	24	Classical.choice, Quot.sound, propext
+Selection.centererr18_d	Run18CenterErrorDefect.lean	28	Classical.choice, Quot.sound, propext
+Selection.centererr18_dd	Run18CenterErrorDefect.lean	36	Classical.choice, Quot.sound, propext
+Selection.centererr18_exp	Run18CenterErrorResidual.lean	12	Classical.choice, Quot.sound, propext
+Selection.centererr18_exp_limit	Run18CenterErrorNumerator.lean	28	Classical.choice, Quot.sound, propext
+Selection.centererr18_identity	Run18CenterErrorIdentity.lean	29	Classical.choice, Quot.sound, propext
+Selection.centererr18_limit	Run18CenterErrorResult.lean	36	Classical.choice, Quot.sound, propext
+Selection.centererr18_log	Run18CenterErrorSmall.lean	11	Classical.choice, Quot.sound, propext
+Selection.centererr18_log_diff	Run18CenterErrorIdentity.lean	20	Classical.choice, Quot.sound, propext
+Selection.centererr18_numerator	Run18CenterErrorNumerator.lean	16	Classical.choice, Quot.sound, propext
+Selection.centererr18_pair	Run18CenterErrorPrice.lean	22	Classical.choice, Quot.sound, propext
+Selection.centererr18_price	Run18CenterErrorPrice.lean	12	Classical.choice, Quot.sound, propext
+Selection.centererr18_product	Run18CenterErrorCurve.lean	15	Classical.choice, Quot.sound, propext
+Selection.centererr18_residual	Run18CenterErrorResidual.lean	28	Classical.choice, Quot.sound, propext
+Selection.centererr18_scaled	Run18CenterErrorSlope.lean	12	Classical.choice, Quot.sound, propext
+Selection.centererr18_slope	Run18CenterErrorSlope.lean	19	Classical.choice, Quot.sound, propext
+Selection.centererr18_small	Run18CenterErrorSmall.lean	21	Classical.choice, Quot.sound, propext
+Selection.centererr18_tilt	Run18CenterErrorTilt.lean	12	Classical.choice, Quot.sound, propext
+Selection.centererr18_tilt_limit	Run18CenterErrorResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.centererr18_value	Run18CenterErrorDefect.lean	22	Classical.choice, Quot.sound, propext

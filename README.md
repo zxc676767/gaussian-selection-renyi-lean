@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Cancellation at the critical center
+
+Let $\zeta>1$ solve $e^\zeta=1+2\zeta$. For $\beta\to0^+$ put
+
+$$K=\zeta/\beta-\frac{\log(4\pi\zeta/\beta)-1}{2\zeta-1},\quad
+R=\frac{X(K)}{1-e^{-\beta K}},\quad D(k)=X(k)-R(1-e^{-\beta k}).$$
+
+Here $\Phi(-X(k)/\sqrt2)=e^{-k}$. We prove [exact centering](Run18CenterErrorDefect.lean) $D(K)=0$ for $K,\beta>0$, [vanishing slope after rescaling](Run18CenterErrorSlope.lean) and [the curvature limit](Run18CenterErrorResult.lean)
+
+$$K^{3/2}D'(K)\to0,\qquad K^{3/2}D''(k)\to\zeta-1/2\quad(k/K\to1).$$
+
+The [exact residual identity](Run18CenterErrorIdentity.lean) retains both the exponential remainder and the change of logarithm. The limits allow arbitrary filters, including oscillating paths. This verifies the centering step in Theorem 29.
+
+[21 declarations](CenterError18.tsv) · [audit](CenterError18Audit.lean). Run `lake build CenterError18` and `lake env lean CenterError18Audit.lean`.
+
 ## Quantile expansion with its logarithmic constant
 
 Let $X(k)$ satisfy $\Phi(-X(k)/\sqrt2)=e^{-k}$ for $k>0$ and put $s(x)=\varphi(-x/\sqrt2)/(\sqrt2\,\Phi(-x/\sqrt2))$. The [inverse-tail limits](Run18QuantileLawResult.lean) give, as $k\to\infty$,

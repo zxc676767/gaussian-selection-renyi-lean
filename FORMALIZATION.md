@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 临界中心的精确抵消
+
+设 $\zeta>1$ 满足 $e^\zeta=1+2\zeta$。当 $\beta\to0^+$ 时令
+
+$$K=\zeta/\beta-\frac{\log(4\pi\zeta/\beta)-1}{2\zeta-1},\quad
+R=\frac{X(K)}{1-e^{-\beta K}},\quad D(k)=X(k)-R(1-e^{-\beta k}).$$
+
+这里 $\Phi(-X(k)/\sqrt2)=e^{-k}$。当 $K,\beta>0$ 时有[精确等式](Run18CenterErrorDefect.lean) $D(K)=0$，又有[放大后的一阶项消失](Run18CenterErrorSlope.lean)和[曲率极限](Run18CenterErrorResult.lean)
+
+$$K^{3/2}D'(K)\to0,\qquad K^{3/2}D''(k)\to\zeta-1/2\quad(k/K\to1).$$
+
+[精确余项恒等式](Run18CenterErrorIdentity.lean)同时保留了指数余项和对数变化项。极限允许任意滤子，包含振荡路径。这一步验证了定理 29 的中心选取。
+
+[21 条声明](CenterError18.tsv) · [公理审计](CenterError18Audit.lean)。运行 `lake build CenterError18` 和 `lake env lean CenterError18Audit.lean`。
+
 ## 保留对数常数的高斯分位数展开
 
 对 $k>0$ 令 $\Phi(-X(k)/\sqrt2)=e^{-k}$，记 $s(x)=\varphi(-x/\sqrt2)/(\sqrt2\,\Phi(-x/\sqrt2))$。当 $k\to\infty$ 时，[逆尾函数的极限](Run18QuantileLawResult.lean)为

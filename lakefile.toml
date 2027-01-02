@@ -974,3 +974,11 @@ roots = [
   "Run18QuantileLawInverse", "Run18QuantileLawSlope", "Run18QuantileLawBinary", "Run18QuantileLawZero", "Run18QuantileLawIdentity",
   "Run18QuantileLawRatio", "Run18QuantileLawScale", "Run18QuantileLawResult", "QuantileLaw18Audit"
 ]
+
+[[lean_lib]]
+name = "CenterError18"
+roots = [
+  "Run18CenterErrorSmall", "Run18CenterErrorIdentity", "Run18CenterErrorResidual", "Run18CenterErrorDefect", "Run18CenterErrorNumerator",
+  "Run18CenterErrorPrice", "Run18CenterErrorSlope", "Run18CenterErrorCurve", "Run18CenterErrorTilt", "Run18CenterErrorResult",
+  "CenterError18Audit"
+]
