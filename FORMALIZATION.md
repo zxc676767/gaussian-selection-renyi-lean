@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 一般可加熵约束下的高斯选择
+
+令 $S(p)=\sum_i\psi(p_i)$、$H_k=k\psi(1/k)$。[对熵函数的假设](Run18TraceBase.lean)包括两端为零、连续、内部二阶导数为负、$-x\psi''(x)$ 不增。
+
+[全区间比较](Run18TraceAll.lean)证明每个 $0\le h\le H_n$ 都能达到，联合优化的高斯选择最大值等于独立标准正态最大值乘 $D/\sqrt2$。对 $n\ge2$、$D>0$ 和 $0<h<H_2$，[二点公式](Run18TraceLow.lean)给出等式约束和预算约束的共同尖锐值 $D\varphi(\Phi^{-1}(u))$，其中 $0<u<1/2$ 是 $\psi(u)+\psi(1-u)=h$ 的唯一解。[幂和比较](Run18TracePower.lean)对所有 $a>1$ 成立。[Shannon 特例](Run18TraceSharp.lean)给出 $H_2=\log2$。小熵渐近式、一般噪声下的形状分类分别核验。
+
+新增 12 个模块、[27 条声明](TraceChoice18.tsv)及[审计入口](TraceChoice18Audit.lean)。
+
 ## 由接近一阶的幂和约束得到尖锐界
 
 取 $n\ge2$、$0<u<1/2$。若每个 $1<a\le 1+1/(400(1+\log n))$ 都有 $\sum_i p_i^a\ge u^a+(1-u)^a$，则[独立高斯宽度的最大值](Run18QuotaValue.lean)为 $\sqrt2\,\varphi(\Phi^{-1}(u))$，二点分布可取等。这里明确要求一段阶数上的约束。

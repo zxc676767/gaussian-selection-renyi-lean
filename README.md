@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Gaussian selection under a trace entropy
+
+For a continuous summand $\psi$ vanishing at both endpoints, assume $\psi''<0$ in the interior and $-x\psi''(x)$ nonincreasing. [The precise assumptions](Run18TraceBase.lean) require two derivatives on the interior only. Put $S(p)=\sum_i\psi(p_i)$ and $H_k=k\psi(1/k)$.
+
+* [Existence and sharp comparison](Run18TraceAll.lean) hold for every $0\le h\le H_n$. The Gaussian optimum is $D/\sqrt2$ times the independent standard normal optimum, with the same set of laws, optimizing jointly over models of increment diameter at most $D>0$ and selectors.
+* [The low entropy formula](Run18TraceLow.lean) for $n\ge2$ and $0<h<H_2$ is $D\varphi(\Phi^{-1}(u))$ for either $S=h$ or $S\le h$. The equation $\psi(u)+\psi(1-u)=h$ has a unique solution in $(0,1/2)$. The proof [compares all power sums above order one](Run18TracePower.lean) by adding a positive multiple of $x^a$ to $\psi$ and [splitting at the mass off the largest atom](Run18TraceSplit.lean).
+* [Shannon entropy](Run18TraceSharp.lean) has $H_2=\log 2$. This batch gives the exact value. The small-entropy asymptotic requires a further limit argument. The general noise and law classification assertions in Theorem 15 remain separate.
+
+[27 declarations](TraceChoice18.tsv) · [audit](TraceChoice18Audit.lean). Run `lake build TraceChoice18` and `lake env lean TraceChoice18Audit.lean`.
+
 ## A sharp upper bound from power sums near order one
 
 Take $n\ge2$ and $0<u<1/2$. Impose on a probability vector $p$ the constraints

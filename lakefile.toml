@@ -744,3 +744,11 @@ roots = [
   "Run18QuotaCompare", "Run18QuotaTail", "Run18QuotaDistance", "Run18QuotaTwo", "Run18QuotaApprox",
   "Run18QuotaValue", "BinaryQuota18Audit"
 ]
+
+[[lean_lib]]
+name = "TraceChoice18"
+roots = [
+  "Run18TraceBase", "Run18TraceSecond", "Run18TraceSplit", "Run18TraceMerge", "Run18TraceHead",
+  "Run18TracePower", "Run18TraceWidth", "Run18TraceBinary", "Run18TraceAll", "Run18TraceLow",
+  "Run18TraceShannon", "Run18TraceSharp", "TraceChoice18Audit"
+]
