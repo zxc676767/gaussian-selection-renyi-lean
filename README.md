@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## One-sided displacement at a flat maximum
+
+In dimension $N=c+2\ge4$, let $m$ be the upper mass threshold of the limiting problem and suppose $M\to m$. Along any path with a flat maximizing law, the [upper bound](Run18RateUpperResult.lean) gives $L/R\le d_u$ eventually for some $d_u\to0$. Here $L=\log(M/D)-\log m$.
+
+The proof uses the [other limiting winner](Run18RateUpperPartner.lean) to construct a feasible competitor at the true entropy. It does not assume a rate at which $M$ converges.
+
+[4 theorems](RateUpper18.tsv) · [audit](RateUpper18Audit.lean). Run `lake build RateUpper18` and `lake env lean RateUpper18Audit.lean`.
+
 ## Exact recovery at a prescribed entropy
 
 The [recovery identity](Run18RateBackRecover.lean) realizes every nonnegative vector of a fixed positive mass as the normalized tail of a feasible law at $0<h<\log 2$. The vector is recovered coordinate by coordinate, even on a face of the simplex.

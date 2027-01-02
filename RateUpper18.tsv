@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.rateupper18_bound	Run18RateUpperBound.lean	20	Classical.choice, Quot.sound, propext
+Selection.rateupper18_partner	Run18RateUpperPartner.lean	26	Classical.choice, Quot.sound, propext
+Selection.rateupper18_result	Run18RateUpperResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.rateupper18_small	Run18RateUpperPartner.lean	21	Classical.choice, Quot.sound, propext

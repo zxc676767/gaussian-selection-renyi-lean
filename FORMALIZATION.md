@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 等尾极大值给出的单侧位移界
+
+固定 $N=c+2\ge4$，令 $m$ 为极限问题的极大值转换质量，$M\to m$。沿任一存在等尾极大分布的路径，[上界定理](Run18RateUpperResult.lean)给出趋零的 $d_u$，使得最终 $L/R\le d_u$，其中 $L=\log(M/D)-\log m$。
+
+证明利用[另一种极限最优向量](Run18RateUpperPartner.lean)构造满足真实熵约束的候选分布，无需假设 $M$ 的收敛速度。
+
+[4 条定理](RateUpper18.tsv) · [公理审计](RateUpper18Audit.lean)。运行 `lake build RateUpper18` 和 `lake env lean RateUpper18Audit.lean`。
+
 ## 在指定熵下精确还原尾向量
 
 对任意给定正质量的非负向量，[还原恒等式](Run18RateBackRecover.lean)在 $0<h<\log 2$ 时将它实现为可行分布的归一化尾向量。逐坐标等式包含单纯形边界。
