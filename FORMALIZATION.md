@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 角度目标函数与合并顶点的取值
+
+[高斯宽度](Run18PhaseWidthResult.lean)在 1 处解析延拓，取值为后两组相并的顶点宽度。h > log(k+l) 时它也能延拓到 0，取值为前两组相并的顶点宽度。这些等式给出了加权积分的端点值。
+
+[5 条定理](PhaseWidth18.tsv) · [公理审计](PhaseWidth18Audit.lean)。运行 `lake build PhaseWidth18` 和 `lake env lean PhaseWidth18Audit.lean`。
+
 ## 由相位积分给出任意有限维极值解全集
 
 [所有带标号分布](Run18PhaseAllResult.lean)覆盖 n ≥ 1、α > 1 和 0 ≤ h ≤ log n 的两端极值，保留全部并列。[三层驻点计数](Run18PhaseAllCount.lean)在 h > log(k+l) 时采用全区间相位积分，其余情况采用正下限的尾积分。[候选表](Run18PhaseAllIndex.lean)使用降序相位阈值积分和直接径向积分。原文低熵端点收敛性与带修正项的径向恒等式仍需单独核验。算法使用精确实数积分与比较。

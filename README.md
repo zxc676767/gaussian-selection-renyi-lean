@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Angular objective and merged vertex values
+
+[The Gaussian width](Run18PhaseWidthResult.lean) extends analytically through 1 with the exact width of the trailing merger. Above log(k+l), it also extends through 0 with the exact width of the leading merger. These identities supply the endpoint values for the weighted integral.
+
+[5 theorems](PhaseWidth18.tsv) · [audit](PhaseWidth18Audit.lean). Run `lake build PhaseWidth18` and `lake env lean PhaseWidth18Audit.lean`.
+
 ## Complete finite-dimensional optimizer sets from phase integrals
 
 [All labelled laws](Run18PhaseAllResult.lean) for either extremum, n ≥ 1, α > 1 and 0 ≤ h ≤ log n, with every tie. [The triple count](Run18PhaseAllCount.lean) uses the full integral above log(k+l) and positive-lower-limit tails elsewhere. [The table](Run18PhaseAllIndex.lean) uses exact phase thresholds in decreasing order and the direct radial integral. The original low-entropy endpoint convergence and corrected radial identity are separate questions. The algorithm assumes exact real integrals and comparisons.

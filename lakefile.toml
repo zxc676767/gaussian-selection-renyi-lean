@@ -2019,3 +2019,9 @@ name = "PhaseAll18"
 roots = [
   "Run18PhaseAllCongr", "Run18PhaseAllCount", "Run18PhaseAllIndex", "Run18PhaseAllResult", "PhaseAll18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseWidth18"
+roots = [
+  "Run18PhaseWidthLocal", "Run18PhaseWidthSides", "Run18PhaseWidthInterior", "Run18PhaseWidthResult", "PhaseWidth18Audit"
+]

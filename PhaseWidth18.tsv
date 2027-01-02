@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.phasewidth18_end	Run18PhaseWidthSides.lean	11	Classical.choice, Quot.sound, propext
+Selection.phasewidth18_interior	Run18PhaseWidthInterior.lean	11	Classical.choice, Quot.sound, propext
+Selection.phasewidth18_local	Run18PhaseWidthLocal.lean	13	Classical.choice, Quot.sound, propext
+Selection.phasewidth18_result	Run18PhaseWidthResult.lean	12	Classical.choice, Quot.sound, propext
+Selection.phasewidth18_start	Run18PhaseWidthSides.lean	23	Classical.choice, Quot.sound, propext
