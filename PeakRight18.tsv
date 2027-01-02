@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.peakright18_closed	Run18PeakRightClosed.lean	17	Classical.choice, Quot.sound, propext
+Selection.peakright18_near	Run18PeakRightWinner.lean	18	Classical.choice, Quot.sound, propext
+Selection.peakright18_result	Run18PeakRightResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.peakright18_split	Run18PeakRightResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.peakright18_win	Run18PeakRightWinner.lean	33	Classical.choice, Quot.sound, propext

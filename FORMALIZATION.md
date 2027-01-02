@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 唯一极大值转折点处的两类解共存
+
+固定 $N=c+2\ge4$，取充分小的 $u=\alpha-1>0$。[两个充要条件](Run18PeakRightResult.lean)同时适用于每个 $0<h\le\log 2$。
+
+* 等尾最优解存在当且仅当 $h\le S$。
+* 重数为 $(1,1,c)$ 的三值最优解存在当且仅当 $h\ge S$。
+
+因此在 $S$ 处两类解同时最优。[紧性和极大值严格递增](Run18PeakRightClosed.lean)保证[双坐标闭条件](Run18PeakRightWinner.lean)在转折点处依然成立，排除了右侧分布族在极限中退化成等尾解的可能。三值族内部的唯一性、转折位置的收敛速率和三维情形仍待证明。
+
+[5 条定理](PeakRight18.tsv) · [公理审计](PeakRight18Audit.lean)。运行 `lake build PeakRight18` 和 `lake env lean PeakRight18Audit.lean`。
+
 ## 用固定概率尺度分离两种最优形状
 
 固定 $N=c+2\ge4$ 并取充分小的 $u>0$。在转折点 $S$ 处，等尾分布的归一化尾概率趋于 $M_*/(c+1)<1$，所以[等尾分布](Run18PeakPairResult.lean)中不可能有两个不同坐标同时达到 $\rho(u)$。

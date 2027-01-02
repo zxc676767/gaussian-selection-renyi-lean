@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Coexistence at the unique maximizing transition
+
+Fix $N=c+2\ge4$. For every sufficiently small $u=\alpha-1>0$ and every $0<h\le\log 2$, the [two equivalences](Run18PeakRightResult.lean) are exact.
+
+* An equal-tail maximizer exists if and only if $h\le S$.
+* A three-level maximizer of multiplicities $(1,1,c)$ exists if and only if $h\ge S$.
+
+Thus both shapes win at $S$. A [closed constraint on two labels](Run18PeakRightWinner.lean) persists there by [compactness and strict increase of the maximum](Run18PeakRightClosed.lean). This prevents the right-hand family from collapsing into the equal-tail orbit. The proof leaves open uniqueness within the split family, the rate of convergence of the threshold and the case $N=3$.
+
+[5 theorems](PeakRight18.tsv) · [audit](PeakRight18Audit.lean). Run `lake build PeakRight18` and `lake env lean PeakRight18Audit.lean`.
+
 ## Separating the two shapes at a fixed probability scale
 
 Fix $N=c+2\ge4$ and take $u>0$ sufficiently small. At the threshold $S$, [no equal-tail law](Run18PeakPairResult.lean) has two distinct coordinates at least $\rho(u)$, since its normalized follower mass tends to $M_*/(c+1)<1$.
