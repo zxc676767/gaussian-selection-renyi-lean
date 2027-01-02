@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 极大值形状转换点具有相同首项位移
+
+固定 $N=c+2\ge4$。令 $m$ 为极限极大值转换质量，$s$ 为真实极大值形状转换熵。[位移定理](Run18RatePeakResult.lean)给出
+
+$$ \frac{M(u,s)-m}{m\,u\log^2(1/u)}\longrightarrow \frac{e^\zeta}{2(2\zeta-1)^3}>0. $$
+
+系数与[全部最小值支撑转换](Run18RateEventResult.lean)相同。转换点 $s$ 唯一。在 $0<h\le\log 2$ 上，等尾极大分布存在当且仅当 $h\le s$，分裂极大分布存在当且仅当 $h\ge s$。
+
+证明先[合并双侧比较](Run18RatePeakLog.lean)，再还原位移。分裂族内唯一性与三维退化转换仍待证明。
+
+[4 条定理](RatePeak18.tsv) · [公理审计](RatePeak18Audit.lean)。运行 `lake build RatePeak18` 和 `lake env lean RatePeak18Audit.lean`。
+
 ## 无需预选收敛极大分布的位移下界
 
 假设常数向量最大化极限代价，其坐标小于一，并且每个充分小的参数都存在至少两个坐标不小于 $\rho$ 的极大分布。沿细化原滤子的任一超滤子，[单侧下界](Run18RateLargeResult.lean)成立。

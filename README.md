@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The same first displacement at the maximizing shape transition
+
+Fix $N=c+2\ge4$. Let $m$ be the limiting upper threshold and $s$ the genuine change of maximizing shape. The [displacement theorem](Run18RatePeakResult.lean) gives
+
+$$ \frac{M(u,s)-m}{m\,u\log^2(1/u)}\longrightarrow \frac{e^\zeta}{2(2\zeta-1)^3}>0. $$
+
+This is the [same coefficient as for every minimizing support transition](Run18RateEventResult.lean). The theorem also identifies $s$ uniquely. For $0<h\le\log 2$, flat optimizers exist exactly when $h\le s$ and split optimizers exactly when $h\ge s$.
+
+The proof [combines both comparisons](Run18RatePeakLog.lean) before undoing the dilation. It does not establish uniqueness within the split family or treat the degenerate $N=3$ transition.
+
+[4 theorems](RatePeak18.tsv) · [audit](RatePeak18Audit.lean). Run `lake build RatePeak18` and `lake env lean RatePeak18Audit.lean`.
+
 ## A lower displacement bound without a choice of converging maximizers
 
 Suppose the flat vector maximizes the limiting cost, its entries are below one, and there is a maximizing law with at least two coordinates at least $\rho$ at each sufficiently small parameter. The [lower estimate](Run18RateLargeResult.lean) then holds along every ultrafilter refining the given filter.

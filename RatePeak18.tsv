@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.ratepeak18_limit	Run18RatePeakLimit.lean	22	Classical.choice, Quot.sound, propext
+Selection.ratepeak18_log	Run18RatePeakLog.lean	20	Classical.choice, Quot.sound, propext
+Selection.ratepeak18_relative	Run18RatePeakResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.ratepeak18_result	Run18RatePeakResult.lean	27	Classical.choice, Quot.sound, propext

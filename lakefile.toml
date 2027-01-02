@@ -1477,3 +1477,9 @@ name = "RateLarge18"
 roots = [
   "Run18RateLargeTwo", "Run18RateLargeLimit", "Run18RateLargeSelect", "Run18RateLargeResult", "RateLarge18Audit"
 ]
+
+[[lean_lib]]
+name = "RatePeak18"
+roots = [
+  "Run18RatePeakLog", "Run18RatePeakLimit", "Run18RatePeakResult", "RatePeak18Audit"
+]
