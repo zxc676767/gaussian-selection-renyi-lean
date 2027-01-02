@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Complete finite-dimensional optimizer sets from phase integrals
+
+[All labelled laws](Run18PhaseAllResult.lean) for either extremum, n ≥ 1, α > 1 and 0 ≤ h ≤ log n, with every tie. [The triple count](Run18PhaseAllCount.lean) uses the full integral above log(k+l) and positive-lower-limit tails elsewhere. [The table](Run18PhaseAllIndex.lean) uses exact phase thresholds in decreasing order and the direct radial integral. The original low-entropy endpoint convergence and corrected radial identity are separate questions. The algorithm assumes exact real integrals and comparisons.
+
+[8 theorems](PhaseAll18.tsv) · [audit](PhaseAll18Audit.lean). Run `lake build PhaseAll18` and `lake env lean PhaseAll18Audit.lean`.
+
 ## Count using only positive lower integration limits
 
 [The nested formula](Run18PhaseCapResult.lean) needs analyticity on (0,1], F(1)=0 and finitely many interior zeros. The corrected phase tail D(v) counts zeros strictly to the right. For t in (0,1), the set of v with D(v)>t/(1−t) has positive length exactly when t<N/(1+N). Thus its outer test has length N/(1+N), which gives N even when N=0. [The first zero output](Run18PhaseCapStop.lean) is at threshold N+1. No integrability assumption at 0 enters this count.

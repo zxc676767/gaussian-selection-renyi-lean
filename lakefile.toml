@@ -2013,3 +2013,9 @@ name = "PhaseCap18"
 roots = [
   "Run18PhaseCapStop", "Run18PhaseCapLayer", "Run18PhaseCapEncode", "Run18PhaseCapResult", "PhaseCap18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseAll18"
+roots = [
+  "Run18PhaseAllCongr", "Run18PhaseAllCount", "Run18PhaseAllIndex", "Run18PhaseAllResult", "PhaseAll18Audit"
+]

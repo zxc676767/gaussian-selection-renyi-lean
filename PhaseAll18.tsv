@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.phaseall18_angles	Run18PhaseAllIndex.lean	20	Classical.choice, Quot.sound, propext
+Selection.phaseall18_count	Run18PhaseAllCount.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseall18_index	Run18PhaseAllIndex.lean	41	Classical.choice, Quot.sound, propext
+Selection.phaseall18_laws	Run18PhaseAllResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.phaseall18_layer	Run18PhaseAllCongr.lean	25	Classical.choice, Quot.sound, propext
+Selection.phaseall18_n	Run18PhaseAllCount.lean	31	Classical.choice, Quot.sound, propext
+Selection.phaseall18_result	Run18PhaseAllResult.lean	32	Classical.choice, Quot.sound, propext
+Selection.phaseall18_tail	Run18PhaseAllCongr.lean	16	Classical.choice, Quot.sound, propext

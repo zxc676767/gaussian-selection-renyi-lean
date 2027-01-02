@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 由相位积分给出任意有限维极值解全集
+
+[所有带标号分布](Run18PhaseAllResult.lean)覆盖 n ≥ 1、α > 1 和 0 ≤ h ≤ log n 的两端极值，保留全部并列。[三层驻点计数](Run18PhaseAllCount.lean)在 h > log(k+l) 时采用全区间相位积分，其余情况采用正下限的尾积分。[候选表](Run18PhaseAllIndex.lean)使用降序相位阈值积分和直接径向积分。原文低熵端点收敛性与带修正项的径向恒等式仍需单独核验。算法使用精确实数积分与比较。
+
+[8 条定理](PhaseAll18.tsv) · [公理审计](PhaseAll18Audit.lean)。运行 `lake build PhaseAll18` 和 `lake env lean PhaseAll18Audit.lean`。
+
 ## 仅使用正下限的相位积分计数
 
 [嵌套公式](Run18PhaseCapResult.lean)假设 F 在 (0,1] 上解析、F(1)=0 且内部零点有限。经边值修正的尾积分 D(v) 给出 v 右侧的零点数。对 0<t<1，满足 D(v)>t/(1−t) 的 v 集合长度为正，当且仅当 t<N/(1+N)。外层积分得到 N/(1+N)，从而恢复 N，含 N=0。[第一个零输出](Run18PhaseCapStop.lean)出现在阈值 N+1。计数无需假设原相位核在 0 附近可积。
