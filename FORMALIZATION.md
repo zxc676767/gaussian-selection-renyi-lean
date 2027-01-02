@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 首次合并熵以下的驻点根有限性
+
+任取 $\alpha>1$ 和正重数 $(k,l,m)$。若 $h\le\log(k+l)$，则[全部驻点根组成有限集](Run18RootLowResult.lean)，包括没有取得极值的根。若根有无穷多个，延拓到间隙比零时前两组合并，熵必须严格大于这个上界。尚未给出根数的数值上界。
+
+[3 条定理](RootLow18.tsv) · [公理审计](RootLow18Audit.lean)。运行 `lake build RootLow18` 和 `lake env lean RootLow18Audit.lean`。
+
 ## 驻点根无穷时的解析延拓
 
 固定正重数且 $\alpha>1$。若驻点间隙比有无限多个，则[闭单位区间的每一点](Run18RootArcResult.lean)都有一个开邻域，其中每个间隙比都对应一个同时满足幂和方程与驻点方程的正尺度。证明包含紧性与解析正则性，未假定最优性。

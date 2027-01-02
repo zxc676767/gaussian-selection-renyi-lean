@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Finite stationary root sets up to the first merger entropy
+
+For every $\alpha>1$ and positive multiplicities $(k,l,m)$, if $h\le\log(k+l)$ there are [only finitely many stationary gap ratios](Run18RootLowResult.lean), including those that do not optimize the width. Continuation to zero ratio would merge the first two groups and require strictly larger entropy. This is a finiteness result without a numerical bound on the number of roots.
+
+[3 theorems](RootLow18.tsv) · [audit](RootLow18Audit.lean). Run `lake build RootLow18` and `lake env lean RootLow18Audit.lean`.
+
 ## A continuation test for infinite stationary root sets
 
 For positive multiplicities and $\alpha>1$, if the stationary gap ratios form an infinite set then [every point of the closed unit interval](Run18RootArcResult.lean) has an open neighborhood on which each ratio has a positive scale solving both the power and stationary equations. The proof includes the compactness and analytic regularity needed for this conclusion. No optimality premise is used.

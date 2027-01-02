@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.rootlow18_left	Run18RootLowLeft.lean	19	Classical.choice, Quot.sound, propext
+Selection.rootlow18_merge	Run18RootLowLeft.lean	11	Classical.choice, Quot.sound, propext
+Selection.rootlow18_result	Run18RootLowResult.lean	12	Classical.choice, Quot.sound, propext
