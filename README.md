@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Secants of the exact centered Gaussian width
+
+Fix a positive follower count. For every pair of strictly ordered mass parameters tending to the same $v>0$ as $u=\alpha-1\downarrow0$, the [secant slope of the centered width per follower](Run18TraceTransferResult.lean) converges to $c(\log v)^2$. This holds even when the gap shrinks faster than the error of the binary approximation.
+
+The [entropy limit for arbitrary profiles](Run18TraceTransferMass.lean) brings nearby paths into the range of the overlap theorem. The resulting [error](Run18TraceTransferGap.lean) is $o(K^{-3})$. A [curvature bound](Run18TraceTransferWindow.lean) on an enlarged interval then transfers the smooth slope to the genuine width. These slopes are in the scaled follower mass variable.
+
+[7 theorems](TraceTransfer18.tsv) · [audit](TraceTransfer18Audit.lean). Run `lake build TraceTransfer18` and `lake env lean TraceTransfer18Audit.lean`.
+
 ## Limit of the derivative of the binary upper bound
 
 Keep the exact entropy charge of the full distribution when replacing the width by the sum of binary widths. The [derivative](Run18TraceScaleDerivative.lean) of the resulting centered upper bound, per follower, consists of the inverse-tail term and a correction due to the leader. The [correction vanishes](Run18TraceScaleError.lean) as $u=\alpha-1\downarrow0$ along every mass path tending to $v>0$.

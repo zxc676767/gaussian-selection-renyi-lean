@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.trtrans18_gap	Run18TraceTransferGap.lean	20	Classical.choice, Quot.sound, propext
+Selection.trtrans18_identity	Run18TraceTransferMass.lean	20	Classical.choice, Quot.sound, propext
+Selection.trtrans18_leader	Run18TraceTransferLeader.lean	18	Classical.choice, Quot.sound, propext
+Selection.trtrans18_local	Run18TraceTransferLocal.lean	18	Classical.choice, Quot.sound, propext
+Selection.trtrans18_mass	Run18TraceTransferMass.lean	33	Classical.choice, Quot.sound, propext
+Selection.trtrans18_result	Run18TraceTransferResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.trtrans18_window	Run18TraceTransferWindow.lean	21	Classical.choice, Quot.sound, propext

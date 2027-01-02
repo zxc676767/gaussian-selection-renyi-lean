@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 真实高斯宽度中心化后的割线极限
+
+固定正整数个小分量。当 $u=\alpha-1\downarrow0$ 且两个严格有序的质量参数趋于同一个正数 $v$ 时，[中心化宽度按每个小分量计算的割线斜率](Run18TraceTransferResult.lean)趋于 $c(\log v)^2$。两点间距可以比二元近似误差更快地趋于零。
+
+对该分布族的任意正极限质量路径，[熵变量极限](Run18TraceTransferMass.lean)保证此前的重叠误差估计适用，给出 $o(K^{-3})$ 的[误差界](Run18TraceTransferGap.lean)。在扩大的区间上利用[曲率控制](Run18TraceTransferWindow.lean)，即可把光滑上界的斜率极限传给真实宽度。本节的自变量是小分量的缩放质量。
+
+[7 条定理](TraceTransfer18.tsv) · [公理审计](TraceTransfer18Audit.lean)。运行 `lake build TraceTransfer18` 和 `lake env lean TraceTransfer18Audit.lean`。
+
 ## 二元上界的导数极限
 
 把宽度替换成二元宽度之和，同时保留完整分布的熵修正。所得中心化上界对缩放质量的[导数](Run18TraceScaleDerivative.lean)分成逆尾函数项和最大分量引起的修正。当 $u=\alpha-1\downarrow0$，质量参数趋于任意正数 $v$ 时，[修正项趋于零](Run18TraceScaleError.lean)。
