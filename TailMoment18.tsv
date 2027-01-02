@@ -1,0 +1,23 @@
+declaration	module	line	axioms
+Selection.tailmoment18_chart	Run18TailMomentChart.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_critical	Run18TailMomentEntropy.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_data	Run18TailMomentData.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_entropy	Run18TailMomentEntropy.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_exact	Run18TailMomentChart.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_high	Run18TailMomentBounds.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_identity	Run18TailMomentRecover.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_iff	Run18TailMomentEquivalence.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_invert	Run18TailMomentEquivalence.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_law	Run18TailMomentMarked.lean	30	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_limit	Run18TailMomentLimit.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_log	Run18TailMomentEntropy.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_low	Run18TailMomentBounds.lean	12	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_marked	Run18TailMomentMarked.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_one	Run18TailMomentEquivalence.lean	36	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_path	Run18TailMomentChart.lean	17	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_positive	Run18TailMomentLimit.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_powers	Run18TailMomentTop.lean	34	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_preserve	Run18TailMomentMarked.lean	43	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_recover	Run18TailMomentRecover.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_scaled	Run18TailMomentBounds.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailmoment18_top	Run18TailMomentTop.lean	15	Classical.choice, Quot.sound, propext

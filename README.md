@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A conditional entropy criterion with unrestricted dimension
+
+Take the critical scaling $\beta\to0^+$ and $M\to m>0$. Let $x$ be the total mass below a designated largest atom and $q$ the normalized remaining probabilities. Allow the number of labels to vary arbitrarily. For every finite $z\ge0$, [the following limits are equivalent](Run18TailMomentMarked.lean).
+
+$$\beta H_{1+\beta}(q)\to z \quad\Longleftrightarrow\quad
+\frac{x}{\rho}\to\frac{m(1-e^{-\zeta})}{1-e^{-z}e^{-\zeta}}.$$
+
+In particular $x/\rho\to m$ exactly when the scaled conditional entropy tends to zero. The [power sum version](Run18TailMomentEquivalence.lean) includes the limit zero of the conditional power sum, corresponding to the mass $m(1-e^{-\zeta})$. The proof uses [two scalar bounds](Run18TailMomentBounds.lean) and [recovers the moment](Run18TailMomentRecover.lean) from the limiting mass. These statements concern all feasible distributions in the critical window.
+
+[22 declarations](TailMoment18.tsv) · [audit](TailMoment18Audit.lean). Run `lake build TailMoment18` and `lake env lean TailMoment18Audit.lean`.
+
 ## Exact recovery of the critical tail simplex
 
 Fix $\alpha>1$ and $0<h<\log 2$. For each conditional probability vector $q$, there is a [unique mass](Run18RecoverTailUnique.lean) $x\in(0,1/2)$ such that $(1-x,xq)$ has Rényi entropy $h$. [This parameterization is bijective](Run18RecoverTailChart.lean) onto the entropy slice with the first coordinate largest. Zero entries of $q$ are allowed.

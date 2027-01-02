@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 维数任意增长时的条件熵判据
+
+取临界尺度 $\beta\to0^+$、$M\to m>0$。删去一个指定的最大坐标，记剩余总质量为 $x$，将余下坐标归一化得到 $q$。允许标签数任意变化。对每个有限 $z\ge0$，[下列极限等价](Run18TailMomentMarked.lean)
+
+$$\beta H_{1+\beta}(q)\to z \quad\Longleftrightarrow\quad
+\frac{x}{\rho}\to\frac{m(1-e^{-\zeta})}{1-e^{-z}e^{-\zeta}}.$$
+
+特别地，$x/\rho\to m$ 当且仅当缩放条件熵趋零。[幂和形式](Run18TailMomentEquivalence.lean)还包括条件幂和趋零的端点，此时极限质量为 $m(1-e^{-\zeta})$。证明利用[两侧标量不等式](Run18TailMomentBounds.lean)，并能从正的极限质量[反推条件幂和](Run18TailMomentRecover.lean)。结论适用于临界窗口的所有可行分布。
+
+新增 9 个模块、[22 条声明](TailMoment18.tsv)及[审计入口](TailMoment18Audit.lean)。
+
 ## 临界尾部单纯形的精确恢复
 
 设 $\alpha>1$ 且 $0<h<\log 2$。给定任意条件概率向量 $q$，存在[唯一质量](Run18RecoverTailUnique.lean) $x\in(0,1/2)$，使 $(1-x,xq)$ 的 Rényi 熵等于 $h$。该参数化与首坐标最大的熵约束分布[一一对应](Run18RecoverTailChart.lean)，允许 $q$ 含零坐标。
