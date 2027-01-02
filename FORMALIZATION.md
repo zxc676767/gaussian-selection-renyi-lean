@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 极限转折点以内的显式支撑截断
+
+固定 $a<1/6$ 和整数 $r\ge0$。在任意满足
+
+$$ M\le e\sqrt{(r+1)(r+2)} $$
+
+的正中心质量紧集上，对充分小的阶数增量及所有 $2\le N\le\exp(aK(u))$，每个最小值分布的支撑数都至多为 $r+2$。[精确分类和计数](Run18TinyCutResult.lean)至多使用 $\min(N-2,r)$ 个转折点。[严格正向偏移](Run18TinyCutRight.lean)保证包含极限质量等号情形。阶数增量范围仍是渐近的。
+
+[3 条定理](TinyCut18.tsv) · [公理审计](TinyCut18Audit.lean)。运行 `lake build TinyCut18` 和 `lake env lean TinyCut18Audit.lean`。
+
 ## 一张有限表覆盖增长维数
 
 固定 $a<1/6$ 并把中心质量限制在正半轴的紧子集上。对充分小的 $u>0$，[同一个有限截断](Run18TinyTableResult.lean) $d$ 适用于所有 $2\le N\le\exp(aK(u))$ 和范围内全部熵值。令 $l=\min(N-1,d)$，取前 $l-1$ 个统一转折熵 $H_i$，记

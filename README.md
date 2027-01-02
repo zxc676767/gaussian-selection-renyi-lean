@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Explicit support cutoff up to the limiting threshold
+
+Fix $a<1/6$ and an integer $r\ge0$. On any compact set of positive centered masses with
+
+$$ M\le e\sqrt{(r+1)(r+2)}, $$
+
+every minimizing support has at most $r+2$ elements, simultaneously for all sufficiently small order excess and all $2\le N\le\exp(aK(u))$. The [classification and count](Run18TinyCutResult.lean) use at most $\min(N-2,r)$ thresholds. Equality at the limiting mass is included by the [positive displacement](Run18TinyCutRight.lean). The order range remains asymptotic.
+
+[3 theorems](TinyCut18.tsv) · [audit](TinyCut18Audit.lean). Run `lake build TinyCut18` and `lake env lean TinyCut18Audit.lean`.
+
 ## One finite table for growing dimensions
 
 Fix $a<1/6$ and a compact subset of $(0,\infty)$ for the centered mass. For sufficiently small $u>0$, [one finite cutoff](Run18TinyTableResult.lean) $d$ suffices for all $2\le N\le\exp(aK(u))$ and every entropy in this mass range. Put $l=\min(N-1,d)$. Use the first $l-1$ universal transition entropies $H_i$. Set

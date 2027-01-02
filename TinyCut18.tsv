@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.tinycut18_cap	Run18TinyCutCap.lean	17	Classical.choice, Quot.sound, propext
+Selection.tinycut18_result	Run18TinyCutResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.tinycut18_right	Run18TinyCutRight.lean	17	Classical.choice, Quot.sound, propext
