@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A unique threshold for the maximizing shape
+
+Fix $N=c+2\ge4$ and let $u=\alpha-1$ tend to zero from above. Define $S$ as the [supremum](Run18PeakCutEnds.lean) of entropies in $(0,\log 2]$ admitting an equal-tail winner. The [threshold theorem](Run18PeakCutResult.lean) proves that for all sufficiently small $u>0$, $S$ is the unique interior point with the following properties.
+
+* For $0<h<S$, the winners are exactly the $N$ labeled equal-tail laws. Both stopping layers equal one.
+* For $S<h\le\log 2$, every winner has three distinct positive values with multiplicities $(1,1,c)$.
+
+The normalized position $M(u,S)$ converges to `splitgain18Threshold c`. This result leaves the fiber at $S$ open.
+
+[5 theorems](PeakCut18.tsv) · [audit](PeakCut18Audit.lean). Run `lake build PeakCut18` and `lake env lean PeakCut18Audit.lean`.
+
 ## Order of maximizing shapes near the Shannon limit
 
 Fix $N=c+2\ge4$. For every sufficiently small $u=\alpha-1>0$, the [ordering theorem](Run18PeakSingleResult.lean) applies simultaneously to all $0<h_1<h_2\le\log 2$. A split winner at $h_1$ forces all winners at $h_2$ to be split. An equal-tail winner at $h_2$ forces exactly one winner per leading label at $h_1$. In particular, at most one entropy can admit both shapes.

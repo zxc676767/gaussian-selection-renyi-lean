@@ -1329,3 +1329,9 @@ name = "PeakSingle18"
 roots = [
   "Run18PeakSingleChoose", "Run18PeakSingleExclude", "Run18PeakSingleOrder", "Run18PeakSingleResult", "PeakSingle18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakCut18"
+roots = [
+  "Run18PeakCutEnds", "Run18PeakCutShape", "Run18PeakCutLimit", "Run18PeakCutResult", "PeakCut18Audit"
+]

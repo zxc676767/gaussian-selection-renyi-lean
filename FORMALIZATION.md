@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 极大值形状的唯一转折点
+
+固定 $N=c+2\ge4$，令 $u=\alpha-1$ 从右侧趋于零。将 $(0,\log 2]$ 中等尾分布达到极大值的熵的[上确界](Run18PeakCutEnds.lean)记作 $S$。[转折点定理](Run18PeakCutResult.lean)证明对充分小的 $u>0$，$S$ 是具有以下性质的唯一内点。
+
+* $0<h<S$ 时恰有 $N$ 个带标签的等尾最优解，两种停止层数均为一。
+* $S<h\le\log 2$ 时全部最优解均有三个不同的正值，重数为 $(1,1,c)$。
+
+归一化位置 $M(u,S)$ 趋于 `splitgain18Threshold c`。此结论尚未判定 $h=S$ 处的形状。
+
+[5 条定理](PeakCut18.tsv) · [公理审计](PeakCut18Audit.lean)。运行 `lake build PeakCut18` 和 `lake env lean PeakCut18Audit.lean`。
+
 ## 阶数趋于一时的极大值形状次序
 
 固定 $N=c+2\ge4$。对充分小的 $u=\alpha-1>0$，[次序定理](Run18PeakSingleResult.lean)同时适用于所有 $0<h_1<h_2\le\log 2$。若较低熵处有三值最优解，则较高熵处全部最优解都是三值。若较高熵处有等尾最优解，则较低熵处每个首位标签恰好对应一个最优解。因此至多有一个熵值能使两种形状同时最优。

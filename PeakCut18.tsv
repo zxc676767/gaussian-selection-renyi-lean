@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.PeakCut18Shape.unique	Run18PeakCutResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakcut18_ends	Run18PeakCutEnds.lean	24	Classical.choice, Quot.sound, propext
+Selection.peakcut18_limit	Run18PeakCutLimit.lean	19	Classical.choice, Quot.sound, propext
+Selection.peakcut18_result	Run18PeakCutResult.lean	30	Classical.choice, Quot.sound, propext
+Selection.peakcut18_shape	Run18PeakCutShape.lean	27	Classical.choice, Quot.sound, propext
