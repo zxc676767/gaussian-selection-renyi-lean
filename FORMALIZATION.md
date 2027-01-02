@@ -1,5 +1,21 @@
 # Lean 形式化进度
 
+## 精确熵约束下高斯宽度的一致逼近
+
+设 $W(p)$ 为高斯宽度，$H_{1+\beta}(p)=h$，$B=(1-e^{-\beta h})/\rho$，$c=(\zeta-1/2)/2$。当 $K>0$ 时，中心化目标
+
+$$Z(p)=K^{3/2}\left(\frac{W(p)}{\rho}-R\frac B{1+\beta}\right)$$
+
+[保持排序](Run18TailWidthBase.lean)。删去任意最大坐标，其余除以 $\rho$ 得到 $y$。记 $F(y)=\sum_i f(y_i)$。若 $\beta\to0^+$ 且 $M\to m>0$，则由[精确分解](Run18TailWidthIdentity.lean)可得
+
+$$Z(p)-cF(y)\to0.$$
+
+该收敛对[每个固定维数的所有可行分布](Run18TailWidthFixed.lean)一致成立。对任意固定 $a<1/6$，[误差除以原维数](Run18TailWidthUniform.lean)后对所有 $n\le e^{aK}$ 一致趋零，包含 $\beta\log n\to\ell<\zeta/6$ 的[变化维数](Run18TailWidthAverage.lean)。
+
+同一熵水平下两个固定维数分布若有极限尾向量 $v,w$，[放大后的高斯宽度差](Run18TailWidthCompare.lean) $K^{3/2}(W(p)-W(q))/\rho$ 趋于 $c(F(v)-F(w))$。[严格比较](Run18TailWidthResult.lean)可传递到路径上充分小的阶数增量。极限值相等时仍需另外论证。
+
+[14 条声明](TailWidth18.tsv) · [公理审计](TailWidth18Audit.lean)。运行 `lake build TailWidth18` 和 `lake env lean TailWidth18Audit.lean`。
+
 ## 熵修正与重叠误差的统一控制
 
 设 $E$ 为熵余项，$L=1-e^{-\zeta}$。在放大后的目标中，熵修正项为 $A=K^{3/2}R E/(1+\beta)$。若在熵约束下有 $(1-p_j)/\rho\to m$，则[精确极限](Run18TailCorrectLimit.lean)为

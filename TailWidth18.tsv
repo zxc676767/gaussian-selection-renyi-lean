@@ -1,0 +1,15 @@
+declaration	module	line	axioms
+Selection.tailwidth18_average	Run18TailWidthAverage.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_binary	Run18TailWidthBase.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_box	Run18TailWidthSum.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_cut	Run18TailWidthFixed.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_deviation	Run18TailWidthIdentity.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_fixed	Run18TailWidthFixed.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_gap	Run18TailWidthCompare.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_identity	Run18TailWidthIdentity.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_order	Run18TailWidthBase.lean	40	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_path	Run18TailWidthPath.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_strict	Run18TailWidthResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_sub	Run18TailWidthCompare.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_sum	Run18TailWidthSum.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailwidth18_uniform	Run18TailWidthUniform.lean	21	Classical.choice, Quot.sound, propext

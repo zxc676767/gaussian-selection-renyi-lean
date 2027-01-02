@@ -1025,3 +1025,10 @@ roots = [
   "Run18TailCorrectFactor", "Run18TailCorrectWindow", "Run18TailCorrectAlphabet", "Run18TailCorrectUniform", "Run18TailCorrectResult",
   "TailCorrect18Audit"
 ]
+
+[[lean_lib]]
+name = "TailWidth18"
+roots = [
+  "Run18TailWidthBase", "Run18TailWidthSum", "Run18TailWidthIdentity", "Run18TailWidthUniform", "Run18TailWidthFixed",
+  "Run18TailWidthPath", "Run18TailWidthAverage", "Run18TailWidthCompare", "Run18TailWidthResult", "TailWidth18Audit"
+]

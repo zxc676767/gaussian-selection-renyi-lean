@@ -7,6 +7,22 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Uniform approximation of the exact constrained width
+
+Let $W(p)$ be the Gaussian width, $H_{1+\beta}(p)=h$, $B=(1-e^{-\beta h})/\rho$, and $c=(\zeta-1/2)/2$. At positive $K$ the centered score
+
+$$Z(p)=K^{3/2}\left(\frac{W(p)}{\rho}-R\frac B{1+\beta}\right)$$
+
+[preserves order](Run18TailWidthBase.lean). Delete any largest coordinate and divide the others by $\rho$ to get $y$. Put $F(y)=\sum_i f(y_i)$. For $\beta\to0^+$ and $M\to m>0$, the [exact decomposition](Run18TailWidthIdentity.lean) gives
+
+$$Z(p)-cF(y)\to0$$
+
+[uniformly over every fixed-dimensional entropy fiber](Run18TailWidthFixed.lean). For each $a<1/6$ the [error divided by the original dimension](Run18TailWidthUniform.lean) tends to zero uniformly for all $n\le e^{aK}$. The latter includes [moving dimensions](Run18TailWidthAverage.lean) with $\beta\log n\to\ell<\zeta/6$.
+
+For two laws on the same fiber in fixed dimension with limiting tails $v,w$, the [scaled width difference](Run18TailWidthCompare.lean) $K^{3/2}(W(p)-W(q))/\rho$ tends to $c(F(v)-F(w))$. A [strict comparison](Run18TailWidthResult.lean) thus transfers to all sufficiently small order increments along the path. This implication alone leaves limiting ties unresolved.
+
+[14 declarations](TailWidth18.tsv) · [audit](TailWidth18Audit.lean). Run `lake build TailWidth18` and `lake env lean TailWidth18Audit.lean`.
+
 ## Uniform control of the entropy and overlap corrections
 
 Let $E$ be the excess charge and write $L=1-e^{-\zeta}$. In the scaled score the entropy correction is $A=K^{3/2}R E/(1+\beta)$. When the omitted mass satisfies $(1-p_j)/\rho\to m$ on the entropy fiber, the [precise limit](Run18TailCorrectLimit.lean) is
