@@ -2455,3 +2455,9 @@ name = "PhaseAbs18"
 roots = [
   "Run18PhaseAbsAngle", "Run18PhaseAbsWeight", "Run18PhaseAbsReduce", "Run18PhaseAbsResult", "PhaseAbs18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseInverse18"
+roots = [
+  "Run18PhaseInversePos", "Run18PhaseInverseLocal", "Run18PhaseInverseBound", "Run18PhaseInverseResult", "PhaseInverse18Audit"
+]

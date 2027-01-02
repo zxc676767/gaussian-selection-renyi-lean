@@ -1,0 +1,9 @@
+import Run18PhaseInversePos
+import Run18PhaseInverseLocal
+import Run18PhaseInverseBound
+import Run18PhaseInverseResult
+
+#print axioms Selection.phaseinverse18_bound
+#print axioms Selection.phaseinverse18_local
+#print axioms Selection.phaseinverse18_pos
+#print axioms Selection.phaseinverse18_result

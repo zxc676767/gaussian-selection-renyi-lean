@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 24 in progress · a local criterion for absolute convergence
+
+On a low-entropy row let Z = F/F′. It is [analytic with 0 < Z(u) ≤ 3u](Run18PhaseInversePos.lean) on the explicit initial interval and extends continuously at zero. The [ordinary integral identities](Run18PhaseInverseResult.lean) are equivalent to absolute integrability of Z′ on any one prefix strictly inside this interval. The estimate for Z alone does not prove the derivative condition.
+
+[4 theorems](PhaseInverse18.tsv) · [audit](PhaseInverse18Audit.lean). Run `lake build PhaseInverse18` and `lake env lean PhaseInverse18Audit.lean`.
+
 ## Theorem 24 in progress · reduction to a single convergence question
 
 The [arctangent correction](Run18PhaseAbsWeight.lean) is absolutely integrable for every C¹ weight, including at the singular endpoint. The [whole family of ordinary integral identities](Run18PhaseAbsResult.lean) on an admissible row is equivalent to absolute integrability of its unweighted phase at low entropy. This proves the reduction. The remaining scalar condition is open in Lean.

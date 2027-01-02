@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 24 的局部绝对收敛判据
+
+在低熵初始显式区间，Z = F/F′ [解析且满足 0 < Z(u) ≤ 3u](Run18PhaseInversePos.lean)，在零点可连续补值。带绝对收敛的[整组普通积分恒等式](Run18PhaseInverseResult.lean)等价于 Z′ 在该区间内任一指定正长度前缀上绝对可积。Z 的线性界本身不足以证明这一条件。
+
+[4 条定理](PhaseInverse18.tsv) · [公理审计](PhaseInverse18Audit.lean)。运行 `lake build PhaseInverse18` 和 `lake env lean PhaseInverse18Audit.lean`。
+
 ## 定理 24 的绝对收敛等价条件
 
 对所有连续可微权函数，[反正切修正项](Run18PhaseAbsWeight.lean)均绝对可积，包括奇异端点。[全部普通积分恒等式](Run18PhaseAbsResult.lean)的成立等价于低熵时无权相位核的绝对可积性。这里证明了等价关系，低熵标量条件仍待验证。
