@@ -1131,3 +1131,11 @@ roots = [
   "Run18TraceChartBase", "Run18TraceChartExact", "Run18TraceChartLimit", "Run18TraceChartOrder", "Run18TraceChartRatio",
   "Run18TraceChartResult", "TraceChart18Audit"
 ]
+
+[[lean_lib]]
+name = "TraceCross18"
+roots = [
+  "Run18TraceCrossAlgebra", "Run18TraceCrossLaw", "Run18TraceCrossSlope", "Run18TraceCrossValue", "Run18TraceCrossLimits",
+  "Run18TraceCrossStrict", "Run18TraceCrossExclude", "Run18TraceCrossUniform", "Run18TraceCrossSingle", "Run18TraceCrossResult",
+  "TraceCross18Audit"
+]

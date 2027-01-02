@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Single crossing for every fixed pair of one-leader branches
+
+Let $W_r(1+u,h)$ denote the width of the law with one large entry and $r$ equal smaller entries. For any fixed $1\le r<s$ and compact $J\subset(0,\infty)$, there exists $\delta>0$ such that the following holds for $0<u<\delta$. Take $h_1<h_2$ with both normalized masses in $J$. If $W_s\le W_r$ at $h_1$, then $W_s<W_r$ at $h_2$. In particular there is [at most one equality](Run18TraceCrossResult.lean), even for nonadjacent counts. If equality occurs, the smaller count has strictly smaller width below the tie and the larger count has strictly smaller width above it, within the specified domain.
+
+Write $m_*=e\sqrt{rs}$ and $A=2c\log(s/r)>0$. For the centered difference $Z_r-Z_s$, the [value limit](Run18TraceCrossValue.lean) is $A m\log(m/m_*)$. A hypothetical pair in reversed order would force both limiting masses to equal $m_*$. The [limiting slope](Run18TraceCrossSlope.lean) there is $A$, which [excludes the reversal](Run18TraceCrossExclude.lean). [Compactness](Run18TraceCrossUniform.lean) makes the assertion uniform. The threshold is existential. An equality between nonadjacent branches need not be optimal.
+
+[17 theorems](TraceCross18.tsv) · [audit](TraceCross18Audit.lean). Run `lake build TraceCross18` and `lake env lean TraceCross18Audit.lean`.
+
 ## Slopes in the normalized entropy coordinate
 
 For $n\ge1$ followers of equal mass and $0<h<\log 2$, the [chart](Run18TraceChartExact.lean) recovers the law from its entropy. The common scaled mass is strictly increasing in $h$ and tends to $m/n$ when $M\to m>0$ and $u=\alpha-1\downarrow0$.

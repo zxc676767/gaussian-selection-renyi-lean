@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 任意两个固定支撑分支的单交叉定理
+
+记 $W_r(1+u,h)$ 为一个最大分量和 $r$ 个相等小分量组成的分布的宽度。固定 $1\le r<s$ 和紧集 $J\subset(0,\infty)$，存在 $\delta>0$，使得 $0<u<\delta$ 时有如下结论。取 $h_1<h_2$，二者的归一化质量都属于 $J$。若在 $h_1$ 处 $W_s\le W_r$，则在 $h_2$ 处 $W_s<W_r$。因此两分支[至多相等一次](Run18TraceCrossResult.lean)，也允许不相邻的支撑数。若存在交点，则在指定范围内，交点以下较小支撑的宽度严格较小，交点以上较大支撑的宽度严格较小。
+
+令 $m_*=e\sqrt{rs}$，$A=2c\log(s/r)>0$。中心化之差 $Z_r-Z_s$ 的[极限](Run18TraceCrossValue.lean)为 $A m\log(m/m_*)$。若有逆序，两点的极限质量都必须等于 $m_*$。该处的[极限斜率](Run18TraceCrossSlope.lean)为 $A$，从而[排除逆序](Run18TraceCrossExclude.lean)。[紧性论证](Run18TraceCrossUniform.lean)给出一致结论。这里未给出数值门槛，非相邻分支相等也不保证全局最优。
+
+[17 条定理](TraceCross18.tsv) · [公理审计](TraceCross18Audit.lean)。运行 `lake build TraceCross18` 和 `lake env lean TraceCross18Audit.lean`。
+
 ## 归一化熵坐标中的分支斜率
 
 设有 $n\ge1$ 个相等的小分量，$0<h<\log 2$。[坐标公式](Run18TraceChartExact.lean)根据熵恢复对应分布。每个小分量的缩放质量随熵严格递增。当 $M\to m>0$ 且 $u=\alpha-1\downarrow0$ 时，它趋于 $m/n$。

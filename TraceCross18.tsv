@@ -1,0 +1,18 @@
+declaration	module	line	axioms
+Selection.trcross18_at	Run18TraceCrossAlgebra.lean	23	Classical.choice, Quot.sound, propext
+Selection.trcross18_cost	Run18TraceCrossLaw.lean	33	Classical.choice, Quot.sound, propext
+Selection.trcross18_delete	Run18TraceCrossLaw.lean	21	Classical.choice, Quot.sound, propext
+Selection.trcross18_eventually	Run18TraceCrossResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.trcross18_exclude	Run18TraceCrossExclude.lean	18	Classical.choice, Quot.sound, propext
+Selection.trcross18_factor	Run18TraceCrossAlgebra.lean	31	Classical.choice, Quot.sound, propext
+Selection.trcross18_gap	Run18TraceCrossValue.lean	41	Classical.choice, Quot.sound, propext
+Selection.trcross18_locate	Run18TraceCrossLimits.lean	17	Classical.choice, Quot.sound, propext
+Selection.trcross18_pos	Run18TraceCrossAlgebra.lean	20	Classical.choice, Quot.sound, propext
+Selection.trcross18_result	Run18TraceCrossResult.lean	28	Classical.choice, Quot.sound, propext
+Selection.trcross18_sides	Run18TraceCrossSingle.lean	21	Classical.choice, Quot.sound, propext
+Selection.trcross18_slope	Run18TraceCrossSlope.lean	18	Classical.choice, Quot.sound, propext
+Selection.trcross18_strict	Run18TraceCrossStrict.lean	18	Classical.choice, Quot.sound, propext
+Selection.trcross18_uniform	Run18TraceCrossUniform.lean	18	Classical.choice, Quot.sound, propext
+Selection.trcross18_unique	Run18TraceCrossSingle.lean	36	Classical.choice, Quot.sound, propext
+Selection.trcross18_value	Run18TraceCrossValue.lean	19	Classical.choice, Quot.sound, propext
+Selection.trcross18_width	Run18TraceCrossLaw.lean	27	Classical.choice, Quot.sound, propext
