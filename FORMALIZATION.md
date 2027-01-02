@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 固定总质量单纯形上的展开
+
+令 $M\to m>0$，$T=mY/\sum Y$，$L=\log(M/D)-\log m$，$\widehat Z=mZ/(CM)$。固定有限维数，任意可行分布的[固定质量展开](Run18RateConeResult.lean)为
+
+$$ \widehat Z=\sum_j F(T_j)-2L\sum_j P(T_j)+m L^2+o(R). $$
+
+[精确恒等式](Run18RateConeIdentity.lean)保留了共同的二次项，无需预设 $M$ 趋于 $m$ 的速度。
+
+[5 条定理](RateCone18.tsv) · [公理审计](RateCone18Audit.lean)。运行 `lake build RateCone18` 和 `lake env lean RateCone18Audit.lean`。
+
 ## 全部最小值支撑转换点的共同正相对位移
 
 固定 $N=n+1\ge2$。对每个 $1\le r<n$，记 $h_r$ 为支撑数 $r+1$ 与 $r+2$ 的最小分布共存的[唯一熵值](Run18RateEventTable.lean)。令 $L_r=e\sqrt{r(r+1)}$。[同步位移定理](Run18RateEventResult.lean)加强了定理 29 对最小值转换点的阶估计。

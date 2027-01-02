@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Expansion on a simplex of fixed total mass
+
+Let $M\to m>0$, $T=mY/\sum Y$, $L=\log(M/D)-\log m$, and $\widehat Z=mZ/(CM)$. The [fixed-mass expansion](Run18RateConeResult.lean) for any feasible law in fixed dimension is
+
+$$ \widehat Z=\sum_j F(T_j)-2L\sum_j P(T_j)+m L^2+o(R). $$
+
+The [exact algebra](Run18RateConeIdentity.lean) retains the common quadratic term. No estimate on the speed at which $M$ approaches $m$ is required.
+
+[5 theorems](RateCone18.tsv) · [audit](RateCone18Audit.lean). Run `lake build RateCone18` and `lake env lean RateCone18Audit.lean`.
+
 ## A common positive relative shift for all minimizing support changes
 
 Fix $N=n+1\ge2$. For each $1\le r<n$, let $h_r$ denote the [unique entropy](Run18RateEventTable.lean) where minimizers of support sizes $r+1$ and $r+2$ coexist. Write $L_r=e\sqrt{r(r+1)}$. The [simultaneous displacement theorem](Run18RateEventResult.lean) strengthens the order estimate for the lower transitions in Theorem 29:

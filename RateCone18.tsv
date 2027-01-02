@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.ratecone18_identity	Run18RateConeIdentity.lean	27	Classical.choice, Quot.sound, propext
+Selection.ratecone18_map	Run18RateConeBase.lean	39	Classical.choice, Quot.sound, propext
+Selection.ratecone18_result	Run18RateConeResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.ratecone18_set	Run18RateConeBase.lean	32	Classical.choice, Quot.sound, propext
+Selection.ratecone18_sum	Run18RateConeIdentity.lean	20	Classical.choice, Quot.sound, propext
