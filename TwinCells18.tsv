@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.twincells18_cont	Run18TwinCellsResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.twincells18_finite	Run18TwinCellsBasic.lean	20	Classical.choice, Quot.sound, propext
+Selection.twincells18_local	Run18TwinCellsResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.twincells18_mem	Run18TwinCellsBasic.lean	28	Classical.choice, Quot.sound, propext
+Selection.twincells18_nonempty	Run18TwinCellsBasic.lean	23	Classical.choice, Quot.sound, propext
+Selection.twincells18_result	Run18TwinCellsResult.lean	31	Classical.choice, Quot.sound, propext
+Selection.twincells18_single	Run18TwinCellsBasic.lean	33	Classical.choice, Quot.sound, propext

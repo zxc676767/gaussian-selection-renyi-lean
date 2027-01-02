@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Constant support off a finite set
+
+Removing [ties and logarithmic thresholds](Run18TwinCellsBasic.lean) leaves [a unique constant minimizing support size](Run18TwinCellsResult.lean) on each connected interval in the interior entropy range.
+
+[7 theorems](TwinCells18.tsv) · [audit](TwinCells18Audit.lean). Run `lake build TwinCells18` and `lake env lean TwinCells18Audit.lean`.
+
 ## Local persistence of the unique minimizing support
 
 [Feasibility and continuity](Run18TwinOpenSlots.lean) hold locally away from logarithmic thresholds. [A unique support winner persists](Run18TwinOpenResult.lean) through a neighborhood of each such level.

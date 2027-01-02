@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 有限例外集之外的分段常值性
+
+去掉[并列点和对数阈值](Run18TwinCellsBasic.lean)后，开熵范围中每个连通区间内的[最优支撑数唯一且恒定](Run18TwinCellsResult.lean)。
+
+[7 条定理](TwinCells18.tsv) · [公理审计](TwinCells18Audit.lean)。运行 `lake build TwinCells18` 和 `lake env lean TwinCells18Audit.lean`。
+
 ## 唯一最优支撑数的局部稳定性
 
 在对数阈值之外，[支撑可行性局部不变且可行成本连续](Run18TwinOpenSlots.lean)。[唯一获胜的支撑数](Run18TwinOpenResult.lean)在一个邻域内保持唯一。
