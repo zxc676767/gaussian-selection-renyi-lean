@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Limits of the support scale
+
+For $d$ followers, [truncate](Run18WideIndexBase.lean) $\sqrt{\log d/K}$ at $11/10$. A limit $w<11/10$ [determines](Run18WideIndexLimit.lean) the limit $u\log d\to\zeta w^2$. A [separate limit](Run18WideIndexRare.lean) handles the small tail when its mass divided by $\rho$ tends to a positive constant.
+
+[4 theorems](WideIndex18.tsv) · [audit](WideIndex18Audit.lean). Run `lake build WideIndex18` and `lake env lean WideIndex18Audit.lean`.
+
 ## Leading width bound without a dimension constraint
 
 If $M(u,h)\to m>0$ as $u\downarrow0$, [a single upper bound](Run18WideUpperResult.lean) for the minimum width divided by $\rho(u)\sqrt{K(u)}$ tends to $2m$ and works in all finite dimensions. This is a one-sided bound derived from the binary competitor.

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 支撑规模的极限
+
+对 $d$ 个跟随者，将 $\sqrt{\log d/K}$ [截断](Run18WideIndexBase.lean)于 $11/10$。若所得极限 $w<11/10$，则[推出](Run18WideIndexLimit.lean) $u\log d\to\zeta w^2$。另有[小尾部极限](Run18WideIndexRare.lean)，适用于尾部质量除以 $\rho$ 趋于正常数的情形。
+
+[4 条定理](WideIndex18.tsv) · [公理审计](WideIndex18Audit.lean)。运行 `lake build WideIndex18` 和 `lake env lean WideIndex18Audit.lean`。
+
 ## 不限制环境维数的宽度首项上界
 
 若 $u\downarrow0$ 时 $M(u,h)\to m>0$，则最小宽度除以 $\rho(u)\sqrt{K(u)}$ 后，在全部有限维中都有[同一个趋于 $2m$ 的上界](Run18WideUpperResult.lean)。该单侧估计来自二点竞争分布。

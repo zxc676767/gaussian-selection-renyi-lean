@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.wideindex18_box	Run18WideIndexBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.wideindex18_le	Run18WideIndexBase.lean	29	Classical.choice, Quot.sound, propext
+Selection.wideindex18_limit	Run18WideIndexLimit.lean	18	Classical.choice, Quot.sound, propext
+Selection.wideindex18_rare	Run18WideIndexRare.lean	19	Classical.choice, Quot.sound, propext

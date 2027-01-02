@@ -1622,3 +1622,9 @@ name = "WideUpper18"
 roots = [
   "Run18WideUpperBase", "Run18WideUpperResult", "WideUpper18Audit"
 ]
+
+[[lean_lib]]
+name = "WideIndex18"
+roots = [
+  "Run18WideIndexBase", "Run18WideIndexLimit", "Run18WideIndexRare", "WideIndex18Audit"
+]
