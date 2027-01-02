@@ -1525,3 +1525,9 @@ name = "TinyWidth18"
 roots = [
   "Run18TinyWidthFloor", "Run18TinyWidthResult", "TinyWidth18Audit"
 ]
+
+[[lean_lib]]
+name = "TinyMin18"
+roots = [
+  "Run18TinyMinBound", "Run18TinyMinCount", "Run18TinyMinResult", "TinyMin18Audit"
+]

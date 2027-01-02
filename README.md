@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A dimension-independent support bound for minimizing laws
+
+Let $u\downarrow0$ along any filter with centered mass $M\to m\in(0,\infty)$. Fix $a<1/6$. There is an integer $d$ such that eventually [every minimizer](Run18TinyMinResult.lean) in every dimension $2\le N\le\exp(aK(u))$ has support at most $d+1$.
+
+The proof combines a [binary competitor](Run18TinyMinBound.lean) with the [equal positive follower count](Run18TinyMinCount.lean). This gives an existence bound and leaves the full entropy and dimension range of Theorem 40 open.
+
+[3 theorems](TinyMin18.tsv) · [audit](TinyMin18Audit.lean). Run `lake build TinyMin18` and `lake env lean TinyMin18Audit.lean`.
+
 ## Detecting a second atom from a bounded normalized width
 
 Suppose the centered mass tends to a finite $m>0$ and $N\le\exp(aK(u))$ for fixed $a<1/6$. For any fixed upper bound on the normalized width, [every feasible law below that bound](Run18TinyWidthResult.lean) has, after removing a largest atom, an atom of mass greater than $\delta\exp(-K(u))$ for a common $\delta>0$, eventually. The [total mass bound](Run18TinyWidthFloor.lean) works for every deleted label in every dimension.

@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 最小值分布的维数无关支撑上界
+
+沿任意滤子令 $u\downarrow0$，中心质量 $M\to m\in(0,\infty)$，固定 $a<1/6$。存在整数 $d$，使得最终所有 $2\le N\le\exp(aK(u))$ 中的[每个最小值分布](Run18TinyMinResult.lean)支撑数都不超过 $d+1$。
+
+证明结合了[二点竞争分布](Run18TinyMinBound.lean)和[等质量正坐标的计数](Run18TinyMinCount.lean)。当前给出上界的存在性，定理 40 的完整熵和维数范围仍待证明。
+
+[3 条定理](TinyMin18.tsv) · [公理审计](TinyMin18Audit.lean)。运行 `lake build TinyMin18` 和 `lake env lean TinyMin18Audit.lean`。
+
 ## 从归一化宽度上界检出第二个原子
 
 设中心质量趋于有限的 $m>0$，固定 $a<1/6$ 并限制 $N\le\exp(aK(u))$。给定归一化宽度上界，对充分小的阶数增量，[满足上界的任意可行分布](Run18TinyWidthResult.lean)删去一个最大坐标后仍有一个坐标大于 $\delta\exp(-K(u))$，其中 $\delta>0$ 可统一选取。[尾部总质量下界](Run18TinyWidthFloor.lean)适用于任意维数和任意被删坐标。

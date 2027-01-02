@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.tinymin18_bound	Run18TinyMinBound.lean	19	Classical.choice, Quot.sound, propext
+Selection.tinymin18_count	Run18TinyMinCount.lean	18	Classical.choice, Quot.sound, propext
+Selection.tinymin18_result	Run18TinyMinResult.lean	19	Classical.choice, Quot.sound, propext
