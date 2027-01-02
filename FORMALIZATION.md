@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 小概率下的局部 Glaeser 型估计
+
+[证明](Run18ScaleSquareResult.lean)由非负性和局部导数界给出 `d ≥ 2` 时的 `d⁶ (p′)² ≤ D p`。Glaeser 型方法已有研究，[Vlasov](https://github.com/matthewrosenzweigwork-max/Vlasov/blob/7d282e94a3e264c97d28530794416c5dd53e1373/Mean-field%20limit/Kinetic-Riesz/Lean/KineticRiesz/Impl/LaneB/Glaeser.lean) 中也有另一项 Lean 应用。
+
+[5 条定理](ScaleSquare18.tsv) · [公理审计](ScaleSquare18Audit.lean)。运行 `lake build ScaleSquare18` 和 `lake env lean ScaleSquare18Audit.lean`。
+
 ## 积分后的径向导数衰减
 
 [高斯乘积概率](Run18ScaleEvalResult.lean)的一阶与二阶径向导数在 d≠0 时绝对值均不超过 C/|d|⁶，常数依赖方向和重数。证明通过有界连续函数空间中的解析族及连续线性高斯积分完成。

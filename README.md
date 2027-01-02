@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A local Glaeser-type bound for small probabilities
+
+[The estimate](Run18ScaleSquareResult.lean) gives `d⁶ (p′)² ≤ D p` for `d ≥ 2` using nonnegativity and local derivative bounds. Glaeser estimates are classical. A different Lean application occurs in [Vlasov](https://github.com/matthewrosenzweigwork-max/Vlasov/blob/7d282e94a3e264c97d28530794416c5dd53e1373/Mean-field%20limit/Kinetic-Riesz/Lean/KineticRiesz/Impl/LaneB/Glaeser.lean).
+
+[5 theorems](ScaleSquare18.tsv) · [audit](ScaleSquare18Audit.lean). Run `lake build ScaleSquare18` and `lake env lean ScaleSquare18Audit.lean`.
+
 ## Decay of integrated radial derivatives
 
 [Gaussian product probabilities](Run18ScaleEvalResult.lean) have first and second radial derivatives bounded in absolute value by C/|d|⁶ for nonzero d. The proof passes through the analytic bounded-continuous-function family and its continuous linear Gaussian integral. The constant depends on the direction and multiplicities.

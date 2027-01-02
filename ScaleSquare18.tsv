@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.scalesquare18_local	Run18ScaleSquareLocal.lean	14	Classical.choice, Quot.sound, propext
+Selection.scalesquare18_pair	Run18ScaleSquareSlope.lean	29	Classical.choice, Quot.sound, propext
+Selection.scalesquare18_result	Run18ScaleSquareResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.scalesquare18_slope	Run18ScaleSquareSlope.lean	14	Classical.choice, Quot.sound, propext
+Selection.scalesquare18_step	Run18ScaleSquareStep.lean	14	Classical.choice, Quot.sound, propext
