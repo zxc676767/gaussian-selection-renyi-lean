@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.roothigh18_minimum	Run18RootHighMinimum.lean	12	Classical.choice, Quot.sound, propext
+Selection.roothigh18_result	Run18RootHighResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.roothigh18_strict	Run18RootHighStrict.lean	12	Classical.choice, Quot.sound, propext

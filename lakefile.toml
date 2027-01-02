@@ -1751,3 +1751,9 @@ name = "RootEnds18"
 roots = [
   "Run18RootEndsLeft", "Run18RootEndsRight", "Run18RootEndsBoth", "Run18RootEndsResult", "RootEnds18Audit"
 ]
+
+[[lean_lib]]
+name = "RootHigh18"
+roots = [
+  "Run18RootHighMinimum", "Run18RootHighStrict", "Run18RootHighResult", "RootHigh18Audit"
+]

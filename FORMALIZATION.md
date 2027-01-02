@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 高熵区间的全部驻点根有限性
+
+当 $l,m>0$、$\alpha>1$ 且 $h>\log(l+m)$ 时，$(1,l,m)$ 行的[全部驻点根有限](Run18RootHighResult.lean)。若根无穷，中点和两种端点必须等宽。满支撑与最小值两值定理说明这个共同值是全局最小值，和三值中点的严格不等式矛盾。证明调用了已核验的最小值定理及其数值证书。
+
+[3 条定理](RootHigh18.tsv) · [公理审计](RootHigh18Audit.lean)。运行 `lake build RootHigh18` 和 `lake env lean RootHigh18Audit.lean`。
+
 ## 两个单点端点的宽度比较
 
 合并后的两种重数分别为 $(k+l,m)$ 和 $(k,l+m)$。若 $(1,l,m)$ 行的驻点根无穷，依次变换单点组的位置可得[单大值分布、单小值分布与三值中点等宽](Run18RootEndsResult.lean)。
