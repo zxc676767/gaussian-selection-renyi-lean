@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 任意两个等尾分支的宽度差
+
+设 $Z_r$ 为一个最大坐标和 $r$ 个等值尾坐标所对应的实际中心化宽度。任取正整数 $r,s$，令 $L_{rs}=e\sqrt{rs}$，$A_{rs}=2C\log(s/r)$。若 $M\to m>0$，[宽度差公式](Run18RateCrossResult.lean)为
+
+$$ Z_r-Z_s=A_{rs}M\big(\log(M/D)-\log L_{rs}\big)+o(R). $$
+
+[单分支展开](Run18RateCrossValue.lean)保留真实熵约束。公式也适用于不相邻的支撑数。
+
+[4 条定理](RateCross18.tsv) · [公理审计](RateCross18Audit.lean)。运行 `lake build RateCross18` 和 `lake env lean RateCross18Audit.lean`。
+
 ## 缩放后精确满足质量约束
 
 固定有限维数且 $M\to m>0$。对任意可行分布删去一个最大坐标，将其余坐标除以 $\rho$ 得到 $Y$，令 $S=\sum_jY_j$，$V=Y/(SD/M)$。对充分小的 $u$，[向量 V 的总质量](Run18RateShapeMass.lean)精确等于 $M/D$，且[中心化高斯宽度](Run18RateShapeResult.lean)满足

@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.ratecross18_factor	Run18RateCrossResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratecross18_flat	Run18RateCrossFlat.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratecross18_result	Run18RateCrossResult.lean	31	Classical.choice, Quot.sound, propext
+Selection.ratecross18_value	Run18RateCrossValue.lean	21	Classical.choice, Quot.sound, propext

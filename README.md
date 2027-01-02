@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A gap formula for arbitrary follower counts
+
+Let $Z_r$ be the actual centered width on the branch with one largest atom and $r$ equal followers. For any fixed positive integers $r,s$, put $L_{rs}=e\sqrt{rs}$ and $A_{rs}=2C\log(s/r)$. If $M\to m>0$, the [gap formula](Run18RateCrossResult.lean) is
+
+$$ Z_r-Z_s=A_{rs}M\big(\log(M/D)-\log L_{rs}\big)+o(R). $$
+
+The [one-branch expansion](Run18RateCrossValue.lean) uses the true entropy constraint. The formula includes nonadjacent pairs.
+
+[4 theorems](RateCross18.tsv) · [audit](RateCross18Audit.lean). Run `lake build RateCross18` and `lake env lean RateCross18Audit.lean`.
+
 ## An exact mass constraint after rescaling
 
 In fixed dimension suppose $M\to m>0$. For any feasible law delete any largest probability, divide the remaining coordinates by $\rho$ to get $Y$, and put $S=\sum_jY_j$. Write $V=Y/(SD/M)$. Then [the mass of V](Run18RateShapeMass.lean) is exactly $M/D$ for all sufficiently small $u$, and the [centered Gaussian width](Run18RateShapeResult.lean) satisfies

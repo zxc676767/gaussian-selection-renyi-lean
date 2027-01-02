@@ -1417,3 +1417,9 @@ roots = [
   "Run18RateShapeBase", "Run18RateShapeMass", "Run18RateShapePath", "Run18RateShapeCompact", "Run18RateShapeResult",
   "RateShape18Audit"
 ]
+
+[[lean_lib]]
+name = "RateCross18"
+roots = [
+  "Run18RateCrossFlat", "Run18RateCrossValue", "Run18RateCrossResult", "RateCross18Audit"
+]
