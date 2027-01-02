@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.labeltotal18_all	Run18LabelTotalResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.labeltotal18_disjoint	Run18LabelTotalPartition.lean	33	Classical.choice, Quot.sound, propext
+Selection.labeltotal18_partition	Run18LabelTotalPartition.lean	18	Classical.choice, Quot.sound, propext
+Selection.labeltotal18_result	Run18LabelTotalResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.labeltotal18_sum	Run18LabelTotalSum.lean	14	Classical.choice, Quot.sound, propext
+Selection.labeltotal18_support	Run18LabelTotalSupport.lean	18	Classical.choice, Quot.sound, propext

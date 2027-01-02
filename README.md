@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact counts of labelled optimizers
+
+[Total and support-specific counts](Run18LabelTotalResult.lean) agree with the cardinalities of the original sets of maximizers or minimizers in every dimension n ≥ 1, for α > 1 and 0 ≤ h ≤ log n. Sum the counts over disjoint multiplicity classes, retaining every tie. The formulas use exact real integrals and comparisons.
+
+[6 theorems](LabelTotal18.tsv) · [audit](LabelTotal18Audit.lean). Run `lake build LabelTotal18` and `lake env lean LabelTotal18Audit.lean`.
+
 ## Labelled optimizer counts in any row
 
 [Each row count](Run18LabelOrbitResult.lean) equals the integral count of winning angles times the product of three binomial coefficients. This includes the flat case with two empty blocks and every inadmissible row. The proof identifies a disjoint union of permutation orbits.

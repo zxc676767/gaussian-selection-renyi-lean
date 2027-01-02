@@ -1955,3 +1955,9 @@ roots = [
   "Run18LabelOrbitLevels", "Run18LabelOrbitRow", "Run18LabelOrbitUnion", "Run18LabelOrbitSize", "Run18LabelOrbitResult",
   "LabelOrbit18Audit"
 ]
+
+[[lean_lib]]
+name = "LabelTotal18"
+roots = [
+  "Run18LabelTotalPartition", "Run18LabelTotalSum", "Run18LabelTotalSupport", "Run18LabelTotalResult", "LabelTotal18Audit"
+]

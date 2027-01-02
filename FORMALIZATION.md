@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 带标号极值解的精确计数
+
+[总数和各支撑数下的计数](Run18LabelTotalResult.lean)等于原问题极大或极小解集的基数，覆盖 n ≥ 1、α > 1 和 0 ≤ h ≤ log n。按互不相交的重数模式求和，保留所有并列解。公式使用精确实数积分和比较。
+
+[6 条定理](LabelTotal18.tsv) · [公理审计](LabelTotal18Audit.lean)。运行 `lake build LabelTotal18` 和 `lake env lean LabelTotal18Audit.lean`。
+
 ## 任意模式的带标号最优分布数
 
 [每行的带标号最优分布数](Run18LabelOrbitResult.lean)等于积分得到的获胜角度数乘三个组合数的乘积。证明把该行分为互不相交的置换轨道，也覆盖只有一个正质量的均匀分布和所有不合法的行。
