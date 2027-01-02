@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 所有分组的径向正则性
+
+[完整幂和](Run18ScaleSmoothResult.lean)在实轴上解析，当 `d → +∞` 时两阶导数均为 `O(d⁻⁶)`。结论允许任意 `α > 1` 和实方向。两端重数为正，中间重数可以为零，此时单独处理整个中间项。
+
+[8 条定理](ScaleSmooth18.tsv) · [公理审计](ScaleSmooth18Audit.lean)。运行 `lake build ScaleSmooth18` 和 `lake env lean ScaleSmooth18Audit.lean`。
+
 ## 任意实方向的高斯乘积概率
 
 [幂函数剖面](Run18ScaleMixResult.lean)在整条实线上解析，一阶、二阶导数具有六次幂衰减。允许任意实方向和零重数，概率由高斯分布函数乘积对标准正态密度的积分给出。

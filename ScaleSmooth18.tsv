@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.scalesmooth18_a	Run18ScaleSmoothProb.lean	17	Classical.choice, Quot.sound, propext
+Selection.scalesmooth18_add	Run18ScaleSmoothLinear.lean	22	Classical.choice, Quot.sound, propext
+Selection.scalesmooth18_b	Run18ScaleSmoothProb.lean	23	Classical.choice, Quot.sound, propext
+Selection.scalesmooth18_c	Run18ScaleSmoothProb.lean	29	Classical.choice, Quot.sound, propext
+Selection.scalesmooth18_const	Run18ScaleSmoothLinear.lean	17	Classical.choice, Quot.sound, propext
+Selection.scalesmooth18_middle	Run18ScaleSmoothResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.scalesmooth18_mul	Run18ScaleSmoothLinear.lean	38	Classical.choice, Quot.sound, propext
+Selection.scalesmooth18_result	Run18ScaleSmoothResult.lean	26	Classical.choice, Quot.sound, propext

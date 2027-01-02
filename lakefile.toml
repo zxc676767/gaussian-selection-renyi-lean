@@ -2092,3 +2092,9 @@ name = "ScaleMix18"
 roots = [
   "Run18ScaleMixProb", "Run18ScaleMixResult", "ScaleMix18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleSmooth18"
+roots = [
+  "Run18ScaleSmoothLinear", "Run18ScaleSmoothProb", "Run18ScaleSmoothResult", "ScaleSmooth18Audit"
+]

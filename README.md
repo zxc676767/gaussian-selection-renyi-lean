@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Radial regularity for every block profile
+
+[The full power sum](Run18ScaleSmoothResult.lean) is analytic on the real axis and both derivatives decay at least as `d⁻⁶` as `d → +∞`. This covers all orders above one, arbitrary real directions and positive outer multiplicities. For an empty middle block its entire summand is zero.
+
+[8 theorems](ScaleSmooth18.tsv) · [audit](ScaleSmooth18Audit.lean). Run `lake build ScaleSmooth18` and `lake env lean ScaleSmooth18Audit.lean`.
+
 ## Gaussian product probabilities in arbitrary directions
 
 [The power profile](Run18ScaleMixResult.lean) is real analytic with sixth-order decay of its first two derivatives. Directions may be any reals and multiplicities may vanish. The bound follows from a product of CDFs integrated against the standard normal density.
