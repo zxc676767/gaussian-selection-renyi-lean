@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 24 in progress · reduction to a single convergence question
+
+The [arctangent correction](Run18PhaseAbsWeight.lean) is absolutely integrable for every C¹ weight, including at the singular endpoint. The [whole family of ordinary integral identities](Run18PhaseAbsResult.lean) on an admissible row is equivalent to absolute integrability of its unweighted phase at low entropy. This proves the reduction. The remaining scalar condition is open in Lean.
+
+[7 theorems](PhaseAbs18.tsv) · [audit](PhaseAbs18Audit.lean). Run `lake build PhaseAbs18` and `lake env lean PhaseAbs18Audit.lean`.
+
 ## Theorem 24 in progress · absolute integrability of the width derivative
 
 [The width derivative](Run18PhaseVarResult.lean) is absolutely integrable on the full unit interval. The integral is the difference of the actual vertex widths. At low entropy the [absolute integral on every prefix](Run18PhaseVarWidth.lean) up to the explicit cutoff equals its width increment, including at the uniform anchor. The phase density requires a separate argument.

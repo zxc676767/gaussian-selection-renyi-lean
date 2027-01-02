@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 24 的绝对收敛等价条件
+
+对所有连续可微权函数，[反正切修正项](Run18PhaseAbsWeight.lean)均绝对可积，包括奇异端点。[全部普通积分恒等式](Run18PhaseAbsResult.lean)的成立等价于低熵时无权相位核的绝对可积性。这里证明了等价关系，低熵标量条件仍待验证。
+
+[7 条定理](PhaseAbs18.tsv) · [公理审计](PhaseAbs18Audit.lean)。运行 `lake build PhaseAbs18` 和 `lake env lean PhaseAbs18Audit.lean`。
+
 ## 定理 24 的宽度导数绝对可积性
 
 [宽度导数](Run18PhaseVarResult.lean)在整个单位区间上绝对可积，积分等于真实顶点宽度之差。低熵时，[初始区间的每个前缀](Run18PhaseVarWidth.lean)上导数的绝对值积分等于对应宽度增量，包括均匀端点。相位核仍单列。

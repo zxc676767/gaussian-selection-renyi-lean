@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.phaseabs18_angle	Run18PhaseAbsAngle.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseabs18_high	Run18PhaseAbsReduce.lean	32	Classical.choice, Quot.sound, propext
+Selection.phaseabs18_iff	Run18PhaseAbsReduce.lean	19	Classical.choice, Quot.sound, propext
+Selection.phaseabs18_mul	Run18PhaseAbsWeight.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseabs18_one	Run18PhaseAbsReduce.lean	14	Classical.choice, Quot.sound, propext
+Selection.phaseabs18_result	Run18PhaseAbsResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.phaseabs18_weight	Run18PhaseAbsWeight.lean	27	Classical.choice, Quot.sound, propext
