@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Arbitrarily short secants of the true width
+
+On a moving entropy fiber, fix a leader and a follower whose mass divided by $\rho$ tends to $t>0$. If the normalized mass tends to a finite positive limit, the [one-follower comparison](Run18PeakTransferResult.lean) holds on every pair of strictly ordered scaled inputs tending to $t$. The secant of the true width after normalization and binary correction tends to $\lambda(\log t)^2$, with $\lambda=(\zeta-1/2)/2$.
+
+The [discrepancy estimate](Run18PeakTransferGap.lean) is taken on a larger auxiliary interval. Concavity and the two one-sided bounds remove the need to divide approximation errors by the actual spacing. The exact entropy correction is handled separately.
+
+[6 theorems](PeakTransfer18.tsv) · [audit](PeakTransfer18Audit.lean). Run `lake build PeakTransfer18` and `lake env lean PeakTransfer18Audit.lean`.
+
 ## Reach a nearby entropy by changing two probabilities
 
 Suppose $u\downarrow0$, the normalized masses of $h_1<h_2$ both tend to $m>0$, and at $h_1$ a chosen nonleading probability divided by $\rho$ tends to $t>0$. The [lift](Run18PeakReachResult.lean) increases this probability, compensates at the leading label, and attains $h_2$ **exactly**. Its new scaled value still tends to $t$. Optimality of the input law is unnecessary.

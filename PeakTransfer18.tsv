@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.PeakReach18Data.gap	Run18PeakTransferGap.lean	21	Classical.choice, Quot.sound, propext
+Selection.PeakReach18Data.mass_move	Run18PeakTransferMass.lean	25	Classical.choice, Quot.sound, propext
+Selection.PeakReach18Data.transfer	Run18PeakTransferResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.PeakReach18Data.window	Run18PeakTransferWindow.lean	21	Classical.choice, Quot.sound, propext
+Selection.peaktrans18_one	Run18PeakTransferSmall.lean	20	Classical.choice, Quot.sound, propext
+Selection.peaktrans18_small	Run18PeakTransferSmall.lean	31	Classical.choice, Quot.sound, propext

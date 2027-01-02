@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 真实宽度在任意短区间上的割线
+
+取首位和一个概率除以 $\rho$ 后趋于 $t>0$ 的小分量。若归一化质量趋于有限正数，则对任意严格有序且均趋于 $t$ 的两个归一化输入，[真实宽度经归一化和二元修正后的割线斜率](Run18PeakTransferResult.lean)均趋于 $\lambda(\log t)^2$，其中 $\lambda=(\zeta-1/2)/2$。
+
+[误差估计](Run18PeakTransferGap.lean)使用较大的辅助区间，再以凹性和两侧界控制内部割线，无需把近似误差除以实际步长。精确的熵修正另行处理。
+
+[6 条定理](PeakTransfer18.tsv) · [公理审计](PeakTransfer18Audit.lean)。运行 `lake build PeakTransfer18` 和 `lake env lean PeakTransfer18Audit.lean`。
+
 ## 只变动两个概率就能精确达到相邻熵值
 
 令 $u\downarrow0$，设 $h_1<h_2$ 对应的归一化质量均趋于 $m>0$。在熵为 $h_1$ 的分布中，若指定的非首位概率除以 $\rho$ 趋于 $t>0$，就能[增大该概率并从首位扣除等量质量](Run18PeakReachResult.lean)，使熵**精确等于** $h_2$。改变后的归一化概率仍趋于 $t$。原分布无须最优。
