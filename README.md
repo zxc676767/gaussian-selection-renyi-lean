@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Count using only positive lower integration limits
+
+[The nested formula](Run18PhaseCapResult.lean) needs analyticity on (0,1], F(1)=0 and finitely many interior zeros. The corrected phase tail D(v) counts zeros strictly to the right. For t in (0,1), the set of v with D(v)>t/(1−t) has positive length exactly when t<N/(1+N). Thus its outer test has length N/(1+N), which gives N even when N=0. [The first zero output](Run18PhaseCapStop.lean) is at threshold N+1. No integrability assumption at 0 enters this count.
+
+[8 theorems](PhaseCap18.tsv) · [audit](PhaseCap18Audit.lean). Run `lake build PhaseCap18` and `lake env lean PhaseCap18Audit.lean`.
+
 ## Exact phase ranks on Gaussian stationarity arcs
 
 On any admissible triple row [the thresholds](Run18PhaseRowRank.lean) recover the stationary angles in strict decreasing order. [The resulting finite set](Run18PhaseRowResult.lean) equals the independent direct integral construction for every allowed h. For h > log(k+l), [the full integral minus one](Run18PhaseRowCount.lean) counts the angles. At smaller entropies this batch uses the independent count for the loop bound.

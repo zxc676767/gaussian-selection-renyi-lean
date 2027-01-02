@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.phasecap18_empty	Run18PhaseCapStop.lean	15	Classical.choice, Quot.sound, propext
+Selection.phasecap18_encode	Run18PhaseCapEncode.lean	16	Classical.choice, Quot.sound, propext
+Selection.phasecap18_layer	Run18PhaseCapLayer.lean	24	Classical.choice, Quot.sound, propext
+Selection.phasecap18_pos	Run18PhaseCapStop.lean	32	Classical.choice, Quot.sound, propext
+Selection.phasecap18_result	Run18PhaseCapResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.phasecap18_stop	Run18PhaseCapStop.lean	23	Classical.choice, Quot.sound, propext
+Selection.phasecap18_tail	Run18PhaseCapLayer.lean	18	Classical.choice, Quot.sound, propext
+Selection.phasecap18_test	Run18PhaseCapLayer.lean	32	Classical.choice, Quot.sound, propext

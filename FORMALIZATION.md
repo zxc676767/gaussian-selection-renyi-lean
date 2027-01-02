@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 仅使用正下限的相位积分计数
+
+[嵌套公式](Run18PhaseCapResult.lean)假设 F 在 (0,1] 上解析、F(1)=0 且内部零点有限。经边值修正的尾积分 D(v) 给出 v 右侧的零点数。对 0<t<1，满足 D(v)>t/(1−t) 的 v 集合长度为正，当且仅当 t<N/(1+N)。外层积分得到 N/(1+N)，从而恢复 N，含 N=0。[第一个零输出](Run18PhaseCapStop.lean)出现在阈值 N+1。计数无需假设原相位核在 0 附近可积。
+
+[8 条定理](PhaseCap18.tsv) · [公理审计](PhaseCap18Audit.lean)。运行 `lake build PhaseCap18` 和 `lake env lean PhaseCap18Audit.lean`。
+
 ## 高斯驻点弧上的精确相位排序
 
 对每个允许的三层重数模式，[阈值积分](Run18PhaseRowRank.lean)严格降序恢复驻点角。[得到的有限集合](Run18PhaseRowResult.lean)在全部允许的熵值上都等于此前的直接积分构造。h > log(k+l) 时，[全区间积分减一](Run18PhaseRowCount.lean)等于驻点个数。其余熵值在本批中沿用独立计数确定循环上限。

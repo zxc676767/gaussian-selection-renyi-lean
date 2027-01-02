@@ -2007,3 +2007,9 @@ roots = [
   "Run18PhaseRowCongr", "Run18PhaseRowCore", "Run18PhaseRowCount", "Run18PhaseRowRank", "Run18PhaseRowResult",
   "PhaseRow18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseCap18"
+roots = [
+  "Run18PhaseCapStop", "Run18PhaseCapLayer", "Run18PhaseCapEncode", "Run18PhaseCapResult", "PhaseCap18Audit"
+]
