@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 极大分布路径给出的下界
+
+令 $M\to m>0$，假设常数向量在总质量为 $m$ 的单纯形上使极限代价最大。若真实极大分布的尾向量按该质量归一化后收敛于非常数向量，[下界定理](Run18RateLowerResult.lean)给出趋零的 $d_u$，使得最终 $d_u\le L/R$。
+
+证明将极大分布与可行等尾分布比较，并对每个当前向量使用[固定质量约束](Run18RateLowerShape.lean)。
+
+[3 条定理](RateLower18.tsv) · [公理审计](RateLower18Audit.lean)。运行 `lake build RateLower18` 和 `lake env lean RateLower18Audit.lean`。
+
 ## 等尾极大值给出的单侧位移界
 
 固定 $N=c+2\ge4$，令 $m$ 为极限问题的极大值转换质量，$M\to m$。沿任一存在等尾极大分布的路径，[上界定理](Run18RateUpperResult.lean)给出趋零的 $d_u$，使得最终 $L/R\le d_u$，其中 $L=\log(M/D)-\log m$。

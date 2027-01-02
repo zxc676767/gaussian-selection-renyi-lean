@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A lower bound from a maximizing path
+
+Let $M\to m>0$. Suppose the constant vector maximizes the limiting cost on the simplex of mass $m$. If the tails of actual maximizers normalized to this mass converge to a nonconstant vector, the [lower bound](Run18RateLowerResult.lean) gives $d_u\le L/R$ eventually for some $d_u\to0$.
+
+The proof compares the width of the chosen maximizers with the feasible equal-follower law and uses the [simplex constraint](Run18RateLowerShape.lean) at each step.
+
+[3 theorems](RateLower18.tsv) · [audit](RateLower18Audit.lean). Run `lake build RateLower18` and `lake env lean RateLower18Audit.lean`.
+
 ## One-sided displacement at a flat maximum
 
 In dimension $N=c+2\ge4$, let $m$ be the upper mass threshold of the limiting problem and suppose $M\to m$. Along any path with a flat maximizing law, the [upper bound](Run18RateUpperResult.lean) gives $L/R\le d_u$ eventually for some $d_u\to0$. Here $L=\log(M/D)-\log m$.

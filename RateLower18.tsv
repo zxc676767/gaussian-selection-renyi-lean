@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.ratelower18_feasible	Run18RateLowerShape.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratelower18_limit	Run18RateLowerShape.lean	31	Classical.choice, Quot.sound, propext
+Selection.ratelower18_result	Run18RateLowerResult.lean	20	Classical.choice, Quot.sound, propext
