@@ -925,3 +925,10 @@ roots = [
   "Run18TailMomentData", "Run18TailMomentBounds", "Run18TailMomentLimit", "Run18TailMomentTop", "Run18TailMomentRecover",
   "Run18TailMomentEquivalence", "Run18TailMomentChart", "Run18TailMomentEntropy", "Run18TailMomentMarked", "TailMoment18Audit"
 ]
+
+[[lean_lib]]
+name = "TailCriterion18"
+roots = [
+  "Run18TailCriterionFlat", "Run18TailCriterionUniform", "Run18TailCriterionTest", "Run18TailCriterionExponent", "Run18TailCriterionOrder",
+  "Run18TailCriterionResult", "TailCriterion18Audit"
+]

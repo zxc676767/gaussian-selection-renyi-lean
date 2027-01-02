@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.tailcriterion18_break	Run18TailCriterionResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_conditional	Run18TailCriterionTest.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_finite	Run18TailCriterionExponent.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_flat_iff	Run18TailCriterionTest.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_iff	Run18TailCriterionTest.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_infinite	Run18TailCriterionExponent.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_law	Run18TailCriterionFlat.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_log	Run18TailCriterionFlat.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_order	Run18TailCriterionOrder.lean	12	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_shift	Run18TailCriterionFlat.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_single	Run18TailCriterionTest.lean	36	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_strict	Run18TailCriterionOrder.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_sufficient	Run18TailCriterionUniform.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_test	Run18TailCriterionUniform.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailcriterion18_zero	Run18TailCriterionOrder.lean	21	Classical.choice, Quot.sound, propext

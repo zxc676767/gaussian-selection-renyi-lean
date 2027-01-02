@@ -1,0 +1,22 @@
+import Run18TailCriterionFlat
+import Run18TailCriterionUniform
+import Run18TailCriterionTest
+import Run18TailCriterionExponent
+import Run18TailCriterionOrder
+import Run18TailCriterionResult
+
+#print axioms Selection.tailcriterion18_break
+#print axioms Selection.tailcriterion18_conditional
+#print axioms Selection.tailcriterion18_finite
+#print axioms Selection.tailcriterion18_flat_iff
+#print axioms Selection.tailcriterion18_iff
+#print axioms Selection.tailcriterion18_infinite
+#print axioms Selection.tailcriterion18_law
+#print axioms Selection.tailcriterion18_log
+#print axioms Selection.tailcriterion18_order
+#print axioms Selection.tailcriterion18_shift
+#print axioms Selection.tailcriterion18_single
+#print axioms Selection.tailcriterion18_strict
+#print axioms Selection.tailcriterion18_sufficient
+#print axioms Selection.tailcriterion18_test
+#print axioms Selection.tailcriterion18_zero

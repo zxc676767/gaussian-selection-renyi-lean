@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exactly when the mass is preserved uniformly
+
+Let $N\ge1$ count the labels remaining after a largest atom is deleted, and let $x$ be their combined mass. In the critical window $\beta\to0^+$ and $M\to m>0$, [three statements are equivalent](Run18TailCriterionTest.lean).
+
+* $x/\rho\to m$ uniformly over every feasible law on $N+1$ labels and every choice of largest atom.
+* The same convergence holds just for the law with uniform conditional tail.
+* $\beta\log N\to0$.
+
+For that test law, [finite exponential rates](Run18TailCriterionExponent.lean) $\beta\log N\to z\ge0$ give exactly the limit $m(1-e^{-\zeta})/(1-e^{-z}e^{-\zeta})$. It is [strictly below $m$](Run18TailCriterionResult.lean) for $z>0$. At infinite rate the limit is $m(1-e^{-\zeta})$. This concerns feasibility and makes no assumption on optimality.
+
+[15 declarations](TailCriterion18.tsv) · [audit](TailCriterion18Audit.lean). Run `lake build TailCriterion18` and `lake env lean TailCriterion18Audit.lean`.
+
 ## A conditional entropy criterion with unrestricted dimension
 
 Take the critical scaling $\beta\to0^+$ and $M\to m>0$. Let $x$ be the total mass below a designated largest atom and $q$ the normalized remaining probabilities. Allow the number of labels to vary arbitrarily. For every finite $z\ge0$, [the following limits are equivalent](Run18TailMomentMarked.lean).

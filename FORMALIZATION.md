@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 统一保持临界质量的充要条件
+
+删去任一最大坐标，余下 $N\ge1$ 个坐标，合计质量为 $x$。在 $\beta\to0^+$、$M\to m>0$ 的临界窗口内，[下列三条等价](Run18TailCriterionTest.lean)。
+
+* $x/\rho\to m$ 对 $N+1$ 个标签上的所有可行分布及任意最大坐标的选取一致成立。
+* 仅检验条件尾分布均匀的单个分布族时，上述收敛成立。
+* $\beta\log N\to0$。
+
+对该测试分布，若[增长率](Run18TailCriterionExponent.lean) $\beta\log N\to z\ge0$ 有限，则极限恰为 $m(1-e^{-\zeta})/(1-e^{-z}e^{-\zeta})$，当 $z>0$ 时[严格低于 $m$](Run18TailCriterionResult.lean)。若增长率趋于正无穷，极限为 $m(1-e^{-\zeta})$。本结果不要求分布最优。
+
+新增 6 个模块、[15 条声明](TailCriterion18.tsv)及[审计入口](TailCriterion18Audit.lean)。
+
 ## 维数任意增长时的条件熵判据
 
 取临界尺度 $\beta\to0^+$、$M\to m>0$。删去一个指定的最大坐标，记剩余总质量为 $x$，将余下坐标归一化得到 $q$。允许标签数任意变化。对每个有限 $z\ge0$，[下列极限等价](Run18TailMomentMarked.lean)
