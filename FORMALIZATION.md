@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 整个起始区间上的精确分类
+
+固定 $0<T<\zeta$ 和任意整数 $r\ge0$。对充分小的 $u>0$，[有限表定理](Run18ThinWholeResult.lean)同时适用于
+
+$$ 2\le N\le1+e^{T/(2u)},\qquad h>0,\qquad M(u,h)\le e\sqrt{(r+1)(r+2)}. $$
+
+最优支撑数均至多为 $r+2$，前 $\min(N-2,r)$ 个统一转折点足以刻画和计数全部最小值分布。覆盖任意小正熵及上端点。这里 $r$ 固定，定理 40 中质量上界随阶数增长的部分仍待证明。
+
+[2 条定理](ThinWhole18.tsv) · [公理审计](ThinWhole18Audit.lean)。运行 `lake build ThinWhole18` 和 `lake env lean ThinWhole18Audit.lean`。
+
 ## 首个极限转折点以内的全部正熵
 
 固定 $0<T<\zeta$，其中 $e^\zeta=1+2\zeta$ 且 $\zeta>1$。对充分小的 $u>0$、每个 $2\le N\le1+\exp(T/(2u))$ 和所有满足 $M(u,h)\le e\sqrt2$ 的 $h>0$，[唯一的最优分布类型](Run18ThinBandResult.lean)是二点分布。无需正质量下截断。[上端点](Run18ThinBandBase.lean)使用转折点的严格偏移方向，向左延伸使用同一二点分布在较小阶数下的最优性。

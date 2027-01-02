@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Classification on the whole initial interval
+
+Fix $0<T<\zeta$ and any integer $r\ge0$. For all sufficiently small $u>0$, the [finite table theorem](Run18ThinWholeResult.lean) holds simultaneously for
+
+$$ 2\le N\le1+e^{T/(2u)},\qquad h>0,\qquad M(u,h)\le e\sqrt{(r+1)(r+2)}. $$
+
+All minimizing supports have size at most $r+2$. The first $\min(N-2,r)$ universal transitions suffice to classify and count all minimizers. This includes arbitrarily small positive entropies and the upper endpoint. The theorem keeps $r$ fixed, leaving the growing upper mass range of Theorem 40 open.
+
+[2 theorems](ThinWhole18.tsv) · [audit](ThinWhole18Audit.lean). Run `lake build ThinWhole18` and `lake env lean ThinWhole18Audit.lean`.
+
 ## The entire interval up to the first limiting transition
 
 Fix $0<T<\zeta$, where $e^\zeta=1+2\zeta$ and $\zeta>1$. For sufficiently small $u>0$, every $2\le N\le 1+\exp(T/(2u))$ and every $h>0$ with $M(u,h)\le e\sqrt2$, [the only minimizing class](Run18ThinBandResult.lean) is binary. No positive lower mass cutoff is needed. The [upper endpoint](Run18ThinBandBase.lean) uses the strict direction of the shift. The proof transports optimality from a smaller order on the same binary law.
