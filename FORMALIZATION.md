@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 正熵充分小时归一化质量两端的分类
+
+固定维数 $n+1$，$n\ge1$，令 $c_j=e\sqrt{j(j+1)}$，$b_j=(c_j+c_{j+1})/2$。存在 $\eta>0$，使得对所有充分小的 $u>0$，[端点分类](Run18OrderLevelResult.lean)同时适用于每个 $0<h<\eta$。
+
+若 $M(u,h)\le b_0$，全部最小值解组成一个二点支撑的置换轨道。若 $M(u,h)\ge b_{n-1}$，全部最小值解组成一个全支撑轨道，有一个最大分量和 $n$ 个相等的小分量。[传递证明](Run18OrderLevelMove.lean)沿可行端点分布改变阶数。两个区域都含各自的有限边界，允许 $n=1$ 时两边界重合。
+
+[7 条定理](OrderLevel18.tsv) · [公理审计](OrderLevel18Audit.lean)。运行 `lake build OrderLevel18` 和 `lake env lean OrderLevel18Audit.lean`。
+
 ## 升阶穿越的显式熵上界
 
 任取有限分布 $p$ 和 $u>0$，令 $h=H_{1+u}(p)$。[幂和估计](Run18OrderUpperBound.lean)证明对每个 $v>0$ 都有 $1-\sum_i p_i^{1+v}\le (1+v)h$，上界与维数无关。

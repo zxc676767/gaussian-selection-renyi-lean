@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.ordlevel18_base	Run18OrderLevelBase.lean	23	Classical.choice, Quot.sound, propext
+Selection.ordlevel18_fixed	Run18OrderLevelFixed.lean	19	Classical.choice, Quot.sound, propext
+Selection.ordlevel18_left	Run18OrderLevelMove.lean	21	Classical.choice, Quot.sound, propext
+Selection.ordlevel18_mid	Run18OrderLevelFixed.lean	35	Classical.choice, Quot.sound, propext
+Selection.ordlevel18_pos	Run18OrderLevelBase.lean	31	Classical.choice, Quot.sound, propext
+Selection.ordlevel18_result	Run18OrderLevelResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.ordlevel18_right	Run18OrderLevelMove.lean	33	Classical.choice, Quot.sound, propext

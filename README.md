@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Both outer mass regions at small positive entropy
+
+In fixed dimension $n+1$ with $n\ge1$, put $c_j=e\sqrt{j(j+1)}$ and $b_j=(c_j+c_{j+1})/2$. There exists $\eta>0$ such that for all sufficiently small $u>0$ the [endpoint classification](Run18OrderLevelResult.lean) holds simultaneously for every $0<h<\eta$.
+
+If $M(u,h)\le b_0$, all minimizing laws form one binary orbit. If $M(u,h)\ge b_{n-1}$, they form one full orbit with a single largest mass and $n$ equal smaller masses. The [transfer argument](Run18OrderLevelMove.lean) changes order along a feasible endpoint law. The outer regions include their finite boundary levels, even when $n=1$ and these agree.
+
+[7 theorems](OrderLevel18.tsv) · [audit](OrderLevel18Audit.lean). Run `lake build OrderLevel18` and `lake env lean OrderLevel18Audit.lean`.
+
 ## An explicit entropy bound for an upper-order crossing
 
 Let $p$ be any finite law and $h=H_{1+u}(p)$, with $u>0$. The [power deficit estimate](Run18OrderUpperBound.lean) gives $1-\sum_i p_i^{1+v}\le (1+v)h$ for every $v>0$, independently of dimension.
