@@ -1610,3 +1610,9 @@ name = "ThinWhole18"
 roots = [
   "Run18ThinWholeBound", "Run18ThinWholeResult", "ThinWhole18Audit"
 ]
+
+[[lean_lib]]
+name = "WideScalar18"
+roots = [
+  "Run18WideScalarRoot", "Run18WideScalarHalf", "Run18WideScalarLine", "Run18WideScalarResult", "WideScalar18Audit"
+]

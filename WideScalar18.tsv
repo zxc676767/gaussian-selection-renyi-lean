@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.widescalar18_half	Run18WideScalarHalf.lean	17	Classical.choice, Quot.sound, propext
+Selection.widescalar18_line	Run18WideScalarLine.lean	17	Classical.choice, Quot.sound, propext
+Selection.widescalar18_result	Run18WideScalarResult.lean	32	Classical.choice, Quot.sound, propext
+Selection.widescalar18_root	Run18WideScalarRoot.lean	17	Classical.choice, Quot.sound, propext
+Selection.widescalar18_strict	Run18WideScalarResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.widescalar18_y	Run18WideScalarRoot.lean	26	Classical.choice, Quot.sound, propext

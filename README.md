@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Strict scalar separation for large supports
+
+Let $L=1-e^{-\zeta}$ with $\zeta>1$ and $e^\zeta=1+2\zeta$. Put $A(w)=1-e^{-\zeta(1+w^2)}$ for $0.7\le w<1.1$ and $A(1.1)=1$. A [purely analytic inequality](Run18WideScalarResult.lean) gives
+
+$$ 2A(w)<L\sqrt{2}(1+w)\qquad (0.7\le w\le1.1). $$
+
+The proof uses a [tangent bound](Run18WideScalarLine.lean) and rational inequalities. This is the scalar step in comparing large supports with a binary competitor.
+
+[6 theorems](WideScalar18.tsv) · [audit](WideScalar18Audit.lean). Run `lake build WideScalar18` and `lake env lean WideScalar18Audit.lean`.
+
 ## Classification on the whole initial interval
 
 Fix $0<T<\zeta$ and any integer $r\ge0$. For all sufficiently small $u>0$, the [finite table theorem](Run18ThinWholeResult.lean) holds simultaneously for

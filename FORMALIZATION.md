@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 大支撑比较中的严格标量不等式
+
+令 $L=1-e^{-\zeta}$，其中 $\zeta>1$ 且 $e^\zeta=1+2\zeta$。在 $0.7\le w<1.1$ 上取 $A(w)=1-e^{-\zeta(1+w^2)}$，端点另取 $A(1.1)=1$。已用[纯解析证明](Run18WideScalarResult.lean)验证
+
+$$ 2A(w)<L\sqrt{2}(1+w)\qquad (0.7\le w\le1.1). $$
+
+证明使用[切线估计](Run18WideScalarLine.lean)与有理数界。这是比较大支撑和二点竞争分布的标量步骤。
+
+[6 条定理](WideScalar18.tsv) · [公理审计](WideScalar18Audit.lean)。运行 `lake build WideScalar18` 和 `lake env lean WideScalar18Audit.lean`。
+
 ## 整个起始区间上的精确分类
 
 固定 $0<T<\zeta$ 和任意整数 $r\ge0$。对充分小的 $u>0$，[有限表定理](Run18ThinWholeResult.lean)同时适用于
