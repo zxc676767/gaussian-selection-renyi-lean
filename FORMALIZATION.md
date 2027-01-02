@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 每个最优置换类恰有一个获胜角度
+
+固定合法重数行和可行熵后，[该模式的每个最优分布在忽略坐标置换时对应唯一的获胜角度](Run18RootClassResult.lean)。反过来，该角度生成的所有标号分布都达到极值且具有指定重数。行积分由此计数最优分布的置换类。
+
+[5 条定理](RootClass18.tsv) · [公理审计](RootClass18Audit.lean)。运行 `lake build RootClass18` 和 `lake env lean RootClass18Audit.lean`。
+
 ## 统一计算带符号幂和与获胜角度数
 
 每个允许行均有[所有带符号幂和及指示函数计数的积分公式](Run18RootMomentPower.lean)。将 `orbit11Answer` 给出的最优值代入，[一个指示函数积分恰好给出全局获胜的角度个数](Run18RootMomentResult.lean)。不同角度即使取值相同也分别计数。公式需要在积分内使用精确判据。

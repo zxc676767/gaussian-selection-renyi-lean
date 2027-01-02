@@ -1842,3 +1842,9 @@ name = "RootMoment18"
 roots = [
   "Run18RootMomentRow", "Run18RootMomentPower", "Run18RootMomentOpt", "Run18RootMomentResult", "RootMoment18Audit"
 ]
+
+[[lean_lib]]
+name = "RootClass18"
+roots = [
+  "Run18RootClassUnique", "Run18RootClassBack", "Run18RootClassCover", "Run18RootClassResult", "RootClass18Audit"
+]

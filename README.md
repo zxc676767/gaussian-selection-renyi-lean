@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exactly one winning angle per permutation class
+
+For a fixed admissible multiplicity row and feasible entropy, [an optimal law of that pattern is represented by a unique winning angle](Run18RootClassResult.lean) up to permutation. Conversely every labelling produced from such an angle is optimal and has that pattern. Thus the integral trace count for the row counts permutation classes.
+
+[5 theorems](RootClass18.tsv) · [audit](RootClass18Audit.lean). Run `lake build RootClass18` and `lake env lean RootClass18Audit.lean`.
+
 ## Signed moments and winning angle counts from a single trace
 
 Each admissible row now has an [integral formula for every signed power sum and every indicator count](Run18RootMomentPower.lean). With the optimal value given by `orbit11Answer`, [one indicator trace equals the number of globally winning angles](Run18RootMomentResult.lean). Equal values from distinct angles are counted separately. This formula uses exact tests inside integrals.
