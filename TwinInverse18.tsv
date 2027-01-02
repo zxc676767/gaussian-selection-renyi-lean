@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.twininverse18_direct	Run18TwinInverseResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.twininverse18_entropy	Run18TwinInverseEntropy.lean	19	Classical.choice, Quot.sound, propext
+Selection.twininverse18_exists	Run18TwinInverseResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.twininverse18_local	Run18TwinInverseLocal.lean	14	Classical.choice, Quot.sound, propext
+Selection.twininverse18_log	Run18TwinInverseEntropy.lean	13	Classical.choice, Quot.sound, propext
+Selection.twininverse18_neg	Run18TwinInverseEntropy.lean	25	Classical.choice, Quot.sound, propext
+Selection.twininverse18_result	Run18TwinInverseResult.lean	29	Classical.choice, Quot.sound, propext

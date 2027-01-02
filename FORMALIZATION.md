@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 两种朝向的常规熵坐标
+
+偏移为正时，[熵的导数严格为负](Run18TwinInverseEntropy.lean)。结合[局部解析反演](Run18TwinInverseLocal.lean)，得到[原二值成本](Run18TwinInverseResult.lean)在整个开熵区间内实解析。
+
+[7 条定理](TwinInverse18.tsv) · [公理审计](TwinInverse18Audit.lean)。运行 `lake build TwinInverse18` 和 `lake env lean TwinInverse18Audit.lean`。
+
 ## 带符号偏移的二值熵
 
 [反射后的熵](Run18TwinLevelBase.lean)在零偏移处恢复均匀熵。每条正半轴上的[尺度方程和端点极限](Run18TwinLevelResult.lean)把收益与对应熵的原始成本联系起来。
