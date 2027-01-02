@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Curvature across the logarithmic window
+
+Put $R=u\log^2(1/u)$ and $C=(\zeta-1/2)/2$. The [quadratic coefficient estimate](Run18RateFixResult.lean) gives
+
+$$B(u,K+x)=C+o(R),\qquad |x|\le2\log(1/u),$$
+
+along arbitrary moving arguments in this window. The proof controls the [Gaussian term](Run18RateFixCurve.lean) by its own argument before changing the normalization to the common center $K$. The [entropy term](Run18RateFixTilt.lean) is recovered from the centered slope and an exponential factor. Together these estimates identify the accuracy required to integrate the linear correction down to scaled probabilities $u^2$.
+
+[24 theorems](RateFix18.tsv) · [audit](RateFix18Audit.lean). Run `lake build RateFix18` and `lake env lean RateFix18Audit.lean`.
+
 ## First correction to the Taylor slope
 
 Let $R=u\log^2(1/u)$ with $u\downarrow0$. The [linear coefficient](Run18RateQuantResult.lean) in the centered tail expansion satisfies

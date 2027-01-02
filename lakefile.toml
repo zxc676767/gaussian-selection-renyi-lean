@@ -1372,3 +1372,10 @@ name = "RateQuant18"
 roots = [
   "Run18RateQuantSquare", "Run18RateQuantRatio", "Run18RateQuantProduct", "Run18RateQuantResult", "RateQuant18Audit"
 ]
+
+[[lean_lib]]
+name = "RateFix18"
+roots = [
+  "Run18RateFixBase", "Run18RateFixOperations", "Run18RateFixCenter", "Run18RateFixSlope", "Run18RateFixCurve",
+  "Run18RateFixTilt", "Run18RateFixResult", "RateFix18Audit"
+]

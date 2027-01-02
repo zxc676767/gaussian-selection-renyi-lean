@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 对数窗口内的曲率误差
+
+记 $R=u\log^2(1/u)$，$C=(\zeta-1/2)/2$。[二次系数估计](Run18RateFixResult.lean)表明对窗口内任意移动参数都有
+
+$$B(u,K+x)=C+o(R),\qquad |x|\le2\log(1/u).$$
+
+证明先在实际自变量处估计[高斯曲率](Run18RateFixCurve.lean)，再换回共同中心 $K$ 的尺度。[熵项](Run18RateFixTilt.lean)通过中心斜率和指数因子表示。两项合并的精度允许把线性修正一直积分到归一化概率 $u^2$。
+
+[24 条定理](RateFix18.tsv) · [公理审计](RateFix18Audit.lean)。运行 `lake build RateFix18` 和 `lake env lean RateFix18Audit.lean`。
+
 ## 泰勒展开线性系数的首项
 
 令 $R=u\log^2(1/u)$，$u\downarrow0$。中心化尾部展开的[线性系数](Run18RateQuantResult.lean)满足

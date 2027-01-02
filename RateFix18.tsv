@@ -1,0 +1,25 @@
+declaration	module	line	axioms
+Selection.RateFix18.add	Run18RateFixBase.lean	34	Classical.choice, Quot.sound, propext
+Selection.RateFix18.comp	Run18RateFixBase.lean	30	Classical.choice, Quot.sound, propext
+Selection.RateFix18.congr	Run18RateFixBase.lean	24	Classical.choice, Quot.sound, propext
+Selection.RateFix18.const	Run18RateFixBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.RateFix18.div	Run18RateFixOperations.lean	21	Classical.choice, Quot.sound, propext
+Selection.RateFix18.exp	Run18RateFixOperations.lean	29	Classical.choice, Quot.sound, propext
+Selection.RateFix18.inv	Run18RateFixOperations.lean	17	Classical.choice, Quot.sound, propext
+Selection.RateFix18.mul	Run18RateFixBase.lean	50	Classical.choice, Quot.sound, propext
+Selection.RateFix18.pow	Run18RateFixOperations.lean	25	Classical.choice, Quot.sound, propext
+Selection.RateFix18.sqrt	Run18RateFixOperations.lean	33	Classical.choice, Quot.sound, propext
+Selection.RateFix18.sub	Run18RateFixBase.lean	42	Classical.choice, Quot.sound, propext
+Selection.ratefix18_bend	Run18RateFixResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratefix18_center	Run18RateFixCenter.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratefix18_curve	Run18RateFixCurve.lean	27	Classical.choice, Quot.sound, propext
+Selection.ratefix18_linear	Run18RateFixTilt.lean	30	Classical.choice, Quot.sound, propext
+Selection.ratefix18_natural	Run18RateFixSlope.lean	35	Classical.choice, Quot.sound, propext
+Selection.ratefix18_ratio	Run18RateFixCurve.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratefix18_result	Run18RateFixResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.ratefix18_scaled	Run18RateFixTilt.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratefix18_slope	Run18RateFixSlope.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratefix18_small	Run18RateFixCenter.lean	27	Classical.choice, Quot.sound, propext
+Selection.ratefix18_tilt	Run18RateFixTilt.lean	40	Classical.choice, Quot.sound, propext
+Selection.ratefix18_variance	Run18RateFixSlope.lean	29	Classical.choice, Quot.sound, propext
+Selection.ratefix18_window	Run18RateFixCenter.lean	31	Classical.choice, Quot.sound, propext
