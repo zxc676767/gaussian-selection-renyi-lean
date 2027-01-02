@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 径向导数严格为正
+
+[严格导数界](Run18ScaleStrictResult.lean)覆盖所有 `d > 0`、`α > 1` 及 `[0,1]` 中的方向。中间组为空时，先去除该项，再利用两端概率导数的平衡恒等式。
+
+[2 条定理](ScaleStrict18.tsv) · [公理审计](ScaleStrict18Audit.lean)。运行 `lake build ScaleStrict18` 和 `lake env lean ScaleStrict18Audit.lean`。
+
 ## 等概率处的导数消去
 
 [原点恒等式](Run18ScaleOriginResult.lean)通过对总质量求导并使用各组概率相等得到，包含两组情形。[FourQubitEntropy](https://github.com/cmbant/qubit-entropy/blob/e11408895c80843ba5715b80afe0d7e9ebdb82d1/lean/FourQubitEntropy/RenyiSingleCrossing.lean) 在四点向量的另一目标函数上也使用变分论证。

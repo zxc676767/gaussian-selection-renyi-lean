@@ -1,0 +1,5 @@
+import Run18ScaleStrictBinary
+import Run18ScaleStrictResult
+
+#print axioms Selection.scalestrict18_binary
+#print axioms Selection.scalestrict18_result

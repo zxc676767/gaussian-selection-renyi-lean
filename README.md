@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Strictly positive radial derivative without a middle-block restriction
+
+[The derivative](Run18ScaleStrictResult.lean) is positive for all `d > 0`, orders `α > 1` and directions in `[0,1]`. The dedicated binary proof removes the unused component before differentiating and uses the balance of the remaining probabilities.
+
+[2 theorems](ScaleStrict18.tsv) · [audit](ScaleStrict18Audit.lean). Run `lake build ScaleStrict18` and `lake env lean ScaleStrict18Audit.lean`.
+
 ## Vanishing derivative at equal probabilities
 
 [The origin identity](Run18ScaleOriginResult.lean) follows from differentiating conservation of mass at equal probabilities. It includes the two-block case. Related variational arguments appear in [FourQubitEntropy](https://github.com/cmbant/qubit-entropy/blob/e11408895c80843ba5715b80afe0d7e9ebdb82d1/lean/FourQubitEntropy/RenyiSingleCrossing.lean) for a different objective on four-point vectors.

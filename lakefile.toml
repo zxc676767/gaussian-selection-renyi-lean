@@ -2104,3 +2104,9 @@ name = "ScaleOrigin18"
 roots = [
   "Run18ScaleOriginCancel", "Run18ScaleOriginResult", "ScaleOrigin18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleStrict18"
+roots = [
+  "Run18ScaleStrictBinary", "Run18ScaleStrictResult", "ScaleStrict18Audit"
+]

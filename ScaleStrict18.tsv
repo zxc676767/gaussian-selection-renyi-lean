@@ -1,0 +1,3 @@
+declaration	module	line	axioms
+Selection.scalestrict18_binary	Run18ScaleStrictBinary.lean	12	Classical.choice, Quot.sound, propext
+Selection.scalestrict18_result	Run18ScaleStrictResult.lean	11	Classical.choice, Quot.sound, propext
