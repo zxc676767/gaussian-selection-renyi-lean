@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Recovering the roots by initial counts
+
+Write $N(t)$ for the integral count on $(0,t)$. For $j=0,\ldots,N(1)-1$, the length of $\{t\in(0,1):N(t)\le j\}$ [recovers the root with exactly $j$ predecessors](Run18RootRankAt.lean). The [finite image](Run18RootRankResult.lean) is the complete zero set. Only continuity on the open interval and finiteness of the zero set are required.
+
+[6 theorems](RootRank18.tsv) · [audit](RootRank18Audit.lean). Run `lake build RootRank18` and `lake env lean RootRank18Audit.lean`.
+
 ## Counting distinct interior zeros without derivatives
 
 Let $0\le a<b\le1$. For continuous $F$ on $(0,1)$ with finitely many zeros in $(a,b)$, let $L(x)$ be the length of the zero-free component containing $x$ away from the zeros. Then [the number of distinct interior zeros is](Run18RootIntegralResult.lean) $\int_a^b L(x)^{-1}\,dx-1$. The proof establishes integrability and counts each complementary interval once. The construction of $L$ itself uses nested exact integral tests. Related work on counting zeros by integration includes [Hungerbühler and Wasem](https://arxiv.org/abs/1808.09690), whose formula uses derivatives. No novelty claim is made for counting by integration.

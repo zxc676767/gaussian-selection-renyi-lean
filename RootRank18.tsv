@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.rootrank18_at	Run18RootRankAt.lean	23	Classical.choice, Quot.sound, propext
+Selection.rootrank18_lt	Run18RootRankOrder.lean	17	Classical.choice, Quot.sound, propext
+Selection.rootrank18_mem	Run18RootRankResult.lean	32	Classical.choice, Quot.sound, propext
+Selection.rootrank18_mono	Run18RootRankOrder.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootrank18_prefix	Run18RootRankAt.lean	18	Classical.choice, Quot.sound, propext
+Selection.rootrank18_result	Run18RootRankResult.lean	16	Classical.choice, Quot.sound, propext

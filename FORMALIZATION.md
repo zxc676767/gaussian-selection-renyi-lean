@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 由前缀计数恢复每个根
+
+记 $N(t)$ 为开区间 $(0,t)$ 的积分根数。对 $j=0,\ldots,N(1)-1$，集合 $\{t\in(0,1):N(t)\le j\}$ 的长度[等于前面恰有 $j$ 个根的零点](Run18RootRankAt.lean)。[所得有限集](Run18RootRankResult.lean)恰为全部零点。只需函数在开区间内连续且零点集有限。
+
+[6 条定理](RootRank18.tsv) · [公理审计](RootRank18Audit.lean)。运行 `lake build RootRank18` 和 `lake env lean RootRank18Audit.lean`。
+
 ## 不使用导数的区间零点计数
 
 设 $0\le a<b\le1$，$F$ 在 $(0,1)$ 上连续，且在 $(a,b)$ 中只有有限个零点。对于非零点 $x$，令 $L(x)$ 为其所在无根分支在 $(a,b)$ 内的长度。[不同内零点的总数](Run18RootIntegralResult.lean)等于 $\int_a^b L(x)^{-1}\,dx-1$。证明包含可积性和每个分支恰贡献一次。$L$ 的构造本身需要嵌套精确积分。相关工作包括 [Hungerbühler 和 Wasem](https://arxiv.org/abs/1808.09690) 使用导数的积分公式。此处不主张首创积分计数方法。
