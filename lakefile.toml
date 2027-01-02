@@ -1961,3 +1961,9 @@ name = "LabelTotal18"
 roots = [
   "Run18LabelTotalPartition", "Run18LabelTotalSum", "Run18LabelTotalSupport", "Run18LabelTotalResult", "LabelTotal18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseLog18"
+roots = [
+  "Run18PhaseLogFactor", "Run18PhaseLogRatio", "Run18PhaseLogDiff", "Run18PhaseLogResult", "PhaseLog18Audit"
+]

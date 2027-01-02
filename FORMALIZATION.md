@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 孤立零点的解析分解
+
+[局部对数导数](Run18PhaseLogResult.lean)。在实解析函数的孤立零点 a 附近，F′/F 等于 1/((x−a)q(x))，其中 q 解析，q(a) 等于重数的倒数。点 a 处的等式使用 Lean 的除零约定。本节为 [Hungerbühler 和 Wasem 定理 2.4](https://arxiv.org/abs/1808.09690) 的相位论证作准备。
+
+[6 条定理](PhaseLog18.tsv) · [公理审计](PhaseLog18Audit.lean)。运行 `lake build PhaseLog18` 和 `lake env lean PhaseLog18Audit.lean`。
+
 ## 带标号极值解的精确计数
 
 [总数和各支撑数下的计数](Run18LabelTotalResult.lean)等于原问题极大或极小解集的基数，覆盖 n ≥ 1、α > 1 和 0 ≤ h ≤ log n。按互不相交的重数模式求和，保留所有并列解。公式使用精确实数积分和比较。

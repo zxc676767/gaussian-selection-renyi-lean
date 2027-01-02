@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.phaselog18_deriv	Run18PhaseLogRatio.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaselog18_diff	Run18PhaseLogDiff.lean	13	Classical.choice, Quot.sound, propext
+Selection.phaselog18_factor	Run18PhaseLogFactor.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaselog18_local	Run18PhaseLogDiff.lean	21	Classical.choice, Quot.sound, propext
+Selection.phaselog18_ratio	Run18PhaseLogRatio.lean	24	Classical.choice, Quot.sound, propext
+Selection.phaselog18_result	Run18PhaseLogResult.lean	14	Classical.choice, Quot.sound, propext
