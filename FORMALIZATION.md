@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 光滑近似的割线估计
+
+这是一组辅助实分析引理。设 $V=A-B$，其中 $A$ 为凹函数且 $B''\ge-D$，可微函数 $U$ 从上方逼近 $V$。分别把区间 $x<y$ 向右或向左延伸 $\delta>0$。[双边估计](Run18SecantBounds.lean)用 $U$ 的两条较长割线控制 $V$ 的斜率，误差由 $D\delta$ 和延伸端点处的误差除以 $\delta$ 控制，误差项无需除以 $y-x$。
+
+若 $D\delta\to0$，附近路径上的近似误差为 $o(\delta)$，且 $U$ 的导数沿这些路径收敛，[极限定理](Run18SecantResult.lean)允许端点以任意速度靠近。[局部条件](Run18SecantWindow.lean)已列明。该引理本身尚未证明高斯问题中转变点的唯一性。
+
+[14 条定理](Secant18.tsv) · [公理审计](Secant18Audit.lean)。运行 `lake build Secant18` 和 `lake env lean Secant18Audit.lean`。
+
 ## 覆盖下转变窗口的双候选判据
 
 固定任意正紧集 $K\subset(0,\infty)$ 和容差 $\varepsilon>0$。[统一的小阶数门槛](Run18TailZoneResult.lean)覆盖全部 $M\in K$。尾坐标数为 $n$，记 $c_j=e\sqrt{j(j+1)}$，$b_j=(c_j+c_{j+1})/2$，由当前 $M$ 算出下转变的整数判据 $r$。若 $M<b_{r-1}$ 则置 $d=r-1$，否则置 $d=r$。[这一步](Run18TailZoneFind.lean)直接定位唯一可能的窗口。

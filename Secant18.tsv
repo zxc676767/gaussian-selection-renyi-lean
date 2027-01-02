@@ -1,0 +1,15 @@
+declaration	module	line	axioms
+Selection.sec18_above	Run18SecantExtend.lean	24	Classical.choice, Quot.sound, propext
+Selection.sec18_below	Run18SecantExtend.lean	30	Classical.choice, Quot.sound, propext
+Selection.sec18_bend	Run18SecantBend.lean	12	Classical.choice, Quot.sound, propext
+Selection.sec18_bounds	Run18SecantBounds.lean	12	Classical.choice, Quot.sound, propext
+Selection.sec18_center	Run18SecantBend.lean	24	Classical.choice, Quot.sound, propext
+Selection.sec18_curve	Run18SecantCurvature.lean	21	Classical.choice, Quot.sound, propext
+Selection.sec18_diff	Run18SecantBase.lean	25	Classical.choice, Quot.sound, propext
+Selection.sec18_extend	Run18SecantExtend.lean	12	Classical.choice, Quot.sound, propext
+Selection.sec18_mean	Run18SecantBase.lean	18	Classical.choice, Quot.sound, propext
+Selection.sec18_mix	Run18SecantBase.lean	30	Classical.choice, Quot.sound, propext
+Selection.sec18_second	Run18SecantCurvature.lean	12	Classical.choice, Quot.sound, propext
+Selection.sec18_smooth	Run18SecantSmooth.lean	14	Classical.choice, Quot.sound, propext
+Selection.sec18_transfer	Run18SecantResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.sec18_window	Run18SecantWindow.lean	21	Classical.choice, Quot.sound, propext

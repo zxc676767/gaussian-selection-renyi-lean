@@ -1089,3 +1089,10 @@ roots = [
   "Run18TailZoneBand", "Run18TailZoneNear", "Run18TailZoneChoose", "Run18TailZoneFind", "Run18TailZoneDecision",
   "Run18TailZoneUniform", "Run18TailZoneCount", "Run18TailZoneResult", "TailZone18Audit"
 ]
+
+[[lean_lib]]
+name = "Secant18"
+roots = [
+  "Run18SecantBase", "Run18SecantBend", "Run18SecantExtend", "Run18SecantCurvature", "Run18SecantBounds",
+  "Run18SecantSmooth", "Run18SecantWindow", "Run18SecantResult", "Secant18Audit"
+]
