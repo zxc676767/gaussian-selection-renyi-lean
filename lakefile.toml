@@ -1928,3 +1928,10 @@ name = "PivotChoice18"
 roots = [
   "Run18PivotChoiceList", "Run18PivotChoiceZero", "Run18PivotChoiceResult", "PivotChoice18Audit"
 ]
+
+[[lean_lib]]
+name = "Pivot18"
+roots = [
+  "Run18PivotCertBase", "Run18PivotCertPos", "Run18PivotCertResult", "Run18PivotSigForm", "Run18PivotSigIndex",
+  "Run18PivotSigResult", "Pivot18Audit"
+]

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 有限步对称消元计算符号差
+
+对 $n$ 阶实方阵，[二次型的正负惯性指数之差](Run18PivotSigResult.lean)可以通过两次有界消元计算，分别对矩阵及其相反数计正主元，每次至多投影 $n$ 轮。证明构造达到计数的正定子空间，并用另一个线性映射控制全部正定子空间的维数。这里使用精确实数比较，相关工作见 [NLAlib](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Spectral/InertiaElimination.lean)。
+
+[12 条定理](Pivot18.tsv) · [公理审计](Pivot18Audit.lean)。运行 `lake build Pivot18` 和 `lake env lean Pivot18Audit.lean`。
+
 ## 有界主元搜索
 
 对 $n$ 维实对称双线性型，[按顺序检查 $n^2$ 个标准基向量的两两和](Run18PivotChoiceResult.lean)，能找出二次型取值非零的方向，或证明该双线性型恒为零。对角线全零的情形也适用。

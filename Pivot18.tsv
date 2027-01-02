@@ -1,0 +1,13 @@
+declaration	module	line	axioms
+Selection.pivotcert18_neg	Run18PivotCertBase.lean	21	Classical.choice, Quot.sound, propext
+Selection.pivotcert18_pos	Run18PivotCertPos.lean	14	Classical.choice, Quot.sound, propext
+Selection.pivotcert18_result	Run18PivotCertResult.lean	47	Classical.choice, Quot.sound, propext
+Selection.pivotcert18_run	Run18PivotCertResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.pivotcert18_zero	Run18PivotCertBase.lean	17	Classical.choice, Quot.sound, propext
+Selection.pivotsig18_apply	Run18PivotSigForm.lean	16	Classical.choice, Quot.sound, propext
+Selection.pivotsig18_greatest	Run18PivotSigIndex.lean	13	Classical.choice, Quot.sound, propext
+Selection.pivotsig18_index	Run18PivotSigIndex.lean	27	Classical.choice, Quot.sound, propext
+Selection.pivotsig18_pos	Run18PivotSigResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.pivotsig18_q	Run18PivotSigForm.lean	24	Classical.choice, Quot.sound, propext
+Selection.pivotsig18_result	Run18PivotSigResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.pivotsig18_sym	Run18PivotSigForm.lean	20	Classical.choice, Quot.sound, propext
