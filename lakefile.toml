@@ -1398,3 +1398,9 @@ name = "RateWidth18"
 roots = [
   "Run18RateWidthScale", "Run18RateWidthDeviation", "Run18RateWidthSum", "Run18RateWidthResult", "RateWidth18Audit"
 ]
+
+[[lean_lib]]
+name = "RateMass18"
+roots = [
+  "Run18RateMassBounds", "Run18RateMassPower", "Run18RateMassLimits", "Run18RateMassResult", "RateMass18Audit"
+]

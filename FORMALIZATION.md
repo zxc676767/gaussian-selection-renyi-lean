@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 熵坐标与真实尾质量的差
+
+删除任一最大坐标，记真实归一化尾质量为 $S=(1-p_j)/\rho(u)$。固定有限维数且 $M(u,h)\to m>0$ 时，[质量定理](Run18RateMassResult.lean)给出
+
+$$S-M(u,h)=o\big(u\log^2(1/u)\big).$$
+
+[两条有限参数不等式](Run18RateMassBounds.lean)用尾部总质量控制每个非首位概率，允许零坐标。结论适用于任意可行分布和任意最大标签。
+
+[5 条定理](RateMass18.tsv) · [公理审计](RateMass18Audit.lean)。运行 `lake build RateMass18` 和 `lake env lean RateMass18Audit.lean`。
+
 ## 真实高斯宽度的首项修正
 
 固定有限维数，令 $u\downarrow0$ 且 $M(u,h)\to m>0$。删去一个最大坐标，其余坐标除以 $\rho(u)$。若所得向量 $Y_u$ 趋于 $v$，[中心化宽度展开](Run18RateWidthResult.lean)满足

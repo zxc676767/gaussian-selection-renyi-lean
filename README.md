@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Accuracy of the entropy coordinate
+
+Let $S=(1-p_j)/\rho(u)$ be the actual scaled tail mass after deleting a largest coordinate. At fixed finite dimension with $M(u,h)\to m>0$ the [mass theorem](Run18RateMassResult.lean) proves
+
+$$S-M(u,h)=o\big(u\log^2(1/u)\big).$$
+
+The [two finite bounds](Run18RateMassBounds.lean) use the whole tail as an upper bound for each follower and allow zero coordinates. The estimate is independent of which feasible law or largest label is chosen.
+
+[5 theorems](RateMass18.tsv) · [audit](RateMass18Audit.lean). Run `lake build RateMass18` and `lake env lean RateMass18Audit.lean`.
+
 ## A first correction for the true Gaussian width
 
 Fix the finite dimension and take $u\downarrow0$ with $M(u,h)\to m>0$. Delete a largest coordinate and divide the others by $\rho(u)$. If these vectors $Y_u$ converge to $v$, the [centered width expansion](Run18RateWidthResult.lean) is

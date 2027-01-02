@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.ratemass18_bounds	Run18RateMassBounds.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratemass18_lower	Run18RateMassLimits.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratemass18_power	Run18RateMassPower.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratemass18_result	Run18RateMassResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratemass18_upper	Run18RateMassLimits.lean	27	Classical.choice, Quot.sound, propext
