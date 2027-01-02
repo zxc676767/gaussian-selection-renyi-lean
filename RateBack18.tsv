@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.rateback18_best	Run18RateBackFlat.lean	39	Classical.choice, Quot.sound, propext
+Selection.rateback18_flat	Run18RateBackFlat.lean	28	Classical.choice, Quot.sound, propext
+Selection.rateback18_index	Run18RateBackRecover.lean	21	Classical.choice, Quot.sound, propext
+Selection.rateback18_path	Run18RateBackRecover.lean	35	Classical.choice, Quot.sound, propext
+Selection.rateback18_recover	Run18RateBackRecover.lean	27	Classical.choice, Quot.sound, propext
+Selection.rateback18_result	Run18RateBackResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.rateback18_valid	Run18RateBackFlat.lean	22	Classical.choice, Quot.sound, propext

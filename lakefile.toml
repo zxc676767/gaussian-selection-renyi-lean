@@ -1453,3 +1453,9 @@ name = "RateCompare18"
 roots = [
   "Run18RateCompareOrder", "Run18RateCompareBounds", "Run18RateCompareResult", "RateCompare18Audit"
 ]
+
+[[lean_lib]]
+name = "RateBack18"
+roots = [
+  "Run18RateBackRecover", "Run18RateBackFlat", "Run18RateBackResult", "RateBack18Audit"
+]

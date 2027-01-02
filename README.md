@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact recovery at a prescribed entropy
+
+The [recovery identity](Run18RateBackRecover.lean) realizes every nonnegative vector of a fixed positive mass as the normalized tail of a feasible law at $0<h<\log 2$. The vector is recovered coordinate by coordinate, even on a face of the simplex.
+
+For $M\to m>0$, the [equal-follower law](Run18RateBackResult.lean) realizes the constant vector. If any flat maximizer exists, this particular representative bounds the width of every feasible law from above.
+
+[7 theorems](RateBack18.tsv) · [audit](RateBack18Audit.lean). Run `lake build RateBack18` and `lake env lean RateBack18Audit.lean`.
+
 ## Bounds from comparing two normalized tails
 
 Suppose $M\to m>0$ and the two tails rescaled to mass $m$ tend to a nonconstant vector and a constant vector, respectively. The [comparison theorem](Run18RateCompareResult.lean) constructs a common error $d\to0$. Whenever the first law has at least as large a Gaussian width and at most as large a fixed-mass cost as the second, $d\le L/R$. Under the reversed inequalities, $L/R\le d$.

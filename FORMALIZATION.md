@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 在指定熵下精确还原尾向量
+
+对任意给定正质量的非负向量，[还原恒等式](Run18RateBackRecover.lean)在 $0<h<\log 2$ 时将它实现为可行分布的归一化尾向量。逐坐标等式包含单纯形边界。
+
+当 $M\to m>0$ 时，[等尾分布](Run18RateBackResult.lean)精确实现常数向量。只要存在等尾极大分布，这个代表元的宽度就给出所有可行分布的上界。
+
+[7 条定理](RateBack18.tsv) · [公理审计](RateBack18Audit.lean)。运行 `lake build RateBack18` 和 `lake env lean RateBack18Audit.lean`。
+
 ## 两个归一化尾向量的比较界
 
 设 $M\to m>0$，两条路径缩放至质量 $m$ 后，尾向量分别趋于非常数向量和常数向量。[比较定理](Run18RateCompareResult.lean)构造共同误差 $d\to0$。若第一条路径的高斯宽度较大或相等，固定质量代价较小或相等，则 $d\le L/R$。两个不等式同时反向时有 $L/R\le d$。
