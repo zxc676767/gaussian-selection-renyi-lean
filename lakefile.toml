@@ -1146,3 +1146,10 @@ roots = [
   "Run18TraceRankCount", "Run18TraceRankIndex", "Run18TraceRankSides", "Run18TraceRankBracket", "Run18TraceRankResult",
   "TraceRank18Audit"
 ]
+
+[[lean_lib]]
+name = "TraceStair18"
+roots = [
+  "Run18TraceStairWindow", "Run18TraceStairSingle", "Run18TraceStairCuts", "Run18TraceStairBands", "Run18TraceStairProfile",
+  "Run18TraceStairOrder", "Run18TraceStairUniform", "Run18TraceStairResult", "TraceStair18Audit"
+]

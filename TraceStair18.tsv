@@ -1,0 +1,13 @@
+declaration	module	line	axioms
+Selection.trstair18_box	Run18TraceStairWindow.lean	30	Classical.choice, Quot.sound, propext
+Selection.trstair18_cuts	Run18TraceStairBands.lean	23	Classical.choice, Quot.sound, propext
+Selection.trstair18_domain	Run18TraceStairSingle.lean	28	Classical.choice, Quot.sound, propext
+Selection.trstair18_iff	Run18TraceStairOrder.lean	27	Classical.choice, Quot.sound, propext
+Selection.trstair18_mono	Run18TraceStairWindow.lean	24	Classical.choice, Quot.sound, propext
+Selection.trstair18_order	Run18TraceStairOrder.lean	17	Classical.choice, Quot.sound, propext
+Selection.trstair18_pos	Run18TraceStairWindow.lean	19	Classical.choice, Quot.sound, propext
+Selection.trstair18_profile	Run18TraceStairProfile.lean	25	Classical.choice, Quot.sound, propext
+Selection.trstair18_result	Run18TraceStairResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.trstair18_sides	Run18TraceStairCuts.lean	20	Classical.choice, Quot.sound, propext
+Selection.trstair18_single	Run18TraceStairSingle.lean	18	Classical.choice, Quot.sound, propext
+Selection.trstair18_uniform	Run18TraceStairUniform.lean	19	Classical.choice, Quot.sound, propext

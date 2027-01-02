@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 临界尺度下最小值的精确转变顺序
+
+固定 $n\ge1$ 和归一化质量的紧集 $J\subset (0,\infty)$。给定 $\varepsilon>0$，当 $u=\alpha-1>0$ 充分小时，[分类定理](Run18TraceStairResult.lean)在 $n+1$ 维给出同一组严格递增的实际并列熵 $H_1,\ldots,H_{n-1}$。每个 $M(u,H_j)$ 距离 $e\sqrt{j(j+1)}$ 小于 $\varepsilon$。在 $M(u,h)\in J$ 的每个熵值处，最小值的所有**支撑数**为
+
+$$
+2+\#\{j:H_j<h\},\qquad 2+\#\{j:H_j\le h\}.
+$$
+
+两数相同表示一个支撑数，恰在所列并列点有两个相邻支撑数。每个最优分布具有一个最大分量，其余正分量相等。[分布分类](Run18TraceStairProfile.lean)给出全部带标号最优分布和总数。[顺序结论](Run18TraceStairOrder.lean)允许在两个熵值处各任选一个最优解，较小熵对应的支撑数都不超过较大熵对应的支撑数。阶数门槛和转变熵目前以存在性给出。转变位移的速率与最大值转变仍需另证。
+
+[12 条定理](TraceStair18.tsv) · [公理审计](TraceStair18Audit.lean)。运行 `lake build TraceStair18` 和 `lake env lean TraceStair18Audit.lean`。
+
 ## 根据有序转变熵恢复支撑数
 
 设相邻分支的转变熵组成严格递增的列表 $H$。令 $r_-=1+\#\{i:H_i<h\}$，$r_+=1+\#\{i:H_i\le h\}$。这两个数统计小分量的个数。加上最大分量后，支撑数各多一。

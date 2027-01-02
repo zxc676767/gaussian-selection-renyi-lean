@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact lower transitions in the critical regime
+
+Fix $n\ge1$ and a compact $J\subset (0,\infty)$ of normalized masses. For every $\varepsilon>0$ and all sufficiently small $u=\alpha-1>0$, the [classification theorem](Run18TraceStairResult.lean) provides a single increasing list $H_1,\ldots,H_{n-1}$ of actual ties in dimension $n+1$. Each $M(u,H_j)$ is within $\varepsilon$ of $e\sqrt{j(j+1)}$. At every entropy with $M(u,h)\in J$, the complete list of optimal **support sizes** for the minimum is
+
+$$
+2+\#\{j:H_j<h\},\qquad 2+\#\{j:H_j\le h\}.
+$$
+
+Coincident counts give a single size. Distinct counts occur exactly at the listed ties and differ by one. Every minimizer has a single large mass and equal positive followers on its support. The [profile theorem](Run18TraceStairProfile.lean) gives the entire set of labelled laws and its cardinality. The [order theorem](Run18TraceStairOrder.lean) compares every choice at smaller entropy to every choice at larger entropy in the prescribed range. Both the smallness threshold and the transition entropies are specified existentially. The displacement rate and the upper transition require separate proofs.
+
+[12 theorems](TraceStair18.tsv) · [audit](TraceStair18Audit.lean). Run `lake build TraceStair18` and `lake env lean TraceStair18Audit.lean`.
+
 ## Recovering support counts from ordered transition entropies
 
 For a strictly increasing list $H$ of adjacent cuts, let $r_-=1+\#\{i:H_i<h\}$ and $r_+=1+\#\{i:H_i\le h\}$. These count the small entries. Add one more to get the support size including the leader.
