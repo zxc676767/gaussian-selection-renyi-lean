@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.ratequant18_hazard	Run18RateQuantSquare.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratequant18_identity	Run18RateQuantRatio.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratequant18_num	Run18RateQuantResult.lean	26	Classical.choice, Quot.sound, propext
+Selection.ratequant18_pos	Run18RateQuantResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratequant18_product	Run18RateQuantProduct.lean	29	Classical.choice, Quot.sound, propext
+Selection.ratequant18_ratio	Run18RateQuantRatio.lean	35	Classical.choice, Quot.sound, propext
+Selection.ratequant18_result	Run18RateQuantResult.lean	39	Classical.choice, Quot.sound, propext
+Selection.ratequant18_square	Run18RateQuantSquare.lean	34	Classical.choice, Quot.sound, propext
+Selection.ratequant18_variance	Run18RateQuantProduct.lean	19	Classical.choice, Quot.sound, propext

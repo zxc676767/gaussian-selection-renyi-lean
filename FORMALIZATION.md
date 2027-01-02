@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 泰勒展开线性系数的首项
+
+令 $R=u\log^2(1/u)$，$u\downarrow0$。中心化尾部展开的[线性系数](Run18RateQuantResult.lean)满足
+
+$$\frac{A(u)}{R}\longrightarrow a_*=\frac{e^\zeta}{4(2\zeta-1)^2}>0,$$
+
+这里 $A$ 是 `tailtay18A`，$\zeta>1$ 满足 $e^\zeta=1+2\zeta$。沿任意 $uk$ 趋于正常数的路径，[分位数乘积余项](Run18RateQuantProduct.lean)都是 $o(R)$。这确定了对数坐标中线性系数的首项。宽度值的估计还需要二次系数的控制。
+
+[9 条定理](RateQuant18.tsv) · [公理审计](RateQuant18Audit.lean)。运行 `lake build RateQuant18` 和 `lake env lean RateQuant18Audit.lean`。
+
 ## 对数尺度上中心残差的首项
 
 令 $u=\alpha-1$，$L=\log(1/u)$，$R=uL^2$，并令 $\zeta>1$ 满足 $e^\zeta=1+2\zeta$。对定理 29 的移动中心 $K$，[中心残差极限](Run18RateScaleResidual.lean)为

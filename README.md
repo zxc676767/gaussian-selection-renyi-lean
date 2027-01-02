@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## First correction to the Taylor slope
+
+Let $R=u\log^2(1/u)$ with $u\downarrow0$. The [linear coefficient](Run18RateQuantResult.lean) in the centered tail expansion satisfies
+
+$$\frac{A(u)}{R}\longrightarrow a_*=\frac{e^\zeta}{4(2\zeta-1)^2}>0,$$
+
+where $A$ is `tailtay18A` and $\zeta>1$ solves $e^\zeta=1+2\zeta$. The [quantile product remainder](Run18RateQuantProduct.lean) is $o(R)$ along every path with $uk$ tending to a positive constant. This identifies the coefficient of the linear term in the log coordinate. A bound on the quadratic coefficient is still needed to control width values.
+
+[9 theorems](RateQuant18.tsv) · [audit](RateQuant18Audit.lean). Run `lake build RateQuant18` and `lake env lean RateQuant18Audit.lean`.
+
 ## Leading centering residual on the logarithmic scale
 
 Write $u=\alpha-1$, $L=\log(1/u)$, $R=uL^2$, and let $\zeta>1$ solve $e^\zeta=1+2\zeta$. For the moving center $K$ used in Theorem 29, the [residual limit](Run18RateScaleResidual.lean) is
