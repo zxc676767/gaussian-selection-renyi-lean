@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Tail probabilities at three Gaussian offsets
+
+Set $k=j+1$. A label at offset $-x$ competes with $j$ labels at zero, one at $-d$, and $m-1$ others at $-x$. Write $V$ for its winning probability. [Two-sided estimates](Run18WinningCost.lean) give
+$$\frac{k}{2(k+1)}(x-d)^2\le -\log V\le
+L\left(\frac{kx}{k+1}\right)+k L\left(\frac{x}{k+1}\right)+(m-1)\log2,$$
+where $0\le d\le x$ and $L(y)=-\log\Phi(-y)$. The lower bound on $V$ comes from a [threshold event](Run18WinningLower.lean), and the upper bound uses [Gaussian tilting](Run18WinningUpper.lean). If $x\to\infty$ and $d$ tends to a finite nonnegative limit through nonnegative values, [the information per squared gap](Run18WinningLimit.lean) tends to $k/(2(k+1))$.
+
+[Optimal three-level laws satisfy the price system](Run18WinningSystem.lean). For Proposition 34, [the scale conversion](Run18WinningTransfer.lean) assumes convergence of $d$ and $\beta T\to c>0$, where $T$ is the multiplier. It proves $t_\beta^\beta\to0$, $\beta x\to c$ and $\beta^2\log t_\beta\to-kc^2/(2(k+1))$. The two input limits remain separate.
+
+[31 declarations](WinningRate18.tsv) · [audit](WinningRate18Audit.lean). Run `lake build WinningRate18` and `lake env lean WinningRate18Audit.lean`.
+
 ## Mass convergence at order one
 
 [The uniform estimate](Run18ContinuityUniform.lean) is

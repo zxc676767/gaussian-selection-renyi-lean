@@ -768,3 +768,11 @@ roots = [
   "Run18ContinuityCompact", "Run18ContinuityTriple", "Run18ContinuityWindow", "Run18ContinuityOrder", "Run18ContinuityLimit",
   "Run18ContinuityBands", "Run18ContinuityLeading", "LeadingMass18Audit"
 ]
+
+[[lean_lib]]
+name = "WinningRate18"
+roots = [
+  "Run18WinningBase", "Run18WinningTilt", "Run18WinningUpper", "Run18WinningLower", "Run18WinningCost",
+  "Run18WinningScale", "Run18WinningLimit", "Run18WinningRate", "Run18WinningPower", "Run18WinningBootstrap",
+  "Run18WinningPriced", "Run18WinningModel", "Run18WinningSystem", "Run18WinningTransfer", "WinningRate18Audit"
+]

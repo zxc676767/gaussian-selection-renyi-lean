@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 三组高斯偏移下的尾部获胜概率
+
+设 $k=j+1$。前 $j$ 个偏移为零，一个为 $-d$，末组 $m$ 个偏移为 $-x$。记末组单个标签的获胜概率为 $V$。[高斯指数估计](Run18WinningUpper.lean)和[阈值事件](Run18WinningLower.lean)给出[双侧界](Run18WinningCost.lean)。当 $x$ 趋于无穷且非负的 $d$ 收敛到有限值时，$-\log V/x^2$ [趋于](Run18WinningLimit.lean) $k/(2(k+1))$。
+
+[极大分布满足价格方程](Run18WinningSystem.lean)。[命题 34 的尺度转换](Run18WinningTransfer.lean)以 $d$ 收敛、$\beta T\to c>0$ 为前提，其中 $T$ 是乘子。由此得到 $t_\beta^\beta\to0$、$\beta x\to c$ 和 $\beta^2\log t_\beta\to-kc^2/(2(k+1))$。这两条收敛前提须另证。
+
+新增 14 个模块、[31 条声明](WinningRate18.tsv)及[审计入口](WinningRate18Audit.lean)。
+
 ## 一阶附近的质量收敛
 
 [统一误差界](Run18ContinuityUniform.lean)为 $0\le H_1(p)-H_\alpha(p)\le n(\alpha-1)$，适用于随 $\alpha>1$ 变化的任意 $n$ 维概率向量，包括零坐标。固定分布时一阶处的双侧极限已有相关 [Lean 证明](https://github.com/JD-Jones-ASES/renyi-monotonicity/blob/f990878ac03c85b08e80f8b169cbec5941d34e6a/RenyiMonotonicity/EntropyOrder.lean#L149)。
