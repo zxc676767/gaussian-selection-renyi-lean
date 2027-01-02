@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 穿过均匀点的解析比较
+
+[整条带符号偏移曲线](Run18TwinCompareRange.lean)的熵落在较大支撑右分支的开区间中。[紧区间零点有限性](Run18TwinCompareResult.lean)在这一步仍以差函数至少有一个非零值为前提。
+
+[6 条定理](TwinCompare18.tsv) · [公理审计](TwinCompare18Audit.lean)。运行 `lake build TwinCompare18` 和 `lake env lean TwinCompare18Audit.lean`。
+
 ## 靠近下端点时的严格分离
 
 [割线估计](Run18TwinTailSlope.lean)推出与任一在 log k 处解析的成本相比，[收益差在尾部严格递减](Run18TwinTailResult.lean)，最终不再为零。这不要求开分支包含端点。

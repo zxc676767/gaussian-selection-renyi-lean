@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.twincompare18_analytic	Run18TwinCompareResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.twincompare18_finite	Run18TwinCompareResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.twincompare18_range	Run18TwinCompareRange.lean	31	Classical.choice, Quot.sound, propext
+Selection.twincompare18_regular	Run18TwinCompareRange.lean	15	Classical.choice, Quot.sound, propext
+Selection.twincompare18_result	Run18TwinCompareResult.lean	34	Classical.choice, Quot.sound, propext
+Selection.twincompare18_right	Run18TwinCompareRange.lean	20	Classical.choice, Quot.sound, propext

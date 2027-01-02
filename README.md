@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Analytic comparison across the uniform point
+
+[The entire signed profile](Run18TwinCompareRange.lean) stays inside the domain of a larger right branch. [The compact zero-set theorem](Run18TwinCompareResult.lean) requires a nonzero value of the difference, which remains an explicit hypothesis in this step.
+
+[6 theorems](TwinCompare18.tsv) · [audit](TwinCompare18Audit.lean). Run `lake build TwinCompare18` and `lake env lean TwinCompare18Audit.lean`.
+
 ## Separation near the lower endpoint
 
 [Secant control](Run18TwinTailSlope.lean) implies [eventual strict decrease of the difference](Run18TwinTailResult.lean) against any comparator analytic at log k. The difference is eventually nonzero. The endpoint itself need not belong to the open binary branch.
