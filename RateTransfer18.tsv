@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.ratetransfer18_down	Run18RateTransferDown.lean	20	Classical.choice, Quot.sound, propext
+Selection.ratetransfer18_eq	Run18RateTransferUp.lean	31	Classical.choice, Quot.sound, propext
+Selection.ratetransfer18_result	Run18RateTransferResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratetransfer18_up	Run18RateTransferUp.lean	19	Classical.choice, Quot.sound, propext

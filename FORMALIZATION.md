@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 最优支撑数集合在维数之间的传递
+
+对任意阶数 $\alpha>1$ 和两维数下都可行的熵值，增加标签个数后有以下[二择一定理](Run18RateTransferResult.lean)。
+
+* 最小值不变时，小维数的最优支撑数集合恰为大维数集合中不超过原维数的部分。
+* 最小值严格下降时，每个新最小分布的支撑数都严格超过原维数。
+
+若已知一个大维数的最优支撑数不超过原维数，[降维结论](Run18RateTransferDown.lean)无需预先假设原维数下的可行性。
+
+[4 条定理](RateTransfer18.tsv) · [公理审计](RateTransfer18Audit.lean)。运行 `lake build RateTransfer18` 和 `lake env lean RateTransfer18Audit.lean`。
+
 ## 极大值形状转换点具有相同首项位移
 
 固定 $N=c+2\ge4$。令 $m$ 为极限极大值转换质量，$s$ 为真实极大值形状转换熵。[位移定理](Run18RatePeakResult.lean)给出

@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Transfer of all minimizing support sizes between dimensions
+
+For any order $\alpha>1$ and an entropy feasible in both dimensions, increasing the number of labels gives the following [dichotomy](Run18RateTransferResult.lean).
+
+* If the minimum is unchanged, the smaller set of winning support sizes is exactly the intersection of the larger set with the sizes that fit.
+* If the minimum decreases strictly, every new optimizer uses more labels than the entire smaller dimension.
+
+The [downward implication](Run18RateTransferDown.lean) also applies without an initial feasibility check in the smaller dimension.
+
+[4 theorems](RateTransfer18.tsv) · [audit](RateTransfer18Audit.lean). Run `lake build RateTransfer18` and `lake env lean RateTransfer18Audit.lean`.
+
 ## The same first displacement at the maximizing shape transition
 
 Fix $N=c+2\ge4$. Let $m$ be the limiting upper threshold and $s$ the genuine change of maximizing shape. The [displacement theorem](Run18RatePeakResult.lean) gives
