@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 有限乘积与幂的二阶导数控制
+
+[有限幂和乘积](Run18ScaleJetResult.lean)保持一阶与二阶导数的六次幂衰减界，允许三个重数中有零。[两因子乘积](Run18ScaleJetMul.lean)使用显式常数 A+B+2AB。
+
+[9 条定理](ScaleJet18.tsv) · [公理审计](ScaleJet18Audit.lean)。运行 `lake build ScaleJet18` 和 `lake env lean ScaleJet18Audit.lean`。
+
 ## 高斯径向导数的可积上界
 
 [六次幂估计](Run18ScaleEnvelopeResult.lean)说明对任意非零平移速度 a，d⁶(1+|t+ad|)φ(t+ad) 由 M(a)(1+t⁶) 控制，后者对标准高斯分布可积。证明使用八次幂的密度估计，常数未作最优化。

@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.scalejet18_add	Run18ScaleJetBounds.lean	15	Classical.choice, Quot.sound, propext
+Selection.scalejet18_const	Run18ScaleJetBase.lean	24	Classical.choice, Quot.sound, propext
+Selection.scalejet18_cross	Run18ScaleJetBounds.lean	25	Classical.choice, Quot.sound, propext
+Selection.scalejet18_factor	Run18ScaleJetBounds.lean	20	Classical.choice, Quot.sound, propext
+Selection.scalejet18_first	Run18ScaleJetFirst.lean	13	Classical.choice, Quot.sound, propext
+Selection.scalejet18_mul	Run18ScaleJetMul.lean	14	Classical.choice, Quot.sound, propext
+Selection.scalejet18_pow	Run18ScaleJetResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.scalejet18_result	Run18ScaleJetResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.scalejet18_second	Run18ScaleJetFirst.lean	19	Classical.choice, Quot.sound, propext

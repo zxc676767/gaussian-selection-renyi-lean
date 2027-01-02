@@ -2055,3 +2055,10 @@ name = "ScaleEnvelope18"
 roots = [
   "Run18ScaleEnvelopeDensity", "Run18ScaleEnvelopePoly", "Run18ScaleEnvelopeShift", "Run18ScaleEnvelopeResult", "ScaleEnvelope18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleJet18"
+roots = [
+  "Run18ScaleJetBase", "Run18ScaleJetFirst", "Run18ScaleJetBounds", "Run18ScaleJetMul", "Run18ScaleJetResult",
+  "ScaleJet18Audit"
+]
