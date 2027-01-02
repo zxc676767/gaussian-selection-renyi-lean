@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Three maximizing levels from a relative error bound
+
+For $n\ge3$, $\alpha>1$ and $0<h<\log 2$, let $K,U$ be the two log-odds bounds below and set
+
+$$E=n\log(\sqrt{2\pi}(1+2\sqrt K))/K.$$
+
+For $K\ge10$, [the squared price gap](Run18RegimeGap.lean) between the two largest masses is at least $4(1-E)$ times their log ratio. The loss estimate uses the actual log ratio and is [uniform above the lower endpoint](Run18RegimeScale.lean). Consequently, when $G((\alpha-1)U)<2(1-E)$ with $G(t)=(e^t-1)/t$, [every maximizing law](Run18RegimeMax.lean) has three distinct positive masses with multiplicities $(1,1,n-2)$. This identifies the multiplicities without asserting uniqueness of the maximizing orbit.
+
+[12 declarations](Regime18.tsv) · [audit](Regime18Audit.lean). Run `lake build Regime18` and `lake env lean Regime18Audit.lean`.
+
 ## The cost of increasing support at fixed entropy
 
 Take $\alpha>1$. Consider two laws of equal Rényi entropy, each with one larger mass and respectively $m$ and $l>m\ge1$ equal smaller masses. Write $r,u$ for their total tail masses and $w$ for the log ratio of the head to a single tail mass in the second law. Put $C=\alpha(\exp((\alpha-1)w)-1)/(\alpha-1)$. A [finite entropy comparison](Run18ExchangeRateLaw.lean) gives

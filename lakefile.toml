@@ -836,3 +836,10 @@ roots = [
   "Run18ExchangeRateLog", "Run18ExchangeRateMass", "Run18ExchangeRateConvex", "Run18ExchangeRateRate", "Run18ExchangeRateLaw",
   "Run18ExchangeRateBarrier", "Run18ExchangeRateValues", "Run18ExchangeRateResult", "ExchangeRate18Audit"
 ]
+
+[[lean_lib]]
+name = "Regime18"
+roots = [
+  "Run18RegimeBase", "Run18RegimeScale", "Run18RegimeLoss", "Run18RegimeGap", "Run18RegimeSign",
+  "Run18RegimeSplit", "Run18RegimeMax", "Regime18Audit"
+]

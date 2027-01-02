@@ -1,0 +1,13 @@
+declaration	module	line	axioms
+Selection.PriceSolution.regime18_gap	Run18RegimeGap.lean	14	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.regime18_lower	Run18RegimeGap.lean	20	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.regime18_sign	Run18RegimeSign.lean	16	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.regime18_split	Run18RegimeSplit.lean	15	Classical.choice, Quot.sound, propext
+Selection.regime18_base	Run18RegimeBase.lean	16	Classical.choice, Quot.sound, propext
+Selection.regime18_level	Run18RegimeBase.lean	26	Classical.choice, Quot.sound, propext
+Selection.regime18_loss	Run18RegimeLoss.lean	13	Classical.choice, Quot.sound, propext
+Selection.regime18_max	Run18RegimeMax.lean	15	Classical.choice, Quot.sound, propext
+Selection.regime18_ratio	Run18RegimeLoss.lean	30	Classical.choice, Quot.sound, propext
+Selection.regime18_scale	Run18RegimeScale.lean	25	Classical.choice, Quot.sound, propext
+Selection.regime18_small	Run18RegimeBase.lean	36	Classical.choice, Quot.sound, propext
+Selection.regime18_sqrt	Run18RegimeScale.lean	13	Classical.choice, Quot.sound, propext
