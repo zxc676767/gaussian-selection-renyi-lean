@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意有限维的驻点候选表
+
+[有限重数循环](Run18RootTableIndex.lean)对每个允许的三值模式使用最早完整角度列表，生成且仅生成所有允许索引。索引对应的[有限分布表](Run18RootTableResult.lean)与原排序候选集相等，适用于任意 $\alpha>1$ 的极大值和极小值问题。
+
+[5 条定理](RootTable18.tsv) · [公理审计](RootTable18Audit.lean)。运行 `lake build RootTable18` 和 `lake env lean RootTable18Audit.lean`。
+
 ## 每个允许三值模式的最早完整层数
 
 相邻两层精确计数相等时停止。[首次相等时的前一层是最早完整层](Run18RootListTriple.lean)，不超过实际驻点根数。[有限行判据](Run18RootListResult.lean)与原候选索引条件等价，包含均匀分布、二值分布和无根行。判据需要精确比较与积分。

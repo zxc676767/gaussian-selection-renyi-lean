@@ -1781,3 +1781,9 @@ name = "RootList18"
 roots = [
   "Run18RootListResidual", "Run18RootListTriple", "Run18RootListResult", "RootList18Audit"
 ]
+
+[[lean_lib]]
+name = "RootTable18"
+roots = [
+  "Run18RootTableRow", "Run18RootTableIndex", "Run18RootTableResult", "RootTable18Audit"
+]

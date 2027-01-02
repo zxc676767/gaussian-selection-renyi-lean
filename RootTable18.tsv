@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.roottable18_finite	Run18RootTableIndex.lean	30	Classical.choice, Quot.sound, propext
+Selection.roottable18_index	Run18RootTableIndex.lean	19	Classical.choice, Quot.sound, propext
+Selection.roottable18_laws	Run18RootTableResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.roottable18_result	Run18RootTableResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.roottable18_row	Run18RootTableRow.lean	19	Classical.choice, Quot.sound, propext
