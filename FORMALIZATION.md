@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 转折点处的等尾最优解
+
+当 $c\ge1$ 且 $S$ 满足 `PeakCut18Shape` 时，[此熵处每个全支撑等尾分布都达到极大值](Run18PeakBoundaryResult.lean)。[左极限证明](Run18PeakBoundaryLeft.lean)将任意给定的三值竞争者保持形状参数不变，沿较低熵处的真实可行分布逼近。在极限处，它的宽度仍不超过等尾分布。
+
+对 $N=c+2\ge4$ 和充分接近一的阶数，转折点定理已给出所需的 $S$。
+
+[6 条定理](PeakBoundary18.tsv) · [公理审计](PeakBoundary18Audit.lean)。运行 `lake build PeakBoundary18` 和 `lake env lean PeakBoundary18Audit.lean`。
+
 ## 极大值形状的唯一转折点
 
 固定 $N=c+2\ge4$，令 $u=\alpha-1$ 从右侧趋于零。将 $(0,\log 2]$ 中等尾分布达到极大值的熵的[上确界](Run18PeakCutEnds.lean)记作 $S$。[转折点定理](Run18PeakCutResult.lean)证明对充分小的 $u>0$，$S$ 是具有以下性质的唯一内点。

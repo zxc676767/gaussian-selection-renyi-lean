@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Equal-tail winners at the threshold
+
+For any $S$ satisfying `PeakCut18Shape` and $c\ge1$, [every equal-tail law on this fiber wins](Run18PeakBoundaryResult.lean). The [left limit](Run18PeakBoundaryLeft.lean) uses an actual feasible split competitor at each lower entropy, continuing any specified split shape with its shape parameter fixed. Its width cannot exceed that of the equal-tail law in the limit.
+
+The threshold theorem supplies the required $S$ for $N=c+2\ge4$ and orders sufficiently close to one.
+
+[6 theorems](PeakBoundary18.tsv) · [audit](PeakBoundary18Audit.lean). Run `lake build PeakBoundary18` and `lake env lean PeakBoundary18Audit.lean`.
+
 ## A unique threshold for the maximizing shape
 
 Fix $N=c+2\ge4$ and let $u=\alpha-1$ tend to zero from above. Define $S$ as the [supremum](Run18PeakCutEnds.lean) of entropies in $(0,\log 2]$ admitting an equal-tail winner. The [threshold theorem](Run18PeakCutResult.lean) proves that for all sufficiently small $u>0$, $S$ is the unique interior point with the following properties.

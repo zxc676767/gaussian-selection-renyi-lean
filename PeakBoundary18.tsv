@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.peakbd18_all	Run18PeakBoundaryResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.peakbd18_curve	Run18PeakBoundaryProfile.lean	28	Classical.choice, Quot.sound, propext
+Selection.peakbd18_left	Run18PeakBoundaryLeft.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakbd18_param	Run18PeakBoundaryProfile.lean	21	Classical.choice, Quot.sound, propext
+Selection.peakbd18_result	Run18PeakBoundaryResult.lean	35	Classical.choice, Quot.sound, propext
+Selection.peakbd18_split	Run18PeakBoundaryProfile.lean	40	Classical.choice, Quot.sound, propext
