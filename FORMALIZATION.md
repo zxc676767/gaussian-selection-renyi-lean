@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 不限制环境维数的宽度首项上界
+
+若 $u\downarrow0$ 时 $M(u,h)\to m>0$，则最小宽度除以 $\rho(u)\sqrt{K(u)}$ 后，在全部有限维中都有[同一个趋于 $2m$ 的上界](Run18WideUpperResult.lean)。该单侧估计来自二点竞争分布。
+
+[3 条定理](WideUpper18.tsv) · [公理审计](WideUpper18Audit.lean)。运行 `lake build WideUpper18` 和 `lake env lean WideUpper18Audit.lean`。
+
 ## 大支撑比较中的严格标量不等式
 
 令 $L=1-e^{-\zeta}$，其中 $\zeta>1$ 且 $e^\zeta=1+2\zeta$。在 $0.7\le w<1.1$ 上取 $A(w)=1-e^{-\zeta(1+w^2)}$，端点另取 $A(1.1)=1$。已用[纯解析证明](Run18WideScalarResult.lean)验证

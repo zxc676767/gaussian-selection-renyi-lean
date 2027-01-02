@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.wideupper18_bound	Run18WideUpperBase.lean	22	Classical.choice, Quot.sound, propext
+Selection.wideupper18_limit	Run18WideUpperResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.wideupper18_result	Run18WideUpperResult.lean	35	Classical.choice, Quot.sound, propext

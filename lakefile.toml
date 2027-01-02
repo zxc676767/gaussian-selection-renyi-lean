@@ -1616,3 +1616,9 @@ name = "WideScalar18"
 roots = [
   "Run18WideScalarRoot", "Run18WideScalarHalf", "Run18WideScalarLine", "Run18WideScalarResult", "WideScalar18Audit"
 ]
+
+[[lean_lib]]
+name = "WideUpper18"
+roots = [
+  "Run18WideUpperBase", "Run18WideUpperResult", "WideUpper18Audit"
+]
