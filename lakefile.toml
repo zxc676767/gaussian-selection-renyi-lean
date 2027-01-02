@@ -1830,3 +1830,9 @@ name = "RootNext18"
 roots = [
   "Run18RootNextHit", "Run18RootNextEnd", "Run18RootNextWeight", "Run18RootNextResult", "RootNext18Audit"
 ]
+
+[[lean_lib]]
+name = "RootTrace18"
+roots = [
+  "Run18RootTraceSum", "Run18RootTraceResult", "RootTrace18Audit"
+]

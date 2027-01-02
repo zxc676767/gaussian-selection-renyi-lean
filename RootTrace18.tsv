@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.roottrace18_result	Run18RootTraceResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.roottrace18_sum	Run18RootTraceSum.lean	16	Classical.choice, Quot.sound, propext
+Selection.roottrace18_test	Run18RootTraceResult.lean	27	Classical.choice, Quot.sound, propext

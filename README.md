@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A zero trace for arbitrary real weights
+
+For continuous $F$ on $(0,1)$ with finitely many zeros, weight each component by the value of $g$ at its right endpoint. The [integral with its final endpoint term removed](Run18RootTraceResult.lean) is exactly the sum of $g$ over distinct zeros. It is integrable for any real-valued $g$. Taking an indicator counts every zero satisfying the specified predicate.
+
+[3 theorems](RootTrace18.tsv) · [audit](RootTrace18Audit.lean). Run `lake build RootTrace18` and `lake env lean RootTrace18Audit.lean`.
+
 ## Weights at successive zeros
 
 A [length test](Run18RootNextHit.lean) recovers the first zero to the right, with $1$ as the terminal value. Weighting the reciprocal interval length by this value passed through any function $g$ [extracts $g(c)$ at the least remaining zero $c$](Run18RootNextResult.lean). The final zero-free component contributes $g(1)$.

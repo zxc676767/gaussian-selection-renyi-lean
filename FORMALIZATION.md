@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意实权重的零点求和公式
+
+对在 $(0,1)$ 上连续且只有有限个零点的 $F$，用 $g$ 在每个分支右端点处的值加权。[扣除最右端点贡献后的积分](Run18RootTraceResult.lean)恰为 $g$ 在所有不同零点上的和。证明覆盖任意实值 $g$ 的被积函数可积性。取指示函数即可统计满足给定条件的零点数。
+
+[3 条定理](RootTrace18.tsv) · [公理审计](RootTrace18Audit.lean)。运行 `lake build RootTrace18` 和 `lake env lean RootTrace18Audit.lean`。
+
 ## 逐个零点的权重
 
 用[长度判据](Run18RootNextHit.lean)恢复右方第一个零点，若已无零点则返回 $1$。用任意函数 $g$ 在该位置的取值加权区间长度的倒数，便可[提取剩余最小零点 $c$ 处的 $g(c)$](Run18RootNextResult.lean)。最后的无根区间贡献 $g(1)$。
