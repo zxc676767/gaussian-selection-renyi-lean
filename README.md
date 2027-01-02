@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## All attainable tail mass limits for a varying alphabet
+
+Let $\beta\to0^+$ and $M\to m>0$ in the critical window. Designate a largest atom, let $x$ be the remaining mass and allow the remaining number of labels $N\ge1$ to vary. Put $A=\limsup N^{-\beta}$. Then [the set of limits of $x/\rho$](Run18TailSpectrumRange.lean) along the given filter, over families satisfying the exact entropy constraint eventually, is
+
+$$\left[\frac{m(1-e^{-\zeta})}{1-A e^{-\zeta}},\,m\right].$$
+
+The [construction](Run18TailSpectrumResult.lean) realizes every point, including the endpoints. It [raises the desired conditional power sum](Run18TailSpectrumClamp.lean) to $N^{-\beta}$ whenever necessary. This works even if the growth rate oscillates. Passing to a subsequence can change $A$. The interval [reduces to a singleton exactly when $A=1$](Run18TailSpectrumGrowth.lean). Uniform convergence over all feasible laws requires $N^{-\beta}\to1$. The interval describes feasibility. Transferring the Gaussian objective remains open in this part of the formalization.
+
+[18 declarations](TailSpectrum18.tsv) · [audit](TailSpectrum18Audit.lean). Run `lake build TailSpectrum18` and `lake env lean TailSpectrum18Audit.lean`.
+
 ## Exactly when the mass is preserved uniformly
 
 Let $N\ge1$ count the labels remaining after a largest atom is deleted, and let $x$ be their combined mass. In the critical window $\beta\to0^+$ and $M\to m>0$, [three statements are equivalent](Run18TailCriterionTest.lean).

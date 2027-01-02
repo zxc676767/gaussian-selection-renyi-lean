@@ -1,0 +1,27 @@
+import Run18TailSpectrumInterval
+import Run18TailSpectrumClamp
+import Run18TailSpectrumFit
+import Run18TailSpectrumPositive
+import Run18TailSpectrumEndpoint
+import Run18TailSpectrumResult
+import Run18TailSpectrumRange
+import Run18TailSpectrumGrowth
+
+#print axioms Selection.tailspectrum18_bound
+#print axioms Selection.tailspectrum18_bounds
+#print axioms Selection.tailspectrum18_choose
+#print axioms Selection.tailspectrum18_continuous
+#print axioms Selection.tailspectrum18_exponential
+#print axioms Selection.tailspectrum18_fast
+#print axioms Selection.tailspectrum18_fit
+#print axioms Selection.tailspectrum18_iff
+#print axioms Selection.tailspectrum18_image
+#print axioms Selection.tailspectrum18_min
+#print axioms Selection.tailspectrum18_positive
+#print axioms Selection.tailspectrum18_range
+#print axioms Selection.tailspectrum18_realize
+#print axioms Selection.tailspectrum18_resolve
+#print axioms Selection.tailspectrum18_rough
+#print axioms Selection.tailspectrum18_single
+#print axioms Selection.tailspectrum18_spec
+#print axioms Selection.tailspectrum18_sufficient

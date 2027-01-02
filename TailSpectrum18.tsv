@@ -1,0 +1,19 @@
+declaration	module	line	axioms
+Selection.tailspectrum18_bound	Run18TailSpectrumInterval.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_bounds	Run18TailSpectrumEndpoint.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_choose	Run18TailSpectrumClamp.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_continuous	Run18TailSpectrumRange.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_exponential	Run18TailSpectrumGrowth.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_fast	Run18TailSpectrumGrowth.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_fit	Run18TailSpectrumFit.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_iff	Run18TailSpectrumResult.lean	30	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_image	Run18TailSpectrumRange.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_min	Run18TailSpectrumInterval.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_positive	Run18TailSpectrumPositive.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_range	Run18TailSpectrumRange.lean	42	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_realize	Run18TailSpectrumInterval.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_resolve	Run18TailSpectrumEndpoint.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_rough	Run18TailSpectrumPositive.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_single	Run18TailSpectrumGrowth.lean	30	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_spec	Run18TailSpectrumClamp.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailspectrum18_sufficient	Run18TailSpectrumResult.lean	19	Classical.choice, Quot.sound, propext

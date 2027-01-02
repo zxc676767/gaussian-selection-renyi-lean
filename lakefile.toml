@@ -932,3 +932,10 @@ roots = [
   "Run18TailCriterionFlat", "Run18TailCriterionUniform", "Run18TailCriterionTest", "Run18TailCriterionExponent", "Run18TailCriterionOrder",
   "Run18TailCriterionResult", "TailCriterion18Audit"
 ]
+
+[[lean_lib]]
+name = "TailSpectrum18"
+roots = [
+  "Run18TailSpectrumInterval", "Run18TailSpectrumClamp", "Run18TailSpectrumFit", "Run18TailSpectrumPositive", "Run18TailSpectrumEndpoint",
+  "Run18TailSpectrumResult", "Run18TailSpectrumRange", "Run18TailSpectrumGrowth", "TailSpectrum18Audit"
+]

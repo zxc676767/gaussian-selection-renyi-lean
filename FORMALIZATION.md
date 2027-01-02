@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 维数增长时可行尾质量的完整极限区间
+
+在 $\beta\to0^+$、$M\to m>0$ 的临界窗口内，指定一个最大坐标，其余 $N\ge1$ 个坐标合计质量为 $x$。令 $A=\limsup N^{-\beta}$。对最终精确满足熵约束的分布族，沿给定滤子收敛的 $x/\rho$ 的[所有可能极限](Run18TailSpectrumRange.lean)恰好构成
+
+$$\left[\frac{m(1-e^{-\zeta})}{1-A e^{-\zeta}},\,m\right].$$
+
+[构造证明](Run18TailSpectrumResult.lean)实现了区间内每个点，含两个端点。若目标条件幂和低于 $N^{-\beta}$，就[把它提高到这个下界](Run18TailSpectrumClamp.lean)。增长率允许振荡，改取子列后须重新计算 $A$。区间[退化为单点当且仅当 $A=1$](Run18TailSpectrumGrowth.lean)。对所有可行分布一致收敛要求 $N^{-\beta}\to1$。这里已证明可行性，高斯目标的极限过渡仍待核验。
+
+[18 条声明](TailSpectrum18.tsv) · [公理审计](TailSpectrum18Audit.lean)。运行 `lake build TailSpectrum18` 和 `lake env lean TailSpectrum18Audit.lean`。
+
 ## 统一保持临界质量的充要条件
 
 删去任一最大坐标，余下 $N\ge1$ 个坐标，合计质量为 $x$。在 $\beta\to0^+$、$M\to m>0$ 的临界窗口内，[下列三条等价](Run18TailCriterionTest.lean)。
