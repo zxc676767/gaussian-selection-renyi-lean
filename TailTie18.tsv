@@ -1,0 +1,17 @@
+declaration	module	line	axioms
+Selection.tailtie18_bracket	Run18TailTieBracket.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailtie18_cell	Run18TailTieCells.lean	30	Classical.choice, Quot.sound, propext
+Selection.tailtie18_close	Run18TailTieBracket.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailtie18_count	Run18TailTieCount.lean	42	Classical.choice, Quot.sound, propext
+Selection.tailtie18_disjoint	Run18TailTieAll.lean	46	Classical.choice, Quot.sound, propext
+Selection.tailtie18_fill	Run18TailTieAll.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailtie18_inside	Run18TailTieWindow.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailtie18_lt	Run18TailTieCells.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailtie18_mid	Run18TailTieWindow.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailtie18_order	Run18TailTieWindow.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailtie18_result	Run18TailTieResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailtie18_size	Run18TailTieCount.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailtie18_union	Run18TailTieAll.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailtie18_witness	Run18TailTieWitness.lean	26	Classical.choice, Quot.sound, propext
+Selection.tailtie18_witnesses	Run18TailTieWitness.lean	37	Classical.choice, Quot.sound, propext
+Selection.tailtie18_zero	Run18TailTieCells.lean	21	Classical.choice, Quot.sound, propext

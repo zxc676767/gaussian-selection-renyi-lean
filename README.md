@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Simultaneous ties of all adjacent minimizing supports
+
+Fix the ambient dimension $N\ge3$. For **every** tolerance $\varepsilon>0$ there is a common $\delta>0$ such that, for every $0<\beta<\delta$, one can choose $N-2$ [strictly increasing entropies](Run18TailTieResult.lean) in $(0,\log 2)$. At the $r$-th of them the current $M$ is within $\varepsilon$ of $e\sqrt{r(r+1)}$. There are exactly two minimizing orbits, with a single leader and $r$ or $r+1$ equal positive followers. Their [disjoint union](Run18TailTieAll.lean) contains [exactly](Run18TailTieCount.lean) $N\binom{N}{r+1}$ labelled distributions.
+
+[Disjoint windows](Run18TailTieWindow.lean) and strict monotonicity of $M$ in entropy separate the selected ties. This proves at least $N-2$ distinct ties. It does not yet prove the upper bound on their number, the displacement rate in Corollary 30, or a statement about the maximizing transition.
+
+[16 theorems](TailTie18.tsv) · [audit](TailTie18Audit.lean). Run `lake build TailTie18` and `lake env lean TailTie18Audit.lean`.
+
 ## A genuine tie between two successive minimizing supports
 
 For order $a>1$ the [one-leader profile](Run18TailBranchProfile.lean) for a fixed positive follower count is continuous in entropy on $(0,\log 2)$. It gives the [original width](Run18TailBranchFeasible.lean) after any placement of its masses, including zero padding. If only two counts can minimize, [comparing these two widths](Run18TailBranchPair.lean) gives a necessary and sufficient test, including equality.

@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 全部相邻最小值支撑同时出现并列
+
+固定原维数 $N\ge3$。对任意 $\varepsilon>0$，存在共同的 $\delta>0$，使每个 $0<\beta<\delta$ 都能在 $(0,\log 2)$ 内选出 $N-2$ 个[严格递增的熵值](Run18TailTieResult.lean)。在第 $r$ 个熵值处，当前 $M$ 与 $e\sqrt{r(r+1)}$ 之差的绝对值小于 $\varepsilon$。此时恰有两个最小值置换轨道，都有一个最大坐标，较小正坐标数分别为 $r$ 和 $r+1$。两者的[不交并](Run18TailTieAll.lean)共含[恰好](Run18TailTieCount.lean) $N\binom{N}{r+1}$ 个带标签的分布。
+
+[互不重叠的窗口](Run18TailTieWindow.lean)与 $M$ 对熵的严格单调性保证选出的并列点彼此不同。因此不同并列点至少有 $N-2$ 个。推论 30 中的个数上界、位移速率及最大值转变尚待证明。
+
+[16 条定理](TailTie18.tsv) · [公理审计](TailTie18Audit.lean)。运行 `lake build TailTie18` 和 `lake env lean TailTie18Audit.lean`。
+
 ## 相邻最小值支撑的实际并列
 
 对任意阶数 $a>1$，固定一个最大坐标和较小正坐标数后，[宽度曲线](Run18TailBranchProfile.lean)在熵区间 $(0,\log 2)$ 上连续。补零和置换后仍得到[原高斯宽度](Run18TailBranchFeasible.lean)。若最小值只可能出现在两个候选支撑上，[比较这两条曲线](Run18TailBranchPair.lean)就是充要判据，包含并列情形。

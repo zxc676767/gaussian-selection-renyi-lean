@@ -1075,3 +1075,10 @@ roots = [
   "Run18TailBranchProfile", "Run18TailBranchFeasible", "Run18TailBranchScore", "Run18TailBranchPair", "Run18TailBranchCross",
   "Run18TailBranchAt", "Run18TailBranchInterval", "Run18TailBranchResult", "TailBranch18Audit"
 ]
+
+[[lean_lib]]
+name = "TailTie18"
+roots = [
+  "Run18TailTieCells", "Run18TailTieBracket", "Run18TailTieAll", "Run18TailTieCount", "Run18TailTieWindow",
+  "Run18TailTieWitness", "Run18TailTieResult", "TailTie18Audit"
+]
