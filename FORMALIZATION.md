@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意正熵下界以上的有限性
+
+[二点比较](Run18TwinAnchorBinary.lean)处理二标签端点，[反射和尾部分离](Run18TwinAnchorTail.lean)为所有情况提供非恒等的证明。[与更大支撑右分支相等的熵值](Run18TwinAnchorResult.lean)在任意正熵下界以上只有有限多个。
+
+[7 条定理](TwinAnchor18.tsv) · [公理审计](TwinAnchor18Audit.lean)。运行 `lake build TwinAnchor18` 和 `lake env lean TwinAnchor18Audit.lean`。
+
 ## 穿过均匀点的解析比较
 
 [整条带符号偏移曲线](Run18TwinCompareRange.lean)的熵落在较大支撑右分支的开区间中。[紧区间零点有限性](Run18TwinCompareResult.lean)在这一步仍以差函数至少有一个非零值为前提。

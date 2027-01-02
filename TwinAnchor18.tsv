@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.twinanchor18_binary	Run18TwinAnchorBinary.lean	32	Classical.choice, Quot.sound, propext
+Selection.twinanchor18_finite	Run18TwinAnchorResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.twinanchor18_result	Run18TwinAnchorResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.twinanchor18_right	Run18TwinAnchorTail.lean	19	Classical.choice, Quot.sound, propext
+Selection.twinanchor18_small	Run18TwinAnchorBinary.lean	14	Classical.choice, Quot.sound, propext
+Selection.twinanchor18_tail	Run18TwinAnchorTail.lean	33	Classical.choice, Quot.sound, propext
+Selection.twinanchor18_zero	Run18TwinAnchorTail.lean	15	Classical.choice, Quot.sound, propext

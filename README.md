@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Unconditional finiteness above any positive entropy floor
+
+[The binary comparison](Run18TwinAnchorBinary.lean) handles the two-label endpoint. [Reflection and separation](Run18TwinAnchorTail.lean) supply the nonidentity witness in every case. [The resulting set of entropy levels](Run18TwinAnchorResult.lean) is finite for every positive floor and every larger right branch.
+
+[7 theorems](TwinAnchor18.tsv) · [audit](TwinAnchor18Audit.lean). Run `lake build TwinAnchor18` and `lake env lean TwinAnchor18Audit.lean`.
+
 ## Analytic comparison across the uniform point
 
 [The entire signed profile](Run18TwinCompareRange.lean) stays inside the domain of a larger right branch. [The compact zero-set theorem](Run18TwinCompareResult.lean) requires a nonzero value of the difference, which remains an explicit hypothesis in this step.

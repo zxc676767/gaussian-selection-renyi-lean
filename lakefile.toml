@@ -2254,3 +2254,9 @@ name = "TwinCompare18"
 roots = [
   "Run18TwinCompareRange", "Run18TwinCompareResult", "TwinCompare18Audit"
 ]
+
+[[lean_lib]]
+name = "TwinAnchor18"
+roots = [
+  "Run18TwinAnchorBinary", "Run18TwinAnchorTail", "Run18TwinAnchorResult", "TwinAnchor18Audit"
+]
