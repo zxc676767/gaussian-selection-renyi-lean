@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Corollary 181 and Theorem 176 · complete endpoint comparisons
+
+[Corollary 181](Run18MassPhaseResult.lean) gives all sorted minimizers and their sizes at every interior entropy and every order above one. [The finite list](Run18MassListRows.lean) uses one right mass at each feasible size and the left mass at the first size. [The test](Run18MassBridgeChoice.lean) keeps all ties and the set of sorted laws removes duplicates. The weighted jump starts at size two. [Theorem 176](Run18MassFloorResult.lean) also follows from the rule with any starting dimension up to the ambient one. The smaller problem contributes its minimum and every tied size. Above its entropy anchor the sum starts at the next size. Both results use exact real integrals and comparisons.
+
+[40 theorems](Mass18.tsv) · [audit](Mass18Audit.lean). Run `lake build Mass18` and `lake env lean Mass18Audit.lean`.
+
 ## The two mass integrals at the prescribed entropy
 
 [Left and right superlevel lengths](Run18MassCutLength.lean) recover the two Gaussian masses at their entropy, including [the common uniform value](Run18MassCutResult.lean). [The power sum](Run18MassCutPower.lean) is also expanded for order 1+b.

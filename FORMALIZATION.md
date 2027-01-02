@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 推论 181 与定理 176 · 完整端点分类及分组判据
+
+[推论 181](Run18MassPhaseResult.lean)给出每个 α > 1 和内部熵值处的全部有序极小分布及其支撑数。[候选表](Run18MassListRows.lean)在各可行支撑数取右质量，在首个可行支撑数另取左质量。[判据](Run18MassBridgeChoice.lean)保留全部并列，按有序向量的集合去重。从支撑数 2 开始加权求和得到有符号跳变。[定理 176](Run18MassFloorResult.lean)的初始维数可推广到不超过环境维数的任意正整数。小维问题只需提供最小值和所有并列支撑数，熵超过该维数的对数时从下一支撑数开始求和。两项结果均使用精确实数积分和比较。
+
+[40 条定理](Mass18.tsv) · [公理审计](Mass18Audit.lean)。运行 `lake build Mass18` 和 `lake env lean Mass18Audit.lean`。
+
 ## 给定熵下两个端点质量的长度公式
 
 [左右超水平集长度](Run18MassCutLength.lean)分别恢复两支的质量，覆盖[均匀点处两支相合](Run18MassCutResult.lean)的情形。[幂和](Run18MassCutPower.lean)另按阶数 1+b 展开。

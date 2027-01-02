@@ -2359,3 +2359,13 @@ name = "MassCut18"
 roots = [
   "Run18MassCutPower", "Run18MassCutLength", "Run18MassCutRoot", "Run18MassCutResult", "MassCut18Audit"
 ]
+
+[[lean_lib]]
+name = "Mass18"
+roots = [
+  "Run18MassListRows", "Run18MassListBlock", "Run18MassListUniform", "Run18MassListRight", "Run18MassListLeft",
+  "Run18MassListResult", "Run18MassBridgeOrder", "Run18MassBridgeBack", "Run18MassBridgeFeasible", "Run18MassBridgeChoice",
+  "Run18MassBridgeResult", "Run18MassPhaseTies", "Run18MassPhaseRead", "Run18MassPhaseResult", "Run18MassBlockFull",
+  "Run18MassBlockSmall", "Run18MassBlockResult", "Run18MassFloorBound", "Run18MassFloorRows", "Run18MassFloorRead",
+  "Run18MassFloorSum", "Run18MassFloorResult", "Mass18Audit"
+]
