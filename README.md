@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The exact positive-part cost integral
+
+[The Gaussian formula](Run18MassCostResult.lean) is absolutely integrable for every finite signed offset. [Contact with a supporting price](Run18MassCostEnvelope.lean) gives the derivative. The positive-part integrand vanishes beyond the absolute offset. Both signs and the uniform point are included.
+
+[9 theorems](MassCost18.tsv) · [audit](MassCost18Audit.lean). Run `lake build MassCost18` and `lake env lean MassCost18Audit.lean`.
+
 ## Finitely many levels with inequivalent minimizers
 
 [The statement for distributions](Run18SameTieResult.lean) counts two minimizers only if no permutation relates them. It covers every fixed order above one and all nonempty dimensions. [The proof](Run18SameTieFinite.lean) treats differing support sizes and equal sizes separately.

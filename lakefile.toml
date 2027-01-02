@@ -2346,3 +2346,10 @@ name = "SameTie18"
 roots = [
   "Run18SameTieKeys", "Run18SameTieContact", "Run18SameTieFinite", "Run18SameTieResult", "SameTie18Audit"
 ]
+
+[[lean_lib]]
+name = "MassCost18"
+roots = [
+  "Run18MassCostKernel", "Run18MassCostEnvelope", "Run18MassCostArea", "Run18MassCostSigned", "Run18MassCostResult",
+  "MassCost18Audit"
+]

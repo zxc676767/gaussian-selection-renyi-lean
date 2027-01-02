@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.masscost18_area	Run18MassCostArea.lean	17	Classical.choice, Quot.sound, propext
+Selection.masscost18_deriv	Run18MassCostEnvelope.lean	27	Classical.choice, Quot.sound, propext
+Selection.masscost18_kernel	Run18MassCostKernel.lean	16	Classical.choice, Quot.sound, propext
+Selection.masscost18_origin	Run18MassCostKernel.lean	35	Classical.choice, Quot.sound, propext
+Selection.masscost18_regular	Run18MassCostKernel.lean	27	Classical.choice, Quot.sound, propext
+Selection.masscost18_result	Run18MassCostResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.masscost18_signed	Run18MassCostSigned.lean	14	Classical.choice, Quot.sound, propext
+Selection.masscost18_strict	Run18MassCostKernel.lean	31	Classical.choice, Quot.sound, propext
+Selection.masscost18_support	Run18MassCostEnvelope.lean	14	Classical.choice, Quot.sound, propext

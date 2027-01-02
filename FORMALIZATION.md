@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 高斯成本的正部积分公式
+
+[成本公式](Run18MassCostResult.lean)对所有有限实偏移量绝对可积。[支撑价格处的接触条件](Run18MassCostEnvelope.lean)给出导数。超过偏移量的绝对值后被积函数恒为零。公式覆盖正负两支及均匀点。
+
+[9 条定理](MassCost18.tsv) · [公理审计](MassCost18Audit.lean)。运行 `lake build MassCost18` 和 `lake env lean MassCost18Audit.lean`。
+
 ## 存在不等价极小分布的正熵值只有有限个
 
 [分布层面的结论](Run18SameTieResult.lean)对每个固定的 α > 1 和每个非空有限维成立，排除仅因坐标置换产生的重复。[证明](Run18SameTieFinite.lean)分别处理不同支撑数和同一支撑数的两种情况。
