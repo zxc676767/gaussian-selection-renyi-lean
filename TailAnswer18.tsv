@@ -1,0 +1,15 @@
+declaration	module	line	axioms
+Selection.tailans18_achieve	Run18TailAnswerLimit.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailans18_binary	Run18TailAnswerBinary.lean	40	Classical.choice, Quot.sound, propext
+Selection.tailans18_distinct	Run18TailAnswerStrict.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailans18_eq	Run18TailAnswerBase.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailans18_equivalent	Run18TailAnswerResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailans18_gap	Run18TailAnswerGap.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailans18_limit	Run18TailAnswerLimit.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailans18_max	Run18TailAnswerMaximum.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailans18_min	Run18TailAnswerMinimum.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailans18_pos	Run18TailAnswerCoefficient.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailans18_select	Run18TailAnswerBase.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailans18_separate	Run18TailAnswerResult.lean	41	Classical.choice, Quot.sound, propext
+Selection.tailans18_singleton	Run18TailAnswerBinary.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailans18_sub	Run18TailAnswerGap.lean	26	Classical.choice, Quot.sound, propext

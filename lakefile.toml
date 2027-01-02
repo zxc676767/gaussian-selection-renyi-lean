@@ -1040,3 +1040,10 @@ roots = [
   "Run18TailTransferCompact", "Run18TailTransferWinner", "Run18TailTransferScore", "Run18TailTransferTrap", "Run18TailTransferResult",
   "TailTransfer18Audit"
 ]
+
+[[lean_lib]]
+name = "TailAnswer18"
+roots = [
+  "Run18TailAnswerBase", "Run18TailAnswerLimit", "Run18TailAnswerMinimum", "Run18TailAnswerMaximum", "Run18TailAnswerBinary",
+  "Run18TailAnswerStrict", "Run18TailAnswerGap", "Run18TailAnswerCoefficient", "Run18TailAnswerResult", "TailAnswer18Audit"
+]

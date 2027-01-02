@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Leading term of the difference between the two widths
+
+Fix the ambient dimension $d+1$, and let $\beta\to 0^+$ with $M\to m>0$. The centered [minimum](Run18TailAnswerMinimum.lean) and [maximum](Run18TailAnswerMaximum.lean) tend to $c F_{\min}(m)$ and $c F_{\max}(m)$ respectively, with $c=(\zeta-1/2)/2$. Both formulas apply at ties. In [dimension two](Run18TailAnswerBinary.lean) the limits agree.
+
+For $d\ge2$ the [coefficient](Run18TailAnswerCoefficient.lean) $C_d(m)=c(F_{\max}(m)-F_{\min}(m))$ is strictly positive. The [ratio theorem](Run18TailAnswerResult.lean) gives the asymptotic equivalent $W_{\max}-W_{\min}\sim C_d(m)\rho/K^{3/2}$ for the original widths. It does not require a choice of maximizing or minimizing law or a rate of convergence for $M$.
+
+[14 theorems](TailAnswer18.tsv) · [audit](TailAnswer18Audit.lean). Run `lake build TailAnswer18` and `lake env lean TailAnswer18Audit.lean`.
+
 ## Transfer to the limiting optimizer sets
 
 Suppose $\beta\to0^+$ and $M\to m>0$ in a fixed finite dimension. Delete any largest probability and divide the others by $\rho$. For **either** extremum, every limit of the resulting tail vectors optimizes $F(y)=\sum_i f(y_i)$ on $\sum_i y_i=m$, $y_i\ge0$. The [explicit classifications](Run18TailTransferClass.lean) include the two adjacent support sizes at a lower transition and the equal or split profiles at an upper transition.

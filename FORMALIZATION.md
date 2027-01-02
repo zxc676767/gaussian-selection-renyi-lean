@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 最大宽度和最小宽度之差的首项
+
+固定原维数 $d+1$，取 $\beta\to0^+$ 且 $M\to m>0$。中心化后的[最小值](Run18TailAnswerMinimum.lean)和[最大值](Run18TailAnswerMaximum.lean)分别趋于 $cF_{\min}(m)$ 和 $cF_{\max}(m)$，其中 $c=(\zeta-1/2)/2$。两式都包含转变点。[原维数为二](Run18TailAnswerBinary.lean)时两个极限相同。
+
+当 $d\ge2$ 时，[显式系数](Run18TailAnswerCoefficient.lean) $C_d(m)=c(F_{\max}(m)-F_{\min}(m))$ 严格为正。[比值极限](Run18TailAnswerResult.lean)给出原宽度差的等价式 $W_{\max}-W_{\min}\sim C_d(m)\rho/K^{3/2}$，无需选定极值分布，也无需指定 $M$ 的收敛速度。
+
+[14 条定理](TailAnswer18.tsv) · [公理审计](TailAnswer18Audit.lean)。运行 `lake build TailAnswer18` 和 `lake env lean TailAnswer18Audit.lean`。
+
 ## 极值分布的极限分类
 
 固定任意有限维数，令 $\beta\to0^+$，$M\to m>0$。删去任意一个最大概率，其余坐标除以 $\rho$。无论求最大值还是最小值，所得尾向量的每个极限都在 $\sum_i y_i=m,\ y_i\ge0$ 上优化 $F(y)=\sum_i f(y_i)$。[显式分类](Run18TailTransferClass.lean)覆盖下转变点的相邻支撑和上转变点的等值、分裂形状。
