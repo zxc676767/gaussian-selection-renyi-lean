@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.tailpass18_compact	Run18TailTransferCompact.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailpass18_exact	Run18TailTransferExact.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailpass18_exists	Run18TailTransferWinner.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailpass18_graph	Run18TailTransferRecover.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailpass18_lift	Run18TailTransferRecover.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailpass18_max	Run18TailTransferClass.lean	34	Classical.choice, Quot.sound, propext
+Selection.tailpass18_min	Run18TailTransferClass.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailpass18_near	Run18TailTransferResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailpass18_open	Run18TailTransferTrap.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailpass18_opt	Run18TailTransferLimit.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailpass18_same	Run18TailTransferWinner.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailpass18_score	Run18TailTransferScore.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailpass18_unique	Run18TailTransferResult.lean	38	Classical.choice, Quot.sound, propext
+Selection.tailpass18_value	Run18TailTransferScore.lean	39	Classical.choice, Quot.sound, propext
+Selection.tailpass18_zero	Run18TailTransferBase.lean	26	Classical.choice, Quot.sound, propext

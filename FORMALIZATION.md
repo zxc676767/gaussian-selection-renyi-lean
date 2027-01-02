@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 极值分布的极限分类
+
+固定任意有限维数，令 $\beta\to0^+$，$M\to m>0$。删去任意一个最大概率，其余坐标除以 $\rho$。无论求最大值还是最小值，所得尾向量的每个极限都在 $\sum_i y_i=m,\ y_i\ge0$ 上优化 $F(y)=\sum_i f(y_i)$。[显式分类](Run18TailTransferClass.lean)覆盖下转变点的相邻支撑和上转变点的等值、分裂形状。
+
+[恢复定理](Run18TailTransferRecover.lean)在原熵约束上同时实现每个可行极限向量及其中心化目标值。[极限比较](Run18TailTransferLimit.lean)也适用于中心化目标误差趋零的近似极值，即原宽度误差为 $o(\rho/K^{3/2})$。[目标值收敛](Run18TailTransferScore.lean)无需选取子列，[尾向量到极限最优解集的最大范数距离](Run18TailTransferResult.lean)趋于零，允许出现并列。
+
+这验证了定理 29 的极限点断言。有限阶数的精确重数、唯一性和转变点位移仍需进一步证明。
+
+[15 条声明](TailTransfer18.tsv) · [公理审计](TailTransfer18Audit.lean)。运行 `lake build TailTransfer18` 和 `lake env lean TailTransfer18Audit.lean`。
+
 ## 精确熵约束下高斯宽度的一致逼近
 
 设 $W(p)$ 为高斯宽度，$H_{1+\beta}(p)=h$，$B=(1-e^{-\beta h})/\rho$，$c=(\zeta-1/2)/2$。当 $K>0$ 时，中心化目标

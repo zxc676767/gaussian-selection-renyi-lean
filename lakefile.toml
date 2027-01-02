@@ -1032,3 +1032,11 @@ roots = [
   "Run18TailWidthBase", "Run18TailWidthSum", "Run18TailWidthIdentity", "Run18TailWidthUniform", "Run18TailWidthFixed",
   "Run18TailWidthPath", "Run18TailWidthAverage", "Run18TailWidthCompare", "Run18TailWidthResult", "TailWidth18Audit"
 ]
+
+[[lean_lib]]
+name = "TailTransfer18"
+roots = [
+  "Run18TailTransferBase", "Run18TailTransferRecover", "Run18TailTransferLimit", "Run18TailTransferExact", "Run18TailTransferClass",
+  "Run18TailTransferCompact", "Run18TailTransferWinner", "Run18TailTransferScore", "Run18TailTransferTrap", "Run18TailTransferResult",
+  "TailTransfer18Audit"
+]

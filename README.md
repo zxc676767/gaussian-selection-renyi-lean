@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Transfer to the limiting optimizer sets
+
+Suppose $\beta\to0^+$ and $M\to m>0$ in a fixed finite dimension. Delete any largest probability and divide the others by $\rho$. For **either** extremum, every limit of the resulting tail vectors optimizes $F(y)=\sum_i f(y_i)$ on $\sum_i y_i=m$, $y_i\ge0$. The [explicit classifications](Run18TailTransferClass.lean) include the two adjacent support sizes at a lower transition and the equal or split profiles at an upper transition.
+
+The [recovery theorem](Run18TailTransferRecover.lean) realizes every feasible limiting vector together with its centered score on the exact entropy fibers. The [limit comparison](Run18TailTransferLimit.lean) also applies to approximate optimizers with vanishing additive error in centered units, equivalently width error $o(\rho/K^{3/2})$. Their [scores converge](Run18TailTransferScore.lean) without choosing a subsequence and the [tails approach the limiting optimizer set](Run18TailTransferResult.lean) in the maximum norm, including at ties.
+
+This verifies the limit-point assertion of Theorem 29. Exact finite-order multiplicities, uniqueness and transition shifts require additional estimates.
+
+[15 declarations](TailTransfer18.tsv) · [audit](TailTransfer18Audit.lean). Run `lake build TailTransfer18` and `lake env lean TailTransfer18Audit.lean`.
+
 ## Uniform approximation of the exact constrained width
 
 Let $W(p)$ be the Gaussian width, $H_{1+\beta}(p)=h$, $B=(1-e^{-\beta h})/\rho$, and $c=(\zeta-1/2)/2$. At positive $K$ the centered score
