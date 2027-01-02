@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A mass bound on the stationary angle at low entropy
+
+[The scalar inequality](Run18AngleBoundResult.lean) gives `u > min(α−1,1) M c` for three positive levels `a>b>c` and weights `K,L,M` with the stated normalization, stationarity and `h ≤ log(K+L)`. Here `M c` is the mass of the smallest group. The proof combines the largest atom bound with Bernoulli's inequality.
+
+[6 theorems](AngleBound18.tsv) · [audit](AngleBound18Audit.lean). Run `lake build AngleBound18` and `lake env lean AngleBound18Audit.lean`.
+
 ## All labelled optimizers using the signed radius
 
 [The equivalence](Run18ScaleWinsResult.lean) covers every finite `n ≥ 1`, every `α > 1`, the closed entropy interval, both objectives and all ties. Uniform entries are evaluated directly. The signed radius is used both in generating the angles and in recovering the laws and values. This is an exact real integral construction, with the nested phase count in the low-entropy branch.

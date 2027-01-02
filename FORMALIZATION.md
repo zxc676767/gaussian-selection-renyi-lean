@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 低熵时驻点角度的质量下界
+
+[标量不等式](Run18AngleBoundResult.lean)对满足归一化、驻点方程与 `h ≤ log(K+L)` 的三种正概率 `a>b>c` 及重数 `K,L,M` 证明 `u > min(α−1,1) M c`。其中 `M c` 是最小一组的总概率。证明结合最大概率下界与伯努利不等式。
+
+[6 条定理](AngleBound18.tsv) · [公理审计](AngleBound18Audit.lean)。运行 `lake build AngleBound18` 和 `lake env lean AngleBound18Audit.lean`。
+
 ## 符号积分恢复全部带标签极值解
 
 [双向等价定理](Run18ScaleWinsResult.lean)覆盖所有有限 `n ≥ 1`、`α > 1`、闭熵区间、两种极值和全部并列。均匀项直接计算，其他情形在生成角度、恢复概率与目标值时均使用符号积分。构造使用精确实数积分，低熵分支仍采用嵌套计数。

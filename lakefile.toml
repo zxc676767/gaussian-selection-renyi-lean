@@ -2158,3 +2158,9 @@ name = "ScaleWins18"
 roots = [
   "Run18ScaleWinsValue", "Run18ScaleWinsResult", "ScaleWins18Audit"
 ]
+
+[[lean_lib]]
+name = "AngleBound18"
+roots = [
+  "Run18AngleBoundRatio", "Run18AngleBoundMass", "Run18AngleBoundStationary", "Run18AngleBoundResult", "AngleBound18Audit"
+]

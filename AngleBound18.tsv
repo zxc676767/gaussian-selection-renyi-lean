@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.anglebound18_gap	Run18AngleBoundRatio.lean	24	Classical.choice, Quot.sound, propext
+Selection.anglebound18_max	Run18AngleBoundMass.lean	22	Classical.choice, Quot.sound, propext
+Selection.anglebound18_power	Run18AngleBoundRatio.lean	14	Classical.choice, Quot.sound, propext
+Selection.anglebound18_result	Run18AngleBoundResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.anglebound18_stationary	Run18AngleBoundStationary.lean	13	Classical.choice, Quot.sound, propext
+Selection.anglebound18_term	Run18AngleBoundMass.lean	14	Classical.choice, Quot.sound, propext
