@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 可测的单侧判据
+
+[某一支撑数未获胜的熵集合是 Borel 可测的](Run18TwinMeasureBasic.lean)。[两层指示函数积分](Run18TwinMeasureResult.lean)恢复所有在足够小的正距离内保持不变的判断。
+
+[5 条定理](TwinMeasure18.tsv) · [公理审计](TwinMeasure18Audit.lean)。运行 `lake build TwinMeasure18` 和 `lake env lean TwinMeasure18Audit.lean`。
+
 ## 每个内部熵点的左右相邻支撑数
 
 [去心邻域](Run18TwinSidesWindow.lean)避开有限例外集。[左右相邻最优支撑数集合](Run18TwinSidesResult.lean)各自只有一个元素，覆盖并列点和支撑阈值，左右可以不同。

@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.twinmeasure18_bad	Run18TwinMeasureBasic.lean	28	Classical.choice, Quot.sound, propext
+Selection.twinmeasure18_measurable	Run18TwinMeasureBasic.lean	15	Classical.choice, Quot.sound, propext
+Selection.twinmeasure18_result	Run18TwinMeasureResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.twinmeasure18_span	Run18TwinMeasureSpan.lean	26	Classical.choice, Quot.sound, propext
+Selection.twinmeasure18_zero	Run18TwinMeasureSpan.lean	17	Classical.choice, Quot.sound, propext

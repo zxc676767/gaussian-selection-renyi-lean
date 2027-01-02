@@ -2290,3 +2290,9 @@ name = "TwinSides18"
 roots = [
   "Run18TwinSidesWindow", "Run18TwinSidesResult", "TwinSides18Audit"
 ]
+
+[[lean_lib]]
+name = "TwinMeasure18"
+roots = [
+  "Run18TwinMeasureBasic", "Run18TwinMeasureSpan", "Run18TwinMeasureResult", "TwinMeasure18Audit"
+]
