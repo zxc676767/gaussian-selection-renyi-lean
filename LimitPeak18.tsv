@@ -1,0 +1,25 @@
+declaration	module	line	axioms
+Selection.limitpeak18_above	Run18LimitPeakResult.lean	32	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_available	Run18LimitPeakCompare.lean	13	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_below	Run18LimitPeakResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_card	Run18LimitPeakCount.lean	24	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_diff	Run18LimitPeakCost.lean	19	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_disjoint	Run18LimitPeakCard.lean	25	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_double	Run18LimitPeakSize.lean	19	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_equal	Run18LimitPeakBase.lean	19	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_feasible	Run18LimitPeakCost.lean	13	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_finite	Run18LimitPeakCount.lean	14	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_gap	Run18LimitPeakCard.lean	13	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_iff	Run18LimitPeakResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_injective	Run18LimitPeakCard.lean	17	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_large	Run18LimitPeakSufficient.lean	26	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_necessary	Run18LimitPeakNecessary.lean	12	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_not_equal	Run18LimitPeakCompare.lean	30	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_range	Run18LimitPeakCard.lean	37	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_small	Run18LimitPeakSufficient.lean	14	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_strict	Run18LimitPeakSize.lean	13	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_sum	Run18LimitPeakBase.lean	23	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_tie	Run18LimitPeakResult.lean	38	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_tie_count	Run18LimitPeakSize.lean	28	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_tied	Run18LimitPeakCost.lean	27	Classical.choice, Quot.sound, propext
+Selection.limitpeak18_value	Run18LimitPeakCount.lean	41	Classical.choice, Quot.sound, propext

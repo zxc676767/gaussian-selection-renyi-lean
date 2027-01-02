@@ -888,3 +888,10 @@ roots = [
   "Run18SplitGainEdges", "Run18SplitGainRoot", "Run18SplitGainSign", "Run18SplitGainBig", "Run18SplitGainResult",
   "SplitGain18Audit"
 ]
+
+[[lean_lib]]
+name = "LimitPeak18"
+roots = [
+  "Run18LimitPeakBase", "Run18LimitPeakCost", "Run18LimitPeakNecessary", "Run18LimitPeakCompare", "Run18LimitPeakSufficient",
+  "Run18LimitPeakResult", "Run18LimitPeakCard", "Run18LimitPeakSize", "Run18LimitPeakCount", "LimitPeak18Audit"
+]

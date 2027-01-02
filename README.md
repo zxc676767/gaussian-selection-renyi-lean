@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## All maximizers in the critical limiting problem
+
+Let $d=c+1\ge2$ be the tail dimension and $m>0$ the total mass. [Exact membership](Run18LimitPeakResult.lean) is determined by the unique transition $\theta(c)$. The constant vector wins exactly when $m\le\theta(c)$. For $m\ge\theta(c)$ include all permutations of $(t,1/t,\ldots,1/t)$ with $t=(m+\sqrt{m^2-4c})/2$.
+
+[The labeled count](Run18LimitPeakCount.lean) is 1 below the transition and $d$ above. At equality it is $d+1$ if $d>2$ and 1 if $d=2$, since [the profiles then coincide](Run18LimitPeakSize.lean). The maximum value is evaluated on a winning profile. These conclusions concern the limiting simplex of Theorem 29. The Gaussian convergence and finite-order transition claims require further proofs.
+
+[24 declarations](LimitPeak18.tsv) · [audit](LimitPeak18Audit.lean). Run `lake build LimitPeak18` and `lake env lean LimitPeak18Audit.lean`.
+
 ## A unique critical mass for the limiting maximum
 
 For real $c\ge1$, write $M=t+c/t$, $A=M/(c+1)$ and $D=f(t)+cf(1/t)-(c+1)f(A)$, with $f(y)=y((\log y-1)^2+1)$ for $y>0$. The [derivative](Run18SplitGainDerivative.lean) is $(1-c/t^2)(\log^2 t-\log^2 A)$. The second factor is positive for $t>1$. Thus $D$ [decreases up to $\sqrt c$ and increases thereafter](Run18SplitGainTurn.lean) on $t\ge1$.

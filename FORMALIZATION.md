@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 临界极限问题的全部极大解
+
+设尾部维数 $d=c+1\ge2$、总质量 $m>0$。[极大解的充要条件](Run18LimitPeakResult.lean)由唯一临界质量 $\theta(c)$ 决定。常数向量恰在 $m\le\theta(c)$ 时最优。若 $m\ge\theta(c)$，还要取 $(t,1/t,\ldots,1/t)$ 的全部排列，其中 $t=(m+\sqrt{m^2-4c})/2$。
+
+[带标签解数](Run18LimitPeakCount.lean)在临界值下方为 1、上方为 $d$。临界点处若 $d>2$ 则有 $d+1$ 个解，若 $d=2$ 则[两个形状重合](Run18LimitPeakSize.lean)，仅有 1 个解。最大值由最优向量的目标值给出。这些结论针对定理 29 的极限单纯形，高斯收敛和有限阶转变仍需独立证明。
+
+新增 9 个模块、[24 条声明](LimitPeak18.tsv)及[审计入口](LimitPeak18Audit.lean)。
+
 ## 极限极大值的唯一临界质量
 
 对实数 $c\ge1$，记 $M=t+c/t$、$A=M/(c+1)$、$D=f(t)+cf(1/t)-(c+1)f(A)$，其中 $y>0$ 时 $f(y)=y((\log y-1)^2+1)$。[导数](Run18SplitGainDerivative.lean)为 $(1-c/t^2)(\log^2 t-\log^2 A)$，第二因子在 $t>1$ 时恒正。因此在 $t\ge1$ 上，$D$ [先降后升](Run18SplitGainTurn.lean)，转折点为 $\sqrt c$。
