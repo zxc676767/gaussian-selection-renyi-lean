@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.labelblock18_card	Run18LabelBlockTriple.lean	26	Classical.choice, Quot.sound, propext
+Selection.labelblock18_class	Run18LabelBlockClass.lean	14	Classical.choice, Quot.sound, propext
+Selection.labelblock18_code	Run18LabelBlockDecode.lean	17	Classical.choice, Quot.sound, propext
+Selection.labelblock18_decode	Run18LabelBlockDecode.lean	26	Classical.choice, Quot.sound, propext
+Selection.labelblock18_image	Run18LabelBlockImage.lean	33	Classical.choice, Quot.sound, propext
+Selection.labelblock18_inj	Run18LabelBlockImage.lean	22	Classical.choice, Quot.sound, propext
+Selection.labelblock18_move	Run18LabelBlockClass.lean	42	Classical.choice, Quot.sound, propext
+Selection.labelblock18_result	Run18LabelBlockResult.lean	14	Classical.choice, Quot.sound, propext

@@ -1941,3 +1941,10 @@ name = "PivotRows18"
 roots = [
   "Run18PivotRowsFinite", "Run18PivotRowsCount", "Run18PivotRowsResult", "Run18PivotRowsSupport", "PivotRows18Audit"
 ]
+
+[[lean_lib]]
+name = "LabelBlock18"
+roots = [
+  "Run18LabelBlockTriple", "Run18LabelBlockDecode", "Run18LabelBlockClass", "Run18LabelBlockImage", "Run18LabelBlockResult",
+  "LabelBlock18Audit"
+]

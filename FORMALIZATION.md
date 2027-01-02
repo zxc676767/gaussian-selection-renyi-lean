@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 三组有序质量的标号数
+
+三个严格有序的正质量分别占 $k,l,m$ 个坐标，其余坐标为零。[不同的标号分布数](Run18LabelBlockResult.lean)为 $\binom nk\binom{n-k}l\binom{n-k-l}m$。这是初等组合计数，允许空组，每个分布只计一次。
+
+[8 条定理](LabelBlock18.tsv) · [公理审计](LabelBlock18Audit.lean)。运行 `lake build LabelBlock18` 和 `lake env lean LabelBlock18Audit.lean`。
+
 ## 有界消元给出所有极值模式与支撑数
 
 对任意正维数、$\alpha>1$ 和可行熵，[零值判定覆盖所有重数三元组](Run18PivotRowsResult.lean)，包括不可能出现的组合。[有限整数循环得到全部支撑数](Run18PivotRowsSupport.lean)，极大和极小均成立。计算使用积分给出的总数和有限幂和，消元轮数有界。该精确实数公式不提供浮点误差保证，原稿的相位公式仍需另证。
