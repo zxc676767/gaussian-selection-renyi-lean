@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.ordsplit18_away	Run18OrderSplitAway.lean	21	Classical.choice, Quot.sound, propext
+Selection.ordsplit18_base	Run18OrderSplitLevel.lean	26	Classical.choice, Quot.sound, propext
+Selection.ordsplit18_count	Run18OrderSplitCount.lean	21	Classical.choice, Quot.sound, propext
+Selection.ordsplit18_gap	Run18OrderSplitGap.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordsplit18_move	Run18OrderSplitWhole.lean	21	Classical.choice, Quot.sound, propext
+Selection.ordsplit18_result	Run18OrderSplitResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.ordsplit18_whole	Run18OrderSplitWhole.lean	32	Classical.choice, Quot.sound, propext

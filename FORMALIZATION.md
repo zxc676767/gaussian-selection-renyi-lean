@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 超过固定临界质量后的全部极大值解
+
+固定 $N=c+2\ge3$，取严格高于相应[极限转变值](Run18SplitGainResult.lean)的 $m>0$。对所有充分小的 $u>0$，[上侧定理](Run18OrderSplitResult.lean)同时覆盖满足 $M(u,h)\ge m$ 的**每一个** $0<h\le\log 2$，无需给 $M$ 指定固定上界。所有极大值解有三种不同正分量，重数为 $(1,1,N-2)$。
+
+[解数](Run18OrderSplitCount.lean)为 $N(N-1)k$，其中 $k>0$ 是获胜参数个数，由首个完整层计算。本结论尚未确定 $k=1$，也未处理极限临界值本身及其下侧区域。
+
+[7 条定理](OrderSplit18.tsv) · [公理审计](OrderSplit18Audit.lean)。运行 `lake build OrderSplit18` 和 `lake env lean OrderSplit18Audit.lean`。
+
 ## 高斯宽度极大值解向较高阶传递
 
 若一个全支撑分布有一个最大分量，其余分量相等，且在 $a>1$ 阶自身熵处使高斯宽度最大，则对每个 $u>a$，在这个分布的 $u$ 阶熵处，[全部极大值解](Run18OrderMaxResult.lean)恰为它的置换轨道。允许原阶数下还存在其他并列形状。

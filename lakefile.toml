@@ -1224,3 +1224,10 @@ name = "OrderMax18"
 roots = [
   "Run18OrderMaxTransport", "Run18OrderMaxOptions", "Run18OrderMaxResult", "OrderMax18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderSplit18"
+roots = [
+  "Run18OrderSplitGap", "Run18OrderSplitAway", "Run18OrderSplitLevel", "Run18OrderSplitWhole", "Run18OrderSplitCount",
+  "Run18OrderSplitResult", "OrderSplit18Audit"
+]

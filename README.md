@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Split maximizers beyond any fixed supercritical mass
+
+Fix $N=c+2\ge3$ and $m>0$ strictly above the [limiting split threshold](Run18SplitGainResult.lean) for $c$. For all sufficiently small $u>0$, the [supercritical theorem](Run18OrderSplitResult.lean) applies to **every** $0<h\le\log 2$ with $M(u,h)\ge m$. There is no fixed upper bound on $M$. All maximizing laws have three distinct positive masses with multiplicities $(1,1,N-2)$.
+
+The [count](Run18OrderSplitCount.lean) is $N(N-1)k$ where $k>0$ is the number of winning split parameters, obtained at the first complete layer. The proof does not settle $k=1$, the limiting threshold itself, or the subcritical region.
+
+[7 theorems](OrderSplit18.tsv) · [audit](OrderSplit18Audit.lean). Run `lake build OrderSplit18` and `lake env lean OrderSplit18Audit.lean`.
+
 ## Transport of a Gaussian width maximizer to higher orders
 
 Suppose a law with one leader and equal positive followers filling the entire alphabet maximizes Gaussian width at its own entropy at some order $a>1$. For every $u>a$, at this law's order-$u$ entropy the [entire maximizing set](Run18OrderMaxResult.lean) is exactly its permutation orbit. The hypothesis at $a$ allows other tied shapes.
