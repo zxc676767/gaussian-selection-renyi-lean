@@ -843,3 +843,11 @@ roots = [
   "Run18RegimeBase", "Run18RegimeScale", "Run18RegimeLoss", "Run18RegimeGap", "Run18RegimeSign",
   "Run18RegimeSplit", "Run18RegimeMax", "Regime18Audit"
 ]
+
+[[lean_lib]]
+name = "Spread18"
+roots = [
+  "Run18SpreadMass", "Run18SpreadHead", "Run18SpreadRatio", "Run18SpreadTest", "Run18SpreadExclude",
+  "Run18SpreadPattern", "Run18SpreadFull", "Run18SpreadMinimum", "Run18SpreadConstant", "Run18SpreadResult",
+  "Spread18Audit"
+]

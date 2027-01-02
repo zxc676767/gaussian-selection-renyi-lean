@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 同时确定极大和极小分布的有限判据
+
+取 $n\ge3$、$\alpha=1+\beta>1$、$0<h<\log 2$，沿用下文的 $K,U,E$。当 $K\ge10$ 且 $E\le1/10$ 时，[命题 28 的有限部分](Run18SpreadResult.lean)可将原稿条件 $\beta U\le1/2$ 放宽为 $\beta U\le2/3$。每个极大分布的正质量重数均为 $(1,1,n-2)$。[全部极小分布](Run18SpreadMinimum.lean)恰为一个满支撑分布的 $n$ 个排列，其中一个质量较大，其余 $n-1$ 个质量相等。
+
+更一般的充分条件为 $\beta\le1/37$ 且 $\alpha(1+2E)G(\beta U)<2(1-E)$。[价格间隙必要条件](Run18ExchangeRateResult.lean)把两个尾部总质量之比控制在 2 以内，进而[控制对数比的变化](Run18SpreadRatio.lean)，在两值归约后[排除全部更小支撑](Run18SpreadExclude.lean)。[常数估计](Run18SpreadConstant.lean)包含 $G(2/3)<10/7$，无需数值搜根。
+
+新增 10 个模块、[19 条声明](Spread18.tsv)及[审计入口](Spread18Audit.lean)。
+
 ## 由相对误差估计确定极大分布的三种质量
 
 取 $n\ge3$、$\alpha>1$、$0<h<\log 2$，以 $K,U$ 记下文给出的对数比上下界。令

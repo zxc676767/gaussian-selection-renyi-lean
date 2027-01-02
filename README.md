@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Simultaneous classification with a wider finite window
+
+Take $n\ge3$, $\alpha=1+\beta>1$, $0<h<\log 2$ and use $K,U,E$ below. Under $K\ge10$ and $E\le1/10$, the [finite part of Proposition 28](Run18SpreadResult.lean) holds with the relaxed bound $\beta U\le2/3$ in place of $1/2$. Every maximizing law has multiplicities $(1,1,n-2)$. The [entire minimizing set](Run18SpreadMinimum.lean) consists of the $n$ permutations of one full-support law with one large entry and $n-1$ equal smaller ones.
+
+In fact it suffices to have $\beta\le1/37$ and $\alpha(1+2E)G(\beta U)<2(1-E)$. The [necessary price inequality](Run18ExchangeRateResult.lean) bounds the ratio of the two total tail masses by two. This [controls the change in log odds](Run18SpreadRatio.lean) and [rules out all shorter supports](Run18SpreadExclude.lean) after the two-level reduction. The [rational estimates](Run18SpreadConstant.lean) include $G(2/3)<10/7$. No numerical search for a transition is used.
+
+[19 declarations](Spread18.tsv) · [audit](Spread18Audit.lean). Run `lake build Spread18` and `lake env lean Spread18Audit.lean`.
+
 ## Three maximizing levels from a relative error bound
 
 For $n\ge3$, $\alpha>1$ and $0<h<\log 2$, let $K,U$ be the two log-odds bounds below and set

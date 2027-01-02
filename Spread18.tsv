@@ -1,0 +1,20 @@
+declaration	module	line	axioms
+Selection.BandTest18Pair.spread18_head	Run18SpreadHead.lean	15	Classical.choice, Quot.sound, propext
+Selection.BandTest18Pair.spread18_pattern	Run18SpreadPattern.lean	14	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.spread18_ratio	Run18SpreadRatio.lean	14	Classical.choice, Quot.sound, propext
+Selection.proposition28_finite	Run18SpreadResult.lean	40	Classical.choice, Quot.sound, propext
+Selection.spread18_bracket	Run18SpreadFull.lean	23	Classical.choice, Quot.sound, propext
+Selection.spread18_constant	Run18SpreadConstant.lean	29	Classical.choice, Quot.sound, propext
+Selection.spread18_exclude	Run18SpreadExclude.lean	14	Classical.choice, Quot.sound, propext
+Selection.spread18_explicit	Run18SpreadResult.lean	29	Classical.choice, Quot.sound, propext
+Selection.spread18_full	Run18SpreadFull.lean	28	Classical.choice, Quot.sound, propext
+Selection.spread18_log	Run18SpreadMass.lean	22	Classical.choice, Quot.sound, propext
+Selection.spread18_mass	Run18SpreadMass.lean	14	Classical.choice, Quot.sound, propext
+Selection.spread18_minimum	Run18SpreadMinimum.lean	18	Classical.choice, Quot.sound, propext
+Selection.spread18_odds	Run18SpreadHead.lean	27	Classical.choice, Quot.sound, propext
+Selection.spread18_simultaneous	Run18SpreadResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.spread18_small	Run18SpreadTest.lean	34	Classical.choice, Quot.sound, propext
+Selection.spread18_third	Run18SpreadConstant.lean	13	Classical.choice, Quot.sound, propext
+Selection.spread18_two	Run18SpreadPattern.lean	39	Classical.choice, Quot.sound, propext
+Selection.spread18_upper	Run18SpreadTest.lean	18	Classical.choice, Quot.sound, propext
+Selection.spread18_witness	Run18SpreadFull.lean	15	Classical.choice, Quot.sound, propext
