@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Direct integral angles and a sufficient extraction depth
+
+For each admissible three-level row, the integral count [equals the number of stationary roots and bounds the first complete depth](Run18RootDirectCount.lean). With the radial scale also given by an integral, the [finite image of ranked angles equals the earlier recursive output](Run18RootDirectResult.lean). The depth bound depends on the row, order and entropy. It uses exact real comparisons and nested integrals.
+
+[8 theorems](RootDirect18.tsv) · [audit](RootDirect18Audit.lean). Run `lake build RootDirect18` and `lake env lean RootDirect18Audit.lean`.
+
 ## Recovering the roots by initial counts
 
 Write $N(t)$ for the integral count on $(0,t)$. For $j=0,\ldots,N(1)-1$, the length of $\{t\in(0,1):N(t)\le j\}$ [recovers the root with exactly $j$ predecessors](Run18RootRankAt.lean). The [finite image](Run18RootRankResult.lean) is the complete zero set. Only continuity on the open interval and finiteness of the zero set are required.

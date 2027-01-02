@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 直接角度公式和充分提取层数
+
+每个合法三值行的积分计数[等于驻点根数，并给出最早完整层的上界](Run18RootDirectCount.lean)。径向尺度也用积分表示时，[按序号提取的角度表与此前的递归输出相等](Run18RootDirectResult.lean)。这一层数界依赖重数、阶数和熵，使用精确实数比较和嵌套积分。
+
+[8 条定理](RootDirect18.tsv) · [公理审计](RootDirect18Audit.lean)。运行 `lake build RootDirect18` 和 `lake env lean RootDirect18Audit.lean`。
+
 ## 由前缀计数恢复每个根
 
 记 $N(t)$ 为开区间 $(0,t)$ 的积分根数。对 $j=0,\ldots,N(1)-1$，集合 $\{t\in(0,1):N(t)\le j\}$ 的长度[等于前面恰有 $j$ 个根的零点](Run18RootRankAt.lean)。[所得有限集](Run18RootRankResult.lean)恰为全部零点。只需函数在开区间内连续且零点集有限。

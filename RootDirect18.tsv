@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.rootdirect18_bound	Run18RootDirectCount.lean	32	Classical.choice, Quot.sound, propext
+Selection.rootdirect18_cont	Run18RootDirectFunction.lean	29	Classical.choice, Quot.sound, propext
+Selection.rootdirect18_count	Run18RootDirectCount.lean	24	Classical.choice, Quot.sound, propext
+Selection.rootdirect18_eq	Run18RootDirectFunction.lean	21	Classical.choice, Quot.sound, propext
+Selection.rootdirect18_finite	Run18RootDirectCount.lean	17	Classical.choice, Quot.sound, propext
+Selection.rootdirect18_result	Run18RootDirectResult.lean	28	Classical.choice, Quot.sound, propext
+Selection.rootdirect18_set	Run18RootDirectFunction.lean	34	Classical.choice, Quot.sound, propext
+Selection.rootdirect18_triple	Run18RootDirectResult.lean	18	Classical.choice, Quot.sound, propext

@@ -1812,3 +1812,9 @@ name = "RootRank18"
 roots = [
   "Run18RootRankOrder", "Run18RootRankAt", "Run18RootRankResult", "RootRank18Audit"
 ]
+
+[[lean_lib]]
+name = "RootDirect18"
+roots = [
+  "Run18RootDirectFunction", "Run18RootDirectCount", "Run18RootDirectResult", "RootDirect18Audit"
+]
