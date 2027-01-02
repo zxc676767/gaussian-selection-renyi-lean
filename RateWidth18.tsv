@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.ratewidth18_deviation	Run18RateWidthDeviation.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratewidth18_result	Run18RateWidthResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratewidth18_scale	Run18RateWidthScale.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratewidth18_sum	Run18RateWidthSum.lean	20	Classical.choice, Quot.sound, propext

@@ -1392,3 +1392,9 @@ name = "RateEnd18"
 roots = [
   "Run18RateEndCut", "Run18RateEndSmall", "Run18RateEndPass", "Run18RateEndResult", "RateEnd18Audit"
 ]
+
+[[lean_lib]]
+name = "RateWidth18"
+roots = [
+  "Run18RateWidthScale", "Run18RateWidthDeviation", "Run18RateWidthSum", "Run18RateWidthResult", "RateWidth18Audit"
+]

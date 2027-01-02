@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A first correction for the true Gaussian width
+
+Fix the finite dimension and take $u\downarrow0$ with $M(u,h)\to m>0$. Delete a largest coordinate and divide the others by $\rho(u)$. If these vectors $Y_u$ converge to $v$, the [centered width expansion](Run18RateWidthResult.lean) is
+
+$$\frac{Z_u-C\sum_j F(Y_{u,j})}{u\log^2(1/u)}\longrightarrow a_*\sum_j P(v_j).$$
+
+It applies to any such path of feasible laws. In particular, zeros are permitted and the labels need not have a fixed ranking. The [comparison with scalar costs](Run18RateWidthDeviation.lean) controls the remaining error in the actual Gaussian width.
+
+[4 theorems](RateWidth18.tsv) · [audit](RateWidth18Audit.lean). Run `lake build RateWidth18` and `lake env lean RateWidth18Audit.lean`.
+
 ## The scalar correction extends to zero
 
 Let $U_u$ be the centered one-coordinate cost, $F(y)=y((\log y-1)^2+1)$ and $P(y)=y-y\log y$ with both profiles zero at zero. For any nonnegative path $y_u\to y$ the [first correction](Run18RateEndResult.lean) satisfies

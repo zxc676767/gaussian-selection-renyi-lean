@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 真实高斯宽度的首项修正
+
+固定有限维数，令 $u\downarrow0$ 且 $M(u,h)\to m>0$。删去一个最大坐标，其余坐标除以 $\rho(u)$。若所得向量 $Y_u$ 趋于 $v$，[中心化宽度展开](Run18RateWidthResult.lean)满足
+
+$$\frac{Z_u-C\sum_j F(Y_{u,j})}{u\log^2(1/u)}\longrightarrow a_*\sum_j P(v_j).$$
+
+定理适用于每条满足条件的可行分布路径，允许零坐标和标签次序变化。[真实宽度与单坐标代价之和的比较](Run18RateWidthDeviation.lean)控制了其余误差。
+
+[4 条定理](RateWidth18.tsv) · [公理审计](RateWidth18Audit.lean)。运行 `lake build RateWidth18` 和 `lake env lean RateWidth18Audit.lean`。
+
 ## 标量代价修正延伸到零端点
 
 设 $U_u$ 为单坐标中心化代价，$F(y)=y((\log y-1)^2+1)$，$P(y)=y-y\log y$，两函数在零点都取零。对任意非负路径 $y_u\to y$，[首项修正](Run18RateEndResult.lean)满足
