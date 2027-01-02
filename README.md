@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A unique critical mass for the limiting maximum
+
+For real $c\ge1$, write $M=t+c/t$, $A=M/(c+1)$ and $D=f(t)+cf(1/t)-(c+1)f(A)$, with $f(y)=y((\log y-1)^2+1)$ for $y>0$. The [derivative](Run18SplitGainDerivative.lean) is $(1-c/t^2)(\log^2 t-\log^2 A)$. The second factor is positive for $t>1$. Thus $D$ [decreases up to $\sqrt c$ and increases thereafter](Run18SplitGainTurn.lean) on $t\ge1$.
+
+For $m\ge 2\sqrt c$ take $t=(m+\sqrt{m^2-4c})/2$. [There is exactly one zero](Run18SplitGainResult.lean) at $m=\theta(c)$, with the sign of $D$ equal to the sign of $m-\theta(c)$. [The location](Run18SplitGainSign.lean) satisfies $\theta(1)=2$ and $2\sqrt c<\theta(c)<c+1$ for $c>1$. The comparison concerns the limiting objective of Theorem 29.
+
+[28 declarations](SplitGain18.tsv) · [audit](SplitGain18Audit.lean). Run `lake build SplitGain18` and `lake env lean SplitGain18Audit.lean`.
+
 ## All minimizers in the critical limiting problem
 
 On the nonnegative simplex of mass $m>0$ in dimension $d\ge1$, let $r$ be the first winning support size given by [the adjacent comparison](Run18RungResult.lean). [The complete minimizing set](Run18FillResult.lean) consists of the vectors with $r$ entries equal to $m/r$ and the rest zero. Include also the analogous vectors of support size $r+1$ exactly when $r<d$ and $m=e\sqrt{r(r+1)}$.

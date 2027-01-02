@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 极限极大值的唯一临界质量
+
+对实数 $c\ge1$，记 $M=t+c/t$、$A=M/(c+1)$、$D=f(t)+cf(1/t)-(c+1)f(A)$，其中 $y>0$ 时 $f(y)=y((\log y-1)^2+1)$。[导数](Run18SplitGainDerivative.lean)为 $(1-c/t^2)(\log^2 t-\log^2 A)$，第二因子在 $t>1$ 时恒正。因此在 $t\ge1$ 上，$D$ [先降后升](Run18SplitGainTurn.lean)，转折点为 $\sqrt c$。
+
+当 $m\ge2\sqrt c$ 且取大根 $t=(m+\sqrt{m^2-4c})/2$ 时，[唯一零点](Run18SplitGainResult.lean)为 $m=\theta(c)$，且 $D$ 与 $m-\theta(c)$ 同号。[临界质量的界](Run18SplitGainSign.lean)为 $\theta(1)=2$，$c>1$ 时有 $2\sqrt c<\theta(c)<c+1$。该比较针对定理 29 的极限目标。
+
+新增 10 个模块、[28 条声明](SplitGain18.tsv)及[审计入口](SplitGain18Audit.lean)。
+
 ## 临界极限问题的全部极小解
 
 在维数 $d\ge1$、总质量 $m>0$ 的非负单纯形上，令 $r$ 为[相邻比较](Run18RungResult.lean)确定的首个最优支撑数。[全体极小解](Run18FillResult.lean)包含任意选 $r$ 个坐标置为 $m/r$、其余置零的向量。当且仅当 $r<d$ 且 $m=e\sqrt{r(r+1)}$ 时，另加入支撑数为 $r+1$ 的同类向量。

@@ -880,3 +880,11 @@ roots = [
   "Run18FillCompact", "Run18FillPad", "Run18FillSupport", "Run18FillExists", "Run18FillNecessary",
   "Run18FillClass", "Run18FillResult", "Run18FillCard", "Run18FillCount", "Fill18Audit"
 ]
+
+[[lean_lib]]
+name = "SplitGain18"
+roots = [
+  "Run18SplitGainBase", "Run18SplitGainDerivative", "Run18SplitGainTurn", "Run18SplitGainLog", "Run18SplitGainMass",
+  "Run18SplitGainEdges", "Run18SplitGainRoot", "Run18SplitGainSign", "Run18SplitGainBig", "Run18SplitGainResult",
+  "SplitGain18Audit"
+]
