@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The weighted integral with both Gaussian vertex corrections
+
+[The original weighted trace](Run18PhaseMomentResult.lean) equals the sum over distinct stationary angles for h > log(k+l), with arbitrary C¹ test functions of the objective. The proof includes absolute integrability, the chain rule, and both merged endpoint values. [The tail version](Run18PhaseMomentRow.lean) also works with a positive cut before all roots.
+
+[4 theorems](PhaseMoment18.tsv) · [audit](PhaseMoment18Audit.lean). Run `lake build PhaseMoment18` and `lake env lean PhaseMoment18Audit.lean`.
+
 ## Angular objective and merged vertex values
 
 [The Gaussian width](Run18PhaseWidthResult.lean) extends analytically through 1 with the exact width of the trailing merger. Above log(k+l), it also extends through 0 with the exact width of the leading merger. These identities supply the endpoint values for the weighted integral.

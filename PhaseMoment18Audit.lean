@@ -1,0 +1,9 @@
+import Run18PhaseMomentKernel
+import Run18PhaseMomentSum
+import Run18PhaseMomentRow
+import Run18PhaseMomentResult
+
+#print axioms Selection.phasemoment18_kernel
+#print axioms Selection.phasemoment18_result
+#print axioms Selection.phasemoment18_row
+#print axioms Selection.phasemoment18_sum

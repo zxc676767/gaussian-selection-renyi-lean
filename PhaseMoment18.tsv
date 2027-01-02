@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.phasemoment18_kernel	Run18PhaseMomentKernel.lean	19	Classical.choice, Quot.sound, propext
+Selection.phasemoment18_result	Run18PhaseMomentResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.phasemoment18_row	Run18PhaseMomentRow.lean	17	Classical.choice, Quot.sound, propext
+Selection.phasemoment18_sum	Run18PhaseMomentSum.lean	15	Classical.choice, Quot.sound, propext

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 含两端高斯顶点修正的加权积分
+
+[原文加权公式](Run18PhaseMomentResult.lean)在 h > log(k+l) 时等于互异驻点角上的和，允许对目标值施加任意 C¹ 测试函数。证明包含绝对可积性、链式法则和两个合并顶点的取值。[截取尾区间的公式](Run18PhaseMomentRow.lean)也适用于位于全部驻点之前的正截点。
+
+[4 条定理](PhaseMoment18.tsv) · [公理审计](PhaseMoment18Audit.lean)。运行 `lake build PhaseMoment18` 和 `lake env lean PhaseMoment18Audit.lean`。
+
 ## 角度目标函数与合并顶点的取值
 
 [高斯宽度](Run18PhaseWidthResult.lean)在 1 处解析延拓，取值为后两组相并的顶点宽度。h > log(k+l) 时它也能延拓到 0，取值为前两组相并的顶点宽度。这些等式给出了加权积分的端点值。
