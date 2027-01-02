@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A finite comparison of Gaussian integrals
+
+Let $\Phi$ be the standard normal CDF and set
+
+$$V_m(x)=\int_{\mathbb R}\Phi(t)(1-\Phi(t+x)^m)\,dt.$$
+
+For every pair of integers $1\le m<l$ and $x>0$, [the discrete comparison](Run18DilationResult.lean) is
+
+$$y\ge x+\frac{2\log(l/m)}{x}\quad\Longrightarrow\quad V_l(y)\le V_m(x).$$
+
+[Concavity of the logarithm](Run18DilationBase.lean) and a [supporting line](Run18DilationLine.lean) bound the change by a difference of weighted binary tails. Translating the argument by $d=\log(l/m)/x$ [gains the factor](Run18DilationShift.lean) $\exp(-xd)=m/l$ while reducing the weight. [Gaussian domination](Run18DilationDecay.lean) supplies integrability on the entire line. No differentiation in the number of labels is needed. This is one step towards Proposition 28.
+
+[20 declarations](Dilation18.tsv) · [audit](Dilation18Audit.lean). Run `lake build Dilation18` and `lake env lean Dilation18Audit.lean`.
+
 ## Theorem 27 and exact labeled counts
 
 [Selection.theorem27](Run18LowEndsResult.lean) combines both sufficient tests for $n\ge3$, $\alpha>1$, $0<h<\log2$. With $K,U,\beta,G$ as below, the first test is

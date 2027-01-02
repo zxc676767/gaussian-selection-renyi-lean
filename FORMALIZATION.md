@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+## 不同整数重数下的高斯积分比较
+
+设 $\Phi$ 为标准正态分布函数，定义
+
+$$V_m(x)=\int_{\mathbb R}\Phi(t)(1-\Phi(t+x)^m)\,dt.$$
+
+对任意整数 $1\le m<l$ 和 $x>0$，[离散比较定理](Run18DilationResult.lean)给出
+
+$$y\ge x+\frac{2\log(l/m)}{x}\quad\Longrightarrow\quad V_l(y)\le V_m(x).$$
+
+用对数凹性和[支撑直线](Run18DilationLine.lean)把被积函数差控制在两个带权二元尾项之差内。将变量[平移](Run18DilationShift.lean) $d=\log(l/m)/x$，权重减小，两个分布函数相乘得到因子 $\exp(-xd)=m/l$。全实轴可积性由[高斯上界](Run18DilationDecay.lean)保证。这一步用于命题 28，无需对标签数求导。
+
+新增 10 个模块、[20 条声明](Dilation18.tsv)及[审计入口](Dilation18Audit.lean)。
+
 ## 定理 27 与带标签解的精确计数
 
 [Selection.theorem27](Run18LowEndsResult.lean) 在 $n\ge3$、$\alpha>1$、$0<h<\log2$ 时合并两条充分条件。沿用下文的 $K,U,\beta,G$。若

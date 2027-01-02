@@ -814,3 +814,11 @@ roots = [
   "Run18LowEndsBijection", "Run18LowEndsRoot", "Run18LowEndsMinimum", "Run18LowEndsMaximum", "Run18LowEndsResult",
   "LowEnds18Audit"
 ]
+
+[[lean_lib]]
+name = "Dilation18"
+roots = [
+  "Run18DilationBase", "Run18DilationLine", "Run18DilationWindow", "Run18DilationShift", "Run18DilationTerm",
+  "Run18DilationPoint", "Run18DilationIntegrate", "Run18DilationChange", "Run18DilationDecay", "Run18DilationResult",
+  "Dilation18Audit"
+]

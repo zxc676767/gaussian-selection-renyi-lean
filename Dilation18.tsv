@@ -1,0 +1,21 @@
+declaration	module	line	axioms
+Selection.dilation18_area	Run18DilationDecay.lean	45	Classical.choice, Quot.sound, propext
+Selection.dilation18_base	Run18DilationBase.lean	16	Classical.choice, Quot.sound, propext
+Selection.dilation18_bernoulli	Run18DilationDecay.lean	13	Classical.choice, Quot.sound, propext
+Selection.dilation18_change	Run18DilationChange.lean	13	Classical.choice, Quot.sound, propext
+Selection.dilation18_compare	Run18DilationResult.lean	32	Classical.choice, Quot.sound, propext
+Selection.dilation18_decrease	Run18DilationResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.dilation18_discrete	Run18DilationResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.dilation18_dom	Run18DilationTerm.lean	13	Classical.choice, Quot.sound, propext
+Selection.dilation18_envelope	Run18DilationDecay.lean	27	Classical.choice, Quot.sound, propext
+Selection.dilation18_gaussian	Run18DilationDecay.lean	22	Classical.choice, Quot.sound, propext
+Selection.dilation18_integrate	Run18DilationIntegrate.lean	13	Classical.choice, Quot.sound, propext
+Selection.dilation18_line	Run18DilationLine.lean	20	Classical.choice, Quot.sound, propext
+Selection.dilation18_mono	Run18DilationWindow.lean	29	Classical.choice, Quot.sound, propext
+Selection.dilation18_nat	Run18DilationLine.lean	12	Classical.choice, Quot.sound, propext
+Selection.dilation18_point	Run18DilationPoint.lean	15	Classical.choice, Quot.sound, propext
+Selection.dilation18_power	Run18DilationBase.lean	25	Classical.choice, Quot.sound, propext
+Selection.dilation18_scale	Run18DilationShift.lean	27	Classical.choice, Quot.sound, propext
+Selection.dilation18_shift	Run18DilationShift.lean	13	Classical.choice, Quot.sound, propext
+Selection.dilation18_term	Run18DilationTerm.lean	26	Classical.choice, Quot.sound, propext
+Selection.dilation18_weight	Run18DilationWindow.lean	23	Classical.choice, Quot.sound, propext
