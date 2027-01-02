@@ -1,0 +1,5 @@
+import Run18ScaleOriginCancel
+import Run18ScaleOriginResult
+
+#print axioms Selection.scaleorigin18_cancel
+#print axioms Selection.scaleorigin18_result

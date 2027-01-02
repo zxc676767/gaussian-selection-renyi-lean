@@ -1,0 +1,3 @@
+declaration	module	line	axioms
+Selection.scaleorigin18_cancel	Run18ScaleOriginCancel.lean	13	Classical.choice, Quot.sound, propext
+Selection.scaleorigin18_result	Run18ScaleOriginResult.lean	12	Classical.choice, Quot.sound, propext

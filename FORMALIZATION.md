@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 等概率处的导数消去
+
+[原点恒等式](Run18ScaleOriginResult.lean)通过对总质量求导并使用各组概率相等得到，包含两组情形。[FourQubitEntropy](https://github.com/cmbant/qubit-entropy/blob/e11408895c80843ba5715b80afe0d7e9ebdb82d1/lean/FourQubitEntropy/RenyiSingleCrossing.lean) 在四点向量的另一目标函数上也使用变分论证。
+
+[2 条定理](ScaleOrigin18.tsv) · [公理审计](ScaleOrigin18Audit.lean)。运行 `lake build ScaleOrigin18` 和 `lake env lean ScaleOrigin18Audit.lean`。
+
 ## 所有分组的径向正则性
 
 [完整幂和](Run18ScaleSmoothResult.lean)在实轴上解析，当 `d → +∞` 时两阶导数均为 `O(d⁻⁶)`。结论允许任意 `α > 1` 和实方向。两端重数为正，中间重数可以为零，此时单独处理整个中间项。

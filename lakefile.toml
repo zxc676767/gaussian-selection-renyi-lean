@@ -2098,3 +2098,9 @@ name = "ScaleSmooth18"
 roots = [
   "Run18ScaleSmoothLinear", "Run18ScaleSmoothProb", "Run18ScaleSmoothResult", "ScaleSmooth18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleOrigin18"
+roots = [
+  "Run18ScaleOriginCancel", "Run18ScaleOriginResult", "ScaleOrigin18Audit"
+]
