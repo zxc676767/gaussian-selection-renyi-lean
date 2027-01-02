@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.PeakReach18Data.fit	Run18PeakFitResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.peakfit18_ratio	Run18PeakFitRatio.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakfit18_width	Run18PeakFitWidth.lean	23	Classical.choice, Quot.sound, propext

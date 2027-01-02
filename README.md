@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Realizing the exact normalized slope
+
+Let the two prescribed entropy levels $h_1<h_2$ have the same positive normalized mass limit. Start from a law at $h_1$ with a designated nonleading mass asymptotic to $t\rho$, $t>0$. The [existence theorem](Run18PeakFitResult.lean) gives feasible comparison laws at $h_2$ for which the exact secant in normalized mass converges to $\lambda(\log t)^2$.
+
+The [ratio identity](Run18PeakFitRatio.lean) combines the one-follower comparison with the true entropy correction before passing to the limit. No lower bound on $h_2-h_1$ and no differentiability hypothesis on optimal prices is needed.
+
+[3 theorems](PeakFit18.tsv) · [audit](PeakFit18Audit.lean). Run `lake build PeakFit18` and `lake env lean PeakFit18Audit.lean`.
+
 ## Arbitrarily short secants of the true width
 
 On a moving entropy fiber, fix a leader and a follower whose mass divided by $\rho$ tends to $t>0$. If the normalized mass tends to a finite positive limit, the [one-follower comparison](Run18PeakTransferResult.lean) holds on every pair of strictly ordered scaled inputs tending to $t$. The secant of the true width after normalization and binary correction tends to $\lambda(\log t)^2$, with $\lambda=(\zeta-1/2)/2$.

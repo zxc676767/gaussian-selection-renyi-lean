@@ -1317,3 +1317,9 @@ roots = [
   "Run18PeakTransferSmall", "Run18PeakTransferMass", "Run18PeakTransferGap", "Run18PeakTransferWindow", "Run18PeakTransferResult",
   "PeakTransfer18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakFit18"
+roots = [
+  "Run18PeakFitWidth", "Run18PeakFitRatio", "Run18PeakFitResult", "PeakFit18Audit"
+]

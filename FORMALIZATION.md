@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 精确实现归一化割线斜率
+
+设 $h_1<h_2$ 对应同一正的归一化质量极限。在 $h_1$ 处取一个指定非首位概率渐近为 $t\rho$ 的分布，其中 $t>0$。[存在定理](Run18PeakFitResult.lean)给出熵为 $h_2$ 的可行分布，使中心化宽度对归一化质量的真实割线斜率趋于 $\lambda(\log t)^2$。
+
+[比值恒等式](Run18PeakFitRatio.lean)先将单分量比较和真实熵修正合并，再取极限。无需假定 $h_2-h_1$ 有正下界或最优价格可微。
+
+[3 条定理](PeakFit18.tsv) · [公理审计](PeakFit18Audit.lean)。运行 `lake build PeakFit18` 和 `lake env lean PeakFit18Audit.lean`。
+
 ## 真实宽度在任意短区间上的割线
 
 取首位和一个概率除以 $\rho$ 后趋于 $t>0$ 的小分量。若归一化质量趋于有限正数，则对任意严格有序且均趋于 $t$ 的两个归一化输入，[真实宽度经归一化和二元修正后的割线斜率](Run18PeakTransferResult.lean)均趋于 $\lambda(\log t)^2$，其中 $\lambda=(\zeta-1/2)/2$。
