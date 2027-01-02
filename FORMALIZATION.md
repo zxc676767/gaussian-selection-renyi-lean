@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 无三值驻点的显式区间
+
+令 `r=k+l+m`。[显式下界](Run18AngleFloorResult.lean)给出 `δ(α,r) = min(α−1,1) Φ(−2U(α−1))^(r−1)/2`。当 `h ≤ log(k+l)` 时，每个三值驻点都满足 `u > m δ(α,r)`。此结论也适用于未获胜的候选解。
+
+[3 条定理](AngleFloor18.tsv) · [公理审计](AngleFloor18Audit.lean)。运行 `lake build AngleFloor18` 和 `lake env lean AngleFloor18Audit.lean`。
+
 ## 低熵时驻点角度的质量下界
 
 [标量不等式](Run18AngleBoundResult.lean)对满足归一化、驻点方程与 `h ≤ log(K+L)` 的三种正概率 `a>b>c` 及重数 `K,L,M` 证明 `u > min(α−1,1) M c`。其中 `M c` 是最小一组的总概率。证明结合最大概率下界与伯努利不等式。

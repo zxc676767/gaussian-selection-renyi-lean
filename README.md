@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## An explicit interval containing no stationary triple
+
+[The positive lower cutoff](Run18AngleFloorResult.lean) is `δ(α,r) = min(α−1,1) Φ(−2U(α−1))^(r−1)/2` for `r=k+l+m`. Every three-level stationary ratio satisfies `u > m δ(α,r)` at `h ≤ log(k+l)`. The proof applies to all stationary candidates, including those that lose the comparison.
+
+[3 theorems](AngleFloor18.tsv) · [audit](AngleFloor18Audit.lean). Run `lake build AngleFloor18` and `lake env lean AngleFloor18Audit.lean`.
+
 ## A mass bound on the stationary angle at low entropy
 
 [The scalar inequality](Run18AngleBoundResult.lean) gives `u > min(α−1,1) M c` for three positive levels `a>b>c` and weights `K,L,M` with the stated normalization, stationarity and `h ≤ log(K+L)`. Here `M c` is the mass of the smallest group. The proof combines the largest atom bound with Bernoulli's inequality.

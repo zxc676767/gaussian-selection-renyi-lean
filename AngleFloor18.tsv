@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.anglefloor18_at	Run18AngleFloorResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.anglefloor18_mass	Run18AngleFloorMass.lean	14	Classical.choice, Quot.sound, propext
+Selection.anglefloor18_result	Run18AngleFloorResult.lean	32	Classical.choice, Quot.sound, propext
