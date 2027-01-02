@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 首个极限转折点以内的全部正熵
+
+固定 $0<T<\zeta$，其中 $e^\zeta=1+2\zeta$ 且 $\zeta>1$。对充分小的 $u>0$、每个 $2\le N\le1+\exp(T/(2u))$ 和所有满足 $M(u,h)\le e\sqrt2$ 的 $h>0$，[唯一的最优分布类型](Run18ThinBandResult.lean)是二点分布。无需正质量下截断。[上端点](Run18ThinBandBase.lean)使用转折点的严格偏移方向，向左延伸使用同一二点分布在较小阶数下的最优性。
+
+[6 条定理](ThinBand18.tsv) · [公理审计](ThinBand18Audit.lean)。运行 `lake build ThinBand18` 和 `lake env lean ThinBand18Audit.lean`。
+
 ## 显式支撑间隙与指数系数小于二分之一的完整分类
 
 固定 $a<1/2$ 与整数 $r\ge0$，中心质量在满足 $M\le e\sqrt{(r+1)(r+2)}$ 的正紧集上变动。充分小的阶数增量下，[支撑间隙定理](Run18ThinTableGap.lean)适用于任意 $N\ge2$。每个最小值分布要么支撑数至多为 $r+2$，要么正尾部坐标数多于 $e^{aK(u)}$。

@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.thinband18_base	Run18ThinBandBase.lean	30	Classical.choice, Quot.sound, propext
+Selection.thinband18_compact	Run18ThinBandBase.lean	19	Classical.choice, Quot.sound, propext
+Selection.thinband18_domain	Run18ThinBandDomain.lean	17	Classical.choice, Quot.sound, propext
+Selection.thinband18_exponent	Run18ThinBandExponent.lean	17	Classical.choice, Quot.sound, propext
+Selection.thinband18_mono	Run18ThinBandExponent.lean	32	Classical.choice, Quot.sound, propext
+Selection.thinband18_result	Run18ThinBandResult.lean	19	Classical.choice, Quot.sound, propext

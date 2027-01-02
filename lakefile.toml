@@ -1598,3 +1598,9 @@ name = "ThinTable18"
 roots = [
   "Run18ThinTableRestrict", "Run18ThinTableGap", "Run18ThinTableClass", "Run18ThinTableResult", "ThinTable18Audit"
 ]
+
+[[lean_lib]]
+name = "ThinBand18"
+roots = [
+  "Run18ThinBandExponent", "Run18ThinBandDomain", "Run18ThinBandBase", "Run18ThinBandResult", "ThinBand18Audit"
+]

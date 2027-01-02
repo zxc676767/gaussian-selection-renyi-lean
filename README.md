@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The entire interval up to the first limiting transition
+
+Fix $0<T<\zeta$, where $e^\zeta=1+2\zeta$ and $\zeta>1$. For sufficiently small $u>0$, every $2\le N\le 1+\exp(T/(2u))$ and every $h>0$ with $M(u,h)\le e\sqrt2$, [the only minimizing class](Run18ThinBandResult.lean) is binary. No positive lower mass cutoff is needed. The [upper endpoint](Run18ThinBandBase.lean) uses the strict direction of the shift. The proof transports optimality from a smaller order on the same binary law.
+
+[6 theorems](ThinBand18.tsv) · [audit](ThinBand18Audit.lean). Run `lake build ThinBand18` and `lake env lean ThinBand18Audit.lean`.
+
 ## Explicit support gap and full classification below exponent one half
 
 Fix $a<1/2$ and an integer $r\ge0$. On any positive compact mass set with $M\le e\sqrt{(r+1)(r+2)}$, for small enough order excess the [support gap theorem](Run18ThinTableGap.lean) applies in every dimension $N\ge2$. Each minimizer has support at most $r+2$ or more than $e^{aK(u)}$ positive followers.
