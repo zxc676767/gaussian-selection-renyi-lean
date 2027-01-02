@@ -1238,3 +1238,9 @@ roots = [
   "Run18ScoreOddsMills", "Run18ScoreOddsProduct", "Run18ScoreOddsTilt", "Run18ScoreOddsDensity", "Run18ScoreOddsResult",
   "ScoreOdds18Audit"
 ]
+
+[[lean_lib]]
+name = "ScoreMean18"
+roots = [
+  "Run18ScoreMeanShift", "Run18ScoreMeanPoint", "Run18ScoreMeanMoment", "Run18ScoreMeanResult", "ScoreMean18Audit"
+]

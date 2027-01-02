@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.PriceSolution.scoremean18_moment	Run18ScoreMeanMoment.lean	13	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.scoremean18_point	Run18ScoreMeanPoint.lean	12	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.scoremean18_raw	Run18ScoreMeanResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.scoremean18_result	Run18ScoreMeanResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.scoremean18_limit	Run18ScoreMeanShift.lean	29	Classical.choice, Quot.sound, propext
+Selection.scoremean18_shift	Run18ScoreMeanShift.lean	14	Classical.choice, Quot.sound, propext

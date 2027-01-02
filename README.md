@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Sharp leading term for the runner-up score
+
+With a stationary pricing solution, write $x=v_i-v_j$ and $s(x)=\varphi(-x/\sqrt2)/(\sqrt2\,\Phi(-x/\sqrt2))$. If the two labels have positive mass and every label other than $i$ has mass at most $p_j$, the [score estimate](Run18ScoreMeanResult.lean) gives
+
+$$\operatorname{gaussianM}(p,v,-v_j)(1-Ne^{4-x})\le s(x)+e^{4-x}.$$
+
+The proof integrates a [one-sided estimate](Run18ScoreMeanPoint.lean) with positive and negative Gaussian tilts, then takes a right derivative at zero. No separation between two distinct follower values is assumed.
+
+[6 theorems](ScoreMean18.tsv) · [audit](ScoreMean18Audit.lean). Run `lake build ScoreMean18` and `lake env lean ScoreMean18Audit.lean`.
+
 ## Relative error in a runner-up winning probability
 
 Take a stationary finite law on $N$ labels at order $a>1$ with a pricing solution. Let $i,j$ be distinct positive labels such that every probability other than $p_i$ is at most $p_j$. Put $x=v_i-v_j$ and $B(x)=\Phi(-x/\sqrt2)$. The [probability estimate](Run18ScoreOddsResult.lean) is

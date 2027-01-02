@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 第二名得分的精确主项上界
+
+设驻点价格解中两个不同正概率标签的价格差为 $x=v_i-v_j$，除 $i$ 外的概率都不超过 $p_j$。记 $s(x)=\varphi(-x/\sqrt2)/(\sqrt2\,\Phi(-x/\sqrt2))$。[得分估计](Run18ScoreMeanResult.lean)给出
+
+$$\operatorname{gaussianM}(p,v,-v_j)(1-Ne^{4-x})\le s(x)+e^{4-x}.$$
+
+证明先用正负两个高斯指数倾斜项对[单侧不等式](Run18ScoreMeanPoint.lean)积分，再在零点取右导数。无需预设不同小分量之间存在统一的正间隔。
+
+[6 条定理](ScoreMean18.tsv) · [公理审计](ScoreMean18Audit.lean)。运行 `lake build ScoreMean18` 和 `lake env lean ScoreMean18Audit.lean`。
+
 ## 第二名获胜概率的相对误差
 
 设有限分布在 $a>1$ 阶有满足驻点条件的价格解。取两个不同的正概率标签 $i,j$，除 $p_i$ 外的概率都不超过 $p_j$。令 $x=v_i-v_j$，$B(x)=\Phi(-x/\sqrt2)$。对 $N$ 个标签，[获胜概率估计](Run18ScoreOddsResult.lean)为
