@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+## 所有尾坐标的共同缩放
+
+写 $R=u\log^2(1/u)$，$D=1+\kappa R$。[缩放系数](Run18RateDilBase.lean)严格为正，满足
+
+$$\kappa=\frac{a_*}{2C}=\frac{e^\zeta}{2(2\zeta-1)^3}.$$
+
+固定有限维数，若 $Y_u\to v$ 且 $g_u=1+\kappa R+o(R)$，[缩放公式](Run18RateDilResult.lean)给出
+
+$$\frac{CD\sum_j F(Y_{u,j}/g_u)-C\sum_j F(Y_{u,j})}{R}\longrightarrow a_*\sum_j P(v_j).$$
+
+[单坐标证明](Run18RateDilScalar.lean)也适用于极限为零的坐标。
+
+[9 条定理](RateDil18.tsv) · [公理审计](RateDil18Audit.lean)。运行 `lake build RateDil18` 和 `lake env lean RateDil18Audit.lean`。
+
 ## 熵坐标与真实尾质量的差
 
 删除任一最大坐标，记真实归一化尾质量为 $S=(1-p_j)/\rho(u)$。固定有限维数且 $M(u,h)\to m>0$ 时，[质量定理](Run18RateMassResult.lean)给出

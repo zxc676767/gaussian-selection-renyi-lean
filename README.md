@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A common change of scale for all followers
+
+Put $R=u\log^2(1/u)$, $D=1+\kappa R$. The [coefficient](Run18RateDilBase.lean) is strictly positive and equals
+
+$$\kappa=\frac{a_*}{2C}=\frac{e^\zeta}{2(2\zeta-1)^3}.$$
+
+If $Y_u\to v$ in fixed finite dimension and $g_u=1+\kappa R+o(R)$, the [dilation formula](Run18RateDilResult.lean) gives
+
+$$\frac{CD\sum_j F(Y_{u,j}/g_u)-C\sum_j F(Y_{u,j})}{R}\longrightarrow a_*\sum_j P(v_j).$$
+
+The [scalar proof](Run18RateDilScalar.lean) works even at a zero limiting coordinate.
+
+[9 theorems](RateDil18.tsv) · [audit](RateDil18Audit.lean). Run `lake build RateDil18` and `lake env lean RateDil18Audit.lean`.
+
 ## Accuracy of the entropy coordinate
 
 Let $S=(1-p_j)/\rho(u)$ be the actual scaled tail mass after deleting a largest coordinate. At fixed finite dimension with $M(u,h)\to m>0$ the [mass theorem](Run18RateMassResult.lean) proves

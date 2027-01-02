@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.ratedil18_constant	Run18RateDilBase.lean	27	Classical.choice, Quot.sound, propext
+Selection.ratedil18_d	Run18RateDilScale.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratedil18_fix	Run18RateDilScale.lean	34	Classical.choice, Quot.sound, propext
+Selection.ratedil18_identity	Run18RateDilBase.lean	33	Classical.choice, Quot.sound, propext
+Selection.ratedil18_log	Run18RateDilScale.lean	28	Classical.choice, Quot.sound, propext
+Selection.ratedil18_positive	Run18RateDilBase.lean	24	Classical.choice, Quot.sound, propext
+Selection.ratedil18_result	Run18RateDilResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratedil18_scalar	Run18RateDilScalar.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratedil18_shift	Run18RateDilScale.lean	22	Classical.choice, Quot.sound, propext
