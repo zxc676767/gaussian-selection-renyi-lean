@@ -1,0 +1,19 @@
+declaration	module	line	axioms
+Selection.tailcharge18_atom	Run18TailChargeAtom.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_bern	Run18TailChargeTop.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_bounds	Run18TailChargeBounds.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_deriv	Run18TailChargeMean.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_error	Run18TailChargeIdentity.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_finite	Run18TailChargeResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_fixed	Run18TailChargeResult.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_identity	Run18TailChargeIdentity.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_leader	Run18TailChargeScale.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_limit	Run18TailChargeLimit.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_mean	Run18TailChargeMean.lean	26	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_one	Run18TailChargeTop.lean	17	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_path	Run18TailChargePath.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_reverse	Run18TailChargeBounds.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_scale	Run18TailChargeScale.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_sq	Run18TailChargeMean.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_top	Run18TailChargeTop.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailcharge18_vary	Run18TailChargePath.lean	31	Classical.choice, Quot.sound, propext

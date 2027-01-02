@@ -1010,3 +1010,10 @@ roots = [
   "Run18TailUniformDerivative", "Run18TailUniformIncrement", "Run18TailUniformClosed", "Run18TailUniformPath", "Run18TailUniformWeighted",
   "Run18TailUniformAverage", "Run18TailUniformResult", "TailUniform18Audit"
 ]
+
+[[lean_lib]]
+name = "TailCharge18"
+roots = [
+  "Run18TailChargeTop", "Run18TailChargeMean", "Run18TailChargeBounds", "Run18TailChargeScale", "Run18TailChargeAtom",
+  "Run18TailChargeIdentity", "Run18TailChargeLimit", "Run18TailChargePath", "Run18TailChargeResult", "TailCharge18Audit"
+]

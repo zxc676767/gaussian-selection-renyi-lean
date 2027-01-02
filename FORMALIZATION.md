@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 熵余项的精确首项系数
+
+从 $H_{1+\beta}=h$ 的概率向量中任取坐标 $p_j=x$，其余令 $y_i=p_i/\rho$，用 $C$ 表示单坐标熵项。[精确余项](Run18TailChargeIdentity.lean)为
+
+$$E=\sum_{i\ne j}C(y_i)-\frac{1-e^{-\beta h}}{\rho}
+=\frac{x^{1+\beta}-1+(1+\beta)(1-x)}{\rho}.$$
+
+当 $0<\beta\le1$ 时有 $0\le E\le\beta(1-x)^2/\rho$。若 $x>0$，记 $s=(1-x)/\rho$，则[双边界](Run18TailChargeResult.lean)为
+
+$$\frac{1+\beta}2s^2\le\frac E{\beta\rho}\le\frac{1+\beta}{2x}s^2.$$
+
+[标量估计](Run18TailChargeLimit.lean)适用于任何趋零的正尺度。特别地，若 $\beta\to0^+$ 且 $s\to m$，则 $E/(\beta\rho)\to m^2/2$。当所选坐标最大、$M\to m>0$ 且 $\beta\log n\to0$ 时，[变化的有限维数](Run18TailChargePath.lean)也满足该结论。证明允许 $s=0$。
+
+[18 条声明](TailCharge18.tsv) · [公理审计](TailCharge18Audit.lean)。运行 `lake build TailCharge18` 和 `lake env lean TailCharge18Audit.lean`。
+
 ## 覆盖所有零坐标面的统一极限
 
 令 $c=(\zeta-1/2)/2>0$。当 $\beta\to0^+$ 时，中心化二元目标 $U(y)$ 在[任意固定区间](Run18TailUniformClosed.lean) $[0,M]$ 上一致收敛到 $cf(y)$。零点附近使用端点估计，其余区间用[中值定理](Run18TailUniformIncrement.lean)控制误差增量。因此对每个固定维数 $d$，在[整个闭盒](Run18TailUniformResult.lean) $[0,M]^d$ 上一致地有

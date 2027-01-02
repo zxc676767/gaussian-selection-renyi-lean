@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Leading coefficient of the entropy remainder
+
+Choose any coordinate $p_j=x$ of a probability vector with $H_{1+\beta}=h$. Write $y_i=p_i/\rho$ for $i\ne j$, and let $C$ be the single-coordinate entropy charge. The [exact excess](Run18TailChargeIdentity.lean) is
+
+$$E=\sum_{i\ne j}C(y_i)-\frac{1-e^{-\beta h}}{\rho}
+=\frac{x^{1+\beta}-1+(1+\beta)(1-x)}{\rho}.$$
+
+For $0<\beta\le1$ we get $0\le E\le\beta(1-x)^2/\rho$. If $x>0$, put $s=(1-x)/\rho$. Then [the two-sided estimate](Run18TailChargeResult.lean) gives
+
+$$\frac{1+\beta}2s^2\le\frac E{\beta\rho}\le\frac{1+\beta}{2x}s^2.$$
+
+The underlying [scalar estimate](Run18TailChargeLimit.lean) works at any shrinking positive scale. In particular if $\beta\to0^+$ and $s\to m$, then $E/(\beta\rho)\to m^2/2$. For a largest coordinate this applies when $M\to m>0$ and $\beta\log n\to0$, even on [moving finite alphabets](Run18TailChargePath.lean). The proof also covers $s=0$.
+
+[18 declarations](TailCharge18.tsv) · [audit](TailCharge18Audit.lean). Run `lake build TailCharge18` and `lake env lean TailCharge18Audit.lean`.
+
 ## Uniform convergence including all zero faces
 
 Write $c=(\zeta-1/2)/2>0$. For $\beta\to0^+$, the centered binary objective satisfies $U(y)\to c f(y)$ [uniformly on every fixed interval](Run18TailUniformClosed.lean) $[0,M]$. A short interval at zero uses the endpoint estimate. On the rest, a [mean value bound](Run18TailUniformIncrement.lean) controls the increment of the error. Thus
