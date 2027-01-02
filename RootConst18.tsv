@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.rootconst18_end	Run18RootConstEnd.lean	11	Classical.choice, Quot.sound, propext
+Selection.rootconst18_middle	Run18RootConstMiddle.lean	12	Classical.choice, Quot.sound, propext
+Selection.rootconst18_result	Run18RootConstResult.lean	12	Classical.choice, Quot.sound, propext
+Selection.rootconst18_series	Run18RootConstSeries.lean	12	Classical.choice, Quot.sound, propext

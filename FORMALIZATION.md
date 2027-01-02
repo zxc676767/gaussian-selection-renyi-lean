@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 若驻点根无穷则宽度恒定
+
+若某行驻点根无穷，则每个内点都是驻点。[从左端到右端均能取到中点的宽度](Run18RootConstResult.lean)，且两个端点的熵方程都有正尺度解。证明结合了开区间的零导数与端点处的半径解析延拓。
+
+[4 条定理](RootConst18.tsv) · [公理审计](RootConst18Audit.lean)。运行 `lake build RootConst18` 和 `lake env lean RootConst18Audit.lean`。
+
 ## 三组驻点处的宽度导数
 
 三组均非空时，每个驻点根处的[归一化宽度导数为零](Run18RootPathResult.lean)。熵方程的正尺度解可在两个合并端点处解析延拓，在开区间内局部等于归一化半径。
