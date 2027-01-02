@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 24 的逐弧并列上界
+
+每条有效三值弧有 N 个不同驻点时，[最优角度数至多为 ⌈N/2⌉](Run18PhaseHalfResult.lean)，两侧均成立，不计排列。[相同宽度的两个角度之间必有驻点](Run18PhaseHalfBetween.lean)，所以连续两个驻点至多一个最优。该结果没有给出独立于输入的驻点数上界。
+
+[10 条定理](PhaseHalf18.tsv) · [公理审计](PhaseHalf18Audit.lean)。运行 `lake build PhaseHalf18` 和 `lake env lean PhaseHalf18Audit.lean`。
+
 ## 定理 24 的局部绝对收敛判据
 
 在低熵初始显式区间，Z = F/F′ [解析且满足 0 < Z(u) ≤ 3u](Run18PhaseInversePos.lean)，在零点可连续补值。带绝对收敛的[整组普通积分恒等式](Run18PhaseInverseResult.lean)等价于 Z′ 在该区间内任一指定正长度前缀上绝对可积。Z 的线性界本身不足以证明这一条件。

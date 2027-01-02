@@ -2461,3 +2461,10 @@ name = "PhaseInverse18"
 roots = [
   "Run18PhaseInversePos", "Run18PhaseInverseLocal", "Run18PhaseInverseBound", "Run18PhaseInverseResult", "PhaseInverse18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseHalf18"
+roots = [
+  "Run18PhaseHalfClosure", "Run18PhaseHalfBetween", "Run18PhaseHalfRank", "Run18PhaseHalfWinners", "Run18PhaseHalfResult",
+  "PhaseHalf18Audit"
+]

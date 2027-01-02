@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A bound on ties from Theorem 24
+
+For a valid three-level row with N distinct stationary angles, [at most ⌈N/2⌉ angles can win](Run18PhaseHalfResult.lean). This applies on either path and excludes permutations from the count. A stationary angle must [intervene between equal-width levels](Run18PhaseHalfBetween.lean). Pairing consecutive ranks then gives the bound. This does not bound N independently of the input.
+
+[10 theorems](PhaseHalf18.tsv) · [audit](PhaseHalf18Audit.lean). Run `lake build PhaseHalf18` and `lake env lean PhaseHalf18Audit.lean`.
+
 ## Theorem 24 in progress · a local criterion for absolute convergence
 
 On a low-entropy row let Z = F/F′. It is [analytic with 0 < Z(u) ≤ 3u](Run18PhaseInversePos.lean) on the explicit initial interval and extends continuously at zero. The [ordinary integral identities](Run18PhaseInverseResult.lean) are equivalent to absolute integrability of Z′ on any one prefix strictly inside this interval. The estimate for Z alone does not prove the derivative condition.

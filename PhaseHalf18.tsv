@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.phasehalf18_below	Run18PhaseHalfRank.lean	27	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_between	Run18PhaseHalfBetween.lean	28	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_card	Run18PhaseHalfRank.lean	32	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_closure	Run18PhaseHalfClosure.lean	15	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_lt	Run18PhaseHalfRank.lean	17	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_result	Run18PhaseHalfResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_separate	Run18PhaseHalfClosure.lean	31	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_sign	Run18PhaseHalfBetween.lean	15	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_size	Run18PhaseHalfWinners.lean	17	Classical.choice, Quot.sound, propext
+Selection.phasehalf18_winners	Run18PhaseHalfWinners.lean	25	Classical.choice, Quot.sound, propext
