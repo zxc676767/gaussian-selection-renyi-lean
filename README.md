@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Limit of the derivative of the binary upper bound
+
+Keep the exact entropy charge of the full distribution when replacing the width by the sum of binary widths. The [derivative](Run18TraceScaleDerivative.lean) of the resulting centered upper bound, per follower, consists of the inverse-tail term and a correction due to the leader. The [correction vanishes](Run18TraceScaleError.lean) as $u=\alpha-1\downarrow0$ along every mass path tending to $v>0$.
+
+The [limiting derivative](Run18TraceScaleResult.lean) is $c(\log v)^2$, with $c=(\zeta-1/2)/2$. The [auxiliary length](Run18TraceScaleShift.lean) $K^{-3}$ tends to zero and absorbs the curvature coefficient on fixed positive intervals. This calculation concerns the smooth upper bound.
+
+[9 theorems](TraceScale18.tsv) · [audit](TraceScale18Audit.lean). Run `lake build TraceScale18` and `lake env lean TraceScale18Audit.lean`.
+
 ## Slopes and curvature of the entropy charge
 
 Write $u=\alpha-1$ and let $y$ denote the rescaled mass of each of $n\ge1$ followers. The [charge per follower](Run18TraceLawCost.lean) is [strictly increasing](Run18TraceChargeOrder.lean) on the physical mass interval for every $u>0$. Its derivative is $(1-n\rho y)^u-(\rho y)^u$. For $0<u\le1$ its [second derivative](Run18TraceChargeCurvature.lean) lies between $-2/y$ and zero.

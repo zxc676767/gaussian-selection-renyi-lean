@@ -1110,3 +1110,10 @@ roots = [
   "Run18TraceChargePowers", "Run18TraceChargeDerivative", "Run18TraceChargeBound", "Run18TraceChargeCurvature", "Run18TraceChargeLimit",
   "Run18TraceChargeOrder", "Run18TraceChargeResult", "TraceCharge18Audit"
 ]
+
+[[lean_lib]]
+name = "TraceScale18"
+roots = [
+  "Run18TraceScalePrice", "Run18TraceScaleShift", "Run18TraceScaleDerivative", "Run18TraceScaleError", "Run18TraceScaleResult",
+  "TraceScale18Audit"
+]

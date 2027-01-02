@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 二元上界的导数极限
+
+把宽度替换成二元宽度之和，同时保留完整分布的熵修正。所得中心化上界对缩放质量的[导数](Run18TraceScaleDerivative.lean)分成逆尾函数项和最大分量引起的修正。当 $u=\alpha-1\downarrow0$，质量参数趋于任意正数 $v$ 时，[修正项趋于零](Run18TraceScaleError.lean)。
+
+按每个小分量计算，[导数极限](Run18TraceScaleResult.lean)为 $c(\log v)^2$，其中 $c=(\zeta-1/2)/2$。[辅助长度](Run18TraceScaleShift.lean) $K^{-3}$ 及其与固定正区间上曲率界的乘积都趋于零。本节计算的对象为光滑上界。
+
+[9 条定理](TraceScale18.tsv) · [公理审计](TraceScale18Audit.lean)。运行 `lake build TraceScale18` 和 `lake env lean TraceScale18Audit.lean`。
+
 ## 归一化熵函数的斜率和曲率
 
 令 $u=\alpha-1$，$y$ 为 $n\ge1$ 个小分量各自的缩放质量。对每个 $u>0$，[归一化熵函数](Run18TraceLawCost.lean)在可行区间上[严格递增](Run18TraceChargeOrder.lean)，导数为 $(1-n\rho y)^u-(\rho y)^u$。当 $0<u\le1$ 时，[二阶导数](Run18TraceChargeCurvature.lean)介于 $-2/y$ 与零之间。
