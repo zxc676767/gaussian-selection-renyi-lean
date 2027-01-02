@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The exact clipped support deficit
+
+[Each clipped cost gap](Run18TwinDeficitBasic.lean) belongs to the unit interval and vanishes precisely on the support winners. [It is Borel measurable](Run18TwinDeficitResult.lean), including isolated ties and absent rows.
+
+[4 theorems](TwinDeficit18.tsv) · [audit](TwinDeficit18Audit.lean). Run `lake build TwinDeficit18` and `lake env lean TwinDeficit18Audit.lean`.
+
 ## Constancy between consecutive direct changes
 
 [The neighboring indices](Run18TwinPlateauWindow.lean) determine the support away from an isolated tie. [The right index is constant](Run18TwinPlateauResult.lean) on each connected interval free of actual changes.

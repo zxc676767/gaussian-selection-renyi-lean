@@ -2314,3 +2314,9 @@ name = "TwinPlateau18"
 roots = [
   "Run18TwinPlateauWindow", "Run18TwinPlateauResult", "TwinPlateau18Audit"
 ]
+
+[[lean_lib]]
+name = "TwinDeficit18"
+roots = [
+  "Run18TwinDeficitBasic", "Run18TwinDeficitResult", "TwinDeficit18Audit"
+]

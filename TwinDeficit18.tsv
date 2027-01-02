@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.twindeficit18_bounds	Run18TwinDeficitBasic.lean	19	Classical.choice, Quot.sound, propext
+Selection.twindeficit18_cont	Run18TwinDeficitResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.twindeficit18_result	Run18TwinDeficitResult.lean	37	Classical.choice, Quot.sound, propext
+Selection.twindeficit18_zero	Run18TwinDeficitBasic.lean	26	Classical.choice, Quot.sound, propext

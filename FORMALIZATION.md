@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 截断后的支撑成本差
+
+[支撑成本差](Run18TwinDeficitBasic.lean)在截断后介于零和一之间，恰在对应支撑数获胜时为零。[Borel 可测性](Run18TwinDeficitResult.lean)包含孤立并列和不可行的支撑。
+
+[4 条定理](TwinDeficit18.tsv) · [公理审计](TwinDeficit18Audit.lean)。运行 `lake build TwinDeficit18` 和 `lake env lean TwinDeficit18Audit.lean`。
+
 ## 连续两次跳变之间的常值性
 
 [左右邻近的支撑数](Run18TwinPlateauWindow.lean)决定孤立并列点附近的支撑。[右侧支撑数](Run18TwinPlateauResult.lean)在没有实际跳变的连通区间内保持不变。
