@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意接近一的实数阶幂
+
+[衰减传递](Run18ScalePowerResult.lean)对每个 `α > 1` 证明 `0 < p ≤ 1` 下 `p^α` 的一阶与二阶导数均保持六次幂衰减。用 `(p′)²/p` 的估计处理小概率，无需设定正截断值。
+
+[5 条定理](ScalePower18.tsv) · [公理审计](ScalePower18Audit.lean)。运行 `lake build ScalePower18` 和 `lake env lean ScalePower18Audit.lean`。
+
 ## 小概率下的局部 Glaeser 型估计
 
 [证明](Run18ScaleSquareResult.lean)由非负性和局部导数界给出 `d ≥ 2` 时的 `d⁶ (p′)² ≤ D p`。Glaeser 型方法已有研究，[Vlasov](https://github.com/matthewrosenzweigwork-max/Vlasov/blob/7d282e94a3e264c97d28530794416c5dd53e1373/Mean-field%20limit/Kinetic-Riesz/Lean/KineticRiesz/Impl/LaneB/Glaeser.lean) 中也有另一项 Lean 应用。

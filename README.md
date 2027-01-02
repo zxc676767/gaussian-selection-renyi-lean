@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Powers at orders arbitrarily close to one
+
+[The transfer](Run18ScalePowerResult.lean) preserves sixth-order decay of both derivatives for `p^α` at every real `α > 1` when `0 < p ≤ 1`. The second derivative uses a bound on `(p′)²/p` so no lower cutoff on `p` is required.
+
+[5 theorems](ScalePower18.tsv) · [audit](ScalePower18Audit.lean). Run `lake build ScalePower18` and `lake env lean ScalePower18Audit.lean`.
+
 ## A local Glaeser-type bound for small probabilities
 
 [The estimate](Run18ScaleSquareResult.lean) gives `d⁶ (p′)² ≤ D p` for `d ≥ 2` using nonnegativity and local derivative bounds. Glaeser estimates are classical. A different Lean application occurs in [Vlasov](https://github.com/matthewrosenzweigwork-max/Vlasov/blob/7d282e94a3e264c97d28530794416c5dd53e1373/Mean-field%20limit/Kinetic-Riesz/Lean/KineticRiesz/Impl/LaneB/Glaeser.lean).

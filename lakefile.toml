@@ -2080,3 +2080,9 @@ name = "ScaleSquare18"
 roots = [
   "Run18ScaleSquareStep", "Run18ScaleSquareSlope", "Run18ScaleSquareLocal", "Run18ScaleSquareResult", "ScaleSquare18Audit"
 ]
+
+[[lean_lib]]
+name = "ScalePower18"
+roots = [
+  "Run18ScalePowerDeriv", "Run18ScalePowerBound", "Run18ScalePowerResult", "ScalePower18Audit"
+]
