@@ -859,3 +859,10 @@ roots = [
   "Run18HorizonError", "Run18HorizonRoot", "Run18HorizonSmall", "Run18HorizonLimit", "Run18HorizonLarge",
   "Run18HorizonResult", "Horizon18Audit"
 ]
+
+[[lean_lib]]
+name = "Rung18"
+roots = [
+  "Run18RungBase", "Run18RungCompare", "Run18RungOrder", "Run18RungRoot", "Run18RungWin",
+  "Run18RungFirst", "Run18RungTie", "Run18RungResult", "Rung18Audit"
+]

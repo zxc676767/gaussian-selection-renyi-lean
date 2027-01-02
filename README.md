@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Limiting lower comparison in Theorem 29
+
+After deletion of the largest mass, let $d$ be the number of available labels and $m>0$ the total limiting mass. Among $1\le r\le d$, minimize $(\log(m/r)-1)^2$. The [smallest winning count](Run18RungFirst.lean) is
+
+$$r_0=\min\left(d,\left\lceil\frac{\sqrt{1+4(m/e)^2}-1}{2}\right\rceil\right).$$
+
+[Exactly one more count](Run18RungResult.lean) wins if and only if $r_0<d$ and $m=e\sqrt{r_0(r_0+1)}$. That count is $r_0+1$. Every such tie occurs, triple ties are excluded, and all winning counts are ordered as $m$ increases. This is the discrete limiting comparison. The transfer from the finite-order Gaussian problem is a separate step.
+
+[21 declarations](Rung18.tsv) · [audit](Rung18Audit.lean). Run `lake build Rung18` and `lake env lean Rung18Audit.lean`.
+
 ## Proposition 28 and the two sides of the transition
 
 [Selection.proposition28](Run18HorizonResult.lean) combines the finite sufficient test below and the subcritical limit. In fixed dimension $n\ge3$, suppose $\beta\to0^+$, $h>0$ eventually and $\beta\log(1/h)\to z>0$. Let $\zeta$ be the [unique positive root](Run18HorizonRoot.lean) of $e^\zeta=1+2\zeta$. The proof allows general filters, in particular sequences.

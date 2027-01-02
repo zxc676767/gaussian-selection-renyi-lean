@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 定理 29 的极限极小值比较
+
+删除最大质量后，设可用标签数为 $d$，极限总质量为 $m>0$。在 $1\le r\le d$ 中最小化 $(\log(m/r)-1)^2$。[获胜的最小整数](Run18RungFirst.lean)为
+
+$$r_0=\min\left(d,\left\lceil\frac{\sqrt{1+4(m/e)^2}-1}{2}\right\rceil\right).$$
+
+当且仅当 $r_0<d$ 且 $m=e\sqrt{r_0(r_0+1)}$ 时，[另有一个获胜整数](Run18RungResult.lean) $r_0+1$。每个这样的并列点都出现，不存在三重并列，所有获胜整数随 $m$ 增大而有序。这里证明了极限问题中的整数比较，从有限阶高斯问题向极限问题的过渡仍需单独证明。
+
+新增 8 个模块、[21 条声明](Rung18.tsv)及[审计入口](Rung18Audit.lean)。
+
 ## 命题 28 与临界值两侧的极值
 
 [Selection.proposition28](Run18HorizonResult.lean) 合并了下文的有限充分判据和临界值以下的渐近结论。固定 $n\ge3$，设 $\beta\to0^+$，最终 $h>0$ 且 $\beta\log(1/h)\to z>0$。以 $\zeta$ 表示 $e^\zeta=1+2\zeta$ 的[唯一正根](Run18HorizonRoot.lean)。证明适用于一般滤子，也适用于任意序列。

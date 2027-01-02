@@ -1,0 +1,22 @@
+declaration	module	line	axioms
+Selection.Rung18Win.first_le	Run18RungFirst.lean	30	Classical.choice, Quot.sound, propext
+Selection.rung18_adjacent	Run18RungTie.lean	12	Classical.choice, Quot.sound, propext
+Selection.rung18_at	Run18RungResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.rung18_complete	Run18RungResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.rung18_factor	Run18RungBase.lean	30	Classical.choice, Quot.sound, propext
+Selection.rung18_first	Run18RungFirst.lean	19	Classical.choice, Quot.sound, propext
+Selection.rung18_increase	Run18RungOrder.lean	12	Classical.choice, Quot.sound, propext
+Selection.rung18_index_le	Run18RungFirst.lean	14	Classical.choice, Quot.sound, propext
+Selection.rung18_left	Run18RungCompare.lean	15	Classical.choice, Quot.sound, propext
+Selection.rung18_log	Run18RungBase.lean	23	Classical.choice, Quot.sound, propext
+Selection.rung18_monotone	Run18RungResult.lean	38	Classical.choice, Quot.sound, propext
+Selection.rung18_next	Run18RungTie.lean	23	Classical.choice, Quot.sound, propext
+Selection.rung18_pos	Run18RungRoot.lean	15	Classical.choice, Quot.sound, propext
+Selection.rung18_positive	Run18RungBase.lean	19	Classical.choice, Quot.sound, propext
+Selection.rung18_right	Run18RungCompare.lean	21	Classical.choice, Quot.sound, propext
+Selection.rung18_scale	Run18RungCompare.lean	12	Classical.choice, Quot.sound, propext
+Selection.rung18_step	Run18RungOrder.lean	22	Classical.choice, Quot.sound, propext
+Selection.rung18_swap	Run18RungOrder.lean	19	Classical.choice, Quot.sound, propext
+Selection.rung18_test	Run18RungRoot.lean	21	Classical.choice, Quot.sound, propext
+Selection.rung18_tie	Run18RungCompare.lean	27	Classical.choice, Quot.sound, propext
+Selection.rung18_win	Run18RungWin.lean	13	Classical.choice, Quot.sound, propext
