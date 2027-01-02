@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 开熵区间内的精确衰减率
+
+固定 $2\le k<n$，取 $\log(k-1)<h<\log k$。记 Shannon 极限质量为 $a=(1-u)/(k-1)$ 和 $0<u<1/k$，$D>0$ 由 $\int\varphi(t)\Phi(t-D)^{k-1}\,dt=u$ 唯一确定。对任取极大分布的末组质量 $z_\alpha$，[精确极限](Run18ThresholdInterior.lean)为
+
+$$\lim_{\alpha\downarrow1}(\alpha-1)^2\log z_\alpha=-\frac{k}{2(k+1)}\left(\frac{D}{\log(a/u)}\right)^2.$$
+
+[偏移差收敛](Run18ThresholdGaps.lean)与[乘子估计](Run18ThresholdMultiplier.lean)消去了上一批尺度转换的收敛前提，允许极大分布随阶数任意选取。$h=\log k$ 时的衰减率还需单独计算割线极限。
+
+新增 11 个模块、[26 条声明](ThresholdMass18.tsv)及[审计入口](ThresholdMass18Audit.lean)。
+
 ## 三组高斯偏移下的尾部获胜概率
 
 设 $k=j+1$。前 $j$ 个偏移为零，一个为 $-d$，末组 $m$ 个偏移为 $-x$。记末组单个标签的获胜概率为 $V$。[高斯指数估计](Run18WinningUpper.lean)和[阈值事件](Run18WinningLower.lean)给出[双侧界](Run18WinningCost.lean)。当 $x$ 趋于无穷且非负的 $d$ 收敛到有限值时，$-\log V/x^2$ [趋于](Run18WinningLimit.lean) $k/(2(k+1))$。

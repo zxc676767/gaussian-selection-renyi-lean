@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The vanishing probability in open entropy bands
+
+Fix $2\le k<n$ and $\log(k-1)<h<\log k$. Let the Shannon boundary masses be $a=(1-u)/(k-1)$ and $0<u<1/k$. Let $D$ be the unique positive number with
+$$\int_{\mathbb R}\varphi(t)\,\Phi(t-D)^{k-1}\,dt=u.$$
+For every choice of maximizing laws, if $z_\alpha$ is the smallest mass, [the logarithmic decay rate](Run18ThresholdInterior.lean) is
+$$\lim_{\alpha\downarrow 1}(\alpha-1)^2\log z_\alpha=
+-\frac{k}{2(k+1)}\left(\frac{D}{\log(a/u)}\right)^2.$$
+
+[Convergence of both gaps](Run18ThresholdGaps.lean) follows by comparing middle-label winning probabilities at two fixed deficits. [Exponential tangent bounds](Run18ThresholdExp.lean) identify the multiplier through the logarithmic secant slope. [Price variables exist](Run18ThresholdLift.lean) for every such family, without a continuity or measurability hypothesis on the choice of laws. At $h=\log k$ the gaps still converge in the stated sense. The rate there requires evaluating a secant with coalescing endpoints.
+
+[26 declarations](ThresholdMass18.tsv) · [audit](ThresholdMass18Audit.lean). Run `lake build ThresholdMass18` and `lake env lean ThresholdMass18Audit.lean`.
+
 ## Tail probabilities at three Gaussian offsets
 
 Set $k=j+1$. A label at offset $-x$ competes with $j$ labels at zero, one at $-d$, and $m-1$ others at $-x$. Write $V$ for its winning probability. [Two-sided estimates](Run18WinningCost.lean) give

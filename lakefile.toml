@@ -776,3 +776,11 @@ roots = [
   "Run18WinningScale", "Run18WinningLimit", "Run18WinningRate", "Run18WinningPower", "Run18WinningBootstrap",
   "Run18WinningPriced", "Run18WinningModel", "Run18WinningSystem", "Run18WinningTransfer", "WinningRate18Audit"
 ]
+
+[[lean_lib]]
+name = "ThresholdMass18"
+roots = [
+  "Run18ThresholdBase", "Run18ThresholdStrict", "Run18ThresholdDct", "Run18ThresholdEscape", "Run18ThresholdInverse",
+  "Run18ThresholdGaps", "Run18ThresholdExp", "Run18ThresholdMultiplier", "Run18ThresholdLift", "Run18ThresholdSecant",
+  "Run18ThresholdInterior", "ThresholdMass18Audit"
+]

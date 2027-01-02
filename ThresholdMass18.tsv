@@ -1,0 +1,27 @@
+declaration	module	line	axioms
+Selection.threshold18_A_pos	Run18ThresholdSecant.lean	15	Classical.choice, Quot.sound, propext
+Selection.threshold18_L	Run18ThresholdEscape.lean	10	Classical.choice, Quot.sound, propext
+Selection.threshold18_W_strict	Run18ThresholdStrict.lean	30	Classical.choice, Quot.sound, propext
+Selection.threshold18_atTop	Run18ThresholdDct.lean	41	Classical.choice, Quot.sound, propext
+Selection.threshold18_band	Run18ThresholdInterior.lean	35	Classical.choice, Quot.sound, propext
+Selection.threshold18_bound	Run18ThresholdBase.lean	27	Classical.choice, Quot.sound, propext
+Selection.threshold18_cont	Run18ThresholdBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.threshold18_continuous	Run18ThresholdDct.lean	26	Classical.choice, Quot.sound, propext
+Selection.threshold18_escape	Run18ThresholdEscape.lean	21	Classical.choice, Quot.sound, propext
+Selection.threshold18_gaps	Run18ThresholdGaps.lean	16	Classical.choice, Quot.sound, propext
+Selection.threshold18_int	Run18ThresholdBase.lean	38	Classical.choice, Quot.sound, propext
+Selection.threshold18_interior	Run18ThresholdMultiplier.lean	31	Classical.choice, Quot.sound, propext
+Selection.threshold18_inverse	Run18ThresholdInverse.lean	22	Classical.choice, Quot.sound, propext
+Selection.threshold18_lift	Run18ThresholdLift.lean	11	Classical.choice, Quot.sound, propext
+Selection.threshold18_limit	Run18ThresholdDct.lean	10	Classical.choice, Quot.sound, propext
+Selection.threshold18_mono	Run18ThresholdEscape.lean	14	Classical.choice, Quot.sound, propext
+Selection.threshold18_multiplier	Run18ThresholdMultiplier.lean	13	Classical.choice, Quot.sound, propext
+Selection.threshold18_open	Run18ThresholdInterior.lean	13	Classical.choice, Quot.sound, propext
+Selection.threshold18_phi	Run18ThresholdBase.lean	17	Classical.choice, Quot.sound, propext
+Selection.threshold18_price	Run18ThresholdExp.lean	21	Classical.choice, Quot.sound, propext
+Selection.threshold18_root	Run18ThresholdInverse.lean	13	Classical.choice, Quot.sound, propext
+Selection.threshold18_secant	Run18ThresholdSecant.lean	22	Classical.choice, Quot.sound, propext
+Selection.threshold18_strict	Run18ThresholdStrict.lean	11	Classical.choice, Quot.sound, propext
+Selection.threshold18_tangent	Run18ThresholdExp.lean	13	Classical.choice, Quot.sound, propext
+Selection.threshold18_zero	Run18ThresholdBase.lean	42	Classical.choice, Quot.sound, propext
+Selection.threshold18_zero_iff	Run18ThresholdGaps.lean	35	Classical.choice, Quot.sound, propext
