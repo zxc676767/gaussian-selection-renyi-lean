@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.tailbr18_at	Run18TailBranchAt.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailbr18_bounds	Run18TailBranchInterval.lean	34	Classical.choice, Quot.sound, propext
+Selection.tailbr18_compare	Run18TailBranchPair.lean	36	Classical.choice, Quot.sound, propext
+Selection.tailbr18_cont	Run18TailBranchProfile.lean	36	Classical.choice, Quot.sound, propext
+Selection.tailbr18_cross	Run18TailBranchCross.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailbr18_feasible	Run18TailBranchFeasible.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailbr18_interval	Run18TailBranchInterval.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailbr18_lower	Run18TailBranchScore.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailbr18_min	Run18TailBranchPair.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailbr18_param	Run18TailBranchProfile.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailbr18_result	Run18TailBranchResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailbr18_strict	Run18TailBranchScore.lean	44	Classical.choice, Quot.sound, propext
+Selection.tailbr18_tie	Run18TailBranchPair.lean	44	Classical.choice, Quot.sound, propext
+Selection.tailbr18_value	Run18TailBranchFeasible.lean	37	Classical.choice, Quot.sound, propext
+Selection.tailbr18_win	Run18TailBranchScore.lean	34	Classical.choice, Quot.sound, propext

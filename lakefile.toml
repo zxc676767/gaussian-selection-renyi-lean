@@ -1068,3 +1068,10 @@ roots = [
   "Run18TailSplitSharp", "Run18TailSplitNear", "Run18TailSplitSecond", "Run18TailSplitShape", "Run18TailSplitCount",
   "Run18TailSplitLayer", "Run18TailSplitUniform", "Run18TailSplitResult", "TailSplit18Audit"
 ]
+
+[[lean_lib]]
+name = "TailBranch18"
+roots = [
+  "Run18TailBranchProfile", "Run18TailBranchFeasible", "Run18TailBranchScore", "Run18TailBranchPair", "Run18TailBranchCross",
+  "Run18TailBranchAt", "Run18TailBranchInterval", "Run18TailBranchResult", "TailBranch18Audit"
+]

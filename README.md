@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A genuine tie between two successive minimizing supports
+
+For order $a>1$ the [one-leader profile](Run18TailBranchProfile.lean) for a fixed positive follower count is continuous in entropy on $(0,\log 2)$. It gives the [original width](Run18TailBranchFeasible.lean) after any placement of its masses, including zero padding. If only two counts can minimize, [comparing these two widths](Run18TailBranchPair.lean) gives a necessary and sufficient test, including equality.
+
+Choose two positive regular values $x<y$ of $M$ with consecutive lower decisions $r,r+1$. For all sufficiently small $\beta$, the [interval theorem](Run18TailBranchInterval.lean) excludes every other count throughout $[x,y]$. The [crossing theorem](Run18TailBranchResult.lean) gives an entropy with $M\in(x,y)$ at which both counts minimize. This proves existence without assuming the crossing is unique.
+
+[15 theorems](TailBranch18.tsv) · [audit](TailBranch18Audit.lean). Run `lake build TailBranch18` and `lake env lean TailBranch18Audit.lean`.
+
 ## Exact multiplicities above the upper transition
 
 In ambient dimension $n=c+2$ with $c\ge1$, take any compact subset of the positive $M$-axis strictly above the upper transition of Theorem 29. For sufficiently small $\beta$, every maximizing distribution has full support and exactly three positive levels in decreasing order, with multiplicities $(1,1,c)$. The [persistence argument](Run18TailSplitNear.lean) gives a strict leader after deleting the largest coordinate, even for vanishing errors in the centered objective. The [exact multiplicity theorem](Run18TailSplitShape.lean) for true optimizers also uses the three-value bound.

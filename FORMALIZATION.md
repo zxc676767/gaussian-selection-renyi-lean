@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 相邻最小值支撑的实际并列
+
+对任意阶数 $a>1$，固定一个最大坐标和较小正坐标数后，[宽度曲线](Run18TailBranchProfile.lean)在熵区间 $(0,\log 2)$ 上连续。补零和置换后仍得到[原高斯宽度](Run18TailBranchFeasible.lean)。若最小值只可能出现在两个候选支撑上，[比较这两条曲线](Run18TailBranchPair.lean)就是充要判据，包含并列情形。
+
+取两个避开下转变点的正参数 $x<y$，在两端分别得到相邻整数 $r,r+1$。对充分小的 $\beta$，[区间定理](Run18TailBranchInterval.lean)在整个 $[x,y]$ 上排除其他重数。[交点定理](Run18TailBranchResult.lean)给出一个熵值，使 $M\in(x,y)$ 且两种支撑同时取到全局最小值。并列点的唯一性仍待证明。
+
+[15 条定理](TailBranch18.tsv) · [公理审计](TailBranch18Audit.lean)。运行 `lake build TailBranch18` 和 `lake env lean TailBranch18Audit.lean`。
+
 ## 上转变以上的精确最大值重数
 
 原维数为 $n=c+2$，其中 $c\ge1$。在定理 29 上转变点严格以上的任意正紧集内，$\beta$ 充分小时，每个最大值分布都具有全支撑和三个不同的正概率，按从大到小的重数为 $(1,1,c)$。[尾部最大坐标唯一性](Run18TailSplitNear.lean)也适用于中心化误差趋零的近似最大值。对精确最大值，[重数定理](Run18TailSplitShape.lean)进一步使用了三值上界。
