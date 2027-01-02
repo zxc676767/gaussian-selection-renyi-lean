@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Secants in a hypothetical reversal
+
+In fixed dimension $N=c+2\ge4$, suppose along $u\downarrow0$ a split maximizer occurs at $h_1$ and an equal-tail maximizer at $h_2$, with $0<h_1<h_2\le\log 2$. Start with **any** maximizing law at the lower entropy and take **any** feasible law at the higher one. The [secant](Run18PeakSlopeBound.lean) of centered width per unit change in normalized mass is bounded above by that of the equal-tail branch.
+
+The [asymptotic bound](Run18PeakSlopeResult.lean) stays strictly below $\lambda(\log t)^2$ by a positive constant, where $\lambda=(\zeta-1/2)/2$ and $t$ is the larger quadratic root at the limiting threshold. There is no lower bound on the entropy spacing. This is a necessary condition for a reversal. Excluding it still requires a matching feasible variation.
+
+[5 theorems](PeakSlope18.tsv) · [audit](PeakSlope18Audit.lean). Run `lake build PeakSlope18` and `lake env lean PeakSlope18Audit.lean`.
+
 ## The split branch at a limiting tie
 
 Let $N=c+2\ge3$ be fixed. Take any sequence of split maximizing laws with $u\downarrow0$ and normalized mass tending to $m>0$. Under the [leader and runner-up conditions](Run18BandTestChoose.lean), the [rescaled runner-up probability converges](Run18PeakSeparateResult.lean) to

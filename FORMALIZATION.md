@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 假设极大分布形状逆转时的割线上界
+
+固定 $N=c+2\ge4$。沿 $u\downarrow0$，假设 $0<h_1<h_2\le\log 2$，低熵处有三值极大分布，高熵处有等尾极大分布。从低熵处的**任一极大分布**到高熵处的**任一可行分布**，中心化宽度对归一化质量的[割线斜率](Run18PeakSlopeBound.lean)均不超过等尾分支的对应斜率。
+
+[渐近上界](Run18PeakSlopeResult.lean)与 $\lambda(\log t)^2$ 之间有严格正的间隔，$\lambda=(\zeta-1/2)/2$，$t$ 为极限临界质量处的较大二次根。无需假定两个熵值之间有最小间距。此为逆转的必要条件，要排除逆转还需构造合适的可行变分。
+
+[5 条定理](PeakSlope18.tsv) · [公理审计](PeakSlope18Audit.lean)。运行 `lake build PeakSlope18` 和 `lake env lean PeakSlope18Audit.lean`。
+
 ## 极限并列时三值分支的次大概率
 
 固定 $N=c+2\ge3$。沿 $u\downarrow0$ 的任意三值极大分布序列，设归一化质量趋于 $m>0$。在[首两名条件](Run18BandTestChoose.lean)下，次大概率除以中心尺度后[收敛至](Run18PeakSeparateResult.lean)

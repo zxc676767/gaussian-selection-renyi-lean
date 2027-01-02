@@ -1283,3 +1283,9 @@ name = "PeakSeparate18"
 roots = [
   "Run18PeakSeparateMax", "Run18PeakSeparateExclude", "Run18PeakSeparateLimit", "Run18PeakSeparateResult", "PeakSeparate18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakSlope18"
+roots = [
+  "Run18PeakSlopeGap", "Run18PeakSlopeBound", "Run18PeakSlopeResult", "PeakSlope18Audit"
+]

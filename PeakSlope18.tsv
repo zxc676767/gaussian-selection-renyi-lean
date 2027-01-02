@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.peakslope18_big	Run18PeakSlopeGap.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakslope18_bound	Run18PeakSlopeBound.lean	32	Classical.choice, Quot.sound, propext
+Selection.peakslope18_gap	Run18PeakSlopeGap.lean	25	Classical.choice, Quot.sound, propext
+Selection.peakslope18_order	Run18PeakSlopeBound.lean	27	Classical.choice, Quot.sound, propext
+Selection.peakslope18_result	Run18PeakSlopeResult.lean	20	Classical.choice, Quot.sound, propext
