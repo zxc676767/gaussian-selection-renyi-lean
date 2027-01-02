@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Whole subcritical range and stopping at the first layer
+
+Fix $N=c+2\ge3$ and $0<m$ strictly below the limiting split threshold for $c$. There is $\delta>0$ such that whenever $0<u\le\delta$, the [classification](Run18OrderFlatResult.lean) holds for **every** $h>0$ with $M(u,h)\le m$. No positive lower bound on $M$ is needed. The entropy is below $\log 2$. There are exactly $N$ maximizing laws, one per leading label, with [explicit head and equal positive followers](Run18PeakLaw.lean). The first complete layer and the first permanently complete layer both equal one.
+
+The [argument](Run18OrderFlatMove.lean) keeps the proposed maximizing law fixed, moves to a lower order with prescribed normalized mass, then uses strict order comparison. The order bound is existential and depends on $c,m$.
+
+[5 theorems](OrderFlat18.tsv) · [audit](OrderFlat18Audit.lean). Run `lake build OrderFlat18` and `lake env lean OrderFlat18Audit.lean`.
+
 ## Exact equal tails below the limiting split
 
 Fix $N=c+2\ge3$. For $u\downarrow0$ suppose the normalized mass $M$ tends to $m$ strictly between zero and the [limiting threshold](Run18SplitGainResult.lean). Among maximizers every follower probability divided by the centering scale converges to $m/(c+1)<1$, even with [varying labels](Run18ScoreFlatScale.lean). The stationary score comparison then forces [exact equality](Run18ScoreFlatEqual.lean) at finite order.

@@ -1264,3 +1264,10 @@ name = "ScoreFlat18"
 roots = [
   "Run18ScoreFlatScale", "Run18ScoreFlatEqual", "Run18ScoreFlatPath", "Run18ScoreFlatUniform", "ScoreFlat18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderFlat18"
+roots = [
+  "Run18OrderFlatPropagate", "Run18OrderFlatExact", "Run18OrderFlatLevel", "Run18OrderFlatMove", "Run18OrderFlatResult",
+  "OrderFlat18Audit"
+]

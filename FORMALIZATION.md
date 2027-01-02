@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 次临界区间直至零附近的极大值全集与停止层
+
+固定 $N=c+2\ge3$，取严格低于极限临界值的 $m>0$。存在 $\delta>0$，对 $0<u\le\delta$ 和满足 $M(u,h)\le m$ 的**每个** $h>0$，[极值分类](Run18OrderFlatResult.lean)均成立，无需为 $M$ 规定正下界。此时 $h<\log 2$，极大分布恰有 $N$ 个，每个首位标签对应一个，[首位概率有显式表示，其他正概率相等](Run18PeakLaw.lean)。首次完整层和永久稳定层均为第 1 层。
+
+[证明](Run18OrderFlatMove.lean)固定候选分布，在更低阶达到指定的归一化质量，再用严格的跨阶比较。阶数上界依赖于 $c,m$，尚未有效化。
+
+[5 条定理](OrderFlat18.tsv) · [公理审计](OrderFlat18Audit.lean)。运行 `lake build OrderFlat18` 和 `lake env lean OrderFlat18Audit.lean`。
+
 ## 临界值以下极大分布的小概率完全相等
 
 固定 $N=c+2\ge3$，令 $u\downarrow0$，归一化质量 $M$ 趋于零与[极限临界值](Run18SplitGainResult.lean)之间的 $m$。首位以外每个概率除以中心尺度均趋于 $m/(c+1)<1$，允许[标签变化](Run18ScoreFlatScale.lean)。得分判据进而给出有限阶下的[精确相等性](Run18ScoreFlatEqual.lean)。
