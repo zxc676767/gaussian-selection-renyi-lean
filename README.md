@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Separating the two shapes at a fixed probability scale
+
+Fix $N=c+2\ge4$ and take $u>0$ sufficiently small. At the threshold $S$, [no equal-tail law](Run18PeakPairResult.lean) has two distinct coordinates at least $\rho(u)$, since its normalized follower mass tends to $M_*/(c+1)<1$.
+
+Whenever $|M(u,h)-M(u,S)|<u$ and a split winner exists, [some maximizing law](Run18PeakPairLarge.lean) has two such coordinates. The normalized runner-up on the selected split branch tends to a number strictly above one. The [two-coordinate condition](Run18PeakPairBase.lean) is closed for fixed $u$.
+
+[4 theorems](PeakPair18.tsv) · [audit](PeakPair18Audit.lean). Run `lake build PeakPair18` and `lake env lean PeakPair18Audit.lean`.
+
 ## Equal-tail winners at the threshold
 
 For any $S$ satisfying `PeakCut18Shape` and $c\ge1$, [every equal-tail law on this fiber wins](Run18PeakBoundaryResult.lean). The [left limit](Run18PeakBoundaryLeft.lean) uses an actual feasible split competitor at each lower entropy, continuing any specified split shape with its shape parameter fixed. Its width cannot exceed that of the equal-tail law in the limit.

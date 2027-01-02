@@ -1341,3 +1341,9 @@ name = "PeakBoundary18"
 roots = [
   "Run18PeakBoundaryProfile", "Run18PeakBoundaryLeft", "Run18PeakBoundaryResult", "PeakBoundary18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakPair18"
+roots = [
+  "Run18PeakPairBase", "Run18PeakPairFlat", "Run18PeakPairResult", "Run18PeakPairLarge", "PeakPair18Audit"
+]

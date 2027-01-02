@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 用固定概率尺度分离两种最优形状
+
+固定 $N=c+2\ge4$ 并取充分小的 $u>0$。在转折点 $S$ 处，等尾分布的归一化尾概率趋于 $M_*/(c+1)<1$，所以[等尾分布](Run18PeakPairResult.lean)中不可能有两个不同坐标同时达到 $\rho(u)$。
+
+若 $|M(u,h)-M(u,S)|<u$ 且存在三值最优解，则[至少一个最优分布](Run18PeakPairLarge.lean)有两个坐标同时达到此尺度。所选三值分布的归一化第二大概率趋于严格大于一的值。固定 $u$ 时，[双坐标条件](Run18PeakPairBase.lean)是闭的。
+
+[4 条定理](PeakPair18.tsv) · [公理审计](PeakPair18Audit.lean)。运行 `lake build PeakPair18` 和 `lake env lean PeakPair18Audit.lean`。
+
 ## 转折点处的等尾最优解
 
 当 $c\ge1$ 且 $S$ 满足 `PeakCut18Shape` 时，[此熵处每个全支撑等尾分布都达到极大值](Run18PeakBoundaryResult.lean)。[左极限证明](Run18PeakBoundaryLeft.lean)将任意给定的三值竞争者保持形状参数不变，沿较低熵处的真实可行分布逼近。在极限处，它的宽度仍不超过等尾分布。

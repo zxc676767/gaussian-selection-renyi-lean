@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.peakpair18_closed	Run18PeakPairBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakpair18_flat	Run18PeakPairFlat.lean	17	Classical.choice, Quot.sound, propext
+Selection.peakpair18_large	Run18PeakPairLarge.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakpair18_result	Run18PeakPairResult.lean	17	Classical.choice, Quot.sound, propext
