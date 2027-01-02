@@ -1646,3 +1646,10 @@ name = "WideExclude18"
 roots = [
   "Run18WideExcludeBox", "Run18WideExcludePath", "Run18WideExcludeFull", "Run18WideExcludeResult", "WideExclude18Audit"
 ]
+
+[[lean_lib]]
+name = "WideAll18"
+roots = [
+  "Run18WideAllCompact", "Run18WideAllBase", "Run18WideAllBinary", "Run18WideAllBound", "Run18WideAllResult",
+  "WideAll18Audit"
+]

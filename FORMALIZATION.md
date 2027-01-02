@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 所有有限维共用的初始支撑表
+
+任意固定整数 $r\ge0$。当 $u=\alpha-1>0$ 充分小时，[同一规则](Run18WideAllResult.lean)覆盖所有 $N\ge2$ 及满足 $M(u,h)\le e\sqrt{(r+1)(r+2)}$ 的全部正熵。取前 $\min(N-2,r)$ 个阈值，分别统计严格小于及小于等于 $h$ 的个数，各加二得到所有最优支撑数，非并列时两数相同。[表中](Run18TinyTableClass.lean)也给出最优分布与带标号的精确解数。阶数门槛可以依赖 $r$，无需限制 $N$ 或给定熵的正下界。
+
+[5 条定理](WideAll18.tsv) · [公理审计](WideAll18Audit.lean)。运行 `lake build WideAll18` 和 `lake env lean WideAll18Audit.lean`。
+
 ## 在所有有限维排除大支撑
 
 固定 $M$ 所在的正半轴紧子集。当 $u>0$ 充分小时，任意有限维的[每个极小分布](Run18WideExcludeResult.lean)去掉一个最大坐标后，正坐标数严格小于 $\exp(0.49 K(u))$。[同一超滤子](Run18WideExcludePath.lean)使熵与宽度的极限估计适用于同一条路径。应用全正支撑估计前先删除零坐标。

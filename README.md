@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## An exact initial table for all dimensions at once
+
+Fix any integer $r\ge0$. For all sufficiently small $u=\alpha-1>0$, [one rule](Run18WideAllResult.lean) covers every $N\ge2$ and every $h>0$ with $M(u,h)\le e\sqrt{(r+1)(r+2)}$. Use the first $\min(N-2,r)$ thresholds. Add two to the strict and weak counts below $h$ to get the two possible support sizes, equal away from ties. The [table](Run18TinyTableClass.lean) gives the minimizers and exact labeled counts. The order bound may depend on $r$. It does not depend on $N$ or a positive lower cutoff for $h$.
+
+[5 theorems](WideAll18.tsv) · [audit](WideAll18Audit.lean). Run `lake build WideAll18` and `lake env lean WideAll18Audit.lean`.
+
 ## Excluding large positive supports in every dimension
 
 Fix a compact subset of $(0,\infty)$ for $M$. For all sufficiently small $u>0$, [every minimizer](Run18WideExcludeResult.lean) in any finite dimension has strictly fewer than $\exp(0.49 K(u))$ positive coordinates after a largest one is removed. [A common ultrafilter](Run18WideExcludePath.lean) puts the entropy and width bounds on the same path. Zero coordinates are removed before applying the full-support estimate.

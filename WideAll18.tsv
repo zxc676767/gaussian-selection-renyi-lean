@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.wideall18_base	Run18WideAllBase.lean	18	Classical.choice, Quot.sound, propext
+Selection.wideall18_binary	Run18WideAllBinary.lean	19	Classical.choice, Quot.sound, propext
+Selection.wideall18_bound	Run18WideAllBound.lean	17	Classical.choice, Quot.sound, propext
+Selection.wideall18_compact	Run18WideAllCompact.lean	19	Classical.choice, Quot.sound, propext
+Selection.wideall18_result	Run18WideAllResult.lean	17	Classical.choice, Quot.sound, propext
