@@ -1,0 +1,18 @@
+declaration	module	line	axioms
+Selection.orderagg18_eq	Run18OrderAggregateResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.orderagg18_integrable	Run18OrderAggregateArea.lean	23	Classical.choice, Quot.sound, propext
+Selection.orderagg18_nonneg	Run18OrderAggregateArea.lean	19	Classical.choice, Quot.sound, propext
+Selection.orderagg18_positive	Run18OrderAggregatePositive.lean	15	Classical.choice, Quot.sound, propext
+Selection.orderagg18_result	Run18OrderAggregateResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.orderbis18_locate	Run18OrderBisLocate.lean	13	Classical.choice, Quot.sound, propext
+Selection.orderbis18_result	Run18OrderBisResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.orderbis18_trace	Run18OrderBisTrace.lean	22	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_base	Run18OrderDropHigh.lean	18	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_bound	Run18OrderDropSize.lean	24	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_certify	Run18OrderDropResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_greatest	Run18OrderDropSize.lean	32	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_high	Run18OrderDropHigh.lean	31	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_index	Run18OrderDropHigh.lean	22	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_result	Run18OrderDropResult.lean	31	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_test	Run18OrderDropResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.orderdrop18_witness	Run18OrderDropSize.lean	37	Classical.choice, Quot.sound, propext

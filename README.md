@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 183 in progress · the largest direct decrease in every finite dimension
+
+[The all-order integral](Run18OrderAggregateResult.lean) detects an event even at the upper endpoint. [The universal maximum](Run18OrderDropResult.lean) is the sum of positive-area indicators. A proposed value admits an exact two-threshold check, including zero. [Binary search](Run18OrderBisResult.lean) uses at most `Nat.clog 2 (n-1)` distinct admissible queries, with an explicit history. These results use the zero-witness form. The literal minima and the operation count for the inner test are separate steps.
+
+[17 theorems](OrderBis18.tsv) · [audit](OrderBis18Audit.lean). Run `lake build OrderBis18` and `lake env lean OrderBis18Audit.lean`.
+
 ## Theorem 183 in progress · area of an interval event
 
 [The double integral](Run18OrderHitResult.lean) is positive exactly when some order in the specified closed interval realizes a direct transition in the given set of ordered pairs. [Compact projection](Run18OrderHitCompact.lean) gives Borel measurability. [The integral identity](Run18OrderHitIntegral.lean) uses the genuine two-dimensional volume. The event uses a zero witness, with nested minima and all-order tests tracked separately.

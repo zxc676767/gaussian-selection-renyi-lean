@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 183 的全阶数最大下降幅度与二分次数
+
+[全阶数积分](Run18OrderAggregateResult.lean)保留仅在上端点出现的事件。[任意维度的最大直接下降幅度](Run18OrderDropResult.lean)等于面积为正的指标之和，候选值可用相邻阈值核对，覆盖零下降。[二分搜索](Run18OrderBisResult.lean)的查询记录不重复，每次阈值均在允许范围内，次数至多为 ⌈log₂(n−1)⌉。本批采用零点见证，嵌套最小值和内层运算次数另行核定。
+
+[17 条定理](OrderBis18.tsv) · [公理审计](OrderBis18Audit.lean)。运行 `lake build OrderBis18` 和 `lake env lean OrderBis18Audit.lean`。
+
 ## 定理 183 的闭区间面积判据
 
 [二重积分](Run18OrderHitResult.lean)严格为正，当且仅当指定闭区间内存在一次属于给定有序对集合的直接跳变。用[紧集投影](Run18OrderHitCompact.lean)证明可测性，并把[二重积分与二维体积](Run18OrderHitIntegral.lean)严格相等的证明接入。事件采用存在零点的写法，嵌套最小值与全阶数检验另行核对。
