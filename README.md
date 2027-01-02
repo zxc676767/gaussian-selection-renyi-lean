@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Optimal supports from fixed-endpoint integrals
+
+[The pivot counts](Run18AnglePivotCount.lean) use the weighted moments with explicit limits. [Their support set](Run18AnglePivotResult.lean) is exact for either extremum in every nonempty dimension and includes ties.
+
+[6 theorems](AnglePivot18.tsv) · [audit](AnglePivot18Audit.lean). Run `lake build AnglePivot18` and `lake env lean AnglePivot18Audit.lean`.
+
 ## Weighted moments with an input-only lower limit
 
 [The row integral](Run18AngleTraceRow.lean) is valid for every continuously differentiable test. [Signed power sums](Run18AngleTraceResult.lean) use only the input data for the interval endpoints, including at the merged-face entropy. This also covers empty stationary rows and ties.

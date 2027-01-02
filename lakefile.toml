@@ -2200,3 +2200,9 @@ name = "AngleTrace18"
 roots = [
   "Run18AngleTraceRow", "Run18AngleTraceResult", "AngleTrace18Audit"
 ]
+
+[[lean_lib]]
+name = "AnglePivot18"
+roots = [
+  "Run18AnglePivotPower", "Run18AnglePivotCount", "Run18AnglePivotResult", "AnglePivot18Audit"
+]

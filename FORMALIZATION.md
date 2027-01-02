@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 从固定积分端点求出全部最优支撑数
+
+[逐行计数](Run18AnglePivotCount.lean)只使用积分端点明确的加权矩。[最优支撑数集合](Run18AnglePivotResult.lean)对极大值和极小值都成立，覆盖所有非空维数和并列情形。
+
+[6 条定理](AnglePivot18.tsv) · [公理审计](AnglePivot18Audit.lean)。运行 `lake build AnglePivot18` 和 `lake env lean AnglePivot18Audit.lean`。
+
 ## 积分下限只依赖输入的加权矩
 
 [逐行公式](Run18AngleTraceRow.lean)对所有连续可微的测试函数成立。[带符号幂和](Run18AngleTraceResult.lean)的积分端点只用输入确定，覆盖合并面熵、空驻点行和并列。

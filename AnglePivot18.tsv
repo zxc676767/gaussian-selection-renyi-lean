@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.anglepivot18_angles	Run18AnglePivotCount.lean	25	Classical.choice, Quot.sound, propext
+Selection.anglepivot18_count	Run18AnglePivotCount.lean	19	Classical.choice, Quot.sound, propext
+Selection.anglepivot18_global	Run18AnglePivotPower.lean	32	Classical.choice, Quot.sound, propext
+Selection.anglepivot18_pattern	Run18AnglePivotCount.lean	30	Classical.choice, Quot.sound, propext
+Selection.anglepivot18_power	Run18AnglePivotPower.lean	23	Classical.choice, Quot.sound, propext
+Selection.anglepivot18_result	Run18AnglePivotResult.lean	18	Classical.choice, Quot.sound, propext
