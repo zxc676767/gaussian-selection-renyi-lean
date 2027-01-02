@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.widelog18_denominator	Run18WideLogDenominator.lean	18	Classical.choice, Quot.sound, propext
+Selection.widelog18_error	Run18WideLogError.lean	18	Classical.choice, Quot.sound, propext
+Selection.widelog18_identity	Run18WideLogIdentity.lean	17	Classical.choice, Quot.sound, propext
+Selection.widelog18_mass	Run18WideLogDenominator.lean	31	Classical.choice, Quot.sound, propext
+Selection.widelog18_result	Run18WideLogResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.widelog18_small	Run18WideLogError.lean	30	Classical.choice, Quot.sound, propext

@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Returning to the original entropy variable
+
+Let $R=u\log^2(1/u)$ and $L=1-\exp(-\zeta)$. If $M\to m>0$ and $(M-m)/(mR)\to a$, [the entropy itself](Run18WideLogResult.lean) satisfies $\log h=\log(mL)-K(u)-\log u+aR+o(R)$. The proof uses the bound $0\le\log x-\log(1-e^{-x})\le x$ for $x>0$.
+
+[6 theorems](WideLog18.tsv) · [audit](WideLog18Audit.lean). Run `lake build WideLog18` and `lake env lean WideLog18Audit.lean`.
+
 ## Strict decreases escape every fixed support size and mass interval
 
 As $u\downarrow0$, let the ambient dimension and both positive entropies $x<y$ vary. If any chosen minimizing supports satisfy $j(x)>k(y)$ throughout, then [both $k(y)$ and $M(u,x)$ tend to infinity](Run18WideEscapeResult.lean). This includes arbitrary choices at ties. No effective growth rate is asserted.

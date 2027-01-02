@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 从归一化质量回到原始熵
+
+设 $R=u\log^2(1/u)$，$L=1-\exp(-\zeta)$。若 $M\to m>0$ 且 $(M-m)/(mR)\to a$，则[原始熵](Run18WideLogResult.lean)满足 $\log h=\log(mL)-K(u)-\log u+aR+o(R)$。换元使用 $x>0$ 时的误差界 $0\le\log x-\log(1-e^{-x})\le x$。
+
+[6 条定理](WideLog18.tsv) · [公理审计](WideLog18Audit.lean)。运行 `lake build WideLog18` 和 `lake env lean WideLog18Audit.lean`。
+
 ## 严格下降时的支撑数与归一化熵下界
 
 令 $u\downarrow0$，允许环境维数和两个正熵 $x<y$ 一起变化。只要选出的最优支撑数一直满足 $j(x)>k(y)$，则[较小的支撑数 $k(y)$ 和较早的归一化熵 $M(u,x)$ 均趋于无穷](Run18WideEscapeResult.lean)。并列时可任意选取。这里尚无有效增长速度。

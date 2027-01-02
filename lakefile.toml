@@ -1683,3 +1683,9 @@ name = "WideEscape18"
 roots = [
   "Run18WideEscapeSize", "Run18WideEscapeFinite", "Run18WideEscapeMass", "Run18WideEscapeResult", "WideEscape18Audit"
 ]
+
+[[lean_lib]]
+name = "WideLog18"
+roots = [
+  "Run18WideLogDenominator", "Run18WideLogError", "Run18WideLogIdentity", "Run18WideLogResult", "WideLog18Audit"
+]
