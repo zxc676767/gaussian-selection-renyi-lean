@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.thinscale18_cube	Run18ThinScaleMills.lean	19	Classical.choice, Quot.sound, propext
+Selection.thinscale18_limit	Run18ThinScaleLimit.lean	19	Classical.choice, Quot.sound, propext
+Selection.thinscale18_log	Run18ThinScaleMills.lean	31	Classical.choice, Quot.sound, propext
+Selection.thinscale18_result	Run18ThinScaleResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.thinscale18_scale	Run18ThinScaleScale.lean	19	Classical.choice, Quot.sound, propext
+Selection.thinscale18_small	Run18ThinScaleLimit.lean	25	Classical.choice, Quot.sound, propext

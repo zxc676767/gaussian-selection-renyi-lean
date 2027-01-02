@@ -1568,3 +1568,9 @@ roots = [
   "Run18ThinPriceTilt", "Run18ThinPriceWin", "Run18ThinPriceIndicator", "Run18ThinPriceSum", "Run18ThinPriceCompare",
   "Run18ThinPriceGap", "Run18ThinPriceResult", "ThinPrice18Audit"
 ]
+
+[[lean_lib]]
+name = "ThinScale18"
+roots = [
+  "Run18ThinScaleMills", "Run18ThinScaleScale", "Run18ThinScaleLimit", "Run18ThinScaleResult", "ThinScale18Audit"
+]

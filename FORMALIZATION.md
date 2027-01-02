@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 指数范围内所有重数的统一高斯尾部阈值
+
+固定 $a<1/2$、$s\ge1$、非负整数 $q$ 和 $\varepsilon>0$。对充分大的 $K$ 和所有实数 $1\le d\le e^{aK}$，存在[阈值](Run18ThinScaleResult.lean) $z\ge1$ 满足
+
+$$ \Phi(-z)=2s e^{-K}/d,\qquad K^q d\,e^{-2z^2/3}<\varepsilon\Phi(-z). $$
+
+[标量估计](Run18ThinScaleScale.lean)取三次方后使用因子 $K^{3q+2}\exp(-(1-2a)K)$。
+
+[6 条定理](ThinScale18.tsv) · [公理审计](ThinScale18Audit.lean)。运行 `lake build ThinScale18` 和 `lake env lean ThinScale18Audit.lean`。
+
 ## 由单个尾部概率检验价格差
 
 取一个正质量坐标 $j$，设其他正坐标共 $d$ 个，各自概率都不超过 $x$。给定 $z\ge1$，令 $E=\exp(-2z^2/3)$。若 $x+dE<\Phi(-z)$，则[参考坐标与每个正尾部坐标的价格差](Run18ThinPriceGap.lean)至少为 $\sqrt2z$，[二点宽度之和减去真实宽度](Run18ThinPriceResult.lean)落在 $[0,2d^2E]$ 中。证明选取价格最高的尾部坐标，对同时超过阈值的事件作积分估计。

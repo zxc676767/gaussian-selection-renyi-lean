@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Uniform Gaussian tail thresholds for all multiplicities below an exponential bound
+
+Fix $a<1/2$, $s\ge1$, a nonnegative integer $q$ and $\varepsilon>0$. For every sufficiently large $K$ and every real $1\le d\le e^{aK}$, [a threshold](Run18ThinScaleResult.lean) $z\ge1$ satisfies
+
+$$ \Phi(-z)=2s e^{-K}/d,\qquad K^q d\,e^{-2z^2/3}<\varepsilon\Phi(-z). $$
+
+The [scalar estimate](Run18ThinScaleScale.lean) uses the factor $K^{3q+2}\exp(-(1-2a)K)$ after cubing.
+
+[6 theorems](ThinScale18.tsv) · [audit](ThinScale18Audit.lean). Run `lake build ThinScale18` and `lake env lean ThinScale18Audit.lean`.
+
 ## A price gap test using individual follower probabilities
 
 Take a label $j$ of positive mass. Let $d$ count the other positive labels and bound each of their probabilities by $x$. For $z\ge1$ let $E=\exp(-2z^2/3)$. If $x+dE<\Phi(-z)$, [every active price gap from the reference](Run18ThinPriceGap.lean) is at least $\sqrt2z$. The [sum of binary widths minus the true width](Run18ThinPriceResult.lean) lies in $[0,2d^2E]$. The proof tests the follower with highest price and integrates a simultaneous-exceedance bound.
