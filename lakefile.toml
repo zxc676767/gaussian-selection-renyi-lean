@@ -1555,3 +1555,9 @@ name = "TinyCut18"
 roots = [
   "Run18TinyCutRight", "Run18TinyCutCap", "Run18TinyCutResult", "TinyCut18Audit"
 ]
+
+[[lean_lib]]
+name = "TinyEvent18"
+roots = [
+  "Run18TinyEventLimit", "Run18TinyEventTie", "Run18TinyEventResult", "TinyEvent18Audit"
+]

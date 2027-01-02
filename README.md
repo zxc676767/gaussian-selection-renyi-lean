@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Persistence and uniqueness of each fixed transition
+
+Fix $r\ge0$ and $a<1/6$. For sufficiently small order excess depending on these parameters, [the same positive entropy](Run18TinyEventResult.lean) is the unique coexistence point of support sizes $r+2,r+3$ in **every** dimension $r+3\le N\le\exp(aK(u))$. The [two orbits](Run18TinyEventTie.lean) at this entropy give exactly $N\binom N{r+2}$ labeled minimizers. The assertion does not supply a common order bound for growing $r$.
+
+[3 theorems](TinyEvent18.tsv) · [audit](TinyEvent18Audit.lean). Run `lake build TinyEvent18` and `lake env lean TinyEvent18Audit.lean`.
+
 ## Explicit support cutoff up to the limiting threshold
 
 Fix $a<1/6$ and an integer $r\ge0$. On any compact set of positive centered masses with

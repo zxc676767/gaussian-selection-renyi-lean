@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.tinyevent18_limit	Run18TinyEventLimit.lean	17	Classical.choice, Quot.sound, propext
+Selection.tinyevent18_result	Run18TinyEventResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.tinyevent18_tie	Run18TinyEventTie.lean	23	Classical.choice, Quot.sound, propext

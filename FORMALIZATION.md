@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意固定转折点的跨维存在唯一性
+
+固定 $r\ge0$ 和 $a<1/6$。对依赖这两个参数的充分小阶数增量，在**每个**满足 $r+3\le N\le\exp(aK(u))$ 的维数中，[同一正熵](Run18TinyEventResult.lean)都是支撑数 $r+2,r+3$ 唯一的共存点。该熵下[两个最优轨道](Run18TinyEventTie.lean)合计恰有 $N\binom N{r+2}$ 个带标签的最小值分布。允许 $r$ 增长的共同阶数门槛仍待证明。
+
+[3 条定理](TinyEvent18.tsv) · [公理审计](TinyEvent18Audit.lean)。运行 `lake build TinyEvent18` 和 `lake env lean TinyEvent18Audit.lean`。
+
 ## 极限转折点以内的显式支撑截断
 
 固定 $a<1/6$ 和整数 $r\ge0$。在任意满足
