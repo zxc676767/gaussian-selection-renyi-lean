@@ -1,0 +1,17 @@
+declaration	module	line	axioms
+Selection.phasetrace18_integrable	Run18PhaseTraceResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.phasetrace18_limit	Run18PhaseTraceLimit.lean	27	Classical.choice, Quot.sound, propext
+Selection.phasetrace18_result	Run18PhaseTraceResult.lean	29	Classical.choice, Quot.sound, propext
+Selection.phasetrace18_tail	Run18PhaseTraceTail.lean	19	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_converge	Run18PhaseVertexConverge.lean	29	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_escape	Run18PhaseVertexEscape.lean	32	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_first	Run18PhaseVertexLimits.lean	41	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_last	Run18PhaseVertexLimits.lean	27	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_law	Run18PhaseVertexLaw.lean	20	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_masses	Run18PhaseVertexConverge.lean	18	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_power	Run18PhaseVertexEscape.lean	19	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_power_limit	Run18PhaseVertexPower.lean	18	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_reduce	Run18PhaseVertexUnique.lean	20	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_result	Run18PhaseVertexResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_targets	Run18PhaseVertexTargets.lean	31	Classical.choice, Quot.sound, propext
+Selection.phasevertex18_unique	Run18PhaseVertexUnique.lean	37	Classical.choice, Quot.sound, propext

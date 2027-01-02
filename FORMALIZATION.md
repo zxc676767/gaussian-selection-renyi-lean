@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 24 的全熵带权广义积分公式
+
+对任意连续可微测试函数，[带权广义积分](Run18PhaseTraceResult.lean)等于所有不同内部驻点上的求和，也等于已核验的固定截点计算。证明确定了[原维度极限向量](Run18PhaseVertexConverge.lean)及[对应高斯宽度](Run18PhaseVertexResult.lean)，包括低熵两值顶点与临界熵均匀顶点。低熵端点相位核的绝对收敛仍待证。
+
+[16 条定理](PhaseTrace18.tsv) · [公理审计](PhaseTrace18Audit.lean)。运行 `lake build PhaseTrace18` 和 `lake env lean PhaseTrace18Audit.lean`。
+
 ## 定理 24 的全熵广义相位积分
 
 [从正截点到 1 的相位积分减一](Run18PhaseLimitResult.lean)在截点趋于零时收敛到不同内部驻点的个数，覆盖所有允许的重数和熵值。对低熵及临界熵给出[对数导数 1/(3u) 下界](Run18PhaseSlopeResult.lean)，有效区间显式。已核验广义积分极限，奇异端点的绝对收敛及带权公式仍单独追踪。

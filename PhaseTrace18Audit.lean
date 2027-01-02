@@ -1,0 +1,28 @@
+import Run18PhaseVertexEscape
+import Run18PhaseVertexLimits
+import Run18PhaseVertexUnique
+import Run18PhaseVertexPower
+import Run18PhaseVertexTargets
+import Run18PhaseVertexLaw
+import Run18PhaseVertexConverge
+import Run18PhaseVertexResult
+import Run18PhaseTraceTail
+import Run18PhaseTraceLimit
+import Run18PhaseTraceResult
+
+#print axioms Selection.phasetrace18_integrable
+#print axioms Selection.phasetrace18_limit
+#print axioms Selection.phasetrace18_result
+#print axioms Selection.phasetrace18_tail
+#print axioms Selection.phasevertex18_converge
+#print axioms Selection.phasevertex18_escape
+#print axioms Selection.phasevertex18_first
+#print axioms Selection.phasevertex18_last
+#print axioms Selection.phasevertex18_law
+#print axioms Selection.phasevertex18_masses
+#print axioms Selection.phasevertex18_power
+#print axioms Selection.phasevertex18_power_limit
+#print axioms Selection.phasevertex18_reduce
+#print axioms Selection.phasevertex18_result
+#print axioms Selection.phasevertex18_targets
+#print axioms Selection.phasevertex18_unique

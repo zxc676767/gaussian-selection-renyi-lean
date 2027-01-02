@@ -2413,3 +2413,11 @@ roots = [
   "Run18PhaseSlopeMinor", "Run18PhaseSlopePath", "Run18PhaseSlopeResult", "Run18PhaseLimitTheta", "Run18PhaseLimitHigh",
   "Run18PhaseLimitLow", "Run18PhaseLimitResult", "PhaseLimit18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseTrace18"
+roots = [
+  "Run18PhaseVertexEscape", "Run18PhaseVertexLimits", "Run18PhaseVertexUnique", "Run18PhaseVertexPower", "Run18PhaseVertexTargets",
+  "Run18PhaseVertexLaw", "Run18PhaseVertexConverge", "Run18PhaseVertexResult", "Run18PhaseTraceTail", "Run18PhaseTraceLimit",
+  "Run18PhaseTraceResult", "PhaseTrace18Audit"
+]
