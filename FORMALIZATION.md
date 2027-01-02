@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 穿过均匀分布的解析延拓
+
+[反射](Run18TwinRaySymmetry.lean)交换两组标签。[带符号偏移的实解析收益](Run18TwinRayResult.lean)因此能在同一条实轴上表示两个方向，并在偏移为零时保持解析。
+
+[6 条定理](TwinRay18.tsv) · [公理审计](TwinRay18Audit.lean)。运行 `lake build TwinRay18` 和 `lake env lean TwinRay18Audit.lean`。
+
 ## 公共初段上的严格支撑比较
 
 [同一门槛](Run18StartSupportMono.lean)适用于从三到给定上限的全部维数，以及不低于给定下界且该下界大于一的所有阶数。在这个正熵初段上，[支撑数大于二的可行分布](Run18StartSupportResult.lean)成本都严格高于二点极小值。

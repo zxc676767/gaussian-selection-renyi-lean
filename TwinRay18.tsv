@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.twinray18_mass	Run18TwinRaySymmetry.lean	23	Classical.choice, Quot.sound, propext
+Selection.twinray18_power	Run18TwinRaySymmetry.lean	28	Classical.choice, Quot.sound, propext
+Selection.twinray18_reflect	Run18TwinRayResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.twinray18_result	Run18TwinRayResult.lean	26	Classical.choice, Quot.sound, propext
+Selection.twinray18_swap	Run18TwinRaySymmetry.lean	14	Classical.choice, Quot.sound, propext
+Selection.twinray18_value	Run18TwinRayResult.lean	33	Classical.choice, Quot.sound, propext

@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Analytic continuation through the uniform law
+
+[Reflection](Run18TwinRaySymmetry.lean) exchanges the two label blocks. [A signed real analytic reward](Run18TwinRayResult.lean) thus describes both orientations on one real line and is regular through the zero offset.
+
+[6 theorems](TwinRay18.tsv) · [audit](TwinRay18Audit.lean). Run `lake build TwinRay18` and `lake env lean TwinRay18Audit.lean`.
+
 ## Strict support ordering on a common initial interval
 
 [The threshold](Run18StartSupportMono.lean) works for all dimensions from three up to a fixed cap and all orders above a fixed lower bound greater than one. [Every larger feasible support](Run18StartSupportResult.lean) then costs strictly more than support two.
