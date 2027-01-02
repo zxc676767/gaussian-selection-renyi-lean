@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## From entropy to a strict splitting sign
+
+For $n\ge3$, $\alpha>1$ and $0<h<\log 2$, the [leading pair](Run18BandTestChoose.lean) exists on every feasible support face. Its log odds belong to $[K,U]$, with $\beta=\alpha-1$,
+
+$$K=-\log(e^h-1),\qquad U=\log\frac{n-1}{1-\exp(-\beta h/\alpha)}.$$
+
+Using $G(z)=(e^z-1)/z$, the [two tests](Run18BandTestTests.lean) compare $G(\beta K)$ to the upper score bound and $G(\beta U)$ to the lower one. The [conversion identity](Run18BandTestRatio.lean) turns these into strict splitting inequalities. Under the first test every stationary distribution has exactly two positive levels and a minimizing distribution has just one runner-up. Under the second a maximizing distribution has a unique runner-up. The [joint statement](Run18BandTestJoint.lean) keeps the same pair throughout. It uses the previously verified contact certificate; it is not a computer-free proof.
+
+[16 declarations](BandTest18.tsv) · [audit](BandTest18Audit.lean). Run `lake build BandTest18` and `lake env lean BandTest18Audit.lean`.
+
 ## A two-sided score estimate on any support face
 
 For $n\ge3$, let $i$ be the unique leading label and $j$ any runner-up of positive mass. Put $k=\log(p_i/p_j)$, $x=v_i-v_j$ and $m=M(-v_j)$ for a stationary price solution. For any $0<K\le k\le U$, [the normalized score](Run18LowBandInterval.lean) satisfies

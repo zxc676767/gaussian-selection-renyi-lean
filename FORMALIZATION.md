@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 从熵输入到严格的分裂符号
+
+设 $n\ge3$，$\alpha>1$，$0<h<\log 2$，$\beta=\alpha-1$。[最大与次大质量](Run18BandTestChoose.lean)的对数比落在 $[K,U]$ 内，其中
+
+$$K=-\log(e^h-1),\qquad U=\log\frac{n-1}{1-\exp(-\beta h/\alpha)}.$$
+
+记 $G(z)=(e^z-1)/z$。[两条判据](Run18BandTestTests.lean)分别比较 $G(\beta K)$ 与分数上界、$G(\beta U)$ 与分数下界。[联合结论](Run18BandTestJoint.lean)中，第一条判据使每个驻点分布恰有两种正质量，且极小分布的次大质量只出现一次。第二条判据使极大分布的次大质量只出现一次。证明使用了此前通过验证的接触点积分证书。
+
+新增 9 个模块、[16 条声明](BandTest18.tsv)及[审计入口](BandTest18Audit.lean)。
+
 ## 定理 27 的双侧分数界
 
 给定 $n\ge3$，记 $i$ 为唯一最大质量标签，$j$ 为任一正质量次大标签。设 $k=\log(p_i/p_j)$，$x=v_i-v_j$，$m=M(-v_j)$。对满足驻点价格方程的分布，任取 $0<K\le k\le U$ 都有[双侧界](Run18LowBandInterval.lean)

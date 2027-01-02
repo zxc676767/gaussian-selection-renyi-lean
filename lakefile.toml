@@ -799,3 +799,10 @@ roots = [
   "Run18LowBandBudget", "Run18LowBandScore", "Run18LowBandLoss", "Run18LowBandGap", "Run18LowBandStrip",
   "Run18LowBandInterval", "LowBand18Audit"
 ]
+
+[[lean_lib]]
+name = "BandTest18"
+roots = [
+  "Run18BandTestHead", "Run18BandTestInput", "Run18BandTestChoose", "Run18BandTestGrowth", "Run18BandTestRatio",
+  "Run18BandTestTests", "Run18BandTestStation", "Run18BandTestSplit", "Run18BandTestJoint", "BandTest18Audit"
+]

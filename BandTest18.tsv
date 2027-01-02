@@ -1,0 +1,17 @@
+declaration	module	line	axioms
+Selection.BandTest18Pair.unique	Run18BandTestStation.lean	15	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bandtest18_joint	Run18BandTestJoint.lean	15	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bandtest18_max	Run18BandTestSplit.lean	30	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bandtest18_min	Run18BandTestSplit.lean	15	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bandtest18_ratio	Run18BandTestRatio.lean	15	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bandtest18_station	Run18BandTestStation.lean	20	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.bandtest18_tests	Run18BandTestTests.lean	21	Classical.choice, Quot.sound, propext
+Selection.bandtest18_choose	Run18BandTestChoose.lean	18	Classical.choice, Quot.sound, propext
+Selection.bandtest18_deficit	Run18BandTestInput.lean	19	Classical.choice, Quot.sound, propext
+Selection.bandtest18_exp	Run18BandTestGrowth.lean	24	Classical.choice, Quot.sound, propext
+Selection.bandtest18_growth	Run18BandTestGrowth.lean	12	Classical.choice, Quot.sound, propext
+Selection.bandtest18_kl	Run18BandTestInput.lean	23	Classical.choice, Quot.sound, propext
+Selection.bandtest18_ku	Run18BandTestInput.lean	31	Classical.choice, Quot.sound, propext
+Selection.bandtest18_max	Run18BandTestHead.lean	13	Classical.choice, Quot.sound, propext
+Selection.bandtest18_pos	Run18BandTestInput.lean	15	Classical.choice, Quot.sound, propext
+Selection.bandtest18_positive	Run18BandTestRatio.lean	30	Classical.choice, Quot.sound, propext
