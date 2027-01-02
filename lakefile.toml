@@ -1543,3 +1543,9 @@ name = "TinyLift18"
 roots = [
   "Run18TinyLiftSupport", "Run18TinyLiftValid", "Run18TinyLiftResult", "TinyLift18Audit"
 ]
+
+[[lean_lib]]
+name = "TinyTable18"
+roots = [
+  "Run18TinyTableFinite", "Run18TinyTableClass", "Run18TinyTableResult", "TinyTable18Audit"
+]

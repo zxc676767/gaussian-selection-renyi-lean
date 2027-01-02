@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## One finite table for growing dimensions
+
+Fix $a<1/6$ and a compact subset of $(0,\infty)$ for the centered mass. For sufficiently small $u>0$, [one finite cutoff](Run18TinyTableResult.lean) $d$ suffices for all $2\le N\le\exp(aK(u))$ and every entropy in this mass range. Put $l=\min(N-1,d)$. Use the first $l-1$ universal transition entropies $H_i$. Set
+
+$$ k=1+\#\{i:H_i<h\},\qquad j=1+\#\{i:H_i\le h\}. $$
+
+[All minimizers](Run18TinyTableClass.lean) have a leader and $k$ or $j$ equal positive followers. The minimum equals the one in dimension $l+1$. The labeled count is $N\binom{N-1}{k}$ for $j=k$ and $N\binom N j$ otherwise. The thresholds use exact real comparisons.
+
+[3 theorems](TinyTable18.tsv) · [audit](TinyTable18Audit.lean). Run `lake build TinyTable18` and `lake env lean TinyTable18Audit.lean`.
+
 ## Lifting both minimizing orbits
 
 For $u>0$ and $0<h<\log 2$, suppose the smaller dimension has a known optimal class or an adjacent pair of classes. If all minimizers in a larger dimension fit in the smaller one by support size, [both dimensions have equal minimum values and optimal support sets](Run18TinyLiftResult.lean). The same follower multiplicities describe all optimal laws with the new labels, including both sides of a tie.

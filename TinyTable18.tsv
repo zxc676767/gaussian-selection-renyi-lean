@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.tinytable18_class	Run18TinyTableClass.lean	28	Classical.choice, Quot.sound, propext
+Selection.tinytable18_finite	Run18TinyTableFinite.lean	17	Classical.choice, Quot.sound, propext
+Selection.tinytable18_result	Run18TinyTableResult.lean	18	Classical.choice, Quot.sound, propext

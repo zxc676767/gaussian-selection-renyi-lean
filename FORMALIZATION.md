@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 一张有限表覆盖增长维数
+
+固定 $a<1/6$ 并把中心质量限制在正半轴的紧子集上。对充分小的 $u>0$，[同一个有限截断](Run18TinyTableResult.lean) $d$ 适用于所有 $2\le N\le\exp(aK(u))$ 和范围内全部熵值。令 $l=\min(N-1,d)$，取前 $l-1$ 个统一转折熵 $H_i$，记
+
+$$ k=1+\#\{i:H_i<h\},\qquad j=1+\#\{i:H_i\le h\}. $$
+
+[所有最小值分布](Run18TinyTableClass.lean)都有一个最大坐标和 $k$ 或 $j$ 个相等的正尾部坐标。最小值与 $l+1$ 维相同。带标签的解数在 $j=k$ 时为 $N\binom{N-1}{k}$，否则为 $N\binom N j$。判定仍使用精确实数比较。
+
+[3 条定理](TinyTable18.tsv) · [公理审计](TinyTable18Audit.lean)。运行 `lake build TinyTable18` 和 `lake env lean TinyTable18Audit.lean`。
+
 ## 扩维保留两个最小值轨道
 
 设 $u>0$、$0<h<\log 2$，低维的最优分布为已知的一类或相邻两类。只要高维的所有最优支撑都能放入低维，[两个维数的最小值和最优支撑数集合就相同](Run18TinyLiftResult.lean)。相同的尾部重数也刻画更大标号集中的全部最优分布，包括并列时的两种情形。
