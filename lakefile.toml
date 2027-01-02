@@ -2284,3 +2284,9 @@ name = "TwinCells18"
 roots = [
   "Run18TwinCellsBasic", "Run18TwinCellsResult", "TwinCells18Audit"
 ]
+
+[[lean_lib]]
+name = "TwinSides18"
+roots = [
+  "Run18TwinSidesWindow", "Run18TwinSidesResult", "TwinSides18Audit"
+]

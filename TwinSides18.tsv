@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.twinsides18_pos	Run18TwinSidesWindow.lean	17	Classical.choice, Quot.sound, propext
+Selection.twinsides18_result	Run18TwinSidesResult.lean	37	Classical.choice, Quot.sound, propext
+Selection.twinsides18_unique	Run18TwinSidesResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.twinsides18_window	Run18TwinSidesWindow.lean	20	Classical.choice, Quot.sound, propext

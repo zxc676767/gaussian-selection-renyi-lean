@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Unique one-sided support sizes everywhere inside the range
+
+[A punctured neighborhood](Run18TwinSidesWindow.lean) avoids the finite exceptional set. [The left and right support sets](Run18TwinSidesResult.lean) are singletons even at ties and support thresholds, with no requirement that the two sides agree.
+
+[4 theorems](TwinSides18.tsv) · [audit](TwinSides18Audit.lean). Run `lake build TwinSides18` and `lake env lean TwinSides18Audit.lean`.
+
 ## Constant support off a finite set
 
 Removing [ties and logarithmic thresholds](Run18TwinCellsBasic.lean) leaves [a unique constant minimizing support size](Run18TwinCellsResult.lean) on each connected interval in the interior entropy range.

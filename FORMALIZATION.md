@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 每个内部熵点的左右相邻支撑数
+
+[去心邻域](Run18TwinSidesWindow.lean)避开有限例外集。[左右相邻最优支撑数集合](Run18TwinSidesResult.lean)各自只有一个元素，覆盖并列点和支撑阈值，左右可以不同。
+
+[4 条定理](TwinSides18.tsv) · [公理审计](TwinSides18Audit.lean)。运行 `lake build TwinSides18` 和 `lake env lean TwinSides18Audit.lean`。
+
 ## 有限例外集之外的分段常值性
 
 去掉[并列点和对数阈值](Run18TwinCellsBasic.lean)后，开熵范围中每个连通区间内的[最优支撑数唯一且恒定](Run18TwinCellsResult.lean)。
