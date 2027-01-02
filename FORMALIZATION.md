@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 覆盖任意小正质量的统一上界
+
+在临界尺度下，设 $K,D,T_\beta$ 如前。对任何满足 $r\ge0,\ r/K\to0$ 的移动宽度，当阶数增量充分小时，下列不等式同时成立
+
+$$K^{3/2}|D''(t)|\le \zeta+2\quad (t\ge K-r),\qquad
+ |T_\beta(h)|\le |h|+\tfrac{\zeta+2}2 h^2\quad(h\ge-r).$$
+
+[曲率证明](Run18TailEnvelopeBand.lean)同时处理左侧移动区间与[右侧整条半轴](Run18TailEnvelopeHalf.lean)。取 $h=-\log y$，[对数界](Run18TailEnvelopeGrowth.lean)覆盖 $0<y\le e^r$，特别地，[小质量区间](Run18TailEnvelopeResult.lean)满足
+
+$$|T_\beta(-\log y)|\le\tfrac{\zeta+4}2(\log y)^2\qquad(0<y\le e^{-1}).$$
+
+常数已经显式给出。这里的阶数门槛仍为定性结论。
+
+[16 条声明](TailEnvelope18.tsv) · [公理审计](TailEnvelope18Audit.lean)。运行 `lake build TailEnvelope18` 和 `lake env lean TailEnvelope18Audit.lean`。
+
 ## 移动点处的中心化导数
 
 沿用临界中心 $K$ 与函数 $D$，令 $T_\beta(h)=K^{3/2}D(K+h)$，$c=(\zeta-1/2)/2$。当 $\beta\to0^+$ 时，对任何满足 $h/K\to0$ 的位移，[加权误差](Run18TailTaylorWeighted.lean)满足

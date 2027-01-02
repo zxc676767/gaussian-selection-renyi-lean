@@ -1,0 +1,17 @@
+declaration	module	line	axioms
+Selection.tailenv18_anti	Run18TailEnvelopeTilt.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailenv18_band	Run18TailEnvelopeBand.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailenv18_curve	Run18TailEnvelopeCurve.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailenv18_endpoint	Run18TailEnvelopeResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailenv18_global	Run18TailEnvelopeBand.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailenv18_growth	Run18TailEnvelopeGrowth.lean	15	Classical.choice, Quot.sound, propext
+Selection.tailenv18_half	Run18TailEnvelopeHalf.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailenv18_linear	Run18TailEnvelopeHalf.lean	26	Classical.choice, Quot.sound, propext
+Selection.tailenv18_log	Run18TailEnvelopeGrowth.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailenv18_point	Run18TailEnvelopePoint.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailenv18_pos	Run18TailEnvelopeResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.tailenv18_ratio	Run18TailEnvelopeSelect.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailenv18_same	Run18TailEnvelopeCurve.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailenv18_select	Run18TailEnvelopeSelect.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailenv18_small	Run18TailEnvelopePoint.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailenv18_tilt	Run18TailEnvelopeTilt.lean	24	Classical.choice, Quot.sound, propext

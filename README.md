@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## An envelope down to arbitrarily small masses
+
+Let $K,D,T_\beta$ be as above in the critical scaling. For every moving width $r\ge0$ with $r/K\to0$ we have, eventually and simultaneously,
+
+$$K^{3/2}|D''(t)|\le \zeta+2\quad (t\ge K-r),\qquad
+ |T_\beta(h)|\le |h|+\tfrac{\zeta+2}2 h^2\quad(h\ge-r).$$
+
+The [curvature argument](Run18TailEnvelopeBand.lean) combines a moving left interval with [the full right half-line](Run18TailEnvelopeHalf.lean). The [logarithmic bound](Run18TailEnvelopeGrowth.lean) covers $0<y\le e^r$ with $h=-\log y$. In particular, [at the small end](Run18TailEnvelopeResult.lean),
+
+$$|T_\beta(-\log y)|\le\tfrac{\zeta+4}2(\log y)^2\qquad(0<y\le e^{-1}).$$
+
+The constants are explicit. The small-order threshold here is qualitative.
+
+[16 declarations](TailEnvelope18.tsv) · [audit](TailEnvelope18Audit.lean). Run `lake build TailEnvelope18` and `lake env lean TailEnvelope18Audit.lean`.
+
 ## The centered derivative at a moving point
 
 With $K,D$ as in the centering estimate, set $T_\beta(h)=K^{3/2}D(K+h)$ and $c=(\zeta-1/2)/2$. As $\beta\to0^+$, for every $h/K\to0$ the [weighted error](Run18TailTaylorWeighted.lean) satisfies
