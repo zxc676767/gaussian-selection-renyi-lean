@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## When the binary error is negligible on an expanding alphabet
+
+Write $D=B-W(p)$ relative to a largest coordinate, and $\rho=e^{-k_0}$. Suppose $\beta\to0^+$ and $M\to m>0$. For any fixed integer $q\ge0$ and real $a,r$ with $2a+r<4/3$, [the normalized error](Run18StarDecayUniform.lean) satisfies
+
+$$k_0^q D/\rho^r\longrightarrow0$$
+
+uniformly over all feasible laws in all dimensions $n\le e^{a k_0}$. If $\beta\log n\to c$, the [corresponding condition](Run18StarDecayPath.lean) is $2c/\zeta+r<4/3$. In particular [division by the critical radius](Run18StarDecayResult.lean) is allowed for $c<\zeta/6$, with any fixed polynomial weight. In fixed dimension every $r<4/3$ works. These are sufficient conditions. No converse at the boundary is asserted.
+
+[11 declarations](StarDecay18.tsv) · [audit](StarDecay18Audit.lean). Run `lake build StarDecay18` and `lake env lean StarDecay18Audit.lean`.
+
 ## A uniform binary approximation in the critical window
 
 Let $B$ be the binary sum relative to label $j$ and $D=B-W(p)$. If $1-p_j\le x\le\Phi(-1)$ and $x>0$, then for $s$ other active labels and $P=s(s-1)$ the [probability bound](Run18StarPowerProbability.lean) gives

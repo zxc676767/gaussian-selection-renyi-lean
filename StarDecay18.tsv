@@ -1,0 +1,12 @@
+declaration	module	line	axioms
+Selection.star18_decay_bound	Run18StarDecayAlgebra.lean	29	Classical.choice, Quot.sound, propext
+Selection.star18_decay_eq	Run18StarDecayAlgebra.lean	23	Classical.choice, Quot.sound, propext
+Selection.star18_decay_exp	Run18StarDecayAlgebra.lean	13	Classical.choice, Quot.sound, propext
+Selection.star18_decay_limit	Run18StarDecayUniform.lean	12	Classical.choice, Quot.sound, propext
+Selection.star18_decay_path	Run18StarDecayPath.lean	17	Classical.choice, Quot.sound, propext
+Selection.star18_decay_tendsto	Run18StarDecayPath.lean	31	Classical.choice, Quot.sound, propext
+Selection.star18_decay_uniform	Run18StarDecayUniform.lean	22	Classical.choice, Quot.sound, propext
+Selection.star18_fixed	Run18StarDecayResult.lean	31	Classical.choice, Quot.sound, propext
+Selection.star18_growth	Run18StarDecayGrowth.lean	16	Classical.choice, Quot.sound, propext
+Selection.star18_normalized	Run18StarDecayResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.star18_slack	Run18StarDecayGrowth.lean	31	Classical.choice, Quot.sound, propext

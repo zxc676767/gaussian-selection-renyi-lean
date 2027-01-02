@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 维数增长时二元误差的统一衰减
+
+以任一最大坐标为参照，记 $D=B-W(p)$，$\rho=e^{-k_0}$。在 $\beta\to0^+$、$M\to m>0$ 下，任取固定非负整数 $q$ 和满足 $2a+r<4/3$ 的实数 $a,r$。对 $n\le e^{a k_0}$ 的全部维数和所有可行分布，[归一化误差](Run18StarDecayUniform.lean)一致满足
+
+$$k_0^q D/\rho^r\longrightarrow0.$$
+
+若 $\beta\log n\to c$，则[充分条件](Run18StarDecayPath.lean)为 $2c/\zeta+r<4/3$。特别地，当 $c<\zeta/6$ 时，[除以临界半径](Run18StarDecayResult.lean)再乘任意固定多项式权重，误差仍趋于零。固定维数可取任意 $r<4/3$。此处未断言等号边界的必要性。
+
+[11 条声明](StarDecay18.tsv) · [公理审计](StarDecay18Audit.lean)。运行 `lake build StarDecay18` 和 `lake env lean StarDecay18Audit.lean`。
+
 ## 临界窗口内的一致二元近似
 
 以 $j$ 为参照，记二元和为 $B$，$D=B-W(p)$。若 $0<x\le\Phi(-1)$ 且 $1-p_j\le x$，除 $j$ 外有 $s$ 个正坐标，令 $P=s(s-1)$。则有[六次方界](Run18StarPowerProbability.lean)和[幂次估计](Run18StarPowerHolder.lean)

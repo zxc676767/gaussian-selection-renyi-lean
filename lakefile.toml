@@ -960,3 +960,10 @@ roots = [
   "Run18StarPowerMills", "Run18StarPowerCube", "Run18StarPowerProbability", "Run18StarPowerWindow", "Run18StarPowerHolder",
   "Run18StarPowerSum", "Run18StarPowerBinary", "StarPower18Audit"
 ]
+
+[[lean_lib]]
+name = "StarDecay18"
+roots = [
+  "Run18StarDecayAlgebra", "Run18StarDecayUniform", "Run18StarDecayGrowth", "Run18StarDecayPath", "Run18StarDecayResult",
+  "StarDecay18Audit"
+]
