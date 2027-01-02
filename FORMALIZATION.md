@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 原始熵对数间距的首项抵消
+
+设 $R=u\log^2(1/u)$，$H_j$ 为支撑数 $j$ 与 $j+1$ 并列的熵值。固定 $j\ge2$ 时，[相邻对数间距](Run18WideSpacingAdjacent.lean)满足 $\log(H_{j+1}/H_j)=\tfrac12\log((j+1)/(j-1))+o(R)$。固定四维以上的极大值形状转换熵 $S$，[跨极值的比值](Run18WideSpacingMixed.lean)满足 $\log(S/H_j)=\log(m_S/m_j)+o(R)$，其中两个质量是相应极限转换值。两者的正首项修正相互抵消。
+
+[6 条定理](WideSpacing18.tsv) · [公理审计](WideSpacing18Audit.lean)。运行 `lake build WideSpacing18` 和 `lake env lean WideSpacing18Audit.lean`。
+
 ## 从归一化质量回到原始熵
 
 设 $R=u\log^2(1/u)$，$L=1-\exp(-\zeta)$。若 $M\to m>0$ 且 $(M-m)/(mR)\to a$，则[原始熵](Run18WideLogResult.lean)满足 $\log h=\log(mL)-K(u)-\log u+aR+o(R)$。换元使用 $x>0$ 时的误差界 $0\le\log x-\log(1-e^{-x})\le x$。

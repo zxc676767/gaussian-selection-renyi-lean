@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.widespacing18_adjacent	Run18WideSpacingAdjacent.lean	28	Classical.choice, Quot.sound, propext
+Selection.widespacing18_diff	Run18WideSpacingDiff.lean	17	Classical.choice, Quot.sound, propext
+Selection.widespacing18_lower	Run18WideSpacingLower.lean	18	Classical.choice, Quot.sound, propext
+Selection.widespacing18_mixed	Run18WideSpacingMixed.lean	19	Classical.choice, Quot.sound, propext
+Selection.widespacing18_step	Run18WideSpacingAdjacent.lean	18	Classical.choice, Quot.sound, propext
+Selection.widespacing18_upper	Run18WideSpacingUpper.lean	18	Classical.choice, Quot.sound, propext

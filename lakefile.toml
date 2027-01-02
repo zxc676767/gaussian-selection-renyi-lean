@@ -1689,3 +1689,10 @@ name = "WideLog18"
 roots = [
   "Run18WideLogDenominator", "Run18WideLogError", "Run18WideLogIdentity", "Run18WideLogResult", "WideLog18Audit"
 ]
+
+[[lean_lib]]
+name = "WideSpacing18"
+roots = [
+  "Run18WideSpacingLower", "Run18WideSpacingUpper", "Run18WideSpacingDiff", "Run18WideSpacingAdjacent", "Run18WideSpacingMixed",
+  "WideSpacing18Audit"
+]

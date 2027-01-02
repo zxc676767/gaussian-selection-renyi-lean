@@ -1,0 +1,12 @@
+import Run18WideSpacingLower
+import Run18WideSpacingUpper
+import Run18WideSpacingDiff
+import Run18WideSpacingAdjacent
+import Run18WideSpacingMixed
+
+#print axioms Selection.widespacing18_adjacent
+#print axioms Selection.widespacing18_diff
+#print axioms Selection.widespacing18_lower
+#print axioms Selection.widespacing18_mixed
+#print axioms Selection.widespacing18_step
+#print axioms Selection.widespacing18_upper

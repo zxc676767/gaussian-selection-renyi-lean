@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Cancellation in logarithmic entropy spacings
+
+Set $R=u\log^2(1/u)$ and write $H_j$ for the entropy at the tie of supports $j$ and $j+1$. For fixed $j\ge2$ the [logarithmic spacing](Run18WideSpacingAdjacent.lean) is $\log(H_{j+1}/H_j)=\tfrac12\log((j+1)/(j-1))+o(R)$. For a fixed upper transition $S$ in dimension at least four, [the mixed ratio](Run18WideSpacingMixed.lean) satisfies $\log(S/H_j)=\log(m_S/m_j)+o(R)$, where the two masses are the limiting transition values. The positive first corrections cancel.
+
+[6 theorems](WideSpacing18.tsv) · [audit](WideSpacing18Audit.lean). Run `lake build WideSpacing18` and `lake env lean WideSpacing18Audit.lean`.
+
 ## Returning to the original entropy variable
 
 Let $R=u\log^2(1/u)$ and $L=1-\exp(-\zeta)$. If $M\to m>0$ and $(M-m)/(mR)\to a$, [the entropy itself](Run18WideLogResult.lean) satisfies $\log h=\log(mL)-K(u)-\log u+aR+o(R)$. The proof uses the bound $0\le\log x-\log(1-e^{-x})\le x$ for $x>0$.
