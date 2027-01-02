@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 无需预选收敛极大分布的位移下界
+
+假设常数向量最大化极限代价，其坐标小于一，并且每个充分小的参数都存在至少两个坐标不小于 $\rho$ 的极大分布。沿细化原滤子的任一超滤子，[单侧下界](Run18RateLargeResult.lean)成立。
+
+[删除一个最大坐标](Run18RateLargeTwo.lean)后仍有一个足够大的尾坐标，排除了常数尾极限。允许极大分布与最大标签发生变化。
+
+[4 条定理](RateLarge18.tsv) · [公理审计](RateLarge18Audit.lean)。运行 `lake build RateLarge18` 和 `lake env lean RateLarge18Audit.lean`。
+
 ## 极大分布路径给出的下界
 
 令 $M\to m>0$，假设常数向量在总质量为 $m$ 的单纯形上使极限代价最大。若真实极大分布的尾向量按该质量归一化后收敛于非常数向量，[下界定理](Run18RateLowerResult.lean)给出趋零的 $d_u$，使得最终 $d_u\le L/R$。

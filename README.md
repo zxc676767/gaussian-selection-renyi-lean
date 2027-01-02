@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A lower displacement bound without a choice of converging maximizers
+
+Suppose the flat vector maximizes the limiting cost, its entries are below one, and there is a maximizing law with at least two coordinates at least $\rho$ at each sufficiently small parameter. The [lower estimate](Run18RateLargeResult.lean) then holds along every ultrafilter refining the given filter.
+
+[Deleting a largest coordinate](Run18RateLargeTwo.lean) leaves at least one large follower, excluding convergence to the flat vector. The argument allows changes of the maximizing law and of the largest label.
+
+[4 theorems](RateLarge18.tsv) · [audit](RateLarge18Audit.lean). Run `lake build RateLarge18` and `lake env lean RateLarge18Audit.lean`.
+
 ## A lower bound from a maximizing path
 
 Let $M\to m>0$. Suppose the constant vector maximizes the limiting cost on the simplex of mass $m$. If the tails of actual maximizers normalized to this mass converge to a nonconstant vector, the [lower bound](Run18RateLowerResult.lean) gives $d_u\le L/R$ eventually for some $d_u\to0$.

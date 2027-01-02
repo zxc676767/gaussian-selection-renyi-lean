@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.ratelarge18_choose	Run18RateLargeSelect.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratelarge18_limit	Run18RateLargeLimit.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratelarge18_result	Run18RateLargeResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.ratelarge18_two	Run18RateLargeTwo.lean	18	Classical.choice, Quot.sound, propext

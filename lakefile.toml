@@ -1471,3 +1471,9 @@ name = "RateLower18"
 roots = [
   "Run18RateLowerShape", "Run18RateLowerResult", "RateLower18Audit"
 ]
+
+[[lean_lib]]
+name = "RateLarge18"
+roots = [
+  "Run18RateLargeTwo", "Run18RateLargeLimit", "Run18RateLargeSelect", "Run18RateLargeResult", "RateLarge18Audit"
+]
