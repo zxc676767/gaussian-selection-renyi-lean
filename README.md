@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Separation near the lower endpoint
+
+[Secant control](Run18TwinTailSlope.lean) implies [eventual strict decrease of the difference](Run18TwinTailResult.lean) against any comparator analytic at log k. The difference is eventually nonzero. The endpoint itself need not belong to the open binary branch.
+
+[3 theorems](TwinTail18.tsv) · [audit](TwinTail18Audit.lean). Run `lake build TwinTail18` and `lake env lean TwinTail18Audit.lean`.
+
 ## Secants of the binary reward
 
 [The supporting price](Run18TwinSecantDual.lean) gives [a multiplicity-independent comparison](Run18TwinSecantResult.lean) for nonnegative offsets x < y. The reward drop times α is at least x times the power-sum increase.

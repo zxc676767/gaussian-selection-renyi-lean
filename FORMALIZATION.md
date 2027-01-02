@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 靠近下端点时的严格分离
+
+[割线估计](Run18TwinTailSlope.lean)推出与任一在 log k 处解析的成本相比，[收益差在尾部严格递减](Run18TwinTailResult.lean)，最终不再为零。这不要求开分支包含端点。
+
+[3 条定理](TwinTail18.tsv) · [公理审计](TwinTail18Audit.lean)。运行 `lake build TwinTail18` 和 `lake env lean TwinTail18Audit.lean`。
+
 ## 二值收益的割线估计
 
 对非负偏移 x < y，[支撑价格](Run18TwinSecantDual.lean)给出[与重数无关的估计](Run18TwinSecantResult.lean)。收益下降量乘 α 至少等于幂和增量乘 x。

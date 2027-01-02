@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.twintail18_away	Run18TwinTailResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.twintail18_result	Run18TwinTailResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.twintail18_slope	Run18TwinTailSlope.lean	14	Classical.choice, Quot.sound, propext
