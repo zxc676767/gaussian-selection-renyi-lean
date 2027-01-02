@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A two-sided comparison with binary Gaussian problems
+
+Fix any law on a finite alphabet and any active reference label $j$. Write $S=\{i\ne j:p_i>0\}$ and $B=\sum_{i\in S}\sqrt2\,\varphi(\Phi^{-1}(p_i))$. The [upper bound](Run18StarBoundUpper.lean) $W(p)\le B$ follows by optimizing the separate binary prices.
+
+For any minimizing price $c$ on the active face, put $a_i=(Z_i-Z_j-c_j+c_i)_+$. The [error bound](Run18StarBoundResult.lean) is
+
+$$0\le B-W(p)\le \mathbb E\sum_{i\in S}\sum_{k\in S\setminus\{i\}}\min(a_i,a_k).$$
+
+The pairs are ordered. [The pointwise estimate](Run18StarBoundOverlap.lean) retains the largest gain and charges all others to overlaps. This includes a one-point support, with both sums empty. No entropy restriction is needed. The decay rate for this error in Theorem 29 is a separate step.
+
+[15 declarations](StarBound18.tsv) · [audit](StarBound18Audit.lean). Run `lake build StarBound18` and `lake env lean StarBound18Audit.lean`.
+
 ## All attainable tail mass limits for a varying alphabet
 
 Let $\beta\to0^+$ and $M\to m>0$ in the critical window. Designate a largest atom, let $x$ be the remaining mass and allow the remaining number of labels $N\ge1$ to vary. Put $A=\limsup N^{-\beta}$. Then [the set of limits of $x/\rho$](Run18TailSpectrumRange.lean) along the given filter, over families satisfying the exact entropy constraint eventually, is

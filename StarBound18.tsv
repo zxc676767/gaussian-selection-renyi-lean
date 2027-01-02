@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.star18_bound	Run18StarBoundResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.star18_defect	Run18StarBoundDefect.lean	16	Classical.choice, Quot.sound, propext
+Selection.star18_dominates	Run18StarBoundEnvelope.lean	35	Classical.choice, Quot.sound, propext
+Selection.star18_envelope_int	Run18StarBoundEnvelope.lean	15	Classical.choice, Quot.sound, propext
+Selection.star18_exact	Run18StarBoundUpper.lean	10	Classical.choice, Quot.sound, propext
+Selection.star18_gap_int	Run18StarBoundPrice.lean	42	Classical.choice, Quot.sound, propext
+Selection.star18_integral	Run18StarBoundEnvelope.lean	20	Classical.choice, Quot.sound, propext
+Selection.star18_loss_int	Run18StarBoundDefect.lean	37	Classical.choice, Quot.sound, propext
+Selection.star18_mem	Run18StarBoundPrice.lean	20	Classical.choice, Quot.sound, propext
+Selection.star18_minor	Run18StarBoundUpper.lean	38	Classical.choice, Quot.sound, propext
+Selection.star18_overlap	Run18StarBoundOverlap.lean	18	Classical.choice, Quot.sound, propext
+Selection.star18_payment	Run18StarBoundPrice.lean	30	Classical.choice, Quot.sound, propext
+Selection.star18_row_nonneg	Run18StarBoundOverlap.lean	14	Classical.choice, Quot.sound, propext
+Selection.star18_sandwich	Run18StarBoundResult.lean	31	Classical.choice, Quot.sound, propext
+Selection.star18_upper	Run18StarBoundUpper.lean	31	Classical.choice, Quot.sound, propext

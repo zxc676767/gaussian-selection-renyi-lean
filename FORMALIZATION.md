@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 高斯目标与二元问题之和的双侧比较
+
+任取有限分布和正质量参照坐标 $j$。记 $S=\{i\ne j:p_i>0\}$，$B=\sum_{i\in S}\sqrt2\,\varphi(\Phi^{-1}(p_i))$。逐个优化二元价格得到[上界](Run18StarBoundUpper.lean) $W(p)\le B$。
+
+在正支撑面上任选一组最优价格 $c$，令 $a_i=(Z_i-Z_j-c_j+c_i)_+$，则有[误差界](Run18StarBoundResult.lean)
+
+$$0\le B-W(p)\le \mathbb E\sum_{i\in S}\sum_{k\in S\setminus\{i\}}\min(a_i,a_k).$$
+
+这里按有序对求和。[逐点估计](Run18StarBoundOverlap.lean)保留最大增益，以重叠量控制其余增益。单点支撑时两个和都为空。该估计无须熵假设。定理 29 所需的误差衰减率仍须另证。
+
+[15 条声明](StarBound18.tsv) · [公理审计](StarBound18Audit.lean)。运行 `lake build StarBound18` 和 `lake env lean StarBound18Audit.lean`。
+
 ## 维数增长时可行尾质量的完整极限区间
 
 在 $\beta\to0^+$、$M\to m>0$ 的临界窗口内，指定一个最大坐标，其余 $N\ge1$ 个坐标合计质量为 $x$。令 $A=\limsup N^{-\beta}$。对最终精确满足熵约束的分布族，沿给定滤子收敛的 $x/\rho$ 的[所有可能极限](Run18TailSpectrumRange.lean)恰好构成

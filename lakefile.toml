@@ -939,3 +939,10 @@ roots = [
   "Run18TailSpectrumInterval", "Run18TailSpectrumClamp", "Run18TailSpectrumFit", "Run18TailSpectrumPositive", "Run18TailSpectrumEndpoint",
   "Run18TailSpectrumResult", "Run18TailSpectrumRange", "Run18TailSpectrumGrowth", "TailSpectrum18Audit"
 ]
+
+[[lean_lib]]
+name = "StarBound18"
+roots = [
+  "Run18StarBoundPrice", "Run18StarBoundEnvelope", "Run18StarBoundUpper", "Run18StarBoundOverlap", "Run18StarBoundDefect",
+  "Run18StarBoundResult", "StarBound18Audit"
+]
