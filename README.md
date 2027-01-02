@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Changing order across the two merged configurations
+
+Solutions just outside the unit interval can be rewritten with positive scales and ordinary angle ratios. The [left transition](Run18RootFlipLeft.lean) sends $u<0$ to $-u/(1-u)$ and exchanges the first two multiplicities. The [right transition](Run18RootFlipRight.lean) sends $u>1$ to $1/u$ and exchanges the last two. Both the entropy and stationary equations are preserved.
+
+[6 theorems](RootFlip18.tsv) · [audit](RootFlip18Audit.lean). Run `lake build RootFlip18` and `lake env lean RootFlip18Audit.lean`.
+
 ## Finite stationary root sets up to the first merger entropy
 
 For every $\alpha>1$ and positive multiplicities $(k,l,m)$, if $h\le\log(k+l)$ there are [only finitely many stationary gap ratios](Run18RootLowResult.lean), including those that do not optimize the width. Continuation to zero ratio would merge the first two groups and require strictly larger entropy. This is a finiteness result without a numerical bound on the number of roots.

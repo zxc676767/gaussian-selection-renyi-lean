@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 两个合并端点外的重排公式
+
+单位区间外的解可换成正尺度且间隙比在单位区间内的解。[左端换位](Run18RootFlipLeft.lean)将 $u<0$ 变为 $-u/(1-u)$ 并交换前两组重数。[右端换位](Run18RootFlipRight.lean)将 $u>1$ 变为 $1/u$ 并交换后两组重数。两种变换都保持熵方程和驻点方程。
+
+[6 条定理](RootFlip18.tsv) · [公理审计](RootFlip18Audit.lean)。运行 `lake build RootFlip18` 和 `lake env lean RootFlip18Audit.lean`。
+
 ## 首次合并熵以下的驻点根有限性
 
 任取 $\alpha>1$ 和正重数 $(k,l,m)$。若 $h\le\log(k+l)$，则[全部驻点根组成有限集](Run18RootLowResult.lean)，包括没有取得极值的根。若根有无穷多个，延拓到间隙比零时前两组合并，熵必须严格大于这个上界。尚未给出根数的数值上界。

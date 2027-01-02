@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.rootflip18_first	Run18RootFlipShift.lean	11	Classical.choice, Quot.sound, propext
+Selection.rootflip18_last	Run18RootFlipShift.lean	25	Classical.choice, Quot.sound, propext
+Selection.rootflip18_left	Run18RootFlipLeft.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootflip18_one	Run18RootFlipAlgebra.lean	17	Classical.choice, Quot.sound, propext
+Selection.rootflip18_right	Run18RootFlipRight.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootflip18_zero	Run18RootFlipAlgebra.lean	11	Classical.choice, Quot.sound, propext
