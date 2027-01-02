@@ -7,6 +7,22 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Uniform convergence including all zero faces
+
+Write $c=(\zeta-1/2)/2>0$. For $\beta\to0^+$, the centered binary objective satisfies $U(y)\to c f(y)$ [uniformly on every fixed interval](Run18TailUniformClosed.lean) $[0,M]$. A short interval at zero uses the endpoint estimate. On the rest, a [mean value bound](Run18TailUniformIncrement.lean) controls the increment of the error. Thus
+
+$$\sum_{i=1}^d U(y_i)\longrightarrow c\sum_{i=1}^d f(y_i)$$
+
+[uniformly on the whole box](Run18TailUniformResult.lean) $[0,M]^d$ for each fixed $d$. We also prove [convergence along moving vectors](Run18TailUniformPath.lean).
+
+For any $\epsilon>0$, eventually the [weighted error bound](Run18TailUniformWeighted.lean) holds simultaneously in all finite dimensions, for all nonnegative weights and points in the box
+
+$$\left|\sum_i w_i U(y_i)-c\sum_i w_i f(y_i)\right|\le \epsilon\sum_i w_i.$$
+
+The [average error](Run18TailUniformAverage.lean) therefore tends to zero even with growing dimension and varying positive total weight. This step concerns the centered binary objective. Comparison with the exact constrained Gaussian width requires the entropy and overlap errors.
+
+[13 declarations](TailUniform18.tsv) · [audit](TailUniform18Audit.lean). Run `lake build TailUniform18` and `lake env lean TailUniform18Audit.lean`.
+
 ## The centered binary objective at zero mass
 
 For $\rho=e^{-K}$, $R=X(K)/(1-e^{-\beta K})$, and the binary profile $w$, define

@@ -1,0 +1,14 @@
+declaration	module	line	axioms
+Selection.tailunif18_average	Run18TailUniformAverage.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailunif18_bound	Run18TailUniformWeighted.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailunif18_closed	Run18TailUniformClosed.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailunif18_deriv	Run18TailUniformDerivative.lean	15	Classical.choice, Quot.sound, propext
+Selection.tailunif18_increment	Run18TailUniformIncrement.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailunif18_mean	Run18TailUniformIncrement.lean	12	Classical.choice, Quot.sound, propext
+Selection.tailunif18_path	Run18TailUniformPath.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailunif18_pos	Run18TailUniformResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailunif18_size	Run18TailUniformResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailunif18_sum	Run18TailUniformPath.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailunif18_total	Run18TailUniformResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailunif18_uniform	Run18TailUniformClosed.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailunif18_weighted	Run18TailUniformWeighted.lean	25	Classical.choice, Quot.sound, propext

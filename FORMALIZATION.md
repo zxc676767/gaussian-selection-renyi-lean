@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+## 覆盖所有零坐标面的统一极限
+
+令 $c=(\zeta-1/2)/2>0$。当 $\beta\to0^+$ 时，中心化二元目标 $U(y)$ 在[任意固定区间](Run18TailUniformClosed.lean) $[0,M]$ 上一致收敛到 $cf(y)$。零点附近使用端点估计，其余区间用[中值定理](Run18TailUniformIncrement.lean)控制误差增量。因此对每个固定维数 $d$，在[整个闭盒](Run18TailUniformResult.lean) $[0,M]^d$ 上一致地有
+
+$$\sum_{i=1}^d U(y_i)\longrightarrow c\sum_{i=1}^d f(y_i).$$
+
+同时得到[移动向量的极限](Run18TailUniformPath.lean)。对任意 $\epsilon>0$，当阶数增量充分小时，[加权误差界](Run18TailUniformWeighted.lean)对所有有限维、非负权重和盒中向量同时成立
+
+$$\left|\sum_i w_i U(y_i)-c\sum_i w_i f(y_i)\right|\le \epsilon\sum_i w_i.$$
+
+因此即使维数增长且正总权重变化，[加权平均误差](Run18TailUniformAverage.lean)仍趋零。这一步处理中心化二元目标。转到精确熵约束下的高斯宽度还需合并熵余项与重叠误差。
+
+[13 条声明](TailUniform18.tsv) · [公理审计](TailUniform18Audit.lean)。运行 `lake build TailUniform18` 和 `lake env lean TailUniform18Audit.lean`。
+
 ## 零质量处的中心化二元目标
 
 取 $\rho=e^{-K}$，$R=X(K)/(1-e^{-\beta K})$，用二元剖面 $w$ 定义

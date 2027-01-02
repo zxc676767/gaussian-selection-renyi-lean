@@ -1003,3 +1003,10 @@ roots = [
   "Run18TailCostBase", "Run18TailCostCharge", "Run18TailCostContinuity", "Run18TailCostDerivative", "Run18TailCostCompare",
   "Run18TailCostEndpoint", "Run18TailCostError", "Run18TailCostResult", "TailCost18Audit"
 ]
+
+[[lean_lib]]
+name = "TailUniform18"
+roots = [
+  "Run18TailUniformDerivative", "Run18TailUniformIncrement", "Run18TailUniformClosed", "Run18TailUniformPath", "Run18TailUniformWeighted",
+  "Run18TailUniformAverage", "Run18TailUniformResult", "TailUniform18Audit"
+]
