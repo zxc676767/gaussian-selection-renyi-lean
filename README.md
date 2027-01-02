@@ -7,6 +7,19 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Quantile expansion with its logarithmic constant
+
+Let $X(k)$ satisfy $\Phi(-X(k)/\sqrt2)=e^{-k}$ for $k>0$ and put $s(x)=\varphi(-x/\sqrt2)/(\sqrt2\,\Phi(-x/\sqrt2))$. The [inverse-tail limits](Run18QuantileLawResult.lean) give, as $k\to\infty$,
+
+$$X(k)/\sqrt k\to2,\qquad \sqrt k\,X'(k)\to1,\qquad
+(\sqrt k)^3 X''(k)\to-1/2,$$
+
+$$X(k)s(X(k))=2k-\log(4\pi k)+1+o(1).$$
+
+The proof uses [an exact remainder identity](Run18QuantileLawIdentity.lean) and the [derivatives](Run18QuantileLawSlope.lean) of the inverse of the negative log cdf. It also proves [the binary profile derivative](Run18QuantileLawBinary.lean) $w'(p)=X(-\log p)$ on $(0,1)$ and [continuity at zero](Run18QuantileLawZero.lean). These are auxiliary estimates for Theorem 29.
+
+[35 declarations](QuantileLaw18.tsv) · [audit](QuantileLaw18Audit.lean). Run `lake build QuantileLaw18` and `lake env lean QuantileLaw18Audit.lean`.
+
 ## When the binary error is negligible on an expanding alphabet
 
 Write $D=B-W(p)$ relative to a largest coordinate, and $\rho=e^{-k_0}$. Suppose $\beta\to0^+$ and $M\to m>0$. For any fixed integer $q\ge0$ and real $a,r$ with $2a+r<4/3$, [the normalized error](Run18StarDecayUniform.lean) satisfies

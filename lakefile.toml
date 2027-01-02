@@ -967,3 +967,10 @@ roots = [
   "Run18StarDecayAlgebra", "Run18StarDecayUniform", "Run18StarDecayGrowth", "Run18StarDecayPath", "Run18StarDecayResult",
   "StarDecay18Audit"
 ]
+
+[[lean_lib]]
+name = "QuantileLaw18"
+roots = [
+  "Run18QuantileLawInverse", "Run18QuantileLawSlope", "Run18QuantileLawBinary", "Run18QuantileLawZero", "Run18QuantileLawIdentity",
+  "Run18QuantileLawRatio", "Run18QuantileLawScale", "Run18QuantileLawResult", "QuantileLaw18Audit"
+]

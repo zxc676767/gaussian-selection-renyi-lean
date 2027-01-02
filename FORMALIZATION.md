@@ -1,5 +1,18 @@
 # Lean 形式化进度
 
+## 保留对数常数的高斯分位数展开
+
+对 $k>0$ 令 $\Phi(-X(k)/\sqrt2)=e^{-k}$，记 $s(x)=\varphi(-x/\sqrt2)/(\sqrt2\,\Phi(-x/\sqrt2))$。当 $k\to\infty$ 时，[逆尾函数的极限](Run18QuantileLawResult.lean)为
+
+$$X(k)/\sqrt k\to2,\qquad \sqrt k\,X'(k)\to1,\qquad
+(\sqrt k)^3 X''(k)\to-1/2,$$
+
+$$X(k)s(X(k))=2k-\log(4\pi k)+1+o(1).$$
+
+证明使用[精确余项恒等式](Run18QuantileLawIdentity.lean)和负对数分布函数的[反函数求导](Run18QuantileLawSlope.lean)。另证[二元剖面导数](Run18QuantileLawBinary.lean) $w'(p)=X(-\log p)$ 对 $0<p<1$ 成立，并证明[零点连续性](Run18QuantileLawZero.lean)。这些是定理 29 所需的辅助估计。
+
+[35 条声明](QuantileLaw18.tsv) · [公理审计](QuantileLaw18Audit.lean)。运行 `lake build QuantileLaw18` 和 `lake env lean QuantileLaw18Audit.lean`。
+
 ## 维数增长时二元误差的统一衰减
 
 以任一最大坐标为参照，记 $D=B-W(p)$，$\rho=e^{-k_0}$。在 $\beta\to0^+$、$M\to m>0$ 下，任取固定非负整数 $q$ 和满足 $2a+r<4/3$ 的实数 $a,r$。对 $n\le e^{a k_0}$ 的全部维数和所有可行分布，[归一化误差](Run18StarDecayUniform.lean)一致满足
