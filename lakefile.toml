@@ -1231,3 +1231,10 @@ roots = [
   "Run18OrderSplitGap", "Run18OrderSplitAway", "Run18OrderSplitLevel", "Run18OrderSplitWhole", "Run18OrderSplitCount",
   "Run18OrderSplitResult", "OrderSplit18Audit"
 ]
+
+[[lean_lib]]
+name = "ScoreOdds18"
+roots = [
+  "Run18ScoreOddsMills", "Run18ScoreOddsProduct", "Run18ScoreOddsTilt", "Run18ScoreOddsDensity", "Run18ScoreOddsResult",
+  "ScoreOdds18Audit"
+]

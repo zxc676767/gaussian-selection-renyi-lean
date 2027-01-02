@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Relative error in a runner-up winning probability
+
+Take a stationary finite law on $N$ labels at order $a>1$ with a pricing solution. Let $i,j$ be distinct positive labels such that every probability other than $p_i$ is at most $p_j$. Put $x=v_i-v_j$ and $B(x)=\Phi(-x/\sqrt2)$. The [probability estimate](Run18ScoreOddsResult.lean) is
+
+$$B(x)(1-Ne^{4-x})\le p_j\le B(x).$$
+
+The [pointwise loss](Run18ScoreOddsDensity.lean) is bounded using one Gaussian tilt. Zeros and ties among the remaining labels are allowed. For small gaps the lower bound may be negative. Its purpose is the relative error as $x$ grows at fixed dimension.
+
+[9 theorems](ScoreOdds18.tsv) · [audit](ScoreOdds18Audit.lean). Run `lake build ScoreOdds18` and `lake env lean ScoreOdds18Audit.lean`.
+
 ## Split maximizers beyond any fixed supercritical mass
 
 Fix $N=c+2\ge3$ and $m>0$ strictly above the [limiting split threshold](Run18SplitGainResult.lean) for $c$. For all sufficiently small $u>0$, the [supercritical theorem](Run18OrderSplitResult.lean) applies to **every** $0<h\le\log 2$ with $M(u,h)\ge m$. There is no fixed upper bound on $M$. All maximizing laws have three distinct positive masses with multiplicities $(1,1,N-2)$.

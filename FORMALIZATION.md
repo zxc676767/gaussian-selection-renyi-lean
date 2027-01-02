@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 第二名获胜概率的相对误差
+
+设有限分布在 $a>1$ 阶有满足驻点条件的价格解。取两个不同的正概率标签 $i,j$，除 $p_i$ 外的概率都不超过 $p_j$。令 $x=v_i-v_j$，$B(x)=\Phi(-x/\sqrt2)$。对 $N$ 个标签，[获胜概率估计](Run18ScoreOddsResult.lean)为
+
+$$B(x)(1-Ne^{4-x})\le p_j\le B(x).$$
+
+[逐点损失](Run18ScoreOddsDensity.lean)由一个高斯指数倾斜项控制。允许其他标签有零分量或并列。间隙较小时下界可能为负，这一界用于固定维数且 $x$ 趋大的相对误差分析。
+
+[9 条定理](ScoreOdds18.tsv) · [公理审计](ScoreOdds18Audit.lean)。运行 `lake build ScoreOdds18` 和 `lake env lean ScoreOdds18Audit.lean`。
+
 ## 超过固定临界质量后的全部极大值解
 
 固定 $N=c+2\ge3$，取严格高于相应[极限转变值](Run18SplitGainResult.lean)的 $m>0$。对所有充分小的 $u>0$，[上侧定理](Run18OrderSplitResult.lean)同时覆盖满足 $M(u,h)\ge m$ 的**每一个** $0<h\le\log 2$，无需给 $M$ 指定固定上界。所有极大值解有三种不同正分量，重数为 $(1,1,N-2)$。

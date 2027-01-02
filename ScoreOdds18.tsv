@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.PriceSolution.scoreodds18_density	Run18ScoreOddsDensity.lean	13	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.scoreodds18_rest	Run18ScoreOddsProduct.lean	27	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.scoreodds18_result	Run18ScoreOddsResult.lean	12	Classical.choice, Quot.sound, propext
+Selection.scoreodds18_loss	Run18ScoreOddsMills.lean	27	Classical.choice, Quot.sound, propext
+Selection.scoreodds18_mass	Run18ScoreOddsTilt.lean	21	Classical.choice, Quot.sound, propext
+Selection.scoreodds18_mills	Run18ScoreOddsMills.lean	13	Classical.choice, Quot.sound, propext
+Selection.scoreodds18_pos	Run18ScoreOddsTilt.lean	15	Classical.choice, Quot.sound, propext
+Selection.scoreodds18_prod	Run18ScoreOddsProduct.lean	12	Classical.choice, Quot.sound, propext
+Selection.scoreodds18_tilt	Run18ScoreOddsTilt.lean	17	Classical.choice, Quot.sound, propext
