@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 对称消元的秩界
+
+[每个非零主元的投影步骤](Run18PivotFormResult.lean)将二次型分为带符号的平方项与对称余项，核维数严格增加，剩余步骤预算可减一。这是经典线性代数论证，相关 Lean 惯性指数工作见 [NLAlib](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Spectral/InertiaElimination.lean)。
+
+[10 条定理](PivotForm18.tsv) · [公理审计](PivotForm18Audit.lean)。运行 `lake build PivotForm18` 和 `lake env lean PivotForm18Audit.lean`。
+
 ## 用积分幂和判定高斯极值模式
 
 对任意正维数、阶数大于一、可行熵和合法重数行，[公式给出全部获胜角度的个数](Run18NewtonRowsResult.lean)，极大、极小均成立。计数为正当且仅当有相应模式的最优分布。全表和各行的幂和都来自积分，无需输入驻点或最优值。此处使用精确定积分、比较和符号差，尚未认证数值舍入或论文中另一种相位积分。

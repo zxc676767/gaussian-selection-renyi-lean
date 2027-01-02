@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A rank bound for symmetric elimination
+
+[One projection at a nonzero pivot](Run18PivotFormResult.lean) splits the quadratic form into a signed square and a symmetric remainder. The kernel grows strictly, so the residual step budget decreases by one. The argument is classical. For related work on inertia in Lean see [NLAlib](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Spectral/InertiaElimination.lean).
+
+[10 theorems](PivotForm18.tsv) · [audit](PivotForm18Audit.lean). Run `lake build PivotForm18` and `lake env lean PivotForm18Audit.lean`.
+
 ## Gaussian pattern counts from integral power sums
 
 For every feasible entropy, order above one, positive dimension and admissible row, [the formula counts all winning angles](Run18NewtonRowsResult.lean) for maxima and minima. It is positive exactly for patterns attained by optimizers. Both the global and the row moments come from the integral traces. No stationary root or optimum value is supplied. This uses exact integrals, comparisons and signatures. It does not certify numerical rounding or the manuscript's separate phase integral.

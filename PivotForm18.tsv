@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.pivotform18_apply	Run18PivotFormProjection.lean	26	Classical.choice, Quot.sound, propext
+Selection.pivotform18_ker	Run18PivotFormRank.lean	13	Classical.choice, Quot.sound, propext
+Selection.pivotform18_kill	Run18PivotFormProjection.lean	38	Classical.choice, Quot.sound, propext
+Selection.pivotform18_le	Run18PivotFormRank.lean	40	Classical.choice, Quot.sound, propext
+Selection.pivotform18_orth	Run18PivotFormProjection.lean	34	Classical.choice, Quot.sound, propext
+Selection.pivotform18_rank	Run18PivotFormRank.lean	35	Classical.choice, Quot.sound, propext
+Selection.pivotform18_result	Run18PivotFormResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.pivotform18_split	Run18PivotFormSquare.lean	23	Classical.choice, Quot.sound, propext
+Selection.pivotform18_square	Run18PivotFormSquare.lean	13	Classical.choice, Quot.sound, propext
+Selection.pivotform18_sym	Run18PivotFormProjection.lean	30	Classical.choice, Quot.sound, propext

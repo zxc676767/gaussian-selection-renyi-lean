@@ -1916,3 +1916,9 @@ name = "NewtonRows18"
 roots = [
   "Run18NewtonRowsTag", "Run18NewtonRowsPower", "Run18NewtonRowsGlobal", "Run18NewtonRowsResult", "NewtonRows18Audit"
 ]
+
+[[lean_lib]]
+name = "PivotForm18"
+roots = [
+  "Run18PivotFormProjection", "Run18PivotFormRank", "Run18PivotFormSquare", "Run18PivotFormResult", "PivotForm18Audit"
+]
