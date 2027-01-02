@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## An exact mass constraint after rescaling
+
+In fixed dimension suppose $M\to m>0$. For any feasible law delete any largest probability, divide the remaining coordinates by $\rho$ to get $Y$, and put $S=\sum_jY_j$. Write $V=Y/(SD/M)$. Then [the mass of V](Run18RateShapeMass.lean) is exactly $M/D$ for all sufficiently small $u$, and the [centered Gaussian width](Run18RateShapeResult.lean) satisfies
+
+$$ Z=CD\sum_j F(V_j)+o(R),\qquad R=u\log^2(1/u),\quad D=1+\kappa R. $$
+
+Neither the ordering nor convergence of the tail is assumed. [Compactness](Run18RateShapeCompact.lean) and [cancellation on convergent paths](Run18RateShapePath.lean) give the result across changes of support.
+
+[8 theorems](RateShape18.tsv) · [audit](RateShape18Audit.lean). Run `lake build RateShape18` and `lake env lean RateShape18Audit.lean`.
+
 ## A common change of scale for all followers
 
 Put $R=u\log^2(1/u)$, $D=1+\kappa R$. The [coefficient](Run18RateDilBase.lean) is strictly positive and equals

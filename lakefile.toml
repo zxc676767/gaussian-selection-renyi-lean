@@ -1410,3 +1410,10 @@ name = "RateDil18"
 roots = [
   "Run18RateDilBase", "Run18RateDilScale", "Run18RateDilScalar", "Run18RateDilResult", "RateDil18Audit"
 ]
+
+[[lean_lib]]
+name = "RateShape18"
+roots = [
+  "Run18RateShapeBase", "Run18RateShapeMass", "Run18RateShapePath", "Run18RateShapeCompact", "Run18RateShapeResult",
+  "RateShape18Audit"
+]

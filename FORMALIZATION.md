@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 缩放后精确满足质量约束
+
+固定有限维数且 $M\to m>0$。对任意可行分布删去一个最大坐标，将其余坐标除以 $\rho$ 得到 $Y$，令 $S=\sum_jY_j$，$V=Y/(SD/M)$。对充分小的 $u$，[向量 V 的总质量](Run18RateShapeMass.lean)精确等于 $M/D$，且[中心化高斯宽度](Run18RateShapeResult.lean)满足
+
+$$ Z=CD\sum_j F(V_j)+o(R),\qquad R=u\log^2(1/u),\quad D=1+\kappa R. $$
+
+[紧性](Run18RateShapeCompact.lean)与[收敛路径上的抵消](Run18RateShapePath.lean)使结论适用于支撑变化的情形，无需尾向量收敛或标签次序固定。
+
+[8 条定理](RateShape18.tsv) · [公理审计](RateShape18Audit.lean)。运行 `lake build RateShape18` 和 `lake env lean RateShape18Audit.lean`。
+
 ## 所有尾坐标的共同缩放
 
 写 $R=u\log^2(1/u)$，$D=1+\kappa R$。[缩放系数](Run18RateDilBase.lean)严格为正，满足

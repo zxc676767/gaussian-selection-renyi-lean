@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.rateshape18_compact	Run18RateShapeCompact.lean	17	Classical.choice, Quot.sound, propext
+Selection.rateshape18_g	Run18RateShapeBase.lean	32	Classical.choice, Quot.sound, propext
+Selection.rateshape18_m	Run18RateShapeBase.lean	27	Classical.choice, Quot.sound, propext
+Selection.rateshape18_mass	Run18RateShapeMass.lean	20	Classical.choice, Quot.sound, propext
+Selection.rateshape18_path	Run18RateShapePath.lean	21	Classical.choice, Quot.sound, propext
+Selection.rateshape18_result	Run18RateShapeResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.rateshape18_set	Run18RateShapeMass.lean	31	Classical.choice, Quot.sound, propext
+Selection.rateshape18_shift	Run18RateShapeBase.lean	41	Classical.choice, Quot.sound, propext
