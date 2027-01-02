@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 在首位和一个小分量之间转移质量
+
+取两个不同标签，将小分量改为 $\rho y$，由首位补偿，固定其他所有坐标。只要两个变化的坐标非负，[仿射变分](Run18PeakMoveLaw.lean)仍是概率分布。扣除固定坐标的二元成本后，[归一化宽度保持凹性](Run18PeakMoveConcave.lean)。
+
+与光滑二元近似之间的[误差](Run18PeakMoveGap.lean)恰为各二元成本之和减去真实宽度后的归一化差值。若放大区间上的首位概率始终至少为二分之一，则可将[割线比较](Run18PeakMoveWindow.lean)归约到单个小分量的光滑模型，内部区间可任意短。
+
+[10 条定理](PeakMove18.tsv) · [公理审计](PeakMove18Audit.lean)。运行 `lake build PeakMove18` 和 `lake env lean PeakMove18Audit.lean`。
+
 ## 假设极大分布形状逆转时的割线上界
 
 固定 $N=c+2\ge4$。沿 $u\downarrow0$，假设 $0<h_1<h_2\le\log 2$，低熵处有三值极大分布，高熵处有等尾极大分布。从低熵处的**任一极大分布**到高熵处的**任一可行分布**，中心化宽度对归一化质量的[割线斜率](Run18PeakSlopeBound.lean)均不超过等尾分支的对应斜率。

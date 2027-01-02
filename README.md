@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Moving one follower against the leader
+
+For a probability vector choose two distinct labels. Set the follower mass to $\rho y$ and compensate at the leader, freezing every other coordinate. The [affine variation](Run18PeakMoveLaw.lean) is feasible as long as both changed entries are nonnegative. Subtracting the frozen binary costs leaves a [concave normalized width](Run18PeakMoveConcave.lean).
+
+The [comparison error](Run18PeakMoveGap.lean) is exactly the normalized difference between the sum of binary costs and true width. When the leading mass stays at least one half on the enlarged interval, the [secant comparison](Run18PeakMoveWindow.lean) uses the smooth one-follower profile, allowing arbitrarily short inner intervals.
+
+[10 theorems](PeakMove18.tsv) · [audit](PeakMove18Audit.lean). Run `lake build PeakMove18` and `lake env lean PeakMove18Audit.lean`.
+
 ## Secants in a hypothetical reversal
 
 In fixed dimension $N=c+2\ge4$, suppose along $u\downarrow0$ a split maximizer occurs at $h_1$ and an equal-tail maximizer at $h_2$, with $0<h_1<h_2\le\log 2$. Start with **any** maximizing law at the lower entropy and take **any** feasible law at the higher one. The [secant](Run18PeakSlopeBound.lean) of centered width per unit change in normalized mass is bounded above by that of the equal-tail branch.

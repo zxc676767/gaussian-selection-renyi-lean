@@ -1289,3 +1289,10 @@ name = "PeakSlope18"
 roots = [
   "Run18PeakSlopeGap", "Run18PeakSlopeBound", "Run18PeakSlopeResult", "PeakSlope18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakMove18"
+roots = [
+  "Run18PeakMoveBase", "Run18PeakMoveLaw", "Run18PeakMoveConcave", "Run18PeakMoveGap", "Run18PeakMoveWindow",
+  "PeakMove18Audit"
+]
