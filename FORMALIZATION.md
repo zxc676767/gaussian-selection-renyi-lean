@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 183 的闭区间面积判据
+
+[二重积分](Run18OrderHitResult.lean)严格为正，当且仅当指定闭区间内存在一次属于给定有序对集合的直接跳变。用[紧集投影](Run18OrderHitCompact.lean)证明可测性，并把[二重积分与二维体积](Run18OrderHitIntegral.lean)严格相等的证明接入。事件采用存在零点的写法，嵌套最小值与全阶数检验另行核对。
+
+[16 条定理](OrderHit18.tsv) · [公理审计](OrderHit18Audit.lean)。运行 `lake build OrderHit18` 和 `lake env lean OrderHit18Audit.lean`。
+
 ## 定理 183 的区间积分和跳变条件
 
 [实际成本差的积分](Run18OrderAreaResult.lean)对两端点及正阶数增量联合连续，且[固定熵时的阶数连续性](Run18OrderCostResult.lean)覆盖所有熵锚点。[两侧零积分](Run18OrderSidesForce.lean)迫使指定支撑数分别成为真实相邻支撑数。反过来，每次跳变都对应一个可共用同一见证的[开矩形](Run18OrderSidesResult.lean)。本批覆盖面积判据的局部论证。

@@ -1,0 +1,17 @@
+declaration	module	line	axioms
+Selection.orderhit18_anti	Run18OrderHitVolume.lean	39	Classical.choice, Quot.sound, propext
+Selection.orderhit18_box	Run18OrderHitBox.lean	15	Classical.choice, Quot.sound, propext
+Selection.orderhit18_compact	Run18OrderHitCompact.lean	25	Classical.choice, Quot.sound, propext
+Selection.orderhit18_cont	Run18OrderHitCompact.lean	16	Classical.choice, Quot.sound, propext
+Selection.orderhit18_finite	Run18OrderHitVolume.lean	20	Classical.choice, Quot.sound, propext
+Selection.orderhit18_forward	Run18OrderHitForward.lean	15	Classical.choice, Quot.sound, propext
+Selection.orderhit18_identify	Run18OrderHitTest.lean	23	Classical.choice, Quot.sound, propext
+Selection.orderhit18_integral	Run18OrderHitIntegral.lean	20	Classical.choice, Quot.sound, propext
+Selection.orderhit18_meas	Run18OrderHitCompact.lean	43	Classical.choice, Quot.sound, propext
+Selection.orderhit18_mem	Run18OrderHitSquare.lean	33	Classical.choice, Quot.sound, propext
+Selection.orderhit18_mono	Run18OrderHitForward.lean	27	Classical.choice, Quot.sound, propext
+Selection.orderhit18_nonneg	Run18OrderHitTest.lean	18	Classical.choice, Quot.sound, propext
+Selection.orderhit18_pairs	Run18OrderHitSquare.lean	29	Classical.choice, Quot.sound, propext
+Selection.orderhit18_positive	Run18OrderHitVolume.lean	28	Classical.choice, Quot.sound, propext
+Selection.orderhit18_result	Run18OrderHitResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.orderhit18_subset	Run18OrderHitForward.lean	34	Classical.choice, Quot.sound, propext

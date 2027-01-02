@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 183 in progress · area of an interval event
+
+[The double integral](Run18OrderHitResult.lean) is positive exactly when some order in the specified closed interval realizes a direct transition in the given set of ordered pairs. [Compact projection](Run18OrderHitCompact.lean) gives Borel measurability. [The integral identity](Run18OrderHitIntegral.lean) uses the genuine two-dimensional volume. The event uses a zero witness, with nested minima and all-order tests tracked separately.
+
+[16 theorems](OrderHit18.tsv) · [audit](OrderHit18Audit.lean). Run `lake build OrderHit18` and `lake env lean OrderHit18Audit.lean`.
+
 ## Toward Theorem 183 · moving intervals and actual deficits
 
 [The integrated deficit](Run18OrderAreaResult.lean) is jointly continuous in both endpoints and the positive order increment. [Pointwise continuity in order](Run18OrderCostResult.lean) includes every entropy anchor. [Two zero integrals](Run18OrderSidesForce.lean) force the actual adjacent sizes. Conversely a direct transition yields [an open rectangle](Run18OrderSidesResult.lean) with a single fixed witness. This covers the local argument for the area criterion.

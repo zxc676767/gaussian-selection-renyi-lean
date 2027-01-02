@@ -2377,3 +2377,10 @@ roots = [
   "Run18OrderAreaKernel", "Run18OrderAreaInterval", "Run18OrderAreaZero", "Run18OrderAreaLimit", "Run18OrderAreaResult",
   "Run18OrderSidesWindow", "Run18OrderSidesForce", "Run18OrderSidesResult", "Order18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderHit18"
+roots = [
+  "Run18OrderHitTest", "Run18OrderHitSquare", "Run18OrderHitCompact", "Run18OrderHitForward", "Run18OrderHitBox",
+  "Run18OrderHitVolume", "Run18OrderHitIntegral", "Run18OrderHitResult", "OrderHit18Audit"
+]
