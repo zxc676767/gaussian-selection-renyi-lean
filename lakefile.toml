@@ -1495,3 +1495,9 @@ name = "RateUniversal18"
 roots = [
   "Run18RateUniversalBase", "Run18RateUniversalUnique", "Run18RateUniversalResult", "RateUniversal18Audit"
 ]
+
+[[lean_lib]]
+name = "RateRange18"
+roots = [
+  "Run18RateRangeBase", "Run18RateRangeResult", "RateRange18Audit"
+]

@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 保留同一个共存点的维数范围
+
+固定相邻支撑数 $r+1,r+2$，$r\ge1$。当阶数增量充分小时，[范围定理](Run18RateRangeResult.lean)给出两种可能。要么所有 $N\ge r+2$ 都在同一熵值保留共存，要么恰好 $r+2\le N\le N_*$ 的维数保留共存。
+
+若有最后一个维数 $N_*$，则每个更高维数在该熵值的全部最小分布都具有严格大于 $N_*$ 的支撑数。尚未确定哪一种可能发生。
+
+[3 条定理](RateRange18.tsv) · [公理审计](RateRange18Audit.lean)。运行 `lake build RateRange18` 和 `lake env lean RateRange18Audit.lean`。
+
 ## 任意高维中相邻支撑数共存熵的唯一性
 
 固定 $r\ge1$，阶数增量充分小的范围可依赖 $r$。在任意维数中，只要支撑数 $r+1,r+2$ 的最小分布在同一正熵值共存，该熵值就必定等于[维数 $r+2$ 下的共存熵](Run18RateUniversalUnique.lean)。首项相对位移系数为 $\kappa$。

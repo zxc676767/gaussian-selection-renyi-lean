@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.raterange18_between	Run18RateRangeBase.lean	19	Classical.choice, Quot.sound, propext
+Selection.raterange18_jump	Run18RateRangeBase.lean	24	Classical.choice, Quot.sound, propext
+Selection.raterange18_result	Run18RateRangeResult.lean	17	Classical.choice, Quot.sound, propext

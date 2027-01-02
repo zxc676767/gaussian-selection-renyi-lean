@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Dimensions retaining a given tie
+
+Fix two adjacent support sizes $r+1,r+2$, $r\ge1$. For sufficiently small order excess, the [range theorem](Run18RateRangeResult.lean) gives two possibilities. At the common entropy either all dimensions $N\ge r+2$ retain the tie or precisely those with $r+2\le N\le N_*$ retain it.
+
+If there is a last dimension $N_*$, every minimizer in every larger dimension at this entropy has support strictly larger than $N_*$. The theorem does not decide which alternative occurs.
+
+[3 theorems](RateRange18.tsv) · [audit](RateRange18Audit.lean). Run `lake build RateRange18` and `lake env lean RateRange18Audit.lean`.
+
 ## A single possible coexistence entropy across arbitrarily large dimensions
 
 Fix $r\ge1$ and take the order excess sufficiently small depending on $r$. For the two support sizes $r+1,r+2$, **every** positive entropy of coexistence in **any** dimension must equal the [one in dimension $r+2$](Run18RateUniversalUnique.lean). Its relative displacement coefficient is $\kappa$.
