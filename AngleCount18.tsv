@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.anglecount18_ceil	Run18AngleCountCeil.lean	15	Classical.choice, Quot.sound, propext
+Selection.anglecount18_phase	Run18AngleCountCeil.lean	22	Classical.choice, Quot.sound, propext
+Selection.anglecount18_result	Run18AngleCountResult.lean	37	Classical.choice, Quot.sound, propext
+Selection.anglecount18_start	Run18AngleCountResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.anglecount18_window	Run18AngleCountWindow.lean	18	Classical.choice, Quot.sound, propext

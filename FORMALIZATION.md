@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 每行一次相位积分和一次取整
+
+[精确根数](Run18AngleCountResult.lean)为 `⌈∫ₐ¹ R⌉ − 1`。当熵高于 `log(k+l)` 时取 `a = 0`，其余取 `a = δ(α,k+l+m)`。已核验区间可积性。计数无需嵌套积分或预先求根，基于 [Hungerbühler–Wasem 方法](https://arxiv.org/abs/1808.09690)，用向上取整处理端点修正。低熵从零开始的原式仍待核验。
+
+[5 条定理](AngleCount18.tsv) · [公理审计](AngleCount18Audit.lean)。运行 `lake build AngleCount18` 和 `lake env lean AngleCount18Audit.lean`。
+
 ## 固定阶数的全维统一角度下界
 
 [统一下界](Run18AngleCutResult.lean)用已证秩上界代替实际支撑大小。固定 `α > 1` 后，所有维数及所有 `h ≤ log(k+l)` 的三值驻点都避开同一个正长度左端区间。该界可能很小。
