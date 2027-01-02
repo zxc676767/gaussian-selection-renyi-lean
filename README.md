@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A single crossing as the Rényi order varies
+
+Take two fixed laws on a finite alphabet, each with one leader and equal positive followers. Suppose their follower counts satisfy $0<k<l$ and their entropies agree at $1+u>1$. The [order comparison](Run18OrderGapResult.lean) gives strictly lower entropy for the narrower law at every order in $(1,1+u)$ and strictly higher entropy at every order above $1+u$. Zeros outside the two supports are allowed.
+
+The proof uses the [nested masses](Run18OrderGapNested.lean) at the original order, then compares powers with their chord. There is no smallness assumption on $u$. The laws stay fixed when the order changes.
+
+[12 theorems](OrderGap18.tsv) · [audit](OrderGap18Audit.lean). Run `lake build OrderGap18` and `lake env lean OrderGap18Audit.lean`.
+
 ## Support order for arbitrary choices of minimizers
 
 For every fixed finite dimension $n+1$ with $n\ge1$, on a fixed compact set of positive normalized masses and for all sufficiently small $u>0$, the [support theorem](Run18TraceSupportResult.lean) works directly with cardinalities of positive supports. For $h_1<h_2$ every minimizing law at $h_1$ has support size at most that of every minimizing law at $h_2$.

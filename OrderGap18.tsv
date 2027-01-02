@@ -1,0 +1,13 @@
+declaration	module	line	axioms
+Selection.ordgap18_chord	Run18OrderGapLine.lean	15	Classical.choice, Quot.sound, propext
+Selection.ordgap18_compare	Run18OrderGapCompare.lean	25	Classical.choice, Quot.sound, propext
+Selection.ordgap18_compose	Run18OrderGapLift.lean	27	Classical.choice, Quot.sound, propext
+Selection.ordgap18_entropy	Run18OrderGapEntropy.lean	12	Classical.choice, Quot.sound, propext
+Selection.ordgap18_high	Run18OrderGapPowers.lean	13	Classical.choice, Quot.sound, propext
+Selection.ordgap18_interpolate	Run18OrderGapCompare.lean	12	Classical.choice, Quot.sound, propext
+Selection.ordgap18_lift	Run18OrderGapLift.lean	13	Classical.choice, Quot.sound, propext
+Selection.ordgap18_low	Run18OrderGapPowers.lean	23	Classical.choice, Quot.sound, propext
+Selection.ordgap18_nested	Run18OrderGapNested.lean	12	Classical.choice, Quot.sound, propext
+Selection.ordgap18_power	Run18OrderGapNested.lean	24	Classical.choice, Quot.sound, propext
+Selection.ordgap18_result	Run18OrderGapResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.ordgap18_weight	Run18OrderGapNested.lean	29	Classical.choice, Quot.sound, propext

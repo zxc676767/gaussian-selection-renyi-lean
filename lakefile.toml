@@ -1166,3 +1166,10 @@ name = "TraceSupport18"
 roots = [
   "Run18TraceSupportSizes", "Run18TraceSupportOrder", "Run18TraceSupportExplicit", "Run18TraceSupportResult", "TraceSupport18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderGap18"
+roots = [
+  "Run18OrderGapLine", "Run18OrderGapNested", "Run18OrderGapEntropy", "Run18OrderGapCompare", "Run18OrderGapLift",
+  "Run18OrderGapPowers", "Run18OrderGapResult", "OrderGap18Audit"
+]
