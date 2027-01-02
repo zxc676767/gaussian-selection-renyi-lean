@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Counting distinct interior zeros without derivatives
+
+Let $0\le a<b\le1$. For continuous $F$ on $(0,1)$ with finitely many zeros in $(a,b)$, let $L(x)$ be the length of the zero-free component containing $x$ away from the zeros. Then [the number of distinct interior zeros is](Run18RootIntegralResult.lean) $\int_a^b L(x)^{-1}\,dx-1$. The proof establishes integrability and counts each complementary interval once. The construction of $L$ itself uses nested exact integral tests. Related work on counting zeros by integration includes [Hungerbühler and Wasem](https://arxiv.org/abs/1808.09690), whose formula uses derivatives. No novelty claim is made for counting by integration.
+
+[3 theorems](RootIntegral18.tsv) · [audit](RootIntegral18Audit.lean). Run `lake build RootIntegral18` and `lake env lean RootIntegral18Audit.lean`.
+
 ## Integrating the reciprocal of the interval length between zeros
 
 For an interior point where $F$ is nonzero, measure the interval of points joined to it without crossing a zero, using the [exact open-interval test](Run18RootMassCell.lean). The reciprocal length [integrates to one on each interval with no interior zero and is additive across cuts at zeros](Run18RootMassResult.lean). Values at the cuts do not affect these integral identities.

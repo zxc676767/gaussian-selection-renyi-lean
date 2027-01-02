@@ -1800,3 +1800,9 @@ roots = [
   "Run18RootMassCell", "Run18RootMassSplit", "Run18RootMassEmpty", "Run18RootMassIntegral", "Run18RootMassResult",
   "RootMass18Audit"
 ]
+
+[[lean_lib]]
+name = "RootIntegral18"
+roots = [
+  "Run18RootIntegralPeel", "Run18RootIntegralSum", "Run18RootIntegralResult", "RootIntegral18Audit"
+]

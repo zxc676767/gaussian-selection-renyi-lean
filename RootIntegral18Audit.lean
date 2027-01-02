@@ -1,0 +1,7 @@
+import Run18RootIntegralPeel
+import Run18RootIntegralSum
+import Run18RootIntegralResult
+
+#print axioms Selection.rootintegral18_peel
+#print axioms Selection.rootintegral18_result
+#print axioms Selection.rootintegral18_sum

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 不使用导数的区间零点计数
+
+设 $0\le a<b\le1$，$F$ 在 $(0,1)$ 上连续，且在 $(a,b)$ 中只有有限个零点。对于非零点 $x$，令 $L(x)$ 为其所在无根分支在 $(a,b)$ 内的长度。[不同内零点的总数](Run18RootIntegralResult.lean)等于 $\int_a^b L(x)^{-1}\,dx-1$。证明包含可积性和每个分支恰贡献一次。$L$ 的构造本身需要嵌套精确积分。相关工作包括 [Hungerbühler 和 Wasem](https://arxiv.org/abs/1808.09690) 使用导数的积分公式。此处不主张首创积分计数方法。
+
+[3 条定理](RootIntegral18.tsv) · [公理审计](RootIntegral18Audit.lean)。运行 `lake build RootIntegral18` 和 `lake env lean RootIntegral18Audit.lean`。
+
 ## 无根区间长度倒数的积分
 
 对 $F$ 非零的内点，用[开区间精确判据](Run18RootMassCell.lean)测量不跨越零点即可到达的区间长度。该长度的倒数[在每个内部无零点的区间上积分为一，且可在零点处分段相加](Run18RootMassResult.lean)。切分点的取值不影响积分等式。

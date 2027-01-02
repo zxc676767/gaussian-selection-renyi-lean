@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.rootintegral18_peel	Run18RootIntegralPeel.lean	15	Classical.choice, Quot.sound, propext
+Selection.rootintegral18_result	Run18RootIntegralResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.rootintegral18_sum	Run18RootIntegralSum.lean	16	Classical.choice, Quot.sound, propext
