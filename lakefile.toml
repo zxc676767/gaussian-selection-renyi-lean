@@ -1793,3 +1793,10 @@ name = "RootSelect18"
 roots = [
   "Run18RootSelectFilter", "Run18RootSelectOrbit", "Run18RootSelectResult", "RootSelect18Audit"
 ]
+
+[[lean_lib]]
+name = "RootMass18"
+roots = [
+  "Run18RootMassCell", "Run18RootMassSplit", "Run18RootMassEmpty", "Run18RootMassIntegral", "Run18RootMassResult",
+  "RootMass18Audit"
+]

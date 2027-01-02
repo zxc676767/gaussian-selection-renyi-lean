@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Integrating the reciprocal of the interval length between zeros
+
+For an interior point where $F$ is nonzero, measure the interval of points joined to it without crossing a zero, using the [exact open-interval test](Run18RootMassCell.lean). The reciprocal length [integrates to one on each interval with no interior zero and is additive across cuts at zeros](Run18RootMassResult.lean). Values at the cuts do not affect these integral identities.
+
+[8 theorems](RootMass18.tsv) · [audit](RootMass18Audit.lean). Run `lake build RootMass18` and `lake env lean RootMass18Audit.lean`.
+
 ## Exact finite selection of all labelled extrema
 
 For $n\ge1$, $\alpha>1$ and $0\le h\le\log n$, [the finite output equals the entire optimizing set](Run18RootSelectResult.lean) in either direction. Compare the scalar values over the finite stationary table, retain all ties, then take the union over permutations. The formula uses exact real operations, definite integrals and the first equality of consecutive counts. It gives no elementary closed form or prescribed uniform root bound.

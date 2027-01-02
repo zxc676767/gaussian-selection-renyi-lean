@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.rootmass18_add	Run18RootMassIntegral.lean	30	Classical.choice, Quot.sound, propext
+Selection.rootmass18_clear	Run18RootMassCell.lean	21	Classical.choice, Quot.sound, propext
+Selection.rootmass18_congr	Run18RootMassIntegral.lean	19	Classical.choice, Quot.sound, propext
+Selection.rootmass18_empty	Run18RootMassEmpty.lean	15	Classical.choice, Quot.sound, propext
+Selection.rootmass18_left	Run18RootMassSplit.lean	15	Classical.choice, Quot.sound, propext
+Selection.rootmass18_result	Run18RootMassResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.rootmass18_right	Run18RootMassSplit.lean	32	Classical.choice, Quot.sound, propext
+Selection.rootmass18_unit	Run18RootMassResult.lean	17	Classical.choice, Quot.sound, propext

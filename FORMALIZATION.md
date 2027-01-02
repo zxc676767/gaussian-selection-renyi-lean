@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 无根区间长度倒数的积分
+
+对 $F$ 非零的内点，用[开区间精确判据](Run18RootMassCell.lean)测量不跨越零点即可到达的区间长度。该长度的倒数[在每个内部无零点的区间上积分为一，且可在零点处分段相加](Run18RootMassResult.lean)。切分点的取值不影响积分等式。
+
+[8 条定理](RootMass18.tsv) · [公理审计](RootMass18Audit.lean)。运行 `lake build RootMass18` 和 `lake env lean RootMass18Audit.lean`。
+
 ## 全部带标号极值分布的精确有限筛选
 
 当 $n\ge1$、$\alpha>1$ 且 $0\le h\le\log n$ 时，[有限集恰好给出所有极大值或极小值分布](Run18RootSelectResult.lean)。在有限驻点表上比较标量值，保留全部并列项，再对置换取并集。公式使用精确实数运算、定积分和相邻计数首次相等的判据。初等闭式和指定的统一根数上界仍未得到。
