@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意方向上的平移高斯分布函数
+
+[三组因子的乘积](Run18ScaleShiftResult.lean)满足 `ScaleJet18` 的估计，含一阶和二阶径向导数的六次幂衰减。方向分量允许正、负及零。固定方向和重数后，估计对全部半径一致。
+
+[7 条定理](ScaleShift18.tsv) · [公理审计](ScaleShift18Audit.lean)。运行 `lake build ScaleShift18` 和 `lake env lean ScaleShift18Audit.lean`。
+
 ## 有限乘积与幂的二阶导数控制
 
 [有限幂和乘积](Run18ScaleJetResult.lean)保持一阶与二阶导数的六次幂衰减界，允许三个重数中有零。[两因子乘积](Run18ScaleJetMul.lean)使用显式常数 A+B+2AB。

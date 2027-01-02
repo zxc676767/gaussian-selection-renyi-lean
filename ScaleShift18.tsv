@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.scaleshift18_bound	Run18ScaleShiftBound.lean	20	Classical.choice, Quot.sound, propext
+Selection.scaleshift18_factor	Run18ScaleShiftFactor.lean	14	Classical.choice, Quot.sound, propext
+Selection.scaleshift18_first	Run18ScaleShiftSlope.lean	21	Classical.choice, Quot.sound, propext
+Selection.scaleshift18_phi	Run18ScaleShiftSlope.lean	17	Classical.choice, Quot.sound, propext
+Selection.scaleshift18_result	Run18ScaleShiftResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.scaleshift18_second	Run18ScaleShiftSlope.lean	27	Classical.choice, Quot.sound, propext
+Selection.scaleshift18_slope	Run18ScaleShiftBound.lean	14	Classical.choice, Quot.sound, propext
