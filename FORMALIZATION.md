@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 一阶附近的质量收敛
+
+[统一误差界](Run18ContinuityUniform.lean)为 $0\le H_1(p)-H_\alpha(p)\le n(\alpha-1)$，适用于随 $\alpha>1$ 变化的任意 $n$ 维概率向量，包括零坐标。固定分布时一阶处的双侧极限已有相关 [Lean 证明](https://github.com/JD-Jones-ASES/renyi-monotonicity/blob/f990878ac03c85b08e80f8b169cbec5941d34e6a/RenyiMonotonicity/EntropyOrder.lean#L149)。
+
+[命题 34 的质量极限](Run18ContinuityLeading.lean)覆盖固定 $2\le k<n$、$\log(k-1)<h\le\log k$ 和任意极大分布的选取。阶数从右趋于 1 时，三组质量的重数最终为 $k-1,1,n-k$，极限为 $((1-u)/(k-1),u,0)$。其中 $u$ 由 [Shannon 方程](Run18ContinuityRoot.lean)唯一确定，允许 $u=1/k$。极小分布最终为一大其余相等。[最后一个熵区间](Run18ContinuityBands.lean)的两端各有 $n$ 个带标签解。
+
+尾部概率的精确对数衰减率尚需单独证明。新增 12 个模块、[31 条声明](LeadingMass18.tsv)及[审计入口](LeadingMass18Audit.lean)。
+
 ## 推论 16 与 Shannon 小熵渐近式
 
 [合并声明](Run18ShannonTotal.lean)覆盖一般可加熵的全区间比较、低熵二点公式和 Shannon 小熵渐近。对于 $D\ge0$，联合优化模型和选择规则所得的尖锐值等于独立标准正态最优值乘 $D/\sqrt2$。[零直径时](Run18ShannonZero.lean)任意指定分布的最优值均为零。

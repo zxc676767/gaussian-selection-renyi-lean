@@ -760,3 +760,11 @@ roots = [
   "Run18ShannonParam", "Run18ShannonInverse", "Run18ShannonLimit", "Run18ShannonZero", "Run18ShannonCompare",
   "Run18ShannonTotal", "EntropyLimit18Audit"
 ]
+
+[[lean_lib]]
+name = "LeadingMass18"
+roots = [
+  "Run18ContinuityBound", "Run18ContinuityTangent", "Run18ContinuityUniform", "Run18ContinuityProfile", "Run18ContinuityRoot",
+  "Run18ContinuityCompact", "Run18ContinuityTriple", "Run18ContinuityWindow", "Run18ContinuityOrder", "Run18ContinuityLimit",
+  "Run18ContinuityBands", "Run18ContinuityLeading", "LeadingMass18Audit"
+]

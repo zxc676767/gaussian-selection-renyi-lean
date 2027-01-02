@@ -7,6 +7,15 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Mass convergence at order one
+
+[The uniform estimate](Run18ContinuityUniform.lean) is
+$0\le H_1(p)-H_\alpha(p)\le n(\alpha-1)$ for any law on $n$ labels and $\alpha>1$. It applies to moving probability vectors, including the boundary of the simplex. For a related Lean proof of the two-sided limit at a **fixed** law, see [JD-Jones-ASES, EntropyOrder](https://github.com/JD-Jones-ASES/renyi-monotonicity/blob/f990878ac03c85b08e80f8b169cbec5941d34e6a/RenyiMonotonicity/EntropyOrder.lean#L149).
+
+[The leading masses in Proposition 34](Run18ContinuityLeading.lean) have a common limit along every choice of maximizers as $\alpha\downarrow1$. If $2\le k<n$ and $\log(k-1)<h\le\log k$, the three strictly decreasing masses have multiplicities $k-1,1,n-k$ for all sufficiently small positive $\alpha-1$. Their limits are $((1-u)/(k-1),u,0)$, where the [Shannon equation](Run18ContinuityRoot.lean) has a unique solution $0<u\le 1/k$. At $h=\log k$ the two leading limits agree. The minimizing law has one large mass and an equal tail. [The last band](Run18ContinuityBands.lean) has exactly $n$ labeled maximizing laws and $n$ labeled minimizing laws.
+
+The limit of $(\alpha-1)^2\log t_\alpha$ for the last mass requires a separate rate estimate. [31 declarations](LeadingMass18.tsv) · [audit](LeadingMass18Audit.lean). Run `lake build LeadingMass18` and `lake env lean LeadingMass18Audit.lean`.
+
 ## Corollary 16 and the Shannon asymptotic
 
 [Corollary 16](Run18ShannonTotal.lean) now combines all three parts. For each admissible trace entropy and $D\ge0$, the sharp Gaussian value at every feasible level equals $D/\sqrt 2$ times the independent optimum. For $0<h<H_2$ the same binary formula holds with equality or an entropy budget. At [zero diameter](Run18ShannonZero.lean) the value is zero for every prescribed law.
