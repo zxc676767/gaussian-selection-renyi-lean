@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 指定熵处的支撑跳变量与方向
+
+[直接变化点集有限](Run18TwinJumpIndex.lean)。[两个加权积分和之差](Run18TwinJumpResult.lean)等于左侧支撑数减右侧支撑数。正值表示下降，负值表示上升，没有实际变化的孤立并列给出零。
+
+[7 条定理](TwinJump18.tsv) · [公理审计](TwinJump18Audit.lean)。运行 `lake build TwinJump18` 和 `lake env lean TwinJump18Audit.lean`。
+
 ## 用积分读出相邻支撑数
 
 [单侧指示函数](Run18TwinReadSide.lean)在足够小的正距离内稳定。[两层积分和有限加权和](Run18TwinReadResult.lean)分别给出任意内部熵点左右的最优支撑数。

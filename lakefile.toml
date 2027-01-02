@@ -2302,3 +2302,9 @@ name = "TwinRead18"
 roots = [
   "Run18TwinReadSide", "Run18TwinReadResult", "TwinRead18Audit"
 ]
+
+[[lean_lib]]
+name = "TwinJump18"
+roots = [
+  "Run18TwinJumpIndex", "Run18TwinJumpResult", "TwinJump18Audit"
+]
