@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.startsupport18_binary	Run18StartSupportBinary.lean	14	Classical.choice, Quot.sound, propext
+Selection.startsupport18_d	Run18StartSupportMono.lean	13	Classical.choice, Quot.sound, propext
+Selection.startsupport18_mono	Run18StartSupportMono.lean	20	Classical.choice, Quot.sound, propext
+Selection.startsupport18_result	Run18StartSupportResult.lean	12	Classical.choice, Quot.sound, propext
+Selection.startsupport18_strict	Run18StartSupportBinary.lean	30	Classical.choice, Quot.sound, propext

@@ -2212,3 +2212,9 @@ name = "StartBand18"
 roots = [
   "Run18StartBandRate", "Run18StartBandResult", "StartBand18Audit"
 ]
+
+[[lean_lib]]
+name = "StartSupport18"
+roots = [
+  "Run18StartSupportBinary", "Run18StartSupportMono", "Run18StartSupportResult", "StartSupport18Audit"
+]

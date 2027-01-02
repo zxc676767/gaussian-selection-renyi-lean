@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 公共初段上的严格支撑比较
+
+[同一门槛](Run18StartSupportMono.lean)适用于从三到给定上限的全部维数，以及不低于给定下界且该下界大于一的所有阶数。在这个正熵初段上，[支撑数大于二的可行分布](Run18StartSupportResult.lean)成本都严格高于二点极小值。
+
+[5 条定理](StartSupport18.tsv) · [公理审计](StartSupport18Audit.lean)。运行 `lake build StartSupport18` 和 `lake env lean StartSupport18Audit.lean`。
+
 ## 低熵初段的显式保证
 
 [门槛](Run18StartBandRate.lean)严格介于零和 log 2 之间。对所有 α>1 和维数至少为三的情形，[门槛以下的正熵区间](Run18StartBandResult.lean)上极小分布为二点支撑，极大分布为满支撑，极大值的两个停止层数都等于一。
