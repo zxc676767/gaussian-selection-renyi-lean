@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 24 in progress · strict order from the residual
+
+[Strict monotonicity](Run18PhaseOrderResult.lean) holds on every interval with constant nonzero residual sign. In particular the low-entropy track increases on an explicit initial interval. A [two-angle inequality](Run18PhaseOrderRise.lean) follows from Gaussian duality and the convex entropy tangent. It also gives [endpoint comparisons](Run18PhaseOrderSegments.lean) under a sign condition on a half-open interval.
+
+[9 theorems](PhaseOrder18.tsv) · [audit](PhaseOrder18Audit.lean). Run `lake build PhaseOrder18` and `lake env lean PhaseOrder18Audit.lean`.
+
 ## Theorem 24 in progress · removable values at stationary angles
 
 [Continuous representatives](Run18PhaseRemoveResult.lean) of both densities exist on the open arc. At an interior zero of multiplicity r their exact values are 1/(πr) and g(w)/(πr). The [reciprocal logarithmic derivative](Run18PhaseRemoveInvert.lean) has slope 1/r there. The [stationary derivative](Run18PhaseRemoveCritical.lean) of width vanishes, removing the jump for every C¹ weight. This concerns interior points only.

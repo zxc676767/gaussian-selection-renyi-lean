@@ -2435,3 +2435,10 @@ roots = [
   "Run18PhaseRemoveInvert", "Run18PhaseRemoveLimit", "Run18PhaseRemoveCritical", "Run18PhaseRemoveRoots", "Run18PhaseRemoveFill",
   "Run18PhaseRemoveRegular", "Run18PhaseRemoveResult", "PhaseRemove18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseOrder18"
+roots = [
+  "Run18PhaseOrderDot", "Run18PhaseOrderCompare", "Run18PhaseOrderTangent", "Run18PhaseOrderRise", "Run18PhaseOrderExtreme",
+  "Run18PhaseOrderSegments", "Run18PhaseOrderResult", "PhaseOrder18Audit"
+]

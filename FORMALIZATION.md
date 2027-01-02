@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 24 的弧上严格单调性
+
+[单调性定理](Run18PhaseOrderResult.lean)证明在驻点残差严格同号的区间上，目标值随角度严格增减。低熵弧有显式初始递增区间。[两点判据](Run18PhaseOrderRise.lean)来自高斯对偶和凸函数切线，还给出[半开区间符号条件下的端点比较](Run18PhaseOrderSegments.lean)。
+
+[9 条定理](PhaseOrder18.tsv) · [公理审计](PhaseOrder18Audit.lean)。运行 `lake build PhaseOrder18` 和 `lake env lean PhaseOrder18Audit.lean`。
+
 ## 定理 24 的内部重根补值
 
 [连续延拓](Run18PhaseRemoveResult.lean)给出重数 r 的内部根上两个积分核的精确补值 1/(πr) 和 g(w)/(πr)。[对数导数的倒数](Run18PhaseRemoveInvert.lean)在此处斜率为 1/r，[目标函数沿弧的导数](Run18PhaseRemoveCritical.lean)为零。该结论覆盖每个连续可微权函数，奇异左端另计。

@@ -1,0 +1,17 @@
+import Run18PhaseOrderDot
+import Run18PhaseOrderCompare
+import Run18PhaseOrderTangent
+import Run18PhaseOrderRise
+import Run18PhaseOrderExtreme
+import Run18PhaseOrderSegments
+import Run18PhaseOrderResult
+
+#print axioms Selection.Orbit11Block.phaseorder18_dot
+#print axioms Selection.phaseorder18_compare
+#print axioms Selection.phaseorder18_gain
+#print axioms Selection.phaseorder18_max_left
+#print axioms Selection.phaseorder18_max_right
+#print axioms Selection.phaseorder18_result
+#print axioms Selection.phaseorder18_rise
+#print axioms Selection.phaseorder18_segments
+#print axioms Selection.phaseorder18_tangent

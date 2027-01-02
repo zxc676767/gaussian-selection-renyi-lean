@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.Orbit11Block.phaseorder18_dot	Run18PhaseOrderDot.lean	16	Classical.choice, Quot.sound, propext
+Selection.phaseorder18_compare	Run18PhaseOrderCompare.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseorder18_gain	Run18PhaseOrderTangent.lean	28	Classical.choice, Quot.sound, propext
+Selection.phaseorder18_max_left	Run18PhaseOrderExtreme.lean	28	Classical.choice, Quot.sound, propext
+Selection.phaseorder18_max_right	Run18PhaseOrderExtreme.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseorder18_result	Run18PhaseOrderResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaseorder18_rise	Run18PhaseOrderRise.lean	17	Classical.choice, Quot.sound, propext
+Selection.phaseorder18_segments	Run18PhaseOrderSegments.lean	16	Classical.choice, Quot.sound, propext
+Selection.phaseorder18_tangent	Run18PhaseOrderTangent.lean	14	Classical.choice, Quot.sound, propext
