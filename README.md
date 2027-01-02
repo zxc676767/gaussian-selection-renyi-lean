@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Toward Theorem 183 · moving intervals and actual deficits
+
+[The integrated deficit](Run18OrderAreaResult.lean) is jointly continuous in both endpoints and the positive order increment. [Pointwise continuity in order](Run18OrderCostResult.lean) includes every entropy anchor. [Two zero integrals](Run18OrderSidesForce.lean) force the actual adjacent sizes. Conversely a direct transition yields [an open rectangle](Run18OrderSidesResult.lean) with a single fixed witness. This covers the local argument for the area criterion.
+
+[23 theorems](Order18.tsv) · [audit](Order18Audit.lean). Run `lake build Order18` and `lake env lean Order18Audit.lean`.
+
 ## Corollary 181 and Theorem 176 · complete endpoint comparisons
 
 [Corollary 181](Run18MassPhaseResult.lean) gives all sorted minimizers and their sizes at every interior entropy and every order above one. [The finite list](Run18MassListRows.lean) uses one right mass at each feasible size and the left mass at the first size. [The test](Run18MassBridgeChoice.lean) keeps all ties and the set of sorted laws removes duplicates. The weighted jump starts at size two. [Theorem 176](Run18MassFloorResult.lean) also follows from the rule with any starting dimension up to the ambient one. The smaller problem contributes its minimum and every tied size. Above its entropy anchor the sum starts at the next size. Both results use exact real integrals and comparisons.

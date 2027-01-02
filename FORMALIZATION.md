@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 183 的区间积分和跳变条件
+
+[实际成本差的积分](Run18OrderAreaResult.lean)对两端点及正阶数增量联合连续，且[固定熵时的阶数连续性](Run18OrderCostResult.lean)覆盖所有熵锚点。[两侧零积分](Run18OrderSidesForce.lean)迫使指定支撑数分别成为真实相邻支撑数。反过来，每次跳变都对应一个可共用同一见证的[开矩形](Run18OrderSidesResult.lean)。本批覆盖面积判据的局部论证。
+
+[23 条定理](Order18.tsv) · [公理审计](Order18Audit.lean)。运行 `lake build Order18` 和 `lake env lean Order18Audit.lean`。
+
 ## 推论 181 与定理 176 · 完整端点分类及分组判据
 
 [推论 181](Run18MassPhaseResult.lean)给出每个 α > 1 和内部熵值处的全部有序极小分布及其支撑数。[候选表](Run18MassListRows.lean)在各可行支撑数取右质量，在首个可行支撑数另取左质量。[判据](Run18MassBridgeChoice.lean)保留全部并列，按有序向量的集合去重。从支撑数 2 开始加权求和得到有符号跳变。[定理 176](Run18MassFloorResult.lean)的初始维数可推广到不超过环境维数的任意正整数。小维问题只需提供最小值和所有并列支撑数，熵超过该维数的对数时从下一支撑数开始求和。两项结果均使用精确实数积分和比较。

@@ -1,0 +1,24 @@
+declaration	module	line	axioms
+Selection.orderarea18_ae	Run18OrderAreaInterval.lean	32	Classical.choice, Quot.sound, propext
+Selection.orderarea18_bounds	Run18OrderAreaKernel.lean	32	Classical.choice, Quot.sound, propext
+Selection.orderarea18_eq	Run18OrderAreaKernel.lean	21	Classical.choice, Quot.sound, propext
+Selection.orderarea18_eventually	Run18OrderAreaInterval.lean	15	Classical.choice, Quot.sound, propext
+Selection.orderarea18_limit	Run18OrderAreaLimit.lean	35	Classical.choice, Quot.sound, propext
+Selection.orderarea18_meas	Run18OrderAreaKernel.lean	28	Classical.choice, Quot.sound, propext
+Selection.orderarea18_nonneg	Run18OrderAreaZero.lean	17	Classical.choice, Quot.sound, propext
+Selection.orderarea18_point	Run18OrderAreaLimit.lean	18	Classical.choice, Quot.sound, propext
+Selection.orderarea18_result	Run18OrderAreaResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.orderarea18_zero	Run18OrderAreaZero.lean	21	Classical.choice, Quot.sound, propext
+Selection.ordercost18_inverse	Run18OrderCostInverse.lean	14	Classical.choice, Quot.sound, propext
+Selection.ordercost18_minimum	Run18OrderCostMinimum.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordercost18_power	Run18OrderCostPower.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordercost18_result	Run18OrderCostResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.ordercost18_root	Run18OrderCostPower.lean	28	Classical.choice, Quot.sound, propext
+Selection.ordercost18_slot	Run18OrderCostTrack.lean	24	Classical.choice, Quot.sound, propext
+Selection.ordercost18_strict	Run18OrderCostPower.lean	37	Classical.choice, Quot.sound, propext
+Selection.ordercost18_track	Run18OrderCostTrack.lean	15	Classical.choice, Quot.sound, propext
+Selection.ordersides18_force	Run18OrderSidesForce.lean	25	Classical.choice, Quot.sound, propext
+Selection.ordersides18_middle	Run18OrderSidesResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordersides18_pick	Run18OrderSidesForce.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordersides18_result	Run18OrderSidesResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.ordersides18_window	Run18OrderSidesWindow.lean	16	Classical.choice, Quot.sound, propext

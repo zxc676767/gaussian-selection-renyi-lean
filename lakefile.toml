@@ -2369,3 +2369,11 @@ roots = [
   "Run18MassBlockSmall", "Run18MassBlockResult", "Run18MassFloorBound", "Run18MassFloorRows", "Run18MassFloorRead",
   "Run18MassFloorSum", "Run18MassFloorResult", "Mass18Audit"
 ]
+
+[[lean_lib]]
+name = "Order18"
+roots = [
+  "Run18OrderCostPower", "Run18OrderCostInverse", "Run18OrderCostTrack", "Run18OrderCostMinimum", "Run18OrderCostResult",
+  "Run18OrderAreaKernel", "Run18OrderAreaInterval", "Run18OrderAreaZero", "Run18OrderAreaLimit", "Run18OrderAreaResult",
+  "Run18OrderSidesWindow", "Run18OrderSidesForce", "Run18OrderSidesResult", "Order18Audit"
+]
