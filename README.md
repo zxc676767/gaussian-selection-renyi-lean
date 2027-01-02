@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The same adjacent tie in every dimension that fits it
+
+For each fixed integer $k\ge2$ and all sufficiently small $u>0$, [the tie between supports $k$ and $k+1$](Run18WideEventResult.lean) occurs at exactly one positive entropy, identical for every $N\ge k+1$. Precisely two permutation orbits minimize there, with $N\binom{N}{k}$ labeled laws altogether. The proof gives no common order threshold for all $k$.
+
+[1 theorem](WideEvent18.tsv) · [audit](WideEvent18Audit.lean). Run `lake build WideEvent18` and `lake env lean WideEvent18Audit.lean`.
+
 ## An exact initial table for all dimensions at once
 
 Fix any integer $r\ge0$. For all sufficiently small $u=\alpha-1>0$, [one rule](Run18WideAllResult.lean) covers every $N\ge2$ and every $h>0$ with $M(u,h)\le e\sqrt{(r+1)(r+2)}$. Use the first $\min(N-2,r)$ thresholds. Add two to the strict and weak counts below $h$ to get the two possible support sizes, equal away from ties. The [table](Run18TinyTableClass.lean) gives the minimizers and exact labeled counts. The order bound may depend on $r$. It does not depend on $N$ or a positive lower cutoff for $h$.

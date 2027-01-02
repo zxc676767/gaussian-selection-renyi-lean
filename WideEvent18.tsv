@@ -1,0 +1,2 @@
+declaration	module	line	axioms
+Selection.wideevent18_result	Run18WideEventResult.lean	18	Classical.choice, Quot.sound, propext

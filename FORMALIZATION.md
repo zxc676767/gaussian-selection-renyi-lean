@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 相邻支撑并列的熵值与环境维数无关
+
+固定整数 $k\ge2$。对充分小的 $u>0$，[支撑数 $k$ 和 $k+1$ 同时最优](Run18WideEventResult.lean)的正熵值恰有一个，对所有 $N\ge k+1$ 相同。此处恰好两个置换轨道取到最小值，带标号解数共为 $N\binom{N}{k}$。阶数门槛仍可依赖 $k$。
+
+[1 条定理](WideEvent18.tsv) · [公理审计](WideEvent18Audit.lean)。运行 `lake build WideEvent18` 和 `lake env lean WideEvent18Audit.lean`。
+
 ## 所有有限维共用的初始支撑表
 
 任意固定整数 $r\ge0$。当 $u=\alpha-1>0$ 充分小时，[同一规则](Run18WideAllResult.lean)覆盖所有 $N\ge2$ 及满足 $M(u,h)\le e\sqrt{(r+1)(r+2)}$ 的全部正熵。取前 $\min(N-2,r)$ 个阈值，分别统计严格小于及小于等于 $h$ 的个数，各加二得到所有最优支撑数，非并列时两数相同。[表中](Run18TinyTableClass.lean)也给出最优分布与带标号的精确解数。阶数门槛可以依赖 $r$，无需限制 $N$ 或给定熵的正下界。
