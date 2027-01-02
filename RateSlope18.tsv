@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.rateslope18_bound	Run18RateSlopeTangent.lean	31	Classical.choice, Quot.sound, propext
+Selection.rateslope18_cont	Run18RateSlopeVector.lean	35	Classical.choice, Quot.sound, propext
+Selection.rateslope18_result	Run18RateSlopeResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.rateslope18_strict	Run18RateSlopeVector.lean	20	Classical.choice, Quot.sound, propext
+Selection.rateslope18_tangent	Run18RateSlopeTangent.lean	17	Classical.choice, Quot.sound, propext

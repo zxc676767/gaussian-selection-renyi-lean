@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 与常数尾向量比较时的非零系数
+
+设两条路径的极限尾向量 $v,w$ 具有相同正质量，$w$ 为常数向量且 $v\ne w$。由[严格熵不等式](Run18RateSlopeVector.lean)得
+
+$$ 2\Big(\sum_jP(w_j)-\sum_jP(v_j)\Big)>0. $$
+
+这条经典不等式可由包含零点的[严格切线界](Run18RateSlopeTangent.lean)推出。[极限定理](Run18RateSlopeResult.lean)保证趋零的余项除以对应的变动系数后仍趋于零。
+
+[5 条定理](RateSlope18.tsv) · [公理审计](RateSlope18Audit.lean)。运行 `lake build RateSlope18` 和 `lake env lean RateSlope18Audit.lean`。
+
 ## 固定总质量单纯形上的展开
 
 令 $M\to m>0$，$T=mY/\sum Y$，$L=\log(M/D)-\log m$，$\widehat Z=mZ/(CM)$。固定有限维数，任意可行分布的[固定质量展开](Run18RateConeResult.lean)为

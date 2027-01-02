@@ -1441,3 +1441,9 @@ name = "RateCone18"
 roots = [
   "Run18RateConeBase", "Run18RateConeIdentity", "Run18RateConeResult", "RateCone18Audit"
 ]
+
+[[lean_lib]]
+name = "RateSlope18"
+roots = [
+  "Run18RateSlopeTangent", "Run18RateSlopeVector", "Run18RateSlopeResult", "RateSlope18Audit"
+]

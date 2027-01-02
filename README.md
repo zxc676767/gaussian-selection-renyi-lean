@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A nonzero coefficient in comparisons with a constant tail
+
+For two paths with limiting tails $v,w$ of the same positive mass, suppose $w$ is constant and $v\ne w$. The [strict entropy inequality](Run18RateSlopeVector.lean) gives
+
+$$ 2\Big(\sum_jP(w_j)-\sum_jP(v_j)\Big)>0. $$
+
+This standard inequality follows from the [strict tangent bound](Run18RateSlopeTangent.lean), including at zero. The [limit theorem](Run18RateSlopeResult.lean) justifies division of a vanishing remainder by the moving coefficient.
+
+[5 theorems](RateSlope18.tsv) · [audit](RateSlope18Audit.lean). Run `lake build RateSlope18` and `lake env lean RateSlope18Audit.lean`.
+
 ## Expansion on a simplex of fixed total mass
 
 Let $M\to m>0$, $T=mY/\sum Y$, $L=\log(M/D)-\log m$, and $\widehat Z=mZ/(CM)$. The [fixed-mass expansion](Run18RateConeResult.lean) for any feasible law in fixed dimension is
