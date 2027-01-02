@@ -1186,3 +1186,9 @@ roots = [
   "Run18OrderPathBase", "Run18OrderPathContinuity", "Run18OrderPathEscape", "Run18OrderPathCross", "Run18OrderPathResult",
   "OrderPath18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderUpper18"
+roots = [
+  "Run18OrderUpperBound", "Run18OrderUpperResult", "OrderUpper18Audit"
+]

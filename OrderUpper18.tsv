@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.ordupper18_bound	Run18OrderUpperBound.lean	14	Classical.choice, Quot.sound, propext
+Selection.ordupper18_pos	Run18OrderUpperBound.lean	26	Classical.choice, Quot.sound, propext
+Selection.ordupper18_result	Run18OrderUpperResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.ordupper18_small	Run18OrderUpperBound.lean	30	Classical.choice, Quot.sound, propext

@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 升阶穿越的显式熵上界
+
+任取有限分布 $p$ 和 $u>0$，令 $h=H_{1+u}(p)$。[幂和估计](Run18OrderUpperBound.lean)证明对每个 $v>0$ 都有 $1-\sum_i p_i^{1+v}\le (1+v)h$，上界与维数无关。
+
+取 $0<u\le v$，假设 $0<w\le v$ 上 $D(w)>0$。若 $0<x<M(u,h)$ 且 $h<xD(v)\rho(v)/(1+v)$，则[升阶穿越定理](Run18OrderUpperResult.lean)给出某个 $u<w<v$ 使得 $M(w,H_{1+w}(p))=x$。一旦选定目标和上端点，熵上界可以直接写出。
+
+[4 条定理](OrderUpper18.tsv) · [公理审计](OrderUpper18Audit.lean)。运行 `lake build OrderUpper18` 和 `lake env lean OrderUpper18Audit.lean`。
+
 ## 降低阶数时达到指定质量水平
 
 在非空有限字母表上固定一个分布，设其 $1+u$ 阶熵 $h$ 为正，$u>0$，且 $0<v\le u$ 上归一化因子 $D(v)$ 恒正。对任意正目标 $x>M(u,h)$，[降阶穿越定理](Run18OrderPathResult.lean)给出严格介于零和 $u$ 之间的 $v$，满足 $M(v,H_{1+v}(p))=x$。
