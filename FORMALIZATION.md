@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 两坐标变分的归一化质量增量
+
+设变化的两个坐标之和为 $w$，定义[函数](Run18PeakChargeBase.lean)
+
+$$C(u,w,y)=\frac{1-(w-\rho y)^{1+u}-(\rho y)^{1+u}}{(1+u)\rho}.$$
+
+其[差值](Run18PeakChargeIdentity.lean)乘以 $(1+u)/D(u)$ 恰为归一化质量增量。若固定坐标的总质量除以 $\rho$ 趋于有限值，两个归一化端点趋于同一正数，则以二元函数 $C(u,1,y)$ 替代原函数产生的[割线误差](Run18PeakChargeResult.lean)，即使乘上发散的宽度中心化系数仍趋于零。两个端点只须严格有序。
+
+[11 条定理](PeakCharge18.tsv) · [公理审计](PeakCharge18Audit.lean)。运行 `lake build PeakCharge18` 和 `lake env lean PeakCharge18Audit.lean`。
+
 ## 在首位和一个小分量之间转移质量
 
 取两个不同标签，将小分量改为 $\rho y$，由首位补偿，固定其他所有坐标。只要两个变化的坐标非负，[仿射变分](Run18PeakMoveLaw.lean)仍是概率分布。扣除固定坐标的二元成本后，[归一化宽度保持凹性](Run18PeakMoveConcave.lean)。

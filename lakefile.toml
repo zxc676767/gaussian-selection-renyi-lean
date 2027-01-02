@@ -1296,3 +1296,10 @@ roots = [
   "Run18PeakMoveBase", "Run18PeakMoveLaw", "Run18PeakMoveConcave", "Run18PeakMoveGap", "Run18PeakMoveWindow",
   "PeakMove18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakCharge18"
+roots = [
+  "Run18PeakChargeBase", "Run18PeakChargeSlope", "Run18PeakChargeIdentity", "Run18PeakChargeError", "Run18PeakChargeResult",
+  "PeakCharge18Audit"
+]

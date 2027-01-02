@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## True change in normalized mass under the two-label transfer
+
+Let $w$ be the combined probability of the two moving labels. Their [charge](Run18PeakChargeBase.lean) is
+
+$$C(u,w,y)=\frac{1-(w-\rho y)^{1+u}-(\rho y)^{1+u}}{(1+u)\rho}.$$
+
+Its [increments](Run18PeakChargeIdentity.lean) give the exact change in normalized mass after multiplication by $(1+u)/D(u)$. Suppose the frozen mass divided by $\rho$ converges to a finite limit and the two scaled endpoints converge to the same positive number. The [secant error](Run18PeakChargeResult.lean) from substituting the binary charge $C(u,1,y)$ tends to zero even after multiplication by the diverging width centering factor. The only spacing requirement is strict order.
+
+[11 theorems](PeakCharge18.tsv) · [audit](PeakCharge18Audit.lean). Run `lake build PeakCharge18` and `lake env lean PeakCharge18Audit.lean`.
+
 ## Moving one follower against the leader
 
 For a probability vector choose two distinct labels. Set the follower mass to $\rho y$ and compensate at the leader, freezing every other coordinate. The [affine variation](Run18PeakMoveLaw.lean) is feasible as long as both changed entries are nonnegative. Subtracting the frozen binary costs leaves a [concave normalized width](Run18PeakMoveConcave.lean).

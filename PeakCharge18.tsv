@@ -1,0 +1,12 @@
+declaration	module	line	axioms
+Selection.peakch18_bound	Run18PeakChargeError.lean	23	Classical.choice, Quot.sound, propext
+Selection.peakch18_change	Run18PeakChargeIdentity.lean	30	Classical.choice, Quot.sound, propext
+Selection.peakch18_d	Run18PeakChargeBase.lean	30	Classical.choice, Quot.sound, propext
+Selection.peakch18_error	Run18PeakChargeError.lean	40	Classical.choice, Quot.sound, propext
+Selection.peakch18_interval	Run18PeakChargeSlope.lean	29	Classical.choice, Quot.sound, propext
+Selection.peakch18_limit	Run18PeakChargeSlope.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakch18_mass	Run18PeakChargeIdentity.lean	40	Classical.choice, Quot.sound, propext
+Selection.peakch18_one	Run18PeakChargeBase.lean	26	Classical.choice, Quot.sound, propext
+Selection.peakch18_result	Run18PeakChargeResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.peakch18_slope	Run18PeakChargeSlope.lean	41	Classical.choice, Quot.sound, propext
+Selection.peakch18_value	Run18PeakChargeIdentity.lean	20	Classical.choice, Quot.sound, propext
