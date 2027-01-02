@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.rootselect18_finite	Run18RootSelectResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.rootselect18_max	Run18RootSelectFilter.lean	27	Classical.choice, Quot.sound, propext
+Selection.rootselect18_min	Run18RootSelectFilter.lean	20	Classical.choice, Quot.sound, propext
+Selection.rootselect18_orbit	Run18RootSelectOrbit.lean	14	Classical.choice, Quot.sound, propext
+Selection.rootselect18_result	Run18RootSelectResult.lean	18	Classical.choice, Quot.sound, propext

@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact finite selection of all labelled extrema
+
+For $n\ge1$, $\alpha>1$ and $0\le h\le\log n$, [the finite output equals the entire optimizing set](Run18RootSelectResult.lean) in either direction. Compare the scalar values over the finite stationary table, retain all ties, then take the union over permutations. The formula uses exact real operations, definite integrals and the first equality of consecutive counts. It gives no elementary closed form or prescribed uniform root bound.
+
+[5 theorems](RootSelect18.tsv) · [audit](RootSelect18Audit.lean). Run `lake build RootSelect18` and `lake env lean RootSelect18Audit.lean`.
+
 ## A finite stationary candidate table in every dimension
 
 The [bounded integer loops](Run18RootTableIndex.lean) use the first complete angular list for each admissible triple. The resulting indices are precisely the allowed indices. Their [finite image](Run18RootTableResult.lean) equals the full sorted candidate set in either optimization direction for every $\alpha>1$.
