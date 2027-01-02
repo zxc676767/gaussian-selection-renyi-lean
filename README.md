@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The first displacement of every pairwise crossing in a positive compact interval
+
+Fix $1\le r<s$ and $L=e\sqrt{rs}$. Along any path of equalities between the actual widths of these branches as $u\downarrow0$, with $M$ in a compact subset of $(0,\infty)$, the [crossing theorem](Run18RateTieResult.lean) gives
+
+$$ \frac{M-L}{u\log^2(1/u)}\longrightarrow\kappa L,\qquad \kappa=\frac{e^\zeta}{2(2\zeta-1)^3}>0. $$
+
+No convergence of $M$ is assumed. The proof controls the [logarithmic error](Run18RateTieLog.lean) and [undoes the change of scale](Run18RateTieTransfer.lean). Pairwise equality alone need not give global optimality.
+
+[6 theorems](RateTie18.tsv) · [audit](RateTie18Audit.lean). Run `lake build RateTie18` and `lake env lean RateTie18Audit.lean`.
+
 ## A gap formula for arbitrary follower counts
 
 Let $Z_r$ be the actual centered width on the branch with one largest atom and $r$ equal followers. For any fixed positive integers $r,s$, put $L_{rs}=e\sqrt{rs}$ and $A_{rs}=2C\log(s/r)$. If $M\to m>0$, the [gap formula](Run18RateCrossResult.lean) is

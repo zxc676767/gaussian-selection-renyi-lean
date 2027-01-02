@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.ratetie18_exp	Run18RateTieTransfer.lean	30	Classical.choice, Quot.sound, propext
+Selection.ratetie18_gap	Run18RateTieLog.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratetie18_log	Run18RateTieLog.lean	22	Classical.choice, Quot.sound, propext
+Selection.ratetie18_path	Run18RateTieResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratetie18_result	Run18RateTieResult.lean	31	Classical.choice, Quot.sound, propext
+Selection.ratetie18_transfer	Run18RateTieTransfer.lean	17	Classical.choice, Quot.sound, propext

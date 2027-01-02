@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 正紧区间内任意两分支交点的首项位移
+
+固定 $1\le r<s$，$L=e\sqrt{rs}$。当 $u\downarrow0$，若两支真实宽度相等且 $M$ 留在 $(0,\infty)$ 的紧子集内，[交点定理](Run18RateTieResult.lean)给出
+
+$$ \frac{M-L}{u\log^2(1/u)}\longrightarrow\kappa L,\qquad \kappa=\frac{e^\zeta}{2(2\zeta-1)^3}>0. $$
+
+证明无需假定 $M$ 收敛，先控制[对数误差](Run18RateTieLog.lean)，再[还原原始尺度](Run18RateTieTransfer.lean)。两支相等本身不能保证全局最优。
+
+[6 条定理](RateTie18.tsv) · [公理审计](RateTie18Audit.lean)。运行 `lake build RateTie18` 和 `lake env lean RateTie18Audit.lean`。
+
 ## 任意两个等尾分支的宽度差
 
 设 $Z_r$ 为一个最大坐标和 $r$ 个等值尾坐标所对应的实际中心化宽度。任取正整数 $r,s$，令 $L_{rs}=e\sqrt{rs}$，$A_{rs}=2C\log(s/r)$。若 $M\to m>0$，[宽度差公式](Run18RateCrossResult.lean)为
