@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.tinycost18_linear	Run18TinyCostMean.lean	25	Classical.choice, Quot.sound, propext
+Selection.tinycost18_mean	Run18TinyCostMean.lean	17	Classical.choice, Quot.sound, propext
+Selection.tinycost18_result	Run18TinyCostResult.lean	19	Classical.choice, Quot.sound, propext

@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Uniform lower bounds near a zero mass
+
+For any real $A$ there is a fixed $\delta>0$ such that for all sufficiently small $u>0$ and every $0\le y\le\delta$, the [normalized single-label cost](Run18TinyCostResult.lean) satisfies $U_u(y)\ge Ay$. The [mean value argument](Run18TinyCostMean.lean) includes the zero endpoint.
+
+[3 theorems](TinyCost18.tsv) · [audit](TinyCost18Audit.lean). Run `lake build TinyCost18` and `lake env lean TinyCost18Audit.lean`.
+
 ## Strict increase on the full right half-line
 
 For all sufficiently small $u>0$, the [centered quantile gap](Run18TinySlopeResult.lean) has strictly positive derivative everywhere from $K(u)$ to infinity, including the center. The proof uses a [first correction at the center](Run18TinySlopeCenter.lean) and monotonicity of the exponentially weighted quantile derivative.

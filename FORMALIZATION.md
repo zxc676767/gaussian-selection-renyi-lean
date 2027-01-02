@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 零质量附近的统一下界
+
+给定任意实数 $A$，存在固定的 $\delta>0$，使充分小的 $u>0$ 和所有 $0\le y\le\delta$ 都满足[单坐标归一化代价](Run18TinyCostResult.lean)的不等式 $U_u(y)\ge Ay$。[中值定理证明](Run18TinyCostMean.lean)包括零端点。
+
+[3 条定理](TinyCost18.tsv) · [公理审计](TinyCost18Audit.lean)。运行 `lake build TinyCost18` 和 `lake env lean TinyCost18Audit.lean`。
+
 ## 中心点以右整条半直线上的严格递增性
 
 对充分小的 $u>0$，[中心化分位数差](Run18TinySlopeResult.lean)从 $K(u)$ 起处处具有严格正导数，包括中心点。证明使用[中心点的一阶修正](Run18TinySlopeCenter.lean)和指数加权分位数导数的单调性。
