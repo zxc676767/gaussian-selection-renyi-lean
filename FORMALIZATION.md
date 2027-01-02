@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 定理 29 下转变附近的精确最小值重数
+
+固定原维数 $d+1\ge2$，设 $\beta\to0^+$ 且 $M\to m>0$。令 $r=\min(d,\lceil(\sqrt{1+4(m/e)^2}-1)/2\rceil)$。若 $m$ 避开 $e\sqrt{j(j+1)}$（$1\le j<d$），则对充分小的 $\beta$，[精确最小值判据](Run18TailFlatResult.lean)对给定熵的全部可行分布同时成立。最小值分布恰有一个最大坐标、$r$ 个相等的较小正坐标和 $d-r$ 个零坐标，且[在置换意义下唯一](Run18TailFlatOrbit.lean)。
+
+[熵低于 $\log 2$ 时的两值结构](Run18TailFlatPattern.lean)与[删除恒等式](Run18TailFlatDelete.lean)排除了额外正坐标趋于零的问题。[有限标签论证](Run18TailFlatFilter.lean)把极限整数判据传递到实际支撑。若 $m=e\sqrt{j(j+1)}$，则较小正坐标数最终只能为 $j$ 或 $j+1$。是否并列及实际转变位置仍需证明。
+
+[17 条定理](TailFlat18.tsv) · [公理审计](TailFlat18Audit.lean)。运行 `lake build TailFlat18` 和 `lake env lean TailFlat18Audit.lean`。
+
 ## 最大宽度和最小宽度之差的首项
 
 固定原维数 $d+1$，取 $\beta\to0^+$ 且 $M\to m>0$。中心化后的[最小值](Run18TailAnswerMinimum.lean)和[最大值](Run18TailAnswerMaximum.lean)分别趋于 $cF_{\min}(m)$ 和 $cF_{\max}(m)$，其中 $c=(\zeta-1/2)/2$。两式都包含转变点。[原维数为二](Run18TailAnswerBinary.lean)时两个极限相同。

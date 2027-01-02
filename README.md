@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact minimizing multiplicities at the lower transitions of Theorem 29
+
+Fix the ambient dimension $d+1\ge2$ and suppose $\beta\to0^+$, $M\to m>0$. Write $r=\min(d,\lceil(\sqrt{1+4(m/e)^2}-1)/2\rceil)$. Away from $m=e\sqrt{j(j+1)}$ for $1\le j<d$, the [exact minimum criterion](Run18TailFlatResult.lean) eventually holds for **every** law on the prescribed entropy fiber. It minimizes precisely when there is one largest atom, $r$ equal smaller positive atoms and $d-r$ zeros. All minima form [a single permutation orbit](Run18TailFlatOrbit.lean).
+
+The [two-mass theorem below $\log 2$](Run18TailFlatPattern.lean) and [exact deletion identity](Run18TailFlatDelete.lean) rule out additional positive atoms converging to zero. The [finite-label argument](Run18TailFlatFilter.lean) transfers the limiting integer comparison to the exact support. At a limiting transition of index $j$, the number of positive followers must eventually be $j$ or $j+1$. This restriction alone does not prove a tie or locate the finite-order transition.
+
+[17 theorems](TailFlat18.tsv) · [audit](TailFlat18Audit.lean). Run `lake build TailFlat18` and `lake env lean TailFlat18Audit.lean`.
+
 ## Leading term of the difference between the two widths
 
 Fix the ambient dimension $d+1$, and let $\beta\to 0^+$ with $M\to m>0$. The centered [minimum](Run18TailAnswerMinimum.lean) and [maximum](Run18TailAnswerMaximum.lean) tend to $c F_{\min}(m)$ and $c F_{\max}(m)$ respectively, with $c=(\zeta-1/2)/2$. Both formulas apply at ties. In [dimension two](Run18TailAnswerBinary.lean) the limits agree.

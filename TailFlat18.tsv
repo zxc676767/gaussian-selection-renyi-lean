@@ -1,0 +1,18 @@
+declaration	module	line	axioms
+Selection.tailflat18_adjacent	Run18TailFlatSupport.lean	36	Classical.choice, Quot.sound, propext
+Selection.tailflat18_all	Run18TailFlatFilter.lean	37	Classical.choice, Quot.sound, propext
+Selection.tailflat18_card	Run18TailFlatBlock.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailflat18_class	Run18TailFlatOrbit.lean	41	Classical.choice, Quot.sound, propext
+Selection.tailflat18_cont	Run18TailFlatLimit.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailflat18_delete	Run18TailFlatDelete.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailflat18_exact	Run18TailFlatResult.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailflat18_filter	Run18TailFlatFilter.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailflat18_fixed	Run18TailFlatLimit.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailflat18_head	Run18TailFlatLeader.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailflat18_orbit	Run18TailFlatOrbit.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailflat18_other	Run18TailFlatBlock.lean	34	Classical.choice, Quot.sound, propext
+Selection.tailflat18_pattern	Run18TailFlatPattern.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailflat18_support	Run18TailFlatSupport.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailflat18_tie	Run18TailFlatResult.lean	41	Classical.choice, Quot.sound, propext
+Selection.tailflat18_top	Run18TailFlatLeader.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailflat18_unique	Run18TailFlatResult.lean	25	Classical.choice, Quot.sound, propext

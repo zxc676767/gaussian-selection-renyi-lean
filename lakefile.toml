@@ -1047,3 +1047,10 @@ roots = [
   "Run18TailAnswerBase", "Run18TailAnswerLimit", "Run18TailAnswerMinimum", "Run18TailAnswerMaximum", "Run18TailAnswerBinary",
   "Run18TailAnswerStrict", "Run18TailAnswerGap", "Run18TailAnswerCoefficient", "Run18TailAnswerResult", "TailAnswer18Audit"
 ]
+
+[[lean_lib]]
+name = "TailFlat18"
+roots = [
+  "Run18TailFlatLeader", "Run18TailFlatPattern", "Run18TailFlatBlock", "Run18TailFlatDelete", "Run18TailFlatLimit",
+  "Run18TailFlatFilter", "Run18TailFlatSupport", "Run18TailFlatOrbit", "Run18TailFlatResult", "TailFlat18Audit"
+]
