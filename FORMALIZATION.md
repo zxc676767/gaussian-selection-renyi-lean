@@ -1,5 +1,16 @@
 # Lean 形式化进度
 
+## 由单个原子概率给出的显式误差界
+
+设 $L>0$ 满足 $p_j\ge\Phi(L/\sqrt2)$，除参照坐标 $j$ 外有 $s$ 个正质量坐标。则[二元近似误差](Run18StarRateResult.lean)满足
+
+$$0\le \sum_{i\ne j,\ p_i>0}\sqrt2\,\varphi(\Phi^{-1}(p_i))-W(p)
+\le s(s-1)\,\frac{3}{2e L}e^{-L^2/3}.$$
+
+[参照坐标获胜的概率](Run18StarRatePrice.lean)保证它与每个正质量竞争坐标间的最优价格差至少为 $L$。两项高斯差共用参照坐标，其和的[指数矩](Run18StarRateTriple.lean)为 $e^{3t^2}$。[成对估计](Run18StarRatePair.lean)取 $t=L/3$，直接控制重叠增益的期望。$s\le1$ 时误差为零。
+
+[15 条声明](StarRate18.tsv) · [公理审计](StarRate18Audit.lean)。运行 `lake build StarRate18` 和 `lake env lean StarRate18Audit.lean`。
+
 ## 高斯目标与二元问题之和的双侧比较
 
 任取有限分布和正质量参照坐标 $j$。记 $S=\{i\ne j:p_i>0\}$，$B=\sum_{i\in S}\sqrt2\,\varphi(\Phi^{-1}(p_i))$。逐个优化二元价格得到[上界](Run18StarBoundUpper.lean) $W(p)\le B$。

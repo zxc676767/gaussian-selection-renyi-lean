@@ -946,3 +946,10 @@ roots = [
   "Run18StarBoundPrice", "Run18StarBoundEnvelope", "Run18StarBoundUpper", "Run18StarBoundOverlap", "Run18StarBoundDefect",
   "Run18StarBoundResult", "StarBound18Audit"
 ]
+
+[[lean_lib]]
+name = "StarRate18"
+roots = [
+  "Run18StarRateTriple", "Run18StarRatePositive", "Run18StarRatePair", "Run18StarRatePrice", "Run18StarRateSum",
+  "Run18StarRateResult", "StarRate18Audit"
+]

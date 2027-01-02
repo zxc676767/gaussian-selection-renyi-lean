@@ -7,6 +7,17 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## An explicit bound from one atom probability
+
+For $L>0$ and $p_j\ge\Phi(L/\sqrt2)$ let $s$ count the positive coordinates other than $j$. The [binary approximation](Run18StarRateResult.lean) satisfies
+
+$$0\le \sum_{i\ne j,\ p_i>0}\sqrt2\,\varphi(\Phi^{-1}(p_i))-W(p)
+\le s(s-1)\,\frac{3}{2e L}e^{-L^2/3}.$$
+
+[Winning at $j$](Run18StarRatePrice.lean) implies a price gap of at least $L$ against each active competitor. Two Gaussian differences sharing the same reference have a sum with [exponential moment](Run18StarRateTriple.lean) $e^{3t^2}$. The [pairwise estimate](Run18StarRatePair.lean) uses $t=L/3$ and bounds the expected overlapping gain directly. The right side vanishes for $s\le1$.
+
+[15 declarations](StarRate18.tsv) · [audit](StarRate18Audit.lean). Run `lake build StarRate18` and `lake env lean StarRate18Audit.lean`.
+
 ## A two-sided comparison with binary Gaussian problems
 
 Fix any law on a finite alphabet and any active reference label $j$. Write $S=\{i\ne j:p_i>0\}$ and $B=\sum_{i\in S}\sqrt2\,\varphi(\Phi^{-1}(p_i))$. The [upper bound](Run18StarBoundUpper.lean) $W(p)\le B$ follows by optimizing the separate binary prices.

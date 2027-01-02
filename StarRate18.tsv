@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.star18_cdf	Run18StarRatePrice.lean	11	Classical.choice, Quot.sound, propext
+Selection.star18_excess	Run18StarRatePositive.lean	11	Classical.choice, Quot.sound, propext
+Selection.star18_excess_price	Run18StarRatePositive.lean	28	Classical.choice, Quot.sound, propext
+Selection.star18_mgf	Run18StarRateTriple.lean	31	Classical.choice, Quot.sound, propext
+Selection.star18_pair	Run18StarRatePair.lean	26	Classical.choice, Quot.sound, propext
+Selection.star18_pair_int	Run18StarRatePair.lean	13	Classical.choice, Quot.sound, propext
+Selection.star18_pair_tilt	Run18StarRatePair.lean	17	Classical.choice, Quot.sound, propext
+Selection.star18_price	Run18StarRatePrice.lean	28	Classical.choice, Quot.sound, propext
+Selection.star18_rate	Run18StarRateResult.lean	12	Classical.choice, Quot.sound, propext
+Selection.star18_rate_dimension	Run18StarRateResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.star18_rate_gap	Run18StarRateResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.star18_row	Run18StarRateSum.lean	18	Classical.choice, Quot.sound, propext
+Selection.star18_row_int	Run18StarRateSum.lean	14	Classical.choice, Quot.sound, propext
+Selection.star18_sum	Run18StarRateSum.lean	36	Classical.choice, Quot.sound, propext
+Selection.star18_tilt	Run18StarRateTriple.lean	13	Classical.choice, Quot.sound, propext
