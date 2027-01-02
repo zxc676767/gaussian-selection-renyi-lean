@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Direct integral classification in every finite dimension
+
+For $n\ge1$, $\alpha>1$ and $0\le h\le\log n$, the [direct output](Run18RootFullResult.lean) equals the complete labelled set of maximizers or minimizers. The definition uses bounded multiplicity loops, integral counts, ranked angles, an integral radial formula, weak comparisons and permutations. There is no angular root search in this definition. Exact nested integrals and exact comparisons are required. The proof gives an alternative to the logarithmic-derivative construction of Theorem 24. It does not verify that specific formula or the prescribed numerical bound in Theorem 20.
+
+[4 theorems](RootFull18.tsv) · [audit](RootFull18Audit.lean). Run `lake build RootFull18` and `lake env lean RootFull18Audit.lean`.
+
 ## Direct integral angles and a sufficient extraction depth
 
 For each admissible three-level row, the integral count [equals the number of stationary roots and bounds the first complete depth](Run18RootDirectCount.lean). With the radial scale also given by an integral, the [finite image of ranked angles equals the earlier recursive output](Run18RootDirectResult.lean). The depth bound depends on the row, order and entropy. It uses exact real comparisons and nested integrals.

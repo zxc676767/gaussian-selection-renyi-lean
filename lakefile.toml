@@ -1818,3 +1818,9 @@ name = "RootDirect18"
 roots = [
   "Run18RootDirectFunction", "Run18RootDirectCount", "Run18RootDirectResult", "RootDirect18Audit"
 ]
+
+[[lean_lib]]
+name = "RootFull18"
+roots = [
+  "Run18RootFullIndex", "Run18RootFullWin", "Run18RootFullResult", "RootFull18Audit"
+]

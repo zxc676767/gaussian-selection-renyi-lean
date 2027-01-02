@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 任意有限维的直接积分分类
+
+对 $n\ge1$、$\alpha>1$、$0\le h\le\log n$，[直接公式生成的有限集](Run18RootFullResult.lean)等于全部带标号极大值或极小值分布。定义只用有界重数循环、积分计数、按序号取角度、径向积分、弱比较和置换，无需角度求根。需要精确嵌套积分与精确比较。这是定理 24 直接分类的另一种构造。原文指定的对数导数公式与定理 20 的数值上界仍待核验。
+
+[4 条定理](RootFull18.tsv) · [公理审计](RootFull18Audit.lean)。运行 `lake build RootFull18` 和 `lake env lean RootFull18Audit.lean`。
+
 ## 直接角度公式和充分提取层数
 
 每个合法三值行的积分计数[等于驻点根数，并给出最早完整层的上界](Run18RootDirectCount.lean)。径向尺度也用积分表示时，[按序号提取的角度表与此前的递归输出相等](Run18RootDirectResult.lean)。这一层数界依赖重数、阶数和熵，使用精确实数比较和嵌套积分。
