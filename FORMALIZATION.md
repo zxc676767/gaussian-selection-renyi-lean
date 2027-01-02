@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 有界主元搜索
+
+对 $n$ 维实对称双线性型，[按顺序检查 $n^2$ 个标准基向量的两两和](Run18PivotChoiceResult.lean)，能找出二次型取值非零的方向，或证明该双线性型恒为零。对角线全零的情形也适用。
+
+[8 条定理](PivotChoice18.tsv) · [公理审计](PivotChoice18Audit.lean)。运行 `lake build PivotChoice18` 和 `lake env lean PivotChoice18Audit.lean`。
+
 ## 对称消元的秩界
 
 [每个非零主元的投影步骤](Run18PivotFormResult.lean)将二次型分为带符号的平方项与对称余项，核维数严格增加，剩余步骤预算可减一。这是经典线性代数论证，相关 Lean 惯性指数工作见 [NLAlib](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Spectral/InertiaElimination.lean)。

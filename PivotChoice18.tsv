@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.pivotchoice18_basis	Run18PivotChoiceZero.lean	13	Classical.choice, Quot.sound, propext
+Selection.pivotchoice18_entry	Run18PivotChoiceZero.lean	18	Classical.choice, Quot.sound, propext
+Selection.pivotchoice18_length	Run18PivotChoiceResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.pivotchoice18_mem	Run18PivotChoiceList.lean	26	Classical.choice, Quot.sound, propext
+Selection.pivotchoice18_none	Run18PivotChoiceList.lean	43	Classical.choice, Quot.sound, propext
+Selection.pivotchoice18_result	Run18PivotChoiceResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.pivotchoice18_some	Run18PivotChoiceList.lean	31	Classical.choice, Quot.sound, propext
+Selection.pivotchoice18_zero	Run18PivotChoiceZero.lean	29	Classical.choice, Quot.sound, propext
