@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 183 的嵌套最小值和积分检验
+
+[面积判据](Run18OrderMinResult.lean)逐层取有序对的最小值和闭矩形上的最小值，非空时两者均取到。空有序对集合的面积为零。[逐次积分](Run18OrderQuadResult.lean)在非退化矩形上算出最小值与 1 中较小者，即使唯一极小点是角点也成立。零值检验无需找出极小点。
+
+[19 条定理](OrderQuad18.tsv) · [公理审计](OrderQuad18Audit.lean)。运行 `lake build OrderQuad18` 和 `lake env lean OrderQuad18Audit.lean`。
+
 ## 定理 183 的全阶数最大下降幅度与二分次数
 
 [全阶数积分](Run18OrderAggregateResult.lean)保留仅在上端点出现的事件。[任意维度的最大直接下降幅度](Run18OrderDropResult.lean)等于面积为正的指标之和，候选值可用相邻阈值核对，覆盖零下降。[二分搜索](Run18OrderBisResult.lean)的查询记录不重复，每次阈值均在允许范围内，次数至多为 ⌈log₂(n−1)⌉。本批采用零点见证，嵌套最小值和内层运算次数另行核定。

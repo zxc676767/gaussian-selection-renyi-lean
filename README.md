@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 183 in progress · actual nested minima and iterated quadrature
+
+[The literal area test](Run18OrderMinResult.lean) uses the minimum over admissible pairs inside the minimum on the closed rectangle. Both minima are attained for nonempty data. An empty pair set gives zero area. [Iterated quadrature](Run18OrderQuadResult.lean) computes the minimum clipped at one on a nondegenerate rectangle, even for a unique corner minimizer. This justifies the zero test without finding its minimizers.
+
+[19 theorems](OrderQuad18.tsv) · [audit](OrderQuad18Audit.lean). Run `lake build OrderQuad18` and `lake env lean OrderQuad18Audit.lean`.
+
 ## Theorem 183 in progress · the largest direct decrease in every finite dimension
 
 [The all-order integral](Run18OrderAggregateResult.lean) detects an event even at the upper endpoint. [The universal maximum](Run18OrderDropResult.lean) is the sum of positive-area indicators. A proposed value admits an exact two-threshold check, including zero. [Binary search](Run18OrderBisResult.lean) uses at most `Nat.clog 2 (n-1)` distinct admissible queries, with an explicit history. These results use the zero-witness form. The literal minima and the operation count for the inner test are separate steps.

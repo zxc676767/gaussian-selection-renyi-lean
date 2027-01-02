@@ -2391,3 +2391,10 @@ roots = [
   "Run18OrderAggregateArea", "Run18OrderAggregatePositive", "Run18OrderAggregateResult", "Run18OrderDropHigh", "Run18OrderDropSize",
   "Run18OrderDropResult", "Run18OrderBisTrace", "Run18OrderBisLocate", "Run18OrderBisResult", "OrderBis18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderQuad18"
+roots = [
+  "Run18OrderMinPair", "Run18OrderMinContinuous", "Run18OrderMinZero", "Run18OrderMinResult", "Run18OrderQuadOpen",
+  "Run18OrderQuadInner", "Run18OrderQuadThreshold", "Run18OrderQuadFubini", "Run18OrderQuadResult", "OrderQuad18Audit"
+]

@@ -1,0 +1,20 @@
+declaration	module	line	axioms
+Selection.ordermin18_all	Run18OrderMinResult.lean	39	Classical.choice, Quot.sound, propext
+Selection.ordermin18_area	Run18OrderMinResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.ordermin18_attain	Run18OrderMinContinuous.lean	41	Classical.choice, Quot.sound, propext
+Selection.ordermin18_cont	Run18OrderMinContinuous.lean	22	Classical.choice, Quot.sound, propext
+Selection.ordermin18_empty	Run18OrderMinResult.lean	30	Classical.choice, Quot.sound, propext
+Selection.ordermin18_mem	Run18OrderMinPair.lean	29	Classical.choice, Quot.sound, propext
+Selection.ordermin18_nonneg	Run18OrderMinZero.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordermin18_pair	Run18OrderMinPair.lean	33	Classical.choice, Quot.sound, propext
+Selection.ordermin18_result	Run18OrderMinResult.lean	35	Classical.choice, Quot.sound, propext
+Selection.ordermin18_zero	Run18OrderMinZero.lean	24	Classical.choice, Quot.sound, propext
+Selection.orderquad18_finite	Run18OrderQuadInner.lean	19	Classical.choice, Quot.sound, propext
+Selection.orderquad18_fubini	Run18OrderQuadFubini.lean	16	Classical.choice, Quot.sound, propext
+Selection.orderquad18_inner	Run18OrderQuadInner.lean	24	Classical.choice, Quot.sound, propext
+Selection.orderquad18_meas	Run18OrderQuadOpen.lean	36	Classical.choice, Quot.sound, propext
+Selection.orderquad18_open	Run18OrderQuadOpen.lean	18	Classical.choice, Quot.sound, propext
+Selection.orderquad18_result	Run18OrderQuadResult.lean	30	Classical.choice, Quot.sound, propext
+Selection.orderquad18_test	Run18OrderQuadResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.orderquad18_threshold	Run18OrderQuadThreshold.lean	19	Classical.choice, Quot.sound, propext
+Selection.orderquad18_zero	Run18OrderQuadThreshold.lean	41	Classical.choice, Quot.sound, propext
