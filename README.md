@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Recovering support counts from ordered transition entropies
+
+For a strictly increasing list $H$ of adjacent cuts, let $r_-=1+\#\{i:H_i<h\}$ and $r_+=1+\#\{i:H_i\le h\}$. These count the small entries. Add one more to get the support size including the leader.
+
+The [deterministic result](Run18TraceRankResult.lean) assumes the [adjacent comparisons](Run18TraceRankSides.lean) agree with $H$ and that a valid pair of minimizing rows is known to exist. It proves that pair is $(r_-,r_+)$. The [bracket](Run18TraceRankBracket.lean) uses strict comparisons with the two neighbors when available. The [count at a tie](Run18TraceRankIndex.lean) retains both rows. The next step is to prove the hypotheses simultaneously for an entire compact range.
+
+[7 theorems](TraceRank18.tsv) · [audit](TraceRank18Audit.lean). Run `lake build TraceRank18` and `lake env lean TraceRank18Audit.lean`.
+
 ## Single crossing for every fixed pair of one-leader branches
 
 Let $W_r(1+u,h)$ denote the width of the law with one large entry and $r$ equal smaller entries. For any fixed $1\le r<s$ and compact $J\subset(0,\infty)$, there exists $\delta>0$ such that the following holds for $0<u<\delta$. Take $h_1<h_2$ with both normalized masses in $J$. If $W_s\le W_r$ at $h_1$, then $W_s<W_r$ at $h_2$. In particular there is [at most one equality](Run18TraceCrossResult.lean), even for nonadjacent counts. If equality occurs, the smaller count has strictly smaller width below the tie and the larger count has strictly smaller width above it, within the specified domain.

@@ -1139,3 +1139,10 @@ roots = [
   "Run18TraceCrossStrict", "Run18TraceCrossExclude", "Run18TraceCrossUniform", "Run18TraceCrossSingle", "Run18TraceCrossResult",
   "TraceCross18Audit"
 ]
+
+[[lean_lib]]
+name = "TraceRank18"
+roots = [
+  "Run18TraceRankCount", "Run18TraceRankIndex", "Run18TraceRankSides", "Run18TraceRankBracket", "Run18TraceRankResult",
+  "TraceRank18Audit"
+]

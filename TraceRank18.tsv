@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.trrank18_between	Run18TraceRankIndex.lean	25	Classical.choice, Quot.sound, propext
+Selection.trrank18_bracket	Run18TraceRankBracket.lean	17	Classical.choice, Quot.sound, propext
+Selection.trrank18_count	Run18TraceRankCount.lean	21	Classical.choice, Quot.sound, propext
+Selection.trrank18_left	Run18TraceRankSides.lean	22	Classical.choice, Quot.sound, propext
+Selection.trrank18_result	Run18TraceRankResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.trrank18_right	Run18TraceRankSides.lean	30	Classical.choice, Quot.sound, propext
+Selection.trrank18_tie	Run18TraceRankIndex.lean	17	Classical.choice, Quot.sound, propext

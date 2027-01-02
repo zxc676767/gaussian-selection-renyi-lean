@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 根据有序转变熵恢复支撑数
+
+设相邻分支的转变熵组成严格递增的列表 $H$。令 $r_-=1+\#\{i:H_i<h\}$，$r_+=1+\#\{i:H_i\le h\}$。这两个数统计小分量的个数。加上最大分量后，支撑数各多一。
+
+[确定性结论](Run18TraceRankResult.lean)假设[相邻分支的比较](Run18TraceRankSides.lean)与 $H$ 一致，并已有一对有效的最优行号。证明给出该行号对恰为 $(r_-,r_+)$。唯一最优时，利用[相邻比较](Run18TraceRankBracket.lean)确定所在区间。恰在转变点时，[计数公式](Run18TraceRankIndex.lean)保留两个行号。下一步是在整个紧集上同时验证前提。
+
+[7 条定理](TraceRank18.tsv) · [公理审计](TraceRank18Audit.lean)。运行 `lake build TraceRank18` 和 `lake env lean TraceRank18Audit.lean`。
+
 ## 任意两个固定支撑分支的单交叉定理
 
 记 $W_r(1+u,h)$ 为一个最大分量和 $r$ 个相等小分量组成的分布的宽度。固定 $1\le r<s$ 和紧集 $J\subset(0,\infty)$，存在 $\delta>0$，使得 $0<u<\delta$ 时有如下结论。取 $h_1<h_2$，二者的归一化质量都属于 $J$。若在 $h_1$ 处 $W_s\le W_r$，则在 $h_2$ 处 $W_s<W_r$。因此两分支[至多相等一次](Run18TraceCrossResult.lean)，也允许不相邻的支撑数。若存在交点，则在指定范围内，交点以下较小支撑的宽度严格较小，交点以上较大支撑的宽度严格较小。
