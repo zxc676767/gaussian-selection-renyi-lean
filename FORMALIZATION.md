@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 有序角度只需安全区间内的积分
+
+[截点恒等式](Run18AngleRankResult.lean)将 `C(t)` 替换为 `C(max(a,t))`，其中 `a` 由输入确定。每个整数阈值的判定和相应的有序角度均保持不变。
+
+[3 条定理](AngleRank18.tsv) · [公理审计](AngleRank18Audit.lean)。运行 `lake build AngleRank18` 和 `lake env lean AngleRank18Audit.lean`。
+
 ## 每行一次相位积分和一次取整
 
 [精确根数](Run18AngleCountResult.lean)为 `⌈∫ₐ¹ R⌉ − 1`。当熵高于 `log(k+l)` 时取 `a = 0`，其余取 `a = δ(α,k+l+m)`。已核验区间可积性。计数无需嵌套积分或预先求根，基于 [Hungerbühler–Wasem 方法](https://arxiv.org/abs/1808.09690)，用向上取整处理端点修正。低熵从零开始的原式仍待核验。

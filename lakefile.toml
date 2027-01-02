@@ -2182,3 +2182,9 @@ name = "AngleCount18"
 roots = [
   "Run18AngleCountCeil", "Run18AngleCountWindow", "Run18AngleCountResult", "AngleCount18Audit"
 ]
+
+[[lean_lib]]
+name = "AngleRank18"
+roots = [
+  "Run18AngleRankClip", "Run18AngleRankResult", "AngleRank18Audit"
+]

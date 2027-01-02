@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.anglerank18_clip	Run18AngleRankClip.lean	24	Classical.choice, Quot.sound, propext
+Selection.anglerank18_result	Run18AngleRankResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.anglerank18_set	Run18AngleRankClip.lean	17	Classical.choice, Quot.sound, propext

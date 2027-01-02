@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Recover each rank without integrating below the cutoff
+
+[The clipping identity](Run18AngleRankResult.lean) replaces `C(t)` by `C(max(a,t))` for the lower limit `a` fixed by the input. Every integer threshold and hence the ordered angular list remain unchanged.
+
+[3 theorems](AngleRank18.tsv) · [audit](AngleRank18Audit.lean). Run `lake build AngleRank18` and `lake env lean AngleRank18Audit.lean`.
+
 ## One phase integral and a ceiling for each stationary count
 
 [The exact count](Run18AngleCountResult.lean) is `⌈∫ₐ¹ R⌉ − 1`, with `a = 0` above `log(k+l)` and `a = δ(α,k+l+m)` otherwise. The integrand is interval integrable on this range. This avoids nested counting and a preliminary root search. It uses the [Hungerbühler–Wasem phase method](https://arxiv.org/abs/1808.09690) with a boundary correction absorbed by the ceiling. The original uncut low-entropy integral is a separate question.
