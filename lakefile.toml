@@ -1703,3 +1703,9 @@ roots = [
   "Run18WideRangeSelect", "Run18WideRangeMass", "Run18WideRangeGap", "Run18WideRangeRow", "Run18WideRangeTable",
   "Run18WideRangeResult", "WideRange18Audit"
 ]
+
+[[lean_lib]]
+name = "RootBox18"
+roots = [
+  "Run18RootBoxCut", "Run18RootBoxBounds", "Run18RootBoxResult", "RootBox18Audit"
+]

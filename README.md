@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Scale and cardinality bounds for all three-level stationary roots
+
+For $\alpha>1$ and positive multiplicities $(k,l,m)$, [every root](Run18RootBoxResult.lean) has radius at most $2U_{\alpha-1}$, total support at most $N(U_{\alpha-1})$ and $k+l\le N(R_{\alpha-1})$. Equality of secant slopes gives the estimate before any objective comparison. This bounds the search domain. Counting its roots is a separate question.
+
+[3 theorems](RootBox18.tsv) · [audit](RootBox18Audit.lean). Run `lake build RootBox18` and `lake env lean RootBox18Audit.lean`.
+
 ## A growing range with uniform error control
 
 There is a [single integer cutoff](Run18WideRangeResult.lean) $d(u)$ increasing to infinity as $u\downarrow0$. For all sufficiently small $u$, the [table](Run18WideRangeTable.lean) gives the full staircase for $2\le N\le d(u)+4$. In arbitrary larger dimensions it gives the tests for supports through $d(u)+3$ and exact ties through the next size. For each $2\le j\le d(u)+2$ the [row estimates](Run18WideRangeRow.lean) have error below $R/(d(u)+1)$ after the common displacement is subtracted on the log scale. The relative errors of the logarithmic spacings in both normalized mass and entropy have the same bound. Here $R=u\log^2(1/u)$. The construction tests entire intervals of orders. It gives no effective lower bound for $d(u)$ and does not reach the prescribed exponential range of Theorem 40.

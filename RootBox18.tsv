@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.PriceSolution.rootbox18_bounds	Run18RootBoxBounds.lean	11	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.rootbox18_cut	Run18RootBoxCut.lean	12	Classical.choice, Quot.sound, propext
+Selection.rootbox18_result	Run18RootBoxResult.lean	11	Classical.choice, Quot.sound, propext

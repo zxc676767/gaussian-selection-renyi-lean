@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 全部三值驻点根的尺度与重数上界
+
+设 $\alpha>1$ 且三种重数 $(k,l,m)$ 均为正。[每个驻点根](Run18RootBoxResult.lean)的半径至多为 $2U_{\alpha-1}$，总支撑数至多为 $N(U_{\alpha-1})$，且 $k+l\le N(R_{\alpha-1})$。割线斜率相等使上界在比较目标值之前就成立。这一步控制根所在的范围，根数需另证。
+
+[3 条定理](RootBox18.tsv) · [公理审计](RootBox18Audit.lean)。运行 `lake build RootBox18` 和 `lake env lean RootBox18Audit.lean`。
+
 ## 随阶数变化的统一误差界
 
 存在[同一个整数截断](Run18WideRangeResult.lean) $d(u)$，在 $u\downarrow0$ 时单调趋于无穷。对充分小的 $u$，[支撑表](Run18WideRangeTable.lean)在 $2\le N\le d(u)+4$ 内给出全部转换。在任意更高维，表中可判定至 $d(u)+3$ 的所有支撑数及与下一支撑数的并列。对 $2\le j\le d(u)+2$，[逐行估计](Run18WideRangeRow.lean)给出对数位移扣除公共首项后的误差小于 $R/(d(u)+1)$，归一化质量和原始熵的对数间距相对误差也小于该界，其中 $R=u\log^2(1/u)$。构造要检验整个阶数区间，尚无 $d(u)$ 的有效增长下界，未达到定理 40 指定的指数范围。
