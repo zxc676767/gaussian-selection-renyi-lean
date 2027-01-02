@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.ordpath18_bound	Run18OrderPathEscape.lean	14	Classical.choice, Quot.sound, propext
+Selection.ordpath18_cont	Run18OrderPathContinuity.lean	12	Classical.choice, Quot.sound, propext
+Selection.ordpath18_cross	Run18OrderPathCross.lean	12	Classical.choice, Quot.sound, propext
+Selection.ordpath18_den	Run18OrderPathBase.lean	26	Classical.choice, Quot.sound, propext
+Selection.ordpath18_eq	Run18OrderPathBase.lean	16	Classical.choice, Quot.sound, propext
+Selection.ordpath18_escape	Run18OrderPathEscape.lean	27	Classical.choice, Quot.sound, propext
+Selection.ordpath18_interval	Run18OrderPathContinuity.lean	22	Classical.choice, Quot.sound, propext
+Selection.ordpath18_radius	Run18OrderPathBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.ordpath18_result	Run18OrderPathResult.lean	13	Classical.choice, Quot.sound, propext

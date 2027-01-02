@@ -1,10 +1,18 @@
 # Lean 形式化进度
 
+## 降低阶数时达到指定质量水平
+
+在非空有限字母表上固定一个分布，设其 $1+u$ 阶熵 $h$ 为正，$u>0$，且 $0<v\le u$ 上归一化因子 $D(v)$ 恒正。对任意正目标 $x>M(u,h)$，[降阶穿越定理](Run18OrderPathResult.lean)给出严格介于零和 $u$ 之间的 $v$，满足 $M(v,H_{1+v}(p))=x$。
+
+[趋向一阶时的估计](Run18OrderPathEscape.lean)用到该固定分布所有原子的一个严格小于一的上界。[连续性证明](Run18OrderPathContinuity.lean)允许分量取零。结论只断言内部交点存在。
+
+[9 条定理](OrderPath18.tsv) · [公理审计](OrderPath18Audit.lean)。运行 `lake build OrderPath18` 和 `lake env lean OrderPath18Audit.lean`。
+
 ## 沿同一分布传递最优支撑
 
 固定有限维 $n+1$，$n\ge 1$。设某分布在 $1+v$ 阶自身熵处使高斯宽度最小。在它的 $1+u$ 阶熵处，若所比较的最小值解都只有一个最大分量且其余正分量各自相等，则在 $0<v<u$ 时新解的[小分量数](Run18OrderMoveMove.lean)均不超过原数，在 $0<u<v$ 时均不少于原数。
 
-新熵在 $(0,\log 2)$ 内时，全部最小值解都有上述形状。[端点传递定理](Run18OrderMoveResult.lean)把二点支撑的完整最优类传到较高阶，把全支撑的完整最优类传到较低阶，同时给出解数。比较时在同一个固定分布上分别计算各阶的熵。
+新熵在 $(0,\log 2)$ 内时，全部最小值解都有上述形状。[端点传递定理](Run18OrderMoveResult.lean)把二点支撑的完整最优类传到较高阶，把全支撑的完整最优类传到较低阶，两种情形各为一个置换轨道。比较时在同一个固定分布上分别计算各阶的熵。
 
 [5 条定理](OrderMove18.tsv) · [公理审计](OrderMove18Audit.lean)。运行 `lake build OrderMove18` 和 `lake env lean OrderMove18Audit.lean`。
 

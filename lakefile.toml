@@ -1179,3 +1179,10 @@ name = "OrderMove18"
 roots = [
   "Run18OrderMoveBase", "Run18OrderMoveMove", "Run18OrderMoveResult", "OrderMove18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderPath18"
+roots = [
+  "Run18OrderPathBase", "Run18OrderPathContinuity", "Run18OrderPathEscape", "Run18OrderPathCross", "Run18OrderPathResult",
+  "OrderPath18Audit"
+]
