@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 熵约束给出的尾部质量下界
+
+设去掉一个指定坐标后的质量除以 $\rho$ 趋于 $s$，截断后的支撑尺度趋于 $w$。若 $M\to m$，则[熵亏损估计](Run18WideMassResult.lean)给出 $mL\le s A(w)$。在截断端点只用到 $mL\le s$。
+
+[4 条定理](WideMass18.tsv) · [公理审计](WideMass18Audit.lean)。运行 `lake build WideMass18` 和 `lake env lean WideMass18Audit.lean`。
+
 ## 支撑规模的极限
 
 对 $d$ 个跟随者，将 $\sqrt{\log d/K}$ [截断](Run18WideIndexBase.lean)于 $11/10$。若所得极限 $w<11/10$，则[推出](Run18WideIndexLimit.lean) $u\log d\to\zeta w^2$。另有[小尾部极限](Run18WideIndexRare.lean)，适用于尾部质量除以 $\rho$ 趋于正常数的情形。

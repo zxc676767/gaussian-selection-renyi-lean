@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.widemass18_bound	Run18WideMassBound.lean	18	Classical.choice, Quot.sound, propext
+Selection.widemass18_floor	Run18WideMassFloor.lean	20	Classical.choice, Quot.sound, propext
+Selection.widemass18_power	Run18WideMassPower.lean	17	Classical.choice, Quot.sound, propext
+Selection.widemass18_result	Run18WideMassResult.lean	21	Classical.choice, Quot.sound, propext
