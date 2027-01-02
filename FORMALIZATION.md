@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 扩维保留两个最小值轨道
+
+设 $u>0$、$0<h<\log 2$，低维的最优分布为已知的一类或相邻两类。只要高维的所有最优支撑都能放入低维，[两个维数的最小值和最优支撑数集合就相同](Run18TinyLiftResult.lean)。相同的尾部重数也刻画更大标号集中的全部最优分布，包括并列时的两种情形。
+
+[4 条定理](TinyLift18.tsv) · [公理审计](TinyLift18Audit.lean)。运行 `lake build TinyLift18` 和 `lake env lean TinyLift18Audit.lean`。
+
 ## 正质量紧集上的共同支撑上界
 
 把中心质量限制在 $(0,\infty)$ 的任意固定紧子集内，固定 $a<1/6$。对充分小的 $u>0$，[同一个支撑上界](Run18TinyCompactResult.lean)同时覆盖该范围内所有熵值和所有 $N\le\exp(aK(u))$ 的维数。[紧性步骤](Run18TinyCompactUniform.lean)使用阶数增量与整数上的乘积滤子。

@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.tinylift18_pattern	Run18TinyLiftSupport.lean	18	Classical.choice, Quot.sound, propext
+Selection.tinylift18_result	Run18TinyLiftResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.tinylift18_valid	Run18TinyLiftValid.lean	17	Classical.choice, Quot.sound, propext
+Selection.tinylift18_win	Run18TinyLiftSupport.lean	25	Classical.choice, Quot.sound, propext

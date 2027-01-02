@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Lifting both minimizing orbits
+
+For $u>0$ and $0<h<\log 2$, suppose the smaller dimension has a known optimal class or an adjacent pair of classes. If all minimizers in a larger dimension fit in the smaller one by support size, [both dimensions have equal minimum values and optimal support sets](Run18TinyLiftResult.lean). The same follower multiplicities describe all optimal laws with the new labels, including both sides of a tie.
+
+[4 theorems](TinyLift18.tsv) · [audit](TinyLift18Audit.lean). Run `lake build TinyLift18` and `lake env lean TinyLift18Audit.lean`.
+
 ## A common support bound on compact mass sets
 
 Fix any compact subset of $(0,\infty)$ for the centered mass and $a<1/6$. For all sufficiently small $u>0$, a [single support bound](Run18TinyCompactResult.lean) holds simultaneously for all entropies in this range and all dimensions $N\le\exp(aK(u))$. The [compactness step](Run18TinyCompactUniform.lean) uses a product filter on order excess and integers.
