@@ -1866,3 +1866,9 @@ name = "SignMult18"
 roots = [
   "Run18SignMultFactor", "Run18SignMultDeriv", "Run18SignMultProd", "Run18SignMultResult", "SignMult18Audit"
 ]
+
+[[lean_lib]]
+name = "SignTies18"
+roots = [
+  "Run18SignTiesFiber", "Run18SignTiesResult", "SignTies18Audit"
+]

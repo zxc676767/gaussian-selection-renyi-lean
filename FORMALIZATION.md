@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 子族内的全局并列计数
+
+对有限候选族和任意指标子集，在子集的各个不同取值处，[把全局最大值判别式乘以子集的重数表达式再求和](Run18SignTiesResult.lean)，得到子集中达到全局最大值的指标个数。空子集也适用。
+
+[2 条定理](SignTies18.tsv) · [公理审计](SignTies18Audit.lean)。运行 `lake build SignTies18` 和 `lake env lean SignTies18Audit.lean`。
+
 ## 用导数符号恢复重数
 
 在候选值处，[各阶导数为零的判别因子依次相乘后求和](Run18SignMultResult.lean)，得到该值在候选族中的出现次数。首个非零导数的阶数就是重数。证明覆盖所有候选值相等的情况。

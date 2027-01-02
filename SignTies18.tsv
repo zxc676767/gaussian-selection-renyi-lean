@@ -1,0 +1,3 @@
+declaration	module	line	axioms
+Selection.signties18_fiber	Run18SignTiesFiber.lean	14	Classical.choice, Quot.sound, propext
+Selection.signties18_result	Run18SignTiesResult.lean	21	Classical.choice, Quot.sound, propext
