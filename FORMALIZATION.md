@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 低熵初段的显式保证
+
+[门槛](Run18StartBandRate.lean)严格介于零和 log 2 之间。对所有 α>1 和维数至少为三的情形，[门槛以下的正熵区间](Run18StartBandResult.lean)上极小分布为二点支撑，极大分布为满支撑，极大值的两个停止层数都等于一。
+
+[4 条定理](StartBand18.tsv) · [公理审计](StartBand18Audit.lean)。运行 `lake build StartBand18` 和 `lake env lean StartBand18Audit.lean`。
+
 ## 从固定积分端点求出全部最优支撑数
 
 [逐行计数](Run18AnglePivotCount.lean)只使用积分端点明确的加权矩。[最优支撑数集合](Run18AnglePivotResult.lean)对极大值和极小值都成立，覆盖所有非空维数和并列情形。

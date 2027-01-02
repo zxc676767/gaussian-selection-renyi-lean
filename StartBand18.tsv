@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.startband18_rate	Run18StartBandRate.lean	13	Classical.choice, Quot.sound, propext
+Selection.startband18_result	Run18StartBandResult.lean	36	Classical.choice, Quot.sound, propext
+Selection.startband18_test	Run18StartBandResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.startband18_unit	Run18StartBandRate.lean	30	Classical.choice, Quot.sound, propext
