@@ -1507,3 +1507,9 @@ name = "RateWindow18"
 roots = [
   "Run18RateWindowTable", "Run18RateWindowHigh", "Run18RateWindowResult", "RateWindow18Audit"
 ]
+
+[[lean_lib]]
+name = "TinySlope18"
+roots = [
+  "Run18TinySlopeBase", "Run18TinySlopeCenter", "Run18TinySlopeResult", "TinySlope18Audit"
+]

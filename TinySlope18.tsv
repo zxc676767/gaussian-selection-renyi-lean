@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.tinyslope18_center	Run18TinySlopeCenter.lean	17	Classical.choice, Quot.sound, propext
+Selection.tinyslope18_d	Run18TinySlopeBase.lean	19	Classical.choice, Quot.sound, propext
+Selection.tinyslope18_equiv	Run18TinySlopeResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.tinyslope18_mono	Run18TinySlopeCenter.lean	25	Classical.choice, Quot.sound, propext
+Selection.tinyslope18_result	Run18TinySlopeResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.tinyslope18_sign	Run18TinySlopeBase.lean	24	Classical.choice, Quot.sound, propext

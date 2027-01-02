@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Strict increase on the full right half-line
+
+For all sufficiently small $u>0$, the [centered quantile gap](Run18TinySlopeResult.lean) has strictly positive derivative everywhere from $K(u)$ to infinity, including the center. The proof uses a [first correction at the center](Run18TinySlopeCenter.lean) and monotonicity of the exponentially weighted quantile derivative.
+
+[6 theorems](TinySlope18.tsv) · [audit](TinySlope18Audit.lean). Run `lake build TinySlope18` and `lake env lean TinySlope18Audit.lean`.
+
 ## All bounded winning support sizes in arbitrary dimension
 
 Fix a support cutoff $D\ge2$. For sufficiently small order excess depending on $D$, [one strictly increasing table](Run18RateWindowTable.lean) uses the thresholds from the least dimensions in which each adjacent pair fits.

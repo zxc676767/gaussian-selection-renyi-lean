@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 中心点以右整条半直线上的严格递增性
+
+对充分小的 $u>0$，[中心化分位数差](Run18TinySlopeResult.lean)从 $K(u)$ 起处处具有严格正导数，包括中心点。证明使用[中心点的一阶修正](Run18TinySlopeCenter.lean)和指数加权分位数导数的单调性。
+
+[6 条定理](TinySlope18.tsv) · [公理审计](TinySlope18Audit.lean)。运行 `lake build TinySlope18` 和 `lake env lean TinySlope18Audit.lean`。
+
 ## 任意维数中的有界最优支撑数集合
 
 固定支撑上限 $D\ge2$。当阶数增量充分小时，[同一张严格递增的表](Run18RateWindowTable.lean)使用每对相邻支撑数在最小可用维数中的共存点。充分小的范围可依赖 $D$。
