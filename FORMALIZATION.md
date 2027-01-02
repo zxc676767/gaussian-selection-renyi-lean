@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 高斯径向导数的可积上界
+
+[六次幂估计](Run18ScaleEnvelopeResult.lean)说明对任意非零平移速度 a，d⁶(1+|t+ad|)φ(t+ad) 由 M(a)(1+t⁶) 控制，后者对标准高斯分布可积。证明使用八次幂的密度估计，常数未作最优化。
+
+[8 条定理](ScaleEnvelope18.tsv) · [公理审计](ScaleEnvelope18Audit.lean)。运行 `lake build ScaleEnvelope18` 和 `lake env lean ScaleEnvelope18Audit.lean`。
+
 ## 带明确前提的修正径向积分
 
 [符号积分](Run18ScaleSignResult.lean)给出 [0,1] 上严格递增残差的唯一简单零点，假设残差及其导数均为 C¹ 且端点导数为零。证明包括可积性与修正函数在过零点处导数为零。对紧化高斯幂和应用该定理还需验证端点估计。

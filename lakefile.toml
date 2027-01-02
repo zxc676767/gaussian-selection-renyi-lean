@@ -2049,3 +2049,9 @@ name = "ScaleSign18"
 roots = [
   "Run18ScaleSignCells", "Run18ScaleSignJoin", "Run18ScaleSignCorrection", "Run18ScaleSignResult", "ScaleSign18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleEnvelope18"
+roots = [
+  "Run18ScaleEnvelopeDensity", "Run18ScaleEnvelopePoly", "Run18ScaleEnvelopeShift", "Run18ScaleEnvelopeResult", "ScaleEnvelope18Audit"
+]

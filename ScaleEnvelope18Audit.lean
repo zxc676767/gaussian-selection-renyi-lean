@@ -1,0 +1,13 @@
+import Run18ScaleEnvelopeDensity
+import Run18ScaleEnvelopePoly
+import Run18ScaleEnvelopeShift
+import Run18ScaleEnvelopeResult
+
+#print axioms Selection.scaleenvelope18_density
+#print axioms Selection.scaleenvelope18_int
+#print axioms Selection.scaleenvelope18_plain
+#print axioms Selection.scaleenvelope18_poly
+#print axioms Selection.scaleenvelope18_pos
+#print axioms Selection.scaleenvelope18_pow
+#print axioms Selection.scaleenvelope18_result
+#print axioms Selection.scaleenvelope18_shift

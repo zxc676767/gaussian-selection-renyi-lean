@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.scaleenvelope18_density	Run18ScaleEnvelopeDensity.lean	21	Classical.choice, Quot.sound, propext
+Selection.scaleenvelope18_int	Run18ScaleEnvelopeResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.scaleenvelope18_plain	Run18ScaleEnvelopeShift.lean	15	Classical.choice, Quot.sound, propext
+Selection.scaleenvelope18_poly	Run18ScaleEnvelopePoly.lean	17	Classical.choice, Quot.sound, propext
+Selection.scaleenvelope18_pos	Run18ScaleEnvelopeDensity.lean	17	Classical.choice, Quot.sound, propext
+Selection.scaleenvelope18_pow	Run18ScaleEnvelopePoly.lean	11	Classical.choice, Quot.sound, propext
+Selection.scaleenvelope18_result	Run18ScaleEnvelopeResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.scaleenvelope18_shift	Run18ScaleEnvelopeShift.lean	21	Classical.choice, Quot.sound, propext
