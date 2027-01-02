@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 临界尾部单纯形的精确恢复
+
+设 $\alpha>1$ 且 $0<h<\log 2$。给定任意条件概率向量 $q$，存在[唯一质量](Run18RecoverTailUnique.lean) $x\in(0,1/2)$，使 $(1-x,xq)$ 的 Rényi 熵等于 $h$。该参数化与首坐标最大的熵约束分布[一一对应](Run18RecoverTailChart.lean)，允许 $q$ 含零坐标。
+
+在固定尾部维数 $d$、$\beta\to0^+$、$M\to m>0$ 时，删去最大首坐标并除以 $\rho$ 后的[全部可达极限](Run18RecoverTailResult.lean)恰为总质量为 $m$ 的非负向量。[恢复构造](Run18RecoverTailLift.lean)取 $q=y/m$，最终每个参数都精确满足熵约束。这证明了定理 29 的可行集恢复部分，高斯目标估计与有限阶最优解性质仍待证明。
+
+新增 10 个模块、[25 条声明](RecoverTail18.tsv)及[审计入口](RecoverTail18Audit.lean)。
+
 ## 允许维数增长的尾部总质量一致极限
 
 从 $n$ 个标签的概率向量中删去任一最大坐标，记 $s=1-p_j$，阶数为 $1+\beta>1$ 的 Rényi 熵为 $h$，$\delta=1-e^{-\beta h}$。[在 $\rho/n$ 处取切线](Run18TailMassRadius.lean)，并[用熵控制每个尾部坐标](Run18TailMassNormalize.lean)，在半径与两分母均为正时得到

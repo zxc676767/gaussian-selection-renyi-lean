@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact recovery of the critical tail simplex
+
+Fix $\alpha>1$ and $0<h<\log 2$. For each conditional probability vector $q$, there is a [unique mass](Run18RecoverTailUnique.lean) $x\in(0,1/2)$ such that $(1-x,xq)$ has Rényi entropy $h$. [This parameterization is bijective](Run18RecoverTailChart.lean) onto the entropy slice with the first coordinate largest. Zero entries of $q$ are allowed.
+
+For $\beta\to0^+$ and $M\to m>0$ in fixed tail dimension $d$, the [attainable limits](Run18RecoverTailResult.lean) after deleting the first (largest) coordinate and dividing by $\rho$ are exactly all nonnegative vectors of sum $m$. The [construction](Run18RecoverTailLift.lean) takes $q=y/m$ and meets the entropy constraint exactly for every sufficiently late parameter. This settles recovery of feasible points in Theorem 29. It leaves the objective estimates and the behavior of optimizers at finite order open.
+
+[25 declarations](RecoverTail18.tsv) · [audit](RecoverTail18Audit.lean). Run `lake build RecoverTail18` and `lake env lean RecoverTail18Audit.lean`.
+
 ## Uniform tail mass, including growing alphabets
 
 Let $s=1-p_j$ after deleting a largest atom of a law on $n$ labels, and let $h$ be its Rényi entropy of order $1+\beta>1$. Write $\delta=1-e^{-\beta h}$. A [tangent bound at $\rho/n$](Run18TailMassRadius.lean) and [comparison with $h$](Run18TailMassNormalize.lean) give, for positive radius and denominators,

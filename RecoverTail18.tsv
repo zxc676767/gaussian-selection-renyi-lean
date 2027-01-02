@@ -1,0 +1,26 @@
+declaration	module	line	axioms
+Selection.recovertail18_complete	Run18RecoverTailChart.lean	28	Classical.choice, Quot.sound, propext
+Selection.recovertail18_conditional	Run18RecoverTailSlice.lean	27	Classical.choice, Quot.sound, propext
+Selection.recovertail18_continuous	Run18RecoverTailEndpoints.lean	12	Classical.choice, Quot.sound, propext
+Selection.recovertail18_decode	Run18RecoverTailSlice.lean	36	Classical.choice, Quot.sound, propext
+Selection.recovertail18_encode	Run18RecoverTailSlice.lean	43	Classical.choice, Quot.sound, propext
+Selection.recovertail18_end	Run18RecoverTailEndpoints.lean	29	Classical.choice, Quot.sound, propext
+Selection.recovertail18_exact	Run18RecoverTailLift.lean	21	Classical.choice, Quot.sound, propext
+Selection.recovertail18_exists	Run18RecoverTailExists.lean	12	Classical.choice, Quot.sound, propext
+Selection.recovertail18_half	Run18RecoverTailSlice.lean	15	Classical.choice, Quot.sound, propext
+Selection.recovertail18_iff	Run18RecoverTailResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.recovertail18_index	Run18RecoverTailChart.lean	24	Classical.choice, Quot.sound, propext
+Selection.recovertail18_law	Run18RecoverTailBase.lean	22	Classical.choice, Quot.sound, propext
+Selection.recovertail18_leader	Run18RecoverTailBase.lean	36	Classical.choice, Quot.sound, propext
+Selection.recovertail18_limit	Run18RecoverTailLift.lean	30	Classical.choice, Quot.sound, propext
+Selection.recovertail18_normalize	Run18RecoverTailLift.lean	16	Classical.choice, Quot.sound, propext
+Selection.recovertail18_power	Run18RecoverTailPower.lean	15	Classical.choice, Quot.sound, propext
+Selection.recovertail18_scale	Run18RecoverTailScale.lean	34	Classical.choice, Quot.sound, propext
+Selection.recovertail18_spec	Run18RecoverTailUnique.lean	32	Classical.choice, Quot.sound, propext
+Selection.recovertail18_start	Run18RecoverTailEndpoints.lean	24	Classical.choice, Quot.sound, propext
+Selection.recovertail18_strict	Run18RecoverTailPower.lean	23	Classical.choice, Quot.sound, propext
+Selection.recovertail18_succ	Run18RecoverTailBase.lean	18	Classical.choice, Quot.sound, propext
+Selection.recovertail18_unique	Run18RecoverTailUnique.lean	13	Classical.choice, Quot.sound, propext
+Selection.recovertail18_valid	Run18RecoverTailChart.lean	17	Classical.choice, Quot.sound, propext
+Selection.recovertail18_vary	Run18RecoverTailScale.lean	15	Classical.choice, Quot.sound, propext
+Selection.recovertail18_zero	Run18RecoverTailBase.lean	15	Classical.choice, Quot.sound, propext

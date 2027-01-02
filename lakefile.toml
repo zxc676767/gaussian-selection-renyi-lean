@@ -910,3 +910,11 @@ roots = [
   "Run18TailMassRadius", "Run18TailMassWindow", "Run18TailMassUniform", "Run18TailMassLimit", "Run18TailMassDelete",
   "Run18TailMassCluster", "Run18TailMassResult", "TailMass18Audit"
 ]
+
+[[lean_lib]]
+name = "RecoverTail18"
+roots = [
+  "Run18RecoverTailBase", "Run18RecoverTailPower", "Run18RecoverTailEndpoints", "Run18RecoverTailExists", "Run18RecoverTailUnique",
+  "Run18RecoverTailSlice", "Run18RecoverTailChart", "Run18RecoverTailScale", "Run18RecoverTailLift", "Run18RecoverTailResult",
+  "RecoverTail18Audit"
+]
