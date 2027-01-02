@@ -1353,3 +1353,9 @@ name = "PeakRight18"
 roots = [
   "Run18PeakRightClosed", "Run18PeakRightWinner", "Run18PeakRightResult", "PeakRight18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakTie18"
+roots = [
+  "Run18PeakTieFlat", "Run18PeakTieSplit", "Run18PeakTieUnion", "Run18PeakTieResult", "PeakTie18Audit"
+]

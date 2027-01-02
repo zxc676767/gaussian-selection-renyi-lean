@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Counting all winners at coexistence
+
+Fix $N=c+2\ge4$ with order sufficiently close to one from above. At $h=S$, the [exact number of labeled maximizers](Run18PeakTieResult.lean) is
+
+$$N+N(N-1)k,$$
+
+where $k>0$ counts winning split parameters. It is the weight of row $(1,1)$ at the first complete layer. The [split count](Run18PeakTieSplit.lean) holds at any complete layer even if the equal-tail family also wins. The two sets are [disjoint and finite](Run18PeakTieUnion.lean). The theorem does not assume $k=1$.
+
+[5 theorems](PeakTie18.tsv) · [audit](PeakTie18Audit.lean). Run `lake build PeakTie18` and `lake env lean PeakTie18Audit.lean`.
+
 ## Coexistence at the unique maximizing transition
 
 Fix $N=c+2\ge4$. For every sufficiently small $u=\alpha-1>0$ and every $0<h\le\log 2$, the [two equivalences](Run18PeakRightResult.lean) are exact.

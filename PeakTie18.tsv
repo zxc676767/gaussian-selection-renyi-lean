@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.peaktie18_count	Run18PeakTieResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.peaktie18_flat	Run18PeakTieFlat.lean	20	Classical.choice, Quot.sound, propext
+Selection.peaktie18_result	Run18PeakTieResult.lean	34	Classical.choice, Quot.sound, propext
+Selection.peaktie18_split	Run18PeakTieSplit.lean	19	Classical.choice, Quot.sound, propext
+Selection.peaktie18_union	Run18PeakTieUnion.lean	17	Classical.choice, Quot.sound, propext

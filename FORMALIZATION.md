@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 并列时的精确解数
+
+固定 $N=c+2\ge4$，阶数从右侧充分接近一。在 $h=S$ 处，[带标签极大值解的数目](Run18PeakTieResult.lean)恰好为
+
+$$N+N(N-1)k,$$
+
+其中 $k>0$ 是实际胜出的三值参数数目，等于首个完备层的 $(1,1)$ 行权重。[三值族计数](Run18PeakTieSplit.lean)对任意完备层都成立，允许等尾族并列最优。两个解集[有限且不交](Run18PeakTieUnion.lean)。此结论无需假设 $k=1$。
+
+[5 条定理](PeakTie18.tsv) · [公理审计](PeakTie18Audit.lean)。运行 `lake build PeakTie18` 和 `lake env lean PeakTie18Audit.lean`。
+
 ## 唯一极大值转折点处的两类解共存
 
 固定 $N=c+2\ge4$，取充分小的 $u=\alpha-1>0$。[两个充要条件](Run18PeakRightResult.lean)同时适用于每个 $0<h\le\log 2$。
