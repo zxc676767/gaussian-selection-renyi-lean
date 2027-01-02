@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 以符号积分计算所有候选标签
+
+[候选表](Run18ScaleTableResult.lean)在角度方程的每次求值中使用符号积分计算半径，并用相位积分生成候选角。计数覆盖两种情况，熵不超过 `log(k+l)` 时采用有界嵌套积分。
+
+[7 条定理](ScaleTable18.tsv) · [公理审计](ScaleTable18Audit.lean)。运行 `lake build ScaleTable18` 和 `lake env lean ScaleTable18Audit.lean`。
+
 ## 高斯熵约束下的符号积分反演
 
 [第 24 项的径向公式](Run18ScaleOrbitResult.lean)已对 `α > 1`、`log k < h < log(k+l+m)`、正外侧重数和 `0 < u < 1` 验证。符号积分可积并还原唯一半径，包括 `l = 0`、`u = 1/2` 的两值情形。低熵下未截断角度积分的收敛性仍待形式化。

@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.scaletable18_angles	Run18ScaleTableAngles.lean	30	Classical.choice, Quot.sound, propext
+Selection.scaletable18_d	Run18ScaleTablePhase.lean	20	Classical.choice, Quot.sound, propext
+Selection.scaletable18_f	Run18ScaleTablePhase.lean	25	Classical.choice, Quot.sound, propext
+Selection.scaletable18_index	Run18ScaleTableResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.scaletable18_layer	Run18ScaleTablePhase.lean	32	Classical.choice, Quot.sound, propext
+Selection.scaletable18_n	Run18ScaleTableAngles.lean	22	Classical.choice, Quot.sound, propext
+Selection.scaletable18_result	Run18ScaleTableResult.lean	34	Classical.choice, Quot.sound, propext

@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The stationary table with the signed radial formula
+
+[The index table](Run18ScaleTableResult.lean) uses the signed radial integral at every angular evaluation, then phase integrals to compute the candidate angles. Both branches of the count are covered. At and below `log(k+l)` the construction uses the bounded nested count.
+
+[7 theorems](ScaleTable18.tsv) · [audit](ScaleTable18Audit.lean). Run `lake build ScaleTable18` and `lake env lean ScaleTable18Audit.lean`.
+
 ## Signed scale inversion for the Gaussian entropy problem
 
 [The radial part of item 24](Run18ScaleOrbitResult.lean) now follows for `α > 1`, `log k < h < log(k+l+m)`, positive outer multiplicities and `0 < u < 1`. The signed integral is finite and reconstructs the unique entropy radius. It includes the two-level choice `l = 0`, `u = 1/2`. Convergence of the separate uncut angular integral at low entropy remains open in this formalization.

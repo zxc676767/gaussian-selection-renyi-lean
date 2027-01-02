@@ -2146,3 +2146,9 @@ name = "ScaleOrbit18"
 roots = [
   "Run18ScaleOrbitBase", "Run18ScaleOrbitResult", "ScaleOrbit18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleTable18"
+roots = [
+  "Run18ScaleTablePhase", "Run18ScaleTableAngles", "Run18ScaleTableResult", "ScaleTable18Audit"
+]
