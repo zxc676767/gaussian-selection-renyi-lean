@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## All winning patterns and support sizes by bounded elimination
+
+For any positive dimension, $\alpha>1$ and feasible entropy, [the zero test covers every triple of multiplicities](Run18PivotRowsResult.lean), including inadmissible triples. [A finite integer loop yields precisely the support sizes](Run18PivotRowsSupport.lean) of all maximizers or all minimizers. Inputs are the two counts and finite power sums obtained by integration. This is an exact real formula with finite elimination. No floating-point error guarantee is implied. The phase formula in the manuscript remains a separate proof obligation.
+
+[9 theorems](PivotRows18.tsv) · [audit](PivotRows18Audit.lean). Run `lake build PivotRows18` and `lake env lean PivotRows18Audit.lean`.
+
 ## Finite symmetric elimination computes the signature
 
 For a real square matrix of order $n$, [the signature of its quadratic form](Run18PivotSigResult.lean) is computed by two runs of at most $n$ projections each, using the matrix and its negative. Each run counts positive pivots. A positive subspace attains this number and a second linear map bounds all positive subspaces. This uses exact real comparisons. Related inertia results include [NLAlib](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Spectral/InertiaElimination.lean).

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 有界消元给出所有极值模式与支撑数
+
+对任意正维数、$\alpha>1$ 和可行熵，[零值判定覆盖所有重数三元组](Run18PivotRowsResult.lean)，包括不可能出现的组合。[有限整数循环得到全部支撑数](Run18PivotRowsSupport.lean)，极大和极小均成立。计算使用积分给出的总数和有限幂和，消元轮数有界。该精确实数公式不提供浮点误差保证，原稿的相位公式仍需另证。
+
+[9 条定理](PivotRows18.tsv) · [公理审计](PivotRows18Audit.lean)。运行 `lake build PivotRows18` 和 `lake env lean PivotRows18Audit.lean`。
+
 ## 有限步对称消元计算符号差
 
 对 $n$ 阶实方阵，[二次型的正负惯性指数之差](Run18PivotSigResult.lean)可以通过两次有界消元计算，分别对矩阵及其相反数计正主元，每次至多投影 $n$ 轮。证明构造达到计数的正定子空间，并用另一个线性映射控制全部正定子空间的维数。这里使用精确实数比较，相关工作见 [NLAlib](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Spectral/InertiaElimination.lean)。

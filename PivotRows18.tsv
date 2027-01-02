@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.pivotrows18_angles	Run18PivotRowsResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.pivotrows18_count	Run18PivotRowsCount.lean	30	Classical.choice, Quot.sound, propext
+Selection.pivotrows18_data	Run18PivotRowsFinite.lean	24	Classical.choice, Quot.sound, propext
+Selection.pivotrows18_empty	Run18PivotRowsResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.pivotrows18_eq	Run18PivotRowsSupport.lean	36	Classical.choice, Quot.sound, propext
+Selection.pivotrows18_finite	Run18PivotRowsFinite.lean	29	Classical.choice, Quot.sound, propext
+Selection.pivotrows18_read	Run18PivotRowsCount.lean	17	Classical.choice, Quot.sound, propext
+Selection.pivotrows18_result	Run18PivotRowsResult.lean	26	Classical.choice, Quot.sound, propext
+Selection.pivotrows18_support	Run18PivotRowsSupport.lean	22	Classical.choice, Quot.sound, propext
