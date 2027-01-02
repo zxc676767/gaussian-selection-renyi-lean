@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 严格下降时的支撑数与归一化熵下界
+
+令 $u\downarrow0$，允许环境维数和两个正熵 $x<y$ 一起变化。只要选出的最优支撑数一直满足 $j(x)>k(y)$，则[较小的支撑数 $k(y)$ 和较早的归一化熵 $M(u,x)$ 均趋于无穷](Run18WideEscapeResult.lean)。并列时可任意选取。这里尚无有效增长速度。
+
+[5 条定理](WideEscape18.tsv) · [公理审计](WideEscape18Audit.lean)。运行 `lake build WideEscape18` 和 `lake env lean WideEscape18Audit.lean`。
+
 ## 覆盖所有环境维数及恰好满支撑的边界
 
 固定 $k\ge2$，取充分小的 $u>0$，可对任意正熵与任意维数 $N$ 判定支撑数 $k$ 是否最优。若 $N<k$ 则不可行。否则左端点为 $k-1$ 和 $k$ 的并列熵值，[二点情形](Run18WideRankBinary.lean)从零的右侧开始。若 $N>k$，[右端点](Run18WideRankResult.lean)为 $k$ 和 $k+1$ 的并列熵值，若 $N=k$ 则为 $\log k$。所有正端点均包含在内。

@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.wideescape18_finite	Run18WideEscapeFinite.lean	17	Classical.choice, Quot.sound, propext
+Selection.wideescape18_mass	Run18WideEscapeMass.lean	18	Classical.choice, Quot.sound, propext
+Selection.wideescape18_result	Run18WideEscapeResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.wideescape18_rung	Run18WideEscapeResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.wideescape18_size	Run18WideEscapeSize.lean	19	Classical.choice, Quot.sound, propext
