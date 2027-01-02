@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.tailreg18_allowed	Run18TailRegionBand.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailreg18_band	Run18TailRegionBand.lean	34	Classical.choice, Quot.sound, propext
+Selection.tailreg18_compact	Run18TailRegionResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailreg18_count	Run18TailRegionCount.lean	38	Classical.choice, Quot.sound, propext
+Selection.tailreg18_first	Run18TailRegionModel.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailreg18_injective	Run18TailRegionLabels.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailreg18_local	Run18TailRegionLocal.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailreg18_model	Run18TailRegionModel.lean	46	Classical.choice, Quot.sound, propext
+Selection.tailreg18_path	Run18TailRegionLocal.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailreg18_range	Run18TailRegionLabels.lean	34	Classical.choice, Quot.sound, propext
+Selection.tailreg18_second	Run18TailRegionModel.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailreg18_set	Run18TailRegionCount.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailreg18_single	Run18TailRegionResult.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailreg18_stable	Run18TailRegionStable.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailreg18_uniform	Run18TailRegionUniform.lean	21	Classical.choice, Quot.sound, propext

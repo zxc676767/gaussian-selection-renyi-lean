@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A uniform support formula and the number of labelled minima
+
+For any compact $K\subset(0,\infty)$ avoiding the lower transitions in dimension $d+1$, the [uniform theorem](Run18TailRegionResult.lean) supplies a single $\delta>0$ for all $0<\beta<\delta$ and all entropies with $M\in K$. Use the **current** $M$ in $r=\min(d,\lceil(\sqrt{1+4(M/e)^2}-1)/2\rceil)$. Every minimizing law has support size $1+r$, with one leader and equal positive followers. The [number of labelled minima](Run18TailRegionCount.lean) is exactly $(d+1)\binom{d}{r}$.
+
+An [interval version](Run18TailRegionBand.lean) allows lower transitions inside a closed positive interval with regular endpoints. Every optimal follower count lies between the integer decisions at the two endpoints. The uniform threshold is existential.
+
+[15 theorems](TailRegion18.tsv) · [audit](TailRegion18Audit.lean). Run `lake build TailRegion18` and `lake env lean TailRegion18Audit.lean`.
+
 ## Exact minimizing multiplicities at the lower transitions of Theorem 29
 
 Fix the ambient dimension $d+1\ge2$ and suppose $\beta\to0^+$, $M\to m>0$. Write $r=\min(d,\lceil(\sqrt{1+4(m/e)^2}-1)/2\rceil)$. Away from $m=e\sqrt{j(j+1)}$ for $1\le j<d$, the [exact minimum criterion](Run18TailFlatResult.lean) eventually holds for **every** law on the prescribed entropy fiber. It minimizes precisely when there is one largest atom, $r$ equal smaller positive atoms and $d-r$ zeros. All minima form [a single permutation orbit](Run18TailFlatOrbit.lean).

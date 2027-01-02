@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 一致支撑公式和带标签最小值的个数
+
+固定原维数 $d+1$，取避开下转变点的任意紧集 $K\subset(0,\infty)$。[一致分类定理](Run18TailRegionResult.lean)给出一个共同的 $\delta>0$，对所有 $0<\beta<\delta$ 和所有使 $M\in K$ 的熵同时适用。把当前 $M$ 代入 $r=\min(d,\lceil(\sqrt{1+4(M/e)^2}-1)/2\rceil)$，最小值分布的支撑数恰为 $1+r$，由一个最大坐标和 $r$ 个相等的较小正坐标构成。[带标签的解数](Run18TailRegionCount.lean)恰为 $(d+1)\binom{d}{r}$。
+
+[区间结论](Run18TailRegionBand.lean)允许正闭区间内部出现下转变点。只要两个端点避开下转变，最优较小正坐标数就在两个端点给出的整数之间。统一门槛为存在性结论。
+
+[15 条定理](TailRegion18.tsv) · [公理审计](TailRegion18Audit.lean)。运行 `lake build TailRegion18` 和 `lake env lean TailRegion18Audit.lean`。
+
 ## 定理 29 下转变附近的精确最小值重数
 
 固定原维数 $d+1\ge2$，设 $\beta\to0^+$ 且 $M\to m>0$。令 $r=\min(d,\lceil(\sqrt{1+4(m/e)^2}-1)/2\rceil)$。若 $m$ 避开 $e\sqrt{j(j+1)}$（$1\le j<d$），则对充分小的 $\beta$，[精确最小值判据](Run18TailFlatResult.lean)对给定熵的全部可行分布同时成立。最小值分布恰有一个最大坐标、$r$ 个相等的较小正坐标和 $d-r$ 个零坐标，且[在置换意义下唯一](Run18TailFlatOrbit.lean)。

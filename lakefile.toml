@@ -1054,3 +1054,10 @@ roots = [
   "Run18TailFlatLeader", "Run18TailFlatPattern", "Run18TailFlatBlock", "Run18TailFlatDelete", "Run18TailFlatLimit",
   "Run18TailFlatFilter", "Run18TailFlatSupport", "Run18TailFlatOrbit", "Run18TailFlatResult", "TailFlat18Audit"
 ]
+
+[[lean_lib]]
+name = "TailRegion18"
+roots = [
+  "Run18TailRegionStable", "Run18TailRegionUniform", "Run18TailRegionLocal", "Run18TailRegionModel", "Run18TailRegionLabels",
+  "Run18TailRegionCount", "Run18TailRegionBand", "Run18TailRegionResult", "TailRegion18Audit"
+]
