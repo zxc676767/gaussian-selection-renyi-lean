@@ -1854,3 +1854,9 @@ name = "SignTaylor18"
 roots = [
   "Run18SignTaylorPoly", "Run18SignTaylorNonneg", "Run18SignTaylorPositive", "Run18SignTaylorResult", "SignTaylor18Audit"
 ]
+
+[[lean_lib]]
+name = "SignIndicator18"
+roots = [
+  "Run18SignIndicatorDeriv", "Run18SignIndicatorBit", "Run18SignIndicatorResult", "SignIndicator18Audit"
+]

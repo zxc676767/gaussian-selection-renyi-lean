@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.signindicator18_bit	Run18SignIndicatorBit.lean	17	Classical.choice, Quot.sound, propext
+Selection.signindicator18_deriv	Run18SignIndicatorDeriv.lean	17	Classical.choice, Quot.sound, propext
+Selection.signindicator18_nonneg	Run18SignIndicatorDeriv.lean	23	Classical.choice, Quot.sound, propext
+Selection.signindicator18_result	Run18SignIndicatorResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.signindicator18_zero	Run18SignIndicatorDeriv.lean	27	Classical.choice, Quot.sound, propext

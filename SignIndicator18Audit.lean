@@ -1,0 +1,9 @@
+import Run18SignIndicatorDeriv
+import Run18SignIndicatorBit
+import Run18SignIndicatorResult
+
+#print axioms Selection.signindicator18_bit
+#print axioms Selection.signindicator18_deriv
+#print axioms Selection.signindicator18_nonneg
+#print axioms Selection.signindicator18_result
+#print axioms Selection.signindicator18_zero

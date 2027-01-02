@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 用导数符号判定最大候选值
+
+对每个候选值，[符号因子的乘积](Run18SignIndicatorResult.lean)在该值最大时等于一，其余情况等于零。并列最大值全部保留。普通导数与泰勒系数之间的阶乘关系是标准结论，[LeanCanny](https://github.com/edemaine/lean-canny/blob/970f28a5ecefc1327402ade16c068aa4b1b2c183/LeanCanny/Algebra/PolynomialLocalSign.lean)、[Hex](https://github.com/kim-em/hex-dev/blob/692c9889ecc496da52cdeedc5632a2b9b8463e84/HexRealClosureTheory/LocalSigns.lean)、[NumericalCertificates](https://github.com/lemma-farm/numerical-certificates/blob/b4c28aa0b3b4db894a941c60f2185e21670f77a1/NumericalCertificates/Auxiliary.lean) 中已有相关实现。本证明直接使用 mathlib。
+
+[5 条定理](SignIndicator18.tsv) · [公理审计](SignIndicator18Audit.lean)。运行 `lake build SignIndicator18` 和 `lake env lean SignIndicator18Audit.lean`。
+
 ## 用泰勒系数判定最大候选值
 
 对含重复值的 $M$ 个实数，构造 $P(X)=\prod_i(X-f_i)$。在候选值 $z$ 处，[$P(X+z)$ 的第 $1$ 到第 $M$ 次系数全部非负，当且仅当 $z$ 是最大候选值](Run18SignTaylorResult.lean)。这是定理 24 符号判据中的初等多项式步骤。
