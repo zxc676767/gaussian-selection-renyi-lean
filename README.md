@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Gaussian pattern counts from integral power sums
+
+For every feasible entropy, order above one, positive dimension and admissible row, [the formula counts all winning angles](Run18NewtonRowsResult.lean) for maxima and minima. It is positive exactly for patterns attained by optimizers. Both the global and the row moments come from the integral traces. No stationary root or optimum value is supplied. This uses exact integrals, comparisons and signatures. It does not certify numerical rounding or the manuscript's separate phase integral.
+
+[10 theorems](NewtonRows18.tsv) · [audit](NewtonRows18Audit.lean). Run `lake build NewtonRows18` and `lake env lean NewtonRows18Audit.lean`.
+
 ## Two finite moment vectors suffice for exact counting
 
 For a family of $M$ real scores and a subfamily of size $N$, the [count of globally winning indices in the subfamily](Run18NewtonMomResult.lean) takes just two finite vectors as inputs. Their entries are power sums of orders $1$ through $M$ and $1$ through $N$, respectively. Polynomial remainders reduce all moments of higher order. Empty lists and repeated scores are allowed. The formula uses exact positive indices.

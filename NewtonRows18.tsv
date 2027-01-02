@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.newtonrows18_count	Run18NewtonRowsResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_fiber	Run18NewtonRowsTag.lean	33	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_global	Run18NewtonRowsGlobal.lean	17	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_iff	Run18NewtonRowsResult.lean	34	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_key	Run18NewtonRowsTag.lean	18	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_power	Run18NewtonRowsPower.lean	20	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_result	Run18NewtonRowsResult.lean	29	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_size	Run18NewtonRowsPower.lean	31	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_tag	Run18NewtonRowsTag.lean	24	Classical.choice, Quot.sound, propext
+Selection.newtonrows18_total	Run18NewtonRowsGlobal.lean	27	Classical.choice, Quot.sound, propext
