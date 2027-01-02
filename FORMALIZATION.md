@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 两个归一化尾向量的比较界
+
+设 $M\to m>0$，两条路径缩放至质量 $m$ 后，尾向量分别趋于非常数向量和常数向量。[比较定理](Run18RateCompareResult.lean)构造共同误差 $d\to0$。若第一条路径的高斯宽度较大或相等，固定质量代价较小或相等，则 $d\le L/R$。两个不等式同时反向时有 $L/R\le d$。
+
+两个蕴含均沿路径对充分小的 $u$ 逐点成立。比较使用当前真实宽度和当前缩放向量的代价。
+
+[3 条定理](RateCompare18.tsv) · [公理审计](RateCompare18Audit.lean)。运行 `lake build RateCompare18` 和 `lake env lean RateCompare18Audit.lean`。
+
 ## 与常数尾向量比较时的非零系数
 
 设两条路径的极限尾向量 $v,w$ 具有相同正质量，$w$ 为常数向量且 $v\ne w$。由[严格熵不等式](Run18RateSlopeVector.lean)得

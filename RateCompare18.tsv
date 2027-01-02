@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.ratecompare18_bounds	Run18RateCompareBounds.lean	24	Classical.choice, Quot.sound, propext
+Selection.ratecompare18_order	Run18RateCompareOrder.lean	20	Classical.choice, Quot.sound, propext
+Selection.ratecompare18_result	Run18RateCompareResult.lean	21	Classical.choice, Quot.sound, propext

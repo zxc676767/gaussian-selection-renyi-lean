@@ -1,0 +1,7 @@
+import Run18RateCompareOrder
+import Run18RateCompareBounds
+import Run18RateCompareResult
+
+#print axioms Selection.ratecompare18_bounds
+#print axioms Selection.ratecompare18_order
+#print axioms Selection.ratecompare18_result

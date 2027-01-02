@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Bounds from comparing two normalized tails
+
+Suppose $M\to m>0$ and the two tails rescaled to mass $m$ tend to a nonconstant vector and a constant vector, respectively. The [comparison theorem](Run18RateCompareResult.lean) constructs a common error $d\to0$. Whenever the first law has at least as large a Gaussian width and at most as large a fixed-mass cost as the second, $d\le L/R$. Under the reversed inequalities, $L/R\le d$.
+
+Both implications are pointwise for all sufficiently small orders along the paths. The comparisons use the actual widths and the costs at the current rescaled vectors.
+
+[3 theorems](RateCompare18.tsv) · [audit](RateCompare18Audit.lean). Run `lake build RateCompare18` and `lake env lean RateCompare18Audit.lean`.
+
 ## A nonzero coefficient in comparisons with a constant tail
 
 For two paths with limiting tails $v,w$ of the same positive mass, suppose $w$ is constant and $v\ne w$. The [strict entropy inequality](Run18RateSlopeVector.lean) gives
