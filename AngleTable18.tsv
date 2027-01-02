@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.angletable18_angles	Run18AngleTableAngles.lean	26	Classical.choice, Quot.sound, propext
+Selection.angletable18_index	Run18AngleTableIndex.lean	25	Classical.choice, Quot.sound, propext
+Selection.angletable18_laws	Run18AngleTableResult.lean	26	Classical.choice, Quot.sound, propext
+Selection.angletable18_number	Run18AngleTableAngles.lean	19	Classical.choice, Quot.sound, propext
+Selection.angletable18_result	Run18AngleTableResult.lean	31	Classical.choice, Quot.sound, propext

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 每行一次角度计数积分的全维分类
+
+[新版解集定理](Run18AngleTableResult.lean)覆盖每个 `n ≥ 1`、`α > 1` 和 `0 ≤ h ≤ log n`，精确给出全部最大与最小分布及并列。[角度列表](Run18AngleTableAngles.lean)先用一次相位积分计数，再用有界积分按序提取。低熵时所有相位求值都从显式正截点或更靠右的位置开始。仍需实数精确比较和径向积分。
+
+[5 条定理](AngleTable18.tsv) · [公理审计](AngleTable18Audit.lean)。运行 `lake build AngleTable18` 和 `lake env lean AngleTable18Audit.lean`。
+
 ## 有序角度只需安全区间内的积分
 
 [截点恒等式](Run18AngleRankResult.lean)将 `C(t)` 替换为 `C(max(a,t))`，其中 `a` 由输入确定。每个整数阈值的判定和相应的有序角度均保持不变。

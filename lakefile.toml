@@ -2188,3 +2188,9 @@ name = "AngleRank18"
 roots = [
   "Run18AngleRankClip", "Run18AngleRankResult", "AngleRank18Audit"
 ]
+
+[[lean_lib]]
+name = "AngleTable18"
+roots = [
+  "Run18AngleTableAngles", "Run18AngleTableIndex", "Run18AngleTableResult", "AngleTable18Audit"
+]
