@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 严格极小点两侧的解析匹配
+
+[匹配映射](Run18MergerResult.lean)把充分小的正数送到与其相反数等高的正数。通过分解解析函数并反演导数非零的坐标，证明也覆盖二阶导数为零的情形。
+
+[7 条定理](Merger18.tsv) · [公理审计](Merger18Audit.lean)。运行 `lake build Merger18` 和 `lake env lean Merger18Audit.lean`。
+
 ## 定理 182 · 每种跳变统计量只需一个积分
 
 [正式陈述与增减计数](Run18TwinStatisticResult.lean)适用于所有非空有限维和正阶数增量 b。[截断成本差](Run18TwinLagArea.lean)给出左右时长。除有限个例外点外，[两者之和](Run18TwinSpanResult.lean)等于所在区间的全长。[归一化被积函数](Run18TwinMeanResult.lean)几乎处处等于有限个区间指示函数的加权和，对任意实值统计量可积。只有有限个跳变点处的取值会起作用。首段贡献零，之后每次直接变化恰好计入一次，末段延伸至 log n。两侧支撑数相同的孤立并列不计入。

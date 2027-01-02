@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.merger18_coordinate	Run18MergerRoot.lean	28	Classical.choice, Quot.sound, propext
+Selection.merger18_factor	Run18MergerFactor.lean	18	Classical.choice, Quot.sound, propext
+Selection.merger18_inverse	Run18MergerInverse.lean	13	Classical.choice, Quot.sound, propext
+Selection.merger18_pow	Run18MergerRoot.lean	22	Classical.choice, Quot.sound, propext
+Selection.merger18_result	Run18MergerResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.merger18_root	Run18MergerRoot.lean	17	Classical.choice, Quot.sound, propext
+Selection.merger18_small	Run18MergerFactor.lean	13	Classical.choice, Quot.sound, propext

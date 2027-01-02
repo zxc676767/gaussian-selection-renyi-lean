@@ -2328,3 +2328,9 @@ roots = [
   "Run18TwinEdgesResult", "Run18TwinSpanBase", "Run18TwinSpanLeft", "Run18TwinSpanResult", "Run18TwinWeightPiece",
   "Run18TwinWeightResult", "Run18TwinMeanPoint", "Run18TwinMeanResult", "Run18TwinStatisticResult", "Twin18Audit"
 ]
+
+[[lean_lib]]
+name = "Merger18"
+roots = [
+  "Run18MergerFactor", "Run18MergerRoot", "Run18MergerInverse", "Run18MergerResult", "Merger18Audit"
+]
