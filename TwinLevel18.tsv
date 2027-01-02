@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.twinlevel18_exp	Run18TwinLevelBase.lean	45	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_limit	Run18TwinLevelResult.lean	28	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_pos	Run18TwinLevelBase.lean	33	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_pos_right	Run18TwinLevelBase.lean	25	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_range	Run18TwinLevelResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_reflect	Run18TwinLevelBase.lean	21	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_result	Run18TwinLevelResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_scale	Run18TwinLevelResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_shape	Run18TwinLevelBase.lean	15	Classical.choice, Quot.sound, propext
+Selection.twinlevel18_zero	Run18TwinLevelBase.lean	40	Classical.choice, Quot.sound, propext

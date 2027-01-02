@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Entropy on the signed binary profile
+
+[The reflected entropy](Run18TwinLevelBase.lean) has the correct value at zero. On each positive ray [the scale law and endpoint limit](Run18TwinLevelResult.lean) identify the reward with the original cost at the induced entropy.
+
+[10 theorems](TwinLevel18.tsv) · [audit](TwinLevel18Audit.lean). Run `lake build TwinLevel18` and `lake env lean TwinLevel18Audit.lean`.
+
 ## Analytic continuation through the uniform law
 
 [Reflection](Run18TwinRaySymmetry.lean) exchanges the two label blocks. [A signed real analytic reward](Run18TwinRayResult.lean) thus describes both orientations on one real line and is regular through the zero offset.

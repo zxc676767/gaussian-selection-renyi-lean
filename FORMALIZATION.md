@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 带符号偏移的二值熵
+
+[反射后的熵](Run18TwinLevelBase.lean)在零偏移处恢复均匀熵。每条正半轴上的[尺度方程和端点极限](Run18TwinLevelResult.lean)把收益与对应熵的原始成本联系起来。
+
+[10 条定理](TwinLevel18.tsv) · [公理审计](TwinLevel18Audit.lean)。运行 `lake build TwinLevel18` 和 `lake env lean TwinLevel18Audit.lean`。
+
 ## 穿过均匀分布的解析延拓
 
 [反射](Run18TwinRaySymmetry.lean)交换两组标签。[带符号偏移的实解析收益](Run18TwinRayResult.lean)因此能在同一条实轴上表示两个方向，并在偏移为零时保持解析。
