@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Weighted comparison above the shrinking cutoff
+
+For positive scaled probability $y$ set $P(y)=y-y\log y$. Subtract the limiting scalar objective from the centered cost, divide by $R=u\log^2(1/u)$, and subtract $a_*P(y)$. Call the resulting error $E(u,y)$.
+
+For any two moving endpoints $u^2\le x<y$ with finite limits, the [difference theorem](Run18RateCostResult.lean) proves $E(u,y)-E(u,x)\to0$. The [weighted derivative estimate](Run18RateCostWeighted.lean) is combined with an [exact mean-value comparison](Run18RateCostCompare.lean) whose denominator $1+\log^2 t$ stays positive at $t=1$. A separate estimate is needed at the cutoff.
+
+[12 theorems](RateCost18.tsv) · [audit](RateCost18Audit.lean). Run `lake build RateCost18` and `lake env lean RateCost18Audit.lean`.
+
 ## Curvature across the logarithmic window
 
 Put $R=u\log^2(1/u)$ and $C=(\zeta-1/2)/2$. The [quadratic coefficient estimate](Run18RateFixResult.lean) gives

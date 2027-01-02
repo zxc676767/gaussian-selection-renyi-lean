@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 收缩截断点以上的加权比较
+
+对正归一化概率 $y$ 记 $P(y)=y-y\log y$。从中心化代价中减去极限主项，除以 $R=u\log^2(1/u)$，再减去 $a_*P(y)$，将结果记作 $E(u,y)$。
+
+对满足 $u^2\le x<y$ 且有有限极限的任意两个移动端点，[差值定理](Run18RateCostResult.lean)证明 $E(u,y)-E(u,x)\to0$。证明将[加权导数界](Run18RateCostWeighted.lean)代入[精确中值等式](Run18RateCostCompare.lean)，分母 $1+\log^2 t$ 在 $t=1$ 处仍为正。截断点本身另需估计。
+
+[12 条定理](RateCost18.tsv) · [公理审计](RateCost18Audit.lean)。运行 `lake build RateCost18` 和 `lake env lean RateCost18Audit.lean`。
+
 ## 对数窗口内的曲率误差
 
 记 $R=u\log^2(1/u)$，$C=(\zeta-1/2)/2$。[二次系数估计](Run18RateFixResult.lean)表明对窗口内任意移动参数都有

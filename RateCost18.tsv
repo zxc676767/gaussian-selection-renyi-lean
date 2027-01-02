@@ -1,0 +1,13 @@
+declaration	module	line	axioms
+Selection.ratecost18_abs	Run18RateCostWindow.lean	33	Classical.choice, Quot.sound, propext
+Selection.ratecost18_compare	Run18RateCostCompare.lean	26	Classical.choice, Quot.sound, propext
+Selection.ratecost18_cont	Run18RateCostBase.lean	27	Classical.choice, Quot.sound, propext
+Selection.ratecost18_d	Run18RateCostBase.lean	32	Classical.choice, Quot.sound, propext
+Selection.ratecost18_error_cont	Run18RateCostBase.lean	42	Classical.choice, Quot.sound, propext
+Selection.ratecost18_error_d	Run18RateCostBase.lean	36	Classical.choice, Quot.sound, propext
+Selection.ratecost18_h_cont	Run18RateCostCompare.lean	19	Classical.choice, Quot.sound, propext
+Selection.ratecost18_h_d	Run18RateCostCompare.lean	22	Classical.choice, Quot.sound, propext
+Selection.ratecost18_result	Run18RateCostResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratecost18_weighted	Run18RateCostWeighted.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratecost18_window	Run18RateCostWindow.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratecost18_zero	Run18RateCostBase.lean	30	Classical.choice, Quot.sound, propext

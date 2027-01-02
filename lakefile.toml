@@ -1379,3 +1379,10 @@ roots = [
   "Run18RateFixBase", "Run18RateFixOperations", "Run18RateFixCenter", "Run18RateFixSlope", "Run18RateFixCurve",
   "Run18RateFixTilt", "Run18RateFixResult", "RateFix18Audit"
 ]
+
+[[lean_lib]]
+name = "RateCost18"
+roots = [
+  "Run18RateCostBase", "Run18RateCostWindow", "Run18RateCostCompare", "Run18RateCostWeighted", "Run18RateCostResult",
+  "RateCost18Audit"
+]
