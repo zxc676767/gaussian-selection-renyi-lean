@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.ordcount18_count	Run18OrderCountEvents.lean	34	Classical.choice, Quot.sound, propext
+Selection.ordcount18_identify	Run18OrderCountRanks.lean	25	Classical.choice, Quot.sound, propext
+Selection.ordcount18_inside	Run18OrderCountUnique.lean	18	Classical.choice, Quot.sound, propext
+Selection.ordcount18_rank	Run18OrderCountRanks.lean	18	Classical.choice, Quot.sound, propext
+Selection.ordcount18_result	Run18OrderCountResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordcount18_set	Run18OrderCountEvents.lean	21	Classical.choice, Quot.sound, propext
+Selection.ordcount18_unique	Run18OrderCountUnique.lean	25	Classical.choice, Quot.sound, propext

@@ -1205,3 +1205,9 @@ roots = [
   "Run18OrderOuterAway", "Run18OrderOuterAbove", "Run18OrderOuterBoth", "Run18OrderOuterRows", "Run18OrderOuterGlue",
   "Run18OrderOuterResult", "OrderOuter18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderCount18"
+roots = [
+  "Run18OrderCountEvents", "Run18OrderCountRanks", "Run18OrderCountUnique", "Run18OrderCountResult", "OrderCount18Audit"
+]

@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 由实际最小值解计数支撑转变
+
+对每个固定的 $N\ge2$ 及所有充分小的 $u>0$，[支撑定理](Run18OrderCountResult.lean)按两个实际高斯宽度最小值解的正支撑数不同来定义转变。在 $(0,\log N)$ 内恰有 $N-2$ 个这样的熵。对每个 $r=2,\ldots,N-1$，支撑数 $r$ 和 $r+1$ 在[唯一一个熵](Run18OrderCountUnique.lean)处并列，且没有其他支撑数参与。
+
+在任意内点熵处，所有可能的支撑数由同一张表的严格与非严格前缀计数各加二给出。若 $x<y$，$x$ 处任一最小值解的支撑数都不超过 $y$ 处任一最小值解的支撑数，并列选取也包括在内。此处尚未涉及转变位置的定量余项或极大值一侧。
+
+[7 条定理](OrderCount18.tsv) · [公理审计](OrderCount18Audit.lean)。运行 `lake build OrderCount18` 和 `lake env lean OrderCount18Audit.lean`。
+
 ## 近一阶时整个开熵区间上的最小值解集
 
 固定维数 $N=n+1\ge2$，任给 $\varepsilon>0$，对所有充分小的 $u>0$，[全区间分类](Run18OrderOuterResult.lean)给出严格递增的 $N-2$ 个转变熵。第 $r$ 个转变熵的归一化质量与 $e\sqrt{r(r+1)}$ 的距离小于 $\varepsilon$。同一张表同时适用于**每个** $0<h<\log N$。

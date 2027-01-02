@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Counting genuine minimizing-support changes
+
+For each fixed $N\ge2$ and all sufficiently small $u>0$, the [support theorem](Run18OrderCountResult.lean) counts entropies where two actual Gaussian minimizers have unequal positive support sizes. There are exactly $N-2$ such entropies in $(0,\log N)$. For each $r=2,\ldots,N-1$ the sizes $r$ and $r+1$ coexist at [exactly one entropy](Run18OrderCountUnique.lean), with no other sizes there.
+
+At every interior entropy, the possible sizes are two plus the strict and weak prefix counts of the same ordered list. For $x<y$, every minimizing support size at $x$ is at most every minimizing support size at $y$, including all tied choices. No quantitative displacement rate or upper-extremum statement is included.
+
+[7 theorems](OrderCount18.tsv) · [audit](OrderCount18Audit.lean). Run `lake build OrderCount18` and `lake env lean OrderCount18Audit.lean`.
+
 ## All minimizing laws over the full open entropy interval near order one
 
 For every fixed dimension $N=n+1\ge2$ and every tolerance $\varepsilon>0$, the [global classification](Run18OrderOuterResult.lean) holds for all sufficiently small $u>0$. There is one strictly ordered list of $N-2$ transition entropies. Its $r$th member has normalized mass within $\varepsilon$ of $e\sqrt{r(r+1)}$. The same list works at **every** $0<h<\log N$.
