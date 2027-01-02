@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact phase ranks on Gaussian stationarity arcs
+
+On any admissible triple row [the thresholds](Run18PhaseRowRank.lean) recover the stationary angles in strict decreasing order. [The resulting finite set](Run18PhaseRowResult.lean) equals the independent direct integral construction for every allowed h. For h > log(k+l), [the full integral minus one](Run18PhaseRowCount.lean) counts the angles. At smaller entropies this batch uses the independent count for the loop bound.
+
+[10 theorems](PhaseRow18.tsv) · [audit](PhaseRow18Audit.lean). Run `lake build PhaseRow18` and `lake env lean PhaseRow18Audit.lean`.
+
 ## Analytic extensions on Gaussian three-level arcs
 
 [The extension](Run18PhaseChartResult.lean) agrees on (0,1) with u(1−u) times the Gaussian stationarity residual. For positive k,l,m and log k < h < log(k+l+m), it is analytic through 1, and also through 0 if h > log(k+l). [The open zero set](Run18PhaseChartInterior.lean) is exactly the set of stationary angles.

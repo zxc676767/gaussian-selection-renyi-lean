@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 高斯驻点弧上的精确相位排序
+
+对每个允许的三层重数模式，[阈值积分](Run18PhaseRowRank.lean)严格降序恢复驻点角。[得到的有限集合](Run18PhaseRowResult.lean)在全部允许的熵值上都等于此前的直接积分构造。h > log(k+l) 时，[全区间积分减一](Run18PhaseRowCount.lean)等于驻点个数。其余熵值在本批中沿用独立计数确定循环上限。
+
+[10 条定理](PhaseRow18.tsv) · [公理审计](PhaseRow18Audit.lean)。运行 `lake build PhaseRow18` 和 `lake env lean PhaseRow18Audit.lean`。
+
 ## 高斯三层弧上的解析延拓
 
 [延拓函数](Run18PhaseChartResult.lean)在 (0,1) 上与高斯驻点残差乘 u(1−u) 相等。对正重数 k,l,m 和 log k < h < log(k+l+m)，它在右端 1 解析。若另有 h > log(k+l)，则在左端 0 也解析。[内部零点集](Run18PhaseChartInterior.lean)恰是全部驻点角。

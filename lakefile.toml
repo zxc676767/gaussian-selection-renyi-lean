@@ -2000,3 +2000,10 @@ roots = [
   "Run18PhaseChartEnds", "Run18PhaseChartLocal", "Run18PhaseChartInterior", "Run18PhaseChartSides", "Run18PhaseChartResult",
   "PhaseChart18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseRow18"
+roots = [
+  "Run18PhaseRowCongr", "Run18PhaseRowCore", "Run18PhaseRowCount", "Run18PhaseRowRank", "Run18PhaseRowResult",
+  "PhaseRow18Audit"
+]

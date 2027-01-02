@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.phaserow18_at	Run18PhaseRowCongr.lean	33	Classical.choice, Quot.sound, propext
+Selection.phaserow18_core	Run18PhaseRowCore.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaserow18_count	Run18PhaseRowCount.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaserow18_kernel	Run18PhaseRowCongr.lean	18	Classical.choice, Quot.sound, propext
+Selection.phaserow18_number	Run18PhaseRowCount.lean	28	Classical.choice, Quot.sound, propext
+Selection.phaserow18_rank	Run18PhaseRowRank.lean	15	Classical.choice, Quot.sound, propext
+Selection.phaserow18_result	Run18PhaseRowResult.lean	19	Classical.choice, Quot.sound, propext
+Selection.phaserow18_set	Run18PhaseRowCongr.lean	39	Classical.choice, Quot.sound, propext
+Selection.phaserow18_strict	Run18PhaseRowRank.lean	37	Classical.choice, Quot.sound, propext
+Selection.phaserow18_tail	Run18PhaseRowCongr.lean	26	Classical.choice, Quot.sound, propext
