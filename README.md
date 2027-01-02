@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Weighted moments with an input-only lower limit
+
+[The row integral](Run18AngleTraceRow.lean) is valid for every continuously differentiable test. [Signed power sums](Run18AngleTraceResult.lean) use only the input data for the interval endpoints, including at the merged-face entropy. This also covers empty stationary rows and ties.
+
+[3 theorems](AngleTrace18.tsv) · [audit](AngleTrace18Audit.lean). Run `lake build AngleTrace18` and `lake env lean AngleTrace18Audit.lean`.
+
 ## Complete labelled classification with a single angular count integral
 
 [The new table](Run18AngleTableResult.lean) gives exactly all maximizing and minimizing laws for every `n ≥ 1`, `α > 1` and `0 ≤ h ≤ log n`, including ties. The [angle list](Run18AngleTableAngles.lean) needs one phase integral for the count, then bounded integral tests for the ordered angles. In low entropy all phase evaluations start at or above the explicit positive cutoff. Exact real comparisons and radial integrals remain.

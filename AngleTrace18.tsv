@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.angletrace18_moment	Run18AngleTraceResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.angletrace18_result	Run18AngleTraceResult.lean	30	Classical.choice, Quot.sound, propext
+Selection.angletrace18_row	Run18AngleTraceRow.lean	24	Classical.choice, Quot.sound, propext

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 积分下限只依赖输入的加权矩
+
+[逐行公式](Run18AngleTraceRow.lean)对所有连续可微的测试函数成立。[带符号幂和](Run18AngleTraceResult.lean)的积分端点只用输入确定，覆盖合并面熵、空驻点行和并列。
+
+[3 条定理](AngleTrace18.tsv) · [公理审计](AngleTrace18Audit.lean)。运行 `lake build AngleTrace18` 和 `lake env lean AngleTrace18Audit.lean`。
+
 ## 每行一次角度计数积分的全维分类
 
 [新版解集定理](Run18AngleTableResult.lean)覆盖每个 `n ≥ 1`、`α > 1` 和 `0 ≤ h ≤ log n`，精确给出全部最大与最小分布及并列。[角度列表](Run18AngleTableAngles.lean)先用一次相位积分计数，再用有界积分按序提取。低熵时所有相位求值都从显式正截点或更靠右的位置开始。仍需实数精确比较和径向积分。
