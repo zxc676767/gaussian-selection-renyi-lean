@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Matching the two singleton endpoints
+
+The two merger widths have the two-level multiplicities $(k+l,m)$ and $(k,l+m)$. For an infinite row $(1,l,m)$, moving the singleton through the other groups [equates the one-large law, the one-small law and the three-level midpoint](Run18RootEndsResult.lean).
+
+[5 theorems](RootEnds18.tsv) · [audit](RootEnds18Audit.lean). Run `lake build RootEnds18` and `lake env lean RootEnds18Audit.lean`.
+
 ## Constant width under the infinite-root hypothesis
 
 An infinite stationary root set forces every interior angle to be stationary. The [width then equals the midpoint width](Run18RootConstResult.lean) on the entire closed interval, with positive solutions of the entropy equation at both ends. The proof uses the zero derivative on the interior and analytic continuation of the radius at each endpoint.

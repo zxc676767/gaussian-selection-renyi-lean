@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 两个单点端点的宽度比较
+
+合并后的两种重数分别为 $(k+l,m)$ 和 $(k,l+m)$。若 $(1,l,m)$ 行的驻点根无穷，依次变换单点组的位置可得[单大值分布、单小值分布与三值中点等宽](Run18RootEndsResult.lean)。
+
+[5 条定理](RootEnds18.tsv) · [公理审计](RootEnds18Audit.lean)。运行 `lake build RootEnds18` 和 `lake env lean RootEnds18Audit.lean`。
+
 ## 若驻点根无穷则宽度恒定
 
 若某行驻点根无穷，则每个内点都是驻点。[从左端到右端均能取到中点的宽度](Run18RootConstResult.lean)，且两个端点的熵方程都有正尺度解。证明结合了开区间的零导数与端点处的半径解析延拓。

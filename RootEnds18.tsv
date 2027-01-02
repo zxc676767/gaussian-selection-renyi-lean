@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.rootends18_both	Run18RootEndsBoth.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootends18_eq	Run18RootEndsBoth.lean	26	Classical.choice, Quot.sound, propext
+Selection.rootends18_left	Run18RootEndsLeft.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootends18_result	Run18RootEndsResult.lean	12	Classical.choice, Quot.sound, propext
+Selection.rootends18_right	Run18RootEndsRight.lean	12	Classical.choice, Quot.sound, propext
