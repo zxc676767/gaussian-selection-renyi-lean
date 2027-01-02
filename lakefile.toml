@@ -982,3 +982,10 @@ roots = [
   "Run18CenterErrorPrice", "Run18CenterErrorSlope", "Run18CenterErrorCurve", "Run18CenterErrorTilt", "Run18CenterErrorResult",
   "CenterError18Audit"
 ]
+
+[[lean_lib]]
+name = "TailTaylor18"
+roots = [
+  "Run18TailTaylorSegment", "Run18TailTaylorExact", "Run18TailTaylorScale", "Run18TailTaylorBounded", "Run18TailTaylorRelative",
+  "Run18TailTaylorError", "Run18TailTaylorWeighted", "Run18TailTaylorResult", "TailTaylor18Audit"
+]

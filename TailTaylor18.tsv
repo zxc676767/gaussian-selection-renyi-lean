@@ -1,0 +1,20 @@
+declaration	module	line	axioms
+Selection.tailtay18_aux	Run18TailTaylorSegment.lean	33	Classical.choice, Quot.sound, propext
+Selection.tailtay18_between	Run18TailTaylorRelative.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailtay18_bounded	Run18TailTaylorError.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailtay18_compact	Run18TailTaylorResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailtay18_error	Run18TailTaylorError.lean	15	Classical.choice, Quot.sound, propext
+Selection.tailtay18_exact	Run18TailTaylorExact.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailtay18_limit	Run18TailTaylorError.lean	36	Classical.choice, Quot.sound, propext
+Selection.tailtay18_line	Run18TailTaylorSegment.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailtay18_log	Run18TailTaylorResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailtay18_moderate	Run18TailTaylorResult.lean	34	Classical.choice, Quot.sound, propext
+Selection.tailtay18_mul_zero	Run18TailTaylorBounded.lean	15	Classical.choice, Quot.sound, propext
+Selection.tailtay18_path	Run18TailTaylorRelative.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailtay18_pick	Run18TailTaylorScale.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailtay18_pos	Run18TailTaylorSegment.lean	12	Classical.choice, Quot.sound, propext
+Selection.tailtay18_ratio	Run18TailTaylorBounded.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailtay18_scaled	Run18TailTaylorScale.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailtay18_shift	Run18TailTaylorBounded.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailtay18_weighted	Run18TailTaylorWeighted.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailtay18_weights	Run18TailTaylorWeighted.lean	15	Classical.choice, Quot.sound, propext

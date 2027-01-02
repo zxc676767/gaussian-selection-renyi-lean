@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 移动点处的中心化导数
+
+沿用临界中心 $K$ 与函数 $D$，令 $T_\beta(h)=K^{3/2}D(K+h)$，$c=(\zeta-1/2)/2$。当 $\beta\to0^+$ 时，对任何满足 $h/K\to0$ 的位移，[加权误差](Run18TailTaylorWeighted.lean)满足
+
+$$\frac{T_\beta(h)-c h^2}{1+h^2}\to0.$$
+
+[精确余项](Run18TailTaylorExact.lean)同时适用于正、负及零位移。[移动点公式](Run18TailTaylorRelative.lean)给出趋零的一阶系数及趋于 $c$ 的二阶系数。当 $h=-\log y$，且 $y$ 在正半轴紧区间内任意移动时，[绝对误差](Run18TailTaylorResult.lean)趋零。加权结论允许 $|\log y|=o(K)$，包括趋向零的路径。零端点估计仍需单独论证。
+
+[19 条声明](TailTaylor18.tsv) · [公理审计](TailTaylor18Audit.lean)。运行 `lake build TailTaylor18` 和 `lake env lean TailTaylor18Audit.lean`。
+
 ## 临界中心的精确抵消
 
 设 $\zeta>1$ 满足 $e^\zeta=1+2\zeta$。当 $\beta\to0^+$ 时令

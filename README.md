@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The centered derivative at a moving point
+
+With $K,D$ as in the centering estimate, set $T_\beta(h)=K^{3/2}D(K+h)$ and $c=(\zeta-1/2)/2$. As $\beta\to0^+$, for every $h/K\to0$ the [weighted error](Run18TailTaylorWeighted.lean) satisfies
+
+$$\frac{T_\beta(h)-c h^2}{1+h^2}\to0.$$
+
+The [exact remainder](Run18TailTaylorExact.lean) applies to either sign and to zero increments. The [moving-point formula](Run18TailTaylorRelative.lean) gives a vanishing linear coefficient and a quadratic coefficient converging to $c$. For $h=-\log y$ the [absolute error](Run18TailTaylorResult.lean) tends to zero along any path in a compact positive interval. The weighted conclusion allows $|\log y|=o(K)$, even for paths to zero. The endpoint estimate still needs a separate argument.
+
+[19 declarations](TailTaylor18.tsv) · [audit](TailTaylor18Audit.lean). Run `lake build TailTaylor18` and `lake env lean TailTaylor18Audit.lean`.
+
 ## Cancellation at the critical center
 
 Let $\zeta>1$ solve $e^\zeta=1+2\zeta$. For $\beta\to0^+$ put
