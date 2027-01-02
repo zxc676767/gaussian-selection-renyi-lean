@@ -1879,3 +1879,9 @@ roots = [
   "Run18SignRowsSigned", "Run18SignRowsBest", "Run18SignRowsCount", "Run18SignRowsAngles", "Run18SignRowsResult",
   "SignRows18Audit"
 ]
+
+[[lean_lib]]
+name = "HermiteMom18"
+roots = [
+  "Run18HermiteMomForm", "Run18HermiteMomInterp", "Run18HermiteMomExpand", "Run18HermiteMomResult", "HermiteMom18Audit"
+]

@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.hermitemom18_apply	Run18HermiteMomExpand.lean	37	Classical.choice, Quot.sound, propext
+Selection.hermitemom18_diagonal	Run18HermiteMomResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.hermitemom18_expand	Run18HermiteMomExpand.lean	17	Classical.choice, Quot.sound, propext
+Selection.hermitemom18_interp	Run18HermiteMomInterp.lean	18	Classical.choice, Quot.sound, propext
+Selection.hermitemom18_result	Run18HermiteMomResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.hermitemom18_right	Run18HermiteMomResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.hermitemom18_single	Run18HermiteMomForm.lean	30	Classical.choice, Quot.sound, propext
+Selection.hermitemom18_symm	Run18HermiteMomForm.lean	25	Classical.choice, Quot.sound, propext

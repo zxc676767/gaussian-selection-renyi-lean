@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Moment matrices on distinct values
+
+The [quadratic form of the weighted Hankel matrix](Run18HermiteMomResult.lean) splits into a sum of squares with coefficients given by weight times multiplicity. Interpolation gives a right inverse to evaluation as soon as the matrix order reaches the number of distinct scores. These are classical ingredients. Related Lean work on moment factorization and Hermite signatures includes [CatLib](https://github.com/shencebebetterme/CatLib/blob/6ed4e73d58df27602e4f37461a0773b7691d8584/CatLib/LinearAlgebra/PowerMoments.lean), [MathFinLib](https://github.com/formal-applied-math/mathfinlib/blob/d3e38c603e10d079c1f6f53d51f34116cf25231a/MathFinLib/Probability/Analysis/RealRoots/HermiteIdentity.lean), [Azurite](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/BasuPollackRoy/Chapter4/Section4_3/Theorem_4_58.lean).
+
+[8 theorems](HermiteMom18.tsv) · [audit](HermiteMom18Audit.lean). Run `lake build HermiteMom18` and `lake env lean HermiteMom18Audit.lean`.
+
 ## The two sign expressions count winning Gaussian patterns
 
 For every $n\ge1$, $\alpha>1$, $0\le h\le\log n$ and admissible multiplicity row, [the sum of the two sign expressions multiplied together](Run18SignRowsResult.lean) equals the number of winning angles, for either optimization direction. It is positive exactly when that pattern occurs among the optimizers. The count agrees with the indicator trace. This result still evaluates at the distinct row scores. The reduction to moment matrices is a separate step.

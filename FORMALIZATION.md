@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 不同取值上的矩矩阵
+
+[带权汉克尔矩阵的二次型](Run18HermiteMomResult.lean)分解为平方项之和，各项系数等于权重乘重数。矩阵阶数达到不同候选值的个数时，插值给出求值映射的右逆。这些是经典方法，相关 Lean 实现见 [CatLib](https://github.com/shencebebetterme/CatLib/blob/6ed4e73d58df27602e4f37461a0773b7691d8584/CatLib/LinearAlgebra/PowerMoments.lean)、[MathFinLib](https://github.com/formal-applied-math/mathfinlib/blob/d3e38c603e10d079c1f6f53d51f34116cf25231a/MathFinLib/Probability/Analysis/RealRoots/HermiteIdentity.lean)、[Azurite](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/BasuPollackRoy/Chapter4/Section4_3/Theorem_4_58.lean)。
+
+[8 条定理](HermiteMom18.tsv) · [公理审计](HermiteMom18Audit.lean)。运行 `lake build HermiteMom18` 和 `lake env lean HermiteMom18Audit.lean`。
+
 ## 符号公式计数高斯极值分布的获胜角度
 
 在 $n\ge1$、$\alpha>1$、$0\le h\le\log n$ 下，对每个合法重数模式，[两个符号表达式相乘求和](Run18SignRowsResult.lean)得到该模式的获胜角度数。这个数为正当且仅当有该模式的最优分布。极大、极小均成立，结果与示性函数积分一致。本步仍在各个不同的候选值处求值，化为矩阵计算需要另证。
