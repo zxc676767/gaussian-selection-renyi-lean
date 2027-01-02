@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.phasechart18_end	Run18PhaseChartSides.lean	12	Classical.choice, Quot.sound, propext
+Selection.phasechart18_interior	Run18PhaseChartInterior.lean	11	Classical.choice, Quot.sound, propext
+Selection.phasechart18_left	Run18PhaseChartEnds.lean	24	Classical.choice, Quot.sound, propext
+Selection.phasechart18_local	Run18PhaseChartLocal.lean	15	Classical.choice, Quot.sound, propext
+Selection.phasechart18_result	Run18PhaseChartResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.phasechart18_right	Run18PhaseChartEnds.lean	11	Classical.choice, Quot.sound, propext
+Selection.phasechart18_set	Run18PhaseChartInterior.lean	22	Classical.choice, Quot.sound, propext
+Selection.phasechart18_start	Run18PhaseChartSides.lean	23	Classical.choice, Quot.sound, propext

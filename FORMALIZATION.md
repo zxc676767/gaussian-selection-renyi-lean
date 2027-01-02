@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 高斯三层弧上的解析延拓
+
+[延拓函数](Run18PhaseChartResult.lean)在 (0,1) 上与高斯驻点残差乘 u(1−u) 相等。对正重数 k,l,m 和 log k < h < log(k+l+m)，它在右端 1 解析。若另有 h > log(k+l)，则在左端 0 也解析。[内部零点集](Run18PhaseChartInterior.lean)恰是全部驻点角。
+
+[8 条定理](PhaseChart18.tsv) · [公理审计](PhaseChart18Audit.lean)。运行 `lake build PhaseChart18` 和 `lake env lean PhaseChart18Audit.lean`。
+
 ## 相位阈值积分按降序取出零点
 
 [排序公式](Run18PhaseRankResult.lean)。设 F 在 (0,1] 上解析，F(1)=0，内部零点有限。对 1 ≤ j ≤ N，集合 {v ∈ (0,1) | ∫ᵥ¹ R > j} 的长度就是恰有 j−1 个更大零点的唯一零点，结果严格递减。排序步骤无需左端点的正则性。

@@ -1993,3 +1993,10 @@ name = "PhaseRank18"
 roots = [
   "Run18PhaseRankTail", "Run18PhaseRankCut", "Run18PhaseRankAt", "Run18PhaseRankResult", "PhaseRank18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseChart18"
+roots = [
+  "Run18PhaseChartEnds", "Run18PhaseChartLocal", "Run18PhaseChartInterior", "Run18PhaseChartSides", "Run18PhaseChartResult",
+  "PhaseChart18Audit"
+]

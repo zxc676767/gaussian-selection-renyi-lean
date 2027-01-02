@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Analytic extensions on Gaussian three-level arcs
+
+[The extension](Run18PhaseChartResult.lean) agrees on (0,1) with u(1−u) times the Gaussian stationarity residual. For positive k,l,m and log k < h < log(k+l+m), it is analytic through 1, and also through 0 if h > log(k+l). [The open zero set](Run18PhaseChartInterior.lean) is exactly the set of stationary angles.
+
+[8 theorems](PhaseChart18.tsv) · [audit](PhaseChart18Audit.lean). Run `lake build PhaseChart18` and `lake env lean PhaseChart18Audit.lean`.
+
 ## Ordered extraction by phase thresholds
 
 [Rank formula](Run18PhaseRankResult.lean). Suppose F is analytic on (0,1], F(1)=0 and the open zero set is finite. For j starting at 1, the length of {v ∈ (0,1) | ∫ᵥ¹ R > j} is the unique zero with j−1 larger zeros whenever 1 ≤ j ≤ N. The outputs strictly decrease. This ranking argument needs no regularity at zero.
