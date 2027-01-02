@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.twinopen18_absent	Run18TwinOpenSlots.lean	31	Classical.choice, Quot.sound, propext
+Selection.twinopen18_cont	Run18TwinOpenSlots.lean	25	Classical.choice, Quot.sound, propext
+Selection.twinopen18_cost	Run18TwinOpenCost.lean	14	Classical.choice, Quot.sound, propext
+Selection.twinopen18_feasible	Run18TwinOpenSlots.lean	15	Classical.choice, Quot.sound, propext
+Selection.twinopen18_gap	Run18TwinOpenResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.twinopen18_result	Run18TwinOpenResult.lean	35	Classical.choice, Quot.sound, propext

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 唯一最优支撑数的局部稳定性
+
+在对数阈值之外，[支撑可行性局部不变且可行成本连续](Run18TwinOpenSlots.lean)。[唯一获胜的支撑数](Run18TwinOpenResult.lean)在一个邻域内保持唯一。
+
+[6 条定理](TwinOpen18.tsv) · [公理审计](TwinOpen18Audit.lean)。运行 `lake build TwinOpen18` 和 `lake env lean TwinOpen18Audit.lean`。
+
 ## 每个固定阶数下不同最优支撑数的并列只出现有限次
 
 对每个非空有限维和任意 α>1，[允许不同支撑数的极小分布同时获胜的正熵值只有有限多个](Run18TwinTiesResult.lean)。[统一初段](Run18TwinTiesBasic.lean)消除了正熵下界。此处比较不同支撑数，同一支撑数下不同排序分布之间的并列还需要单独处理。

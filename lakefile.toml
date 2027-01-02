@@ -2272,3 +2272,9 @@ name = "TwinTies18"
 roots = [
   "Run18TwinTiesBasic", "Run18TwinTiesResult", "TwinTies18Audit"
 ]
+
+[[lean_lib]]
+name = "TwinOpen18"
+roots = [
+  "Run18TwinOpenCost", "Run18TwinOpenSlots", "Run18TwinOpenResult", "TwinOpen18Audit"
+]
