@@ -953,3 +953,10 @@ roots = [
   "Run18StarRateTriple", "Run18StarRatePositive", "Run18StarRatePair", "Run18StarRatePrice", "Run18StarRateSum",
   "Run18StarRateResult", "StarRate18Audit"
 ]
+
+[[lean_lib]]
+name = "StarPower18"
+roots = [
+  "Run18StarPowerMills", "Run18StarPowerCube", "Run18StarPowerProbability", "Run18StarPowerWindow", "Run18StarPowerHolder",
+  "Run18StarPowerSum", "Run18StarPowerBinary", "StarPower18Audit"
+]

@@ -7,6 +7,22 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A uniform binary approximation in the critical window
+
+Let $B$ be the binary sum relative to label $j$ and $D=B-W(p)$. If $1-p_j\le x\le\Phi(-1)$ and $x>0$, then for $s$ other active labels and $P=s(s-1)$ the [probability bound](Run18StarPowerProbability.lean) gives
+
+$$D^6\le 52488\,P^6x^8\log(1/x),\qquad
+0\le D\le 7P x^{5/4}.$$
+
+The [second estimate](Run18StarPowerHolder.lean) follows without any inverse cdf. In the critical window $\beta\to0^+$ and $M\to m>0$, a [common cutoff](Run18StarPowerWindow.lean) works for all finite alphabet sizes $n$ and all feasible laws with $j$ largest. In particular
+
+$$D^6\le 52488\,n^{12}(m+1)^8\rho^8 k_0,\qquad
+D\le 7n^2(m+1)^{5/4}\rho^{5/4}.$$
+
+The [binary sum with all trailing coordinates](Run18StarPowerBinary.lean) includes zero coordinates. This proves the binary approximation step in Theorem 29. The critical expansion of that sum and the passage to the limiting objective remain to be linked.
+
+[17 declarations](StarPower18.tsv) · [audit](StarPower18Audit.lean). Run `lake build StarPower18` and `lake env lean StarPower18Audit.lean`.
+
 ## An explicit bound from one atom probability
 
 For $L>0$ and $p_j\ge\Phi(L/\sqrt2)$ let $s$ count the positive coordinates other than $j$. The [binary approximation](Run18StarRateResult.lean) satisfies

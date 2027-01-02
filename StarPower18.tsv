@@ -1,0 +1,18 @@
+declaration	module	line	axioms
+Selection.star18_binary	Run18StarPowerBinary.lean	17	Classical.choice, Quot.sound, propext
+Selection.star18_critical	Run18StarPowerWindow.lean	29	Classical.choice, Quot.sound, propext
+Selection.star18_cube	Run18StarPowerCube.lean	32	Classical.choice, Quot.sound, propext
+Selection.star18_dim	Run18StarPowerProbability.lean	42	Classical.choice, Quot.sound, propext
+Selection.star18_e	Run18StarPowerCube.lean	12	Classical.choice, Quot.sound, propext
+Selection.star18_erase	Run18StarPowerSum.lean	20	Classical.choice, Quot.sound, propext
+Selection.star18_holder	Run18StarPowerHolder.lean	29	Classical.choice, Quot.sound, propext
+Selection.star18_log_weight	Run18StarPowerHolder.lean	13	Classical.choice, Quot.sound, propext
+Selection.star18_mills	Run18StarPowerMills.lean	19	Classical.choice, Quot.sound, propext
+Selection.star18_pairs_le	Run18StarPowerSum.lean	11	Classical.choice, Quot.sound, propext
+Selection.star18_pdf	Run18StarPowerMills.lean	13	Classical.choice, Quot.sound, propext
+Selection.star18_power_six	Run18StarPowerProbability.lean	13	Classical.choice, Quot.sound, propext
+Selection.star18_probability	Run18StarPowerProbability.lean	28	Classical.choice, Quot.sound, propext
+Selection.star18_quantile	Run18StarPowerMills.lean	40	Classical.choice, Quot.sound, propext
+Selection.star18_simple	Run18StarPowerCube.lean	23	Classical.choice, Quot.sound, propext
+Selection.star18_succ	Run18StarPowerSum.lean	30	Classical.choice, Quot.sound, propext
+Selection.star18_window	Run18StarPowerWindow.lean	15	Classical.choice, Quot.sound, propext

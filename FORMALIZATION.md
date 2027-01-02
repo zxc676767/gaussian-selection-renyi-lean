@@ -1,5 +1,21 @@
 # Lean 形式化进度
 
+## 临界窗口内的一致二元近似
+
+以 $j$ 为参照，记二元和为 $B$，$D=B-W(p)$。若 $0<x\le\Phi(-1)$ 且 $1-p_j\le x$，除 $j$ 外有 $s$ 个正坐标，令 $P=s(s-1)$。则有[六次方界](Run18StarPowerProbability.lean)和[幂次估计](Run18StarPowerHolder.lean)
+
+$$D^6\le 52488\,P^6x^8\log(1/x),\qquad
+0\le D\le 7P x^{5/4}.$$
+
+在 $\beta\to0^+$、$M\to m>0$ 的临界窗口内，取 $j$ 为任一最大坐标。[同一个起点](Run18StarPowerWindow.lean)之后，对全部有限维数 $n$ 和可行分布成立
+
+$$D^6\le 52488\,n^{12}(m+1)^8\rho^8 k_0,\qquad
+D\le 7n^2(m+1)^{5/4}\rho^{5/4}.$$
+
+[按全部尾坐标求和的版本](Run18StarPowerBinary.lean)包括零质量坐标。定理 29 中的二元近似环节由此通过。二元和的临界展开及向极限目标的过渡仍待核验。
+
+[17 条声明](StarPower18.tsv) · [公理审计](StarPower18Audit.lean)。运行 `lake build StarPower18` 和 `lake env lean StarPower18Audit.lean`。
+
 ## 由单个原子概率给出的显式误差界
 
 设 $L>0$ 满足 $p_j\ge\Phi(L/\sqrt2)$，除参照坐标 $j$ 外有 $s$ 个正质量坐标。则[二元近似误差](Run18StarRateResult.lean)满足
