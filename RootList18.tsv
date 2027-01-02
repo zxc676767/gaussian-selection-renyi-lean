@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.rootlist18_bound	Run18RootListTriple.lean	28	Classical.choice, Quot.sound, propext
+Selection.rootlist18_finite	Run18RootListResidual.lean	26	Classical.choice, Quot.sound, propext
+Selection.rootlist18_residual	Run18RootListResidual.lean	14	Classical.choice, Quot.sound, propext
+Selection.rootlist18_result	Run18RootListResult.lean	29	Classical.choice, Quot.sound, propext
+Selection.rootlist18_row	Run18RootListResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.rootlist18_triple	Run18RootListTriple.lean	17	Classical.choice, Quot.sound, propext

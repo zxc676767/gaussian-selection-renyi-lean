@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## First complete depth for every admissible triple
+
+The angular test stops when two successive exact counts agree. [The first such depth is the least complete depth](Run18RootListTriple.lean) and is bounded by the actual number of stationary roots. The resulting [finite row test](Run18RootListResult.lean) is equivalent to the full index conditions. It includes uniform laws, two-level laws and rows with no roots. The tests require exact comparisons and integrals.
+
+[6 theorems](RootList18.tsv) · [audit](RootList18Audit.lean). Run `lake build RootList18` and `lake env lean RootList18Audit.lean`.
+
 ## First and permanent stopping depth for a finite zero set
 
 The first equality of successive counts defines a depth $D$. For a finite zero set of size $r$, [depth $j$ is complete precisely for $j\ge D$](Run18RootDepthResult.lean), and $D\le r$. The definition uses exact tests and takes no root count as input.

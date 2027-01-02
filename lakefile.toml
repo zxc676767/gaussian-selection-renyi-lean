@@ -1775,3 +1775,9 @@ name = "RootDepth18"
 roots = [
   "Run18RootDepthBound", "Run18RootDepthFirst", "Run18RootDepthResult", "RootDepth18Audit"
 ]
+
+[[lean_lib]]
+name = "RootList18"
+roots = [
+  "Run18RootListResidual", "Run18RootListTriple", "Run18RootListResult", "RootList18Audit"
+]

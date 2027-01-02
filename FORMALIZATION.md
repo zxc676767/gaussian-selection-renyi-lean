@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 每个允许三值模式的最早完整层数
+
+相邻两层精确计数相等时停止。[首次相等时的前一层是最早完整层](Run18RootListTriple.lean)，不超过实际驻点根数。[有限行判据](Run18RootListResult.lean)与原候选索引条件等价，包含均匀分布、二值分布和无根行。判据需要精确比较与积分。
+
+[6 条定理](RootList18.tsv) · [公理审计](RootList18Audit.lean)。运行 `lake build RootList18` 和 `lake env lean RootList18Audit.lean`。
+
 ## 有限零点集的首次与永久停止层数
 
 定义 $D$ 为相邻层计数首次相等时的前一层。若零点集有限且有 $r$ 个元素，[第 $j$ 层完整当且仅当 $j\ge D$](Run18RootDepthResult.lean)，且 $D\le r$。定义使用精确判据，无需预先输入根数。
