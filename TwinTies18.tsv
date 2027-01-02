@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.twinties18_bounds	Run18TwinTiesBasic.lean	18	Classical.choice, Quot.sound, propext
+Selection.twinties18_floor	Run18TwinTiesBasic.lean	26	Classical.choice, Quot.sound, propext
+Selection.twinties18_pair	Run18TwinTiesResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.twinties18_result	Run18TwinTiesResult.lean	36	Classical.choice, Quot.sound, propext
+Selection.twinties18_win	Run18TwinTiesBasic.lean	14	Classical.choice, Quot.sound, propext

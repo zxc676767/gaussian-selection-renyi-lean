@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 每个固定阶数下不同最优支撑数的并列只出现有限次
+
+对每个非空有限维和任意 α>1，[允许不同支撑数的极小分布同时获胜的正熵值只有有限多个](Run18TwinTiesResult.lean)。[统一初段](Run18TwinTiesBasic.lean)消除了正熵下界。此处比较不同支撑数，同一支撑数下不同排序分布之间的并列还需要单独处理。
+
+[5 条定理](TwinTies18.tsv) · [公理审计](TwinTies18Audit.lean)。运行 `lake build TwinTies18` 和 `lake env lean TwinTies18Audit.lean`。
+
 ## 原支撑成本的两两交点
 
 [带符号偏移](Run18TwinSlotsRay.lean)覆盖较小支撑行的非均匀分支。对任意两个不同支撑数，[原成本表](Run18TwinSlotsResult.lean)在正熵下界以上的共同可行区间中只有有限多个相等点，包含较小支撑的均匀端点。
