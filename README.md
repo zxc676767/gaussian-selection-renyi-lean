@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Leading centering residual on the logarithmic scale
+
+Write $u=\alpha-1$, $L=\log(1/u)$, $R=uL^2$, and let $\zeta>1$ solve $e^\zeta=1+2\zeta$. For the moving center $K$ used in Theorem 29, the [residual limit](Run18RateScaleResidual.lean) is
+
+$$\frac{e^{uK}-1-u(2K-\log(4\pi K)+1)}{uR}\longrightarrow\frac{e^\zeta}{2(2\zeta-1)^2}.$$
+
+The proof retains the quadratic exponential remainder. The linear shift $Q=\zeta-uK$ is $o(R)$ but $Q^2/(uR)$ has a [positive limit](Run18RateScaleResult.lean). The scale $R$ here differs from the probability radius $\rho$. The location of the actual transition still requires a width comparison.
+
+[16 theorems](RateScale18.tsv) · [audit](RateScale18Audit.lean). Run `lake build RateScale18` and `lake env lean RateScale18Audit.lean`.
+
 ## Counting all winners at coexistence
 
 Fix $N=c+2\ge4$ with order sufficiently close to one from above. At $h=S$, the [exact number of labeled maximizers](Run18PeakTieResult.lean) is

@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 对数尺度上中心残差的首项
+
+令 $u=\alpha-1$，$L=\log(1/u)$，$R=uL^2$，并令 $\zeta>1$ 满足 $e^\zeta=1+2\zeta$。对定理 29 的移动中心 $K$，[中心残差极限](Run18RateScaleResidual.lean)为
+
+$$\frac{e^{uK}-1-u(2K-\log(4\pi K)+1)}{uR}\longrightarrow\frac{e^\zeta}{2(2\zeta-1)^2}.$$
+
+证明保留了指数函数二阶余项。偏移 $Q=\zeta-uK$ 满足 $Q=o(R)$，而 $Q^2/(uR)$ 有[正的极限](Run18RateScaleResult.lean)。此处的 $R$ 与概率尺度 $\rho$ 含义不同。实际转折位置仍需通过宽度比较确定。
+
+[16 条定理](RateScale18.tsv) · [公理审计](RateScale18Audit.lean)。运行 `lake build RateScale18` 和 `lake env lean RateScale18Audit.lean`。
+
 ## 并列时的精确解数
 
 固定 $N=c+2\ge4$，阶数从右侧充分接近一。在 $h=S$ 处，[带标签极大值解的数目](Run18PeakTieResult.lean)恰好为

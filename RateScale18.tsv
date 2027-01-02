@@ -1,0 +1,17 @@
+declaration	module	line	axioms
+Selection.ratescale18_comp	Run18RateScaleTransfer.lean	18	Classical.choice, Quot.sound, propext
+Selection.ratescale18_comp_zero	Run18RateScaleTransfer.lean	29	Classical.choice, Quot.sound, propext
+Selection.ratescale18_div	Run18RateScaleRatio.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratescale18_exp	Run18RateScaleExp.lean	26	Classical.choice, Quot.sound, propext
+Selection.ratescale18_inv	Run18RateScaleBase.lean	35	Classical.choice, Quot.sound, propext
+Selection.ratescale18_line	Run18RateScaleExp.lean	19	Classical.choice, Quot.sound, propext
+Selection.ratescale18_log	Run18RateScaleRatio.lean	26	Classical.choice, Quot.sound, propext
+Selection.ratescale18_log_center	Run18RateScaleResidual.lean	38	Classical.choice, Quot.sound, propext
+Selection.ratescale18_pos	Run18RateScaleBase.lean	26	Classical.choice, Quot.sound, propext
+Selection.ratescale18_q	Run18RateScaleResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratescale18_remainder	Run18RateScaleResidual.lean	22	Classical.choice, Quot.sound, propext
+Selection.ratescale18_residual	Run18RateScaleResidual.lean	55	Classical.choice, Quot.sound, propext
+Selection.ratescale18_shift	Run18RateScaleRatio.lean	36	Classical.choice, Quot.sound, propext
+Selection.ratescale18_square	Run18RateScaleResult.lean	28	Classical.choice, Quot.sound, propext
+Selection.ratescale18_top	Run18RateScaleBase.lean	21	Classical.choice, Quot.sound, propext
+Selection.ratescale18_zero	Run18RateScaleBase.lean	32	Classical.choice, Quot.sound, propext

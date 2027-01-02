@@ -1359,3 +1359,10 @@ name = "PeakTie18"
 roots = [
   "Run18PeakTieFlat", "Run18PeakTieSplit", "Run18PeakTieUnion", "Run18PeakTieResult", "PeakTie18Audit"
 ]
+
+[[lean_lib]]
+name = "RateScale18"
+roots = [
+  "Run18RateScaleBase", "Run18RateScaleRatio", "Run18RateScaleResult", "Run18RateScaleTransfer", "Run18RateScaleExp",
+  "Run18RateScaleResidual", "RateScale18Audit"
+]
