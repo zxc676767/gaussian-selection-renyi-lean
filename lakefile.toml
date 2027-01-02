@@ -1659,3 +1659,9 @@ name = "WideEvent18"
 roots = [
   "Run18WideEventResult", "WideEvent18Audit"
 ]
+
+[[lean_lib]]
+name = "WideWindow18"
+roots = [
+  "Run18WideWindowHigh", "Run18WideWindowLow", "Run18WideWindowFirst", "Run18WideWindowResult", "WideWindow18Audit"
+]

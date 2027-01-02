@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 固定支撑上限下的全正熵分类
+
+固定 $k\ge2$。对充分小的 $u>0$ 和每个 $N\ge k+1$，[存在支撑不超过 $k$ 的最优分布](Run18WideWindowResult.lean)当且仅当正熵不超过 $k$ 和 $k+1$ 的并列阈值。在此范围内，前 $k-1$ 个阈值给出全部极小分布。在所有正熵上，这张表给出不超过 $k$ 的全部最优支撑数，超过该阈值后对应集合为空。
+
+[4 条定理](WideWindow18.tsv) · [公理审计](WideWindow18Audit.lean)。运行 `lake build WideWindow18` 和 `lake env lean WideWindow18Audit.lean`。
+
 ## 相邻支撑并列的熵值与环境维数无关
 
 固定整数 $k\ge2$。对充分小的 $u>0$，[支撑数 $k$ 和 $k+1$ 同时最优](Run18WideEventResult.lean)的正熵值恰有一个，对所有 $N\ge k+1$ 相同。此处恰好两个置换轨道取到最小值，带标号解数共为 $N\binom{N}{k}$。阶数门槛仍可依赖 $k$。

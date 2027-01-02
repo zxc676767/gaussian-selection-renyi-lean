@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.widewindow18_first	Run18WideWindowFirst.lean	17	Classical.choice, Quot.sound, propext
+Selection.widewindow18_high	Run18WideWindowHigh.lean	17	Classical.choice, Quot.sound, propext
+Selection.widewindow18_low	Run18WideWindowLow.lean	18	Classical.choice, Quot.sound, propext
+Selection.widewindow18_result	Run18WideWindowResult.lean	19	Classical.choice, Quot.sound, propext
