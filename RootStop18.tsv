@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.rootstop18_growth	Run18RootStopGrowth.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootstop18_nested	Run18RootStopNested.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootstop18_result	Run18RootStopResult.lean	14	Classical.choice, Quot.sound, propext

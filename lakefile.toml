@@ -1763,3 +1763,9 @@ name = "RootFin18"
 roots = [
   "Run18RootFinPair", "Run18RootFinOne", "Run18RootFinResult", "RootFin18Audit"
 ]
+
+[[lean_lib]]
+name = "RootStop18"
+roots = [
+  "Run18RootStopNested", "Run18RootStopGrowth", "Run18RootStopResult", "RootStop18Audit"
+]

@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact stopping by comparing two successive counts
+
+For a continuous real function on the open unit interval, [the counts at depths $j$ and $j+1$ agree exactly when depth $j$ has extracted every zero](Run18RootStopResult.lean) in the specified open subinterval. Any missed zero forces a new one at the next depth. This uses the exact integral tests defining `orbit11Hits` and allows zeros without a sign change.
+
+[3 theorems](RootStop18.tsv) · [audit](RootStop18Audit.lean). Run `lake build RootStop18` and `lake env lean RootStop18Audit.lean`.
+
 ## Finite stationary root sets for the full candidate list
 
 For every $\alpha>1$ and every entropy, [each admissible row has finitely many stationary roots](Run18RootFinResult.lean), including roots that do not optimize the objective. The [singleton statement](Run18RootFinOne.lean) allows the singleton in any of the three positions. This gives qualitative finiteness in Theorem 20. Its numerical bound and parameter cell decomposition remain open in Lean.

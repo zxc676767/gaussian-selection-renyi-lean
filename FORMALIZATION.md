@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 相邻层计数相等的精确停止判据
+
+对开单位区间上的连续实函数，[第 $j$ 和 $j+1$ 层根数相等，当且仅当第 $j$ 层已提取给定开子区间内的全部零点](Run18RootStopResult.lean)。若有遗漏，下一层必会新增至少一个根。判据依赖 `orbit11Hits` 的精确积分测试，涵盖不变号的根。
+
+[3 条定理](RootStop18.tsv) · [公理审计](RootStop18Audit.lean)。运行 `lake build RootStop18` 和 `lake env lean RootStop18Audit.lean`。
+
 ## 候选表全部驻点根的有限性
 
 对任意 $\alpha>1$ 和任意熵，[每个允许的重数模式都只有有限个驻点根](Run18RootFinResult.lean)，包括没有达到极值的驻点。[单点组结论](Run18RootFinOne.lean)允许单点组处于三个位置中的任意一个。定理 20 的定性有限性由此得到。根数的指定上界与参数胞腔分解仍待形式化。
