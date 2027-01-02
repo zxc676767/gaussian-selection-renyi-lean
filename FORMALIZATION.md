@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 近一阶时整个开熵区间上的最小值解集
+
+固定维数 $N=n+1\ge2$，任给 $\varepsilon>0$，对所有充分小的 $u>0$，[全区间分类](Run18OrderOuterResult.lean)给出严格递增的 $N-2$ 个转变熵。第 $r$ 个转变熵的归一化质量与 $e\sqrt{r(r+1)}$ 的距离小于 $\varepsilon$。同一张表同时适用于**每个** $0<h<\log N$。
+
+令 $k=1+\#\{H_i<h\}$，$l=1+\#\{H_i\le h\}$。由[解集公式](Run18TraceStairProfile.lean)，全部最小值解恰为具有一个最大分量及 $k$ 或 $l$ 个相等的正小分量、其余补零的可行分布。若 $k=l$，带标签解数为 $N\binom{N-1}k$。否则 $l=k+1$，解数为 $N\binom Nl$。分类依赖隐式转变熵，尚未给出阶数的数值门槛或转变位置的收敛速率。
+
+[8 条定理](OrderOuter18.tsv) · [公理审计](OrderOuter18Audit.lean)。运行 `lake build OrderOuter18` 和 `lake env lean OrderOuter18Audit.lean`。
+
 ## 正熵充分小时归一化质量两端的分类
 
 固定维数 $n+1$，$n\ge1$，令 $c_j=e\sqrt{j(j+1)}$，$b_j=(c_j+c_{j+1})/2$。存在 $\eta>0$，使得对所有充分小的 $u>0$，[端点分类](Run18OrderLevelResult.lean)同时适用于每个 $0<h<\eta$。

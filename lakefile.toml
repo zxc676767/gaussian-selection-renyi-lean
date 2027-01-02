@@ -1198,3 +1198,10 @@ name = "OrderLevel18"
 roots = [
   "Run18OrderLevelFixed", "Run18OrderLevelBase", "Run18OrderLevelMove", "Run18OrderLevelResult", "OrderLevel18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderOuter18"
+roots = [
+  "Run18OrderOuterAway", "Run18OrderOuterAbove", "Run18OrderOuterBoth", "Run18OrderOuterRows", "Run18OrderOuterGlue",
+  "Run18OrderOuterResult", "OrderOuter18Audit"
+]

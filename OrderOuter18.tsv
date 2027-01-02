@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.ordouter18_above	Run18OrderOuterAbove.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordouter18_away	Run18OrderOuterAway.lean	18	Classical.choice, Quot.sound, propext
+Selection.ordouter18_both	Run18OrderOuterBoth.lean	19	Classical.choice, Quot.sound, propext
+Selection.ordouter18_glue	Run18OrderOuterGlue.lean	18	Classical.choice, Quot.sound, propext
+Selection.ordouter18_lower	Run18OrderOuterRows.lean	17	Classical.choice, Quot.sound, propext
+Selection.ordouter18_profile	Run18OrderOuterRows.lean	29	Classical.choice, Quot.sound, propext
+Selection.ordouter18_result	Run18OrderOuterResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.ordouter18_upper	Run18OrderOuterRows.lean	23	Classical.choice, Quot.sound, propext

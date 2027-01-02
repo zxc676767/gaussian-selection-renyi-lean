@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## All minimizing laws over the full open entropy interval near order one
+
+For every fixed dimension $N=n+1\ge2$ and every tolerance $\varepsilon>0$, the [global classification](Run18OrderOuterResult.lean) holds for all sufficiently small $u>0$. There is one strictly ordered list of $N-2$ transition entropies. Its $r$th member has normalized mass within $\varepsilon$ of $e\sqrt{r(r+1)}$. The same list works at **every** $0<h<\log N$.
+
+Write $k=1+\#\{H_i<h\}$ and $l=1+\#\{H_i\le h\}$. The [profile](Run18TraceStairProfile.lean) consists of all feasible laws with a single largest mass and either $k$ or $l$ equal positive followers, with zeros elsewhere. If $k=l$ the labeled count is $N\binom{N-1}k$. Otherwise $l=k+1$ and the count is $N\binom Nl$. This gives an exact classification via implicit transition entropies. Neither a numerical order cutoff nor a displacement rate is asserted.
+
+[8 theorems](OrderOuter18.tsv) · [audit](OrderOuter18Audit.lean). Run `lake build OrderOuter18` and `lake env lean OrderOuter18Audit.lean`.
+
 ## Both outer mass regions at small positive entropy
 
 In fixed dimension $n+1$ with $n\ge1$, put $c_j=e\sqrt{j(j+1)}$ and $b_j=(c_j+c_{j+1})/2$. There exists $\eta>0$ such that for all sufficiently small $u>0$ the [endpoint classification](Run18OrderLevelResult.lean) holds simultaneously for every $0<h<\eta$.
