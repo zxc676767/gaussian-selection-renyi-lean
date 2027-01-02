@@ -822,3 +822,10 @@ roots = [
   "Run18DilationPoint", "Run18DilationIntegrate", "Run18DilationChange", "Run18DilationDecay", "Run18DilationResult",
   "Dilation18Audit"
 ]
+
+[[lean_lib]]
+name = "Offer18"
+roots = [
+  "Run18OfferCdf", "Run18OfferSurplus", "Run18OfferPrice", "Run18OfferAttain", "Run18OfferDiff",
+  "Run18OfferWidth", "Run18OfferClass", "Run18OfferGap", "Run18OfferExclude", "Offer18Audit"
+]

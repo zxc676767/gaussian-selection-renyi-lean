@@ -1,0 +1,13 @@
+declaration	module	line	axioms
+Selection.BandTest18Pair.offer18_class	Run18OfferClass.lean	13	Classical.choice, Quot.sound, propext
+Selection.Offer18Price.product	Run18OfferPrice.lean	19	Classical.choice, Quot.sound, propext
+Selection.Offer18Price.sum	Run18OfferPrice.lean	34	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.offer18_attain	Run18OfferAttain.lean	14	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.offer18_gap	Run18OfferGap.lean	15	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.offer18_width	Run18OfferWidth.lean	14	Classical.choice, Quot.sound, propext
+Selection.offer18_cdf	Run18OfferCdf.lean	21	Classical.choice, Quot.sound, propext
+Selection.offer18_diff	Run18OfferDiff.lean	14	Classical.choice, Quot.sound, propext
+Selection.offer18_exclude	Run18OfferExclude.lean	16	Classical.choice, Quot.sound, propext
+Selection.offer18_indicator	Run18OfferCdf.lean	12	Classical.choice, Quot.sound, propext
+Selection.offer18_prod	Run18OfferSurplus.lean	13	Classical.choice, Quot.sound, propext
+Selection.offer18_surplus	Run18OfferSurplus.lean	27	Classical.choice, Quot.sound, propext

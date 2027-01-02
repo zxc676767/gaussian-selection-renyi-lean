@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A width comparison across supports
+
+Suppose a pricing solution for $p$ has one price at zero and $m\ge1$ other active prices equal to $-x$, where $x>0$. Let the mass at the first price be $p_i$. Choose any positive coordinate $q_j$ of another law with $1+l$ active labels, $l>m$. Then [the width strictly decreases](Run18OfferWidth.lean) under the condition
+
+$$\left(1+\frac{2\log(l/m)}{x^2}\right)(1-q_j)<1-p_i.$$
+
+The remaining positive entries of $q$ can be unequal. The [difference of face costs](Run18OfferDiff.lean) follows by integrating a difference of distribution functions. Trial prices and the discrete integral comparison then give an [exclusion test at fixed entropy](Run18OfferExclude.lean). This is a further step towards Proposition 28.
+
+[12 declarations](Offer18.tsv) · [audit](Offer18Audit.lean). Run `lake build Offer18` and `lake env lean Offer18Audit.lean`.
+
 ## A finite comparison of Gaussian integrals
 
 Let $\Phi$ be the standard normal CDF and set
