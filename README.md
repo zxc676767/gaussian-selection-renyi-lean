@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Excluding large positive supports in every dimension
+
+Fix a compact subset of $(0,\infty)$ for $M$. For all sufficiently small $u>0$, [every minimizer](Run18WideExcludeResult.lean) in any finite dimension has strictly fewer than $\exp(0.49 K(u))$ positive coordinates after a largest one is removed. [A common ultrafilter](Run18WideExcludePath.lean) puts the entropy and width bounds on the same path. Zero coordinates are removed before applying the full-support estimate.
+
+[4 theorems](WideExclude18.tsv) · [audit](WideExclude18Audit.lean). Run `lake build WideExclude18` and `lake env lean WideExclude18Audit.lean`.
+
 ## Large supports and a necessary width inequality
 
 Along a full-support minimizing path with $M\to m>0$, write $s>0$ for the limiting normalized mass outside a largest coordinate and $w$ for the limiting truncated support scale. [Comparing with a binary law](Run18WideLowerResult.lean) yields $\sqrt{2}\,s(1+w)\le 2m$.

@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.wideexclude18_box	Run18WideExcludeBox.lean	20	Classical.choice, Quot.sound, propext
+Selection.wideexclude18_full	Run18WideExcludeFull.lean	18	Classical.choice, Quot.sound, propext
+Selection.wideexclude18_path	Run18WideExcludePath.lean	20	Classical.choice, Quot.sound, propext
+Selection.wideexclude18_result	Run18WideExcludeResult.lean	19	Classical.choice, Quot.sound, propext

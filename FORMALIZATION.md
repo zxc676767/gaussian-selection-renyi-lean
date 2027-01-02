@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 在所有有限维排除大支撑
+
+固定 $M$ 所在的正半轴紧子集。当 $u>0$ 充分小时，任意有限维的[每个极小分布](Run18WideExcludeResult.lean)去掉一个最大坐标后，正坐标数严格小于 $\exp(0.49 K(u))$。[同一超滤子](Run18WideExcludePath.lean)使熵与宽度的极限估计适用于同一条路径。应用全正支撑估计前先删除零坐标。
+
+[4 条定理](WideExclude18.tsv) · [公理审计](WideExclude18Audit.lean)。运行 `lake build WideExclude18` 和 `lake env lean WideExclude18Audit.lean`。
+
 ## 大支撑极小分布的必要不等式
 
 设全正支撑的极小分布满足 $M\to m>0$，去掉最大坐标后的归一化质量趋于 $s>0$，截断支撑尺度趋于 $w$。与[二点分布比较](Run18WideLowerResult.lean)给出 $\sqrt{2}\,s(1+w)\le 2m$。
