@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.widerange18_mass	Run18WideRangeMass.lean	20	Classical.choice, Quot.sound, propext
+Selection.widerange18_mono	Run18WideRangeSelect.lean	23	Classical.choice, Quot.sound, propext
+Selection.widerange18_pos	Run18WideRangeMass.lean	26	Classical.choice, Quot.sound, propext
+Selection.widerange18_positive	Run18WideRangeGap.lean	20	Classical.choice, Quot.sound, propext
+Selection.widerange18_result	Run18WideRangeResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.widerange18_row	Run18WideRangeRow.lean	33	Classical.choice, Quot.sound, propext
+Selection.widerange18_spacing	Run18WideRangeGap.lean	29	Classical.choice, Quot.sound, propext
+Selection.widerange18_spec	Run18WideRangeSelect.lean	41	Classical.choice, Quot.sound, propext
+Selection.widerange18_table	Run18WideRangeTable.lean	31	Classical.choice, Quot.sound, propext
+Selection.widerange18_top	Run18WideRangeSelect.lean	31	Classical.choice, Quot.sound, propext

@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A growing range with uniform error control
+
+There is a [single integer cutoff](Run18WideRangeResult.lean) $d(u)$ increasing to infinity as $u\downarrow0$. For all sufficiently small $u$, the [table](Run18WideRangeTable.lean) gives the full staircase for $2\le N\le d(u)+4$. In arbitrary larger dimensions it gives the tests for supports through $d(u)+3$ and exact ties through the next size. For each $2\le j\le d(u)+2$ the [row estimates](Run18WideRangeRow.lean) have error below $R/(d(u)+1)$ after the common displacement is subtracted on the log scale. The relative errors of the logarithmic spacings in both normalized mass and entropy have the same bound. Here $R=u\log^2(1/u)$. The construction tests entire intervals of orders. It gives no effective lower bound for $d(u)$ and does not reach the prescribed exponential range of Theorem 40.
+
+[10 theorems](WideRange18.tsv) · [audit](WideRange18Audit.lean). Run `lake build WideRange18` and `lake env lean WideRange18Audit.lean`.
+
 ## Cancellation in logarithmic entropy spacings
 
 Set $R=u\log^2(1/u)$ and write $H_j$ for the entropy at the tie of supports $j$ and $j+1$. For fixed $j\ge2$ the [logarithmic spacing](Run18WideSpacingAdjacent.lean) is $\log(H_{j+1}/H_j)=\tfrac12\log((j+1)/(j-1))+o(R)$. For a fixed upper transition $S$ in dimension at least four, [the mixed ratio](Run18WideSpacingMixed.lean) satisfies $\log(S/H_j)=\log(m_S/m_j)+o(R)$, where the two masses are the limiting transition values. The positive first corrections cancel.

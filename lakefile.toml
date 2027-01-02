@@ -1696,3 +1696,10 @@ roots = [
   "Run18WideSpacingLower", "Run18WideSpacingUpper", "Run18WideSpacingDiff", "Run18WideSpacingAdjacent", "Run18WideSpacingMixed",
   "WideSpacing18Audit"
 ]
+
+[[lean_lib]]
+name = "WideRange18"
+roots = [
+  "Run18WideRangeSelect", "Run18WideRangeMass", "Run18WideRangeGap", "Run18WideRangeRow", "Run18WideRangeTable",
+  "Run18WideRangeResult", "WideRange18Audit"
+]

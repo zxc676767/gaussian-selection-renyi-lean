@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 随阶数变化的统一误差界
+
+存在[同一个整数截断](Run18WideRangeResult.lean) $d(u)$，在 $u\downarrow0$ 时单调趋于无穷。对充分小的 $u$，[支撑表](Run18WideRangeTable.lean)在 $2\le N\le d(u)+4$ 内给出全部转换。在任意更高维，表中可判定至 $d(u)+3$ 的所有支撑数及与下一支撑数的并列。对 $2\le j\le d(u)+2$，[逐行估计](Run18WideRangeRow.lean)给出对数位移扣除公共首项后的误差小于 $R/(d(u)+1)$，归一化质量和原始熵的对数间距相对误差也小于该界，其中 $R=u\log^2(1/u)$。构造要检验整个阶数区间，尚无 $d(u)$ 的有效增长下界，未达到定理 40 指定的指数范围。
+
+[10 条定理](WideRange18.tsv) · [公理审计](WideRange18Audit.lean)。运行 `lake build WideRange18` 和 `lake env lean WideRange18Audit.lean`。
+
 ## 原始熵对数间距的首项抵消
 
 设 $R=u\log^2(1/u)$，$H_j$ 为支撑数 $j$ 与 $j+1$ 并列的熵值。固定 $j\ge2$ 时，[相邻对数间距](Run18WideSpacingAdjacent.lean)满足 $\log(H_{j+1}/H_j)=\tfrac12\log((j+1)/(j-1))+o(R)$。固定四维以上的极大值形状转换熵 $S$，[跨极值的比值](Run18WideSpacingMixed.lean)满足 $\log(S/H_j)=\log(m_S/m_j)+o(R)$，其中两个质量是相应极限转换值。两者的正首项修正相互抵消。
