@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A common positive relative shift for all minimizing support changes
+
+Fix $N=n+1\ge2$. For each $1\le r<n$, let $h_r$ denote the [unique entropy](Run18RateEventTable.lean) where minimizers of support sizes $r+1$ and $r+2$ coexist. Write $L_r=e\sqrt{r(r+1)}$. The [simultaneous displacement theorem](Run18RateEventResult.lean) strengthens the order estimate for the lower transitions in Theorem 29:
+
+$$ \frac{M(u,h_r)-L_r}{L_r\,u\log^2(1/u)}\longrightarrow \kappa=\frac{e^\zeta}{2(2\zeta-1)^3}>0. $$
+
+For every tolerance one sufficiently small range of $u$ works for **all** the transitions at this fixed dimension. Every one moves to larger $M$. The theorem gives no dimension-independent range.
+
+[5 theorems](RateEvent18.tsv) · [audit](RateEvent18Audit.lean). Run `lake build RateEvent18` and `lake env lean RateEvent18Audit.lean`.
+
 ## The first displacement of every pairwise crossing in a positive compact interval
 
 Fix $1\le r<s$ and $L=e\sqrt{rs}$. Along any path of equalities between the actual widths of these branches as $u\downarrow0$, with $M$ in a compact subset of $(0,\infty)$, the [crossing theorem](Run18RateTieResult.lean) gives

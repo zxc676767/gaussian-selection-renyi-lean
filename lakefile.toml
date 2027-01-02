@@ -1429,3 +1429,9 @@ name = "RateTie18"
 roots = [
   "Run18RateTieTransfer", "Run18RateTieLog", "Run18RateTieResult", "RateTie18Audit"
 ]
+
+[[lean_lib]]
+name = "RateEvent18"
+roots = [
+  "Run18RateEventTable", "Run18RateEventLimit", "Run18RateEventResult", "RateEvent18Audit"
+]

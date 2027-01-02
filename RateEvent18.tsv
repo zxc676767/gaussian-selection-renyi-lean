@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.rateevent18_identify	Run18RateEventTable.lean	27	Classical.choice, Quot.sound, propext
+Selection.rateevent18_limit	Run18RateEventLimit.lean	18	Classical.choice, Quot.sound, propext
+Selection.rateevent18_relative	Run18RateEventResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.rateevent18_result	Run18RateEventResult.lean	25	Classical.choice, Quot.sound, propext
+Selection.rateevent18_table	Run18RateEventTable.lean	21	Classical.choice, Quot.sound, propext

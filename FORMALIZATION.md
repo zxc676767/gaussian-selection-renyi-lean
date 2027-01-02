@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 全部最小值支撑转换点的共同正相对位移
+
+固定 $N=n+1\ge2$。对每个 $1\le r<n$，记 $h_r$ 为支撑数 $r+1$ 与 $r+2$ 的最小分布共存的[唯一熵值](Run18RateEventTable.lean)。令 $L_r=e\sqrt{r(r+1)}$。[同步位移定理](Run18RateEventResult.lean)加强了定理 29 对最小值转换点的阶估计。
+
+$$ \frac{M(u,h_r)-L_r}{L_r\,u\log^2(1/u)}\longrightarrow\kappa=\frac{e^\zeta}{2(2\zeta-1)^3}>0. $$
+
+每给定一个误差容限，同一充分小的 $u$ 区间适用于该维数下的全部转换点。每个转换点都向较大的 $M$ 移动。充分小的范围仍可依赖维数。
+
+[5 条定理](RateEvent18.tsv) · [公理审计](RateEvent18Audit.lean)。运行 `lake build RateEvent18` 和 `lake env lean RateEvent18Audit.lean`。
+
 ## 正紧区间内任意两分支交点的首项位移
 
 固定 $1\le r<s$，$L=e\sqrt{rs}$。当 $u\downarrow0$，若两支真实宽度相等且 $M$ 留在 $(0,\infty)$ 的紧子集内，[交点定理](Run18RateTieResult.lean)给出
