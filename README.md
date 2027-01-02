@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Strict comparison with an equal-tail law at a second order
+
+The sharp cross-order entropy bounds are established in [Sakai and Iwata, Theorem 2, equations (252)–(253)](https://arxiv.org/pdf/1605.00019#page=23). This formalization treats the one-leader side for finite orders greater than one. It includes an explicit strictness argument outside the indicated class.
+
+Let $q$ have one largest atom and equal positive masses in all other positions. If $H_a(p)=H_a(q)$ for $a>1$ and $p$ does not have that form, the [strict comparison](Run18OrderPeakResult.lean) gives $H_v(p)<H_v(q)$ for $1<v<a$ and $H_v(p)>H_v(q)$ for $v>a$. Zeros in $p$ are allowed. The proof combines a [strict leading-mass bound](Run18OrderPeakStrict.lean) with [two-point interpolation](Orbit12Chord.lean).
+
+[6 theorems](OrderPeak18.tsv) · [audit](OrderPeak18Audit.lean). Run `lake build OrderPeak18` and `lake env lean OrderPeak18Audit.lean`.
+
 ## Counting genuine minimizing-support changes
 
 For each fixed $N\ge2$ and all sufficiently small $u>0$, the [support theorem](Run18OrderCountResult.lean) counts entropies where two actual Gaussian minimizers have unequal positive support sizes. There are exactly $N-2$ such entropies in $(0,\log N)$. For each $r=2,\ldots,N-1$ the sizes $r$ and $r+1$ coexist at [exactly one entropy](Run18OrderCountUnique.lean), with no other sizes there.

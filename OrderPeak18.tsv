@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.ordpeak18_flat	Run18OrderPeakSort.lean	14	Classical.choice, Quot.sound, propext
+Selection.ordpeak18_ne	Run18OrderPeakSort.lean	30	Classical.choice, Quot.sound, propext
+Selection.ordpeak18_result	Run18OrderPeakResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.ordpeak18_spread	Run18OrderPeakSpread.lean	14	Classical.choice, Quot.sound, propext
+Selection.ordpeak18_strict	Run18OrderPeakStrict.lean	14	Classical.choice, Quot.sound, propext
+Selection.ordpeak18_weak	Run18OrderPeakBase.lean	18	Classical.choice, Quot.sound, propext

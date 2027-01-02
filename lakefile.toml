@@ -1211,3 +1211,10 @@ name = "OrderCount18"
 roots = [
   "Run18OrderCountEvents", "Run18OrderCountRanks", "Run18OrderCountUnique", "Run18OrderCountResult", "OrderCount18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderPeak18"
+roots = [
+  "Run18OrderPeakBase", "Run18OrderPeakStrict", "Run18OrderPeakSpread", "Run18OrderPeakSort", "Run18OrderPeakResult",
+  "OrderPeak18Audit"
+]

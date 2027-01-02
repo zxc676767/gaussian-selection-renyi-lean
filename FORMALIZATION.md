@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 与全支撑等尾分布的跨阶严格比较
+
+跨阶熵的锐界已有 [Sakai 与 Iwata 的定理 2，式 (252)–(253)](https://arxiv.org/pdf/1605.00019#page=23)。这里形式化其中关于一个最大分量且其余分量相等的一侧，范围限于大于一的有限阶数，并给出其他形状下的严格性证明。
+
+设 $q$ 有一个最大分量，其他位置均为相等的正数。若 $a>1$，$H_a(p)=H_a(q)$，且 $p$ 不具备上述形状，则[严格比较](Run18OrderPeakResult.lean)给出 $1<v<a$ 时 $H_v(p)<H_v(q)$，$v>a$ 时 $H_v(p)>H_v(q)$。允许 $p$ 具有零分量。证明结合了[最大分量的严格界](Run18OrderPeakStrict.lean)和[两点插值](Orbit12Chord.lean)。
+
+[6 条定理](OrderPeak18.tsv) · [公理审计](OrderPeak18Audit.lean)。运行 `lake build OrderPeak18` 和 `lake env lean OrderPeak18Audit.lean`。
+
 ## 由实际最小值解计数支撑转变
 
 对每个固定的 $N\ge2$ 及所有充分小的 $u>0$，[支撑定理](Run18OrderCountResult.lean)按两个实际高斯宽度最小值解的正支撑数不同来定义转变。在 $(0,\log N)$ 内恰有 $N-2$ 个这样的熵。对每个 $r=2,\ldots,N-1$，支撑数 $r$ 和 $r+1$ 在[唯一一个熵](Run18OrderCountUnique.lean)处并列，且没有其他支撑数参与。
