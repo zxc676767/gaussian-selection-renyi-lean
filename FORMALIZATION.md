@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 高斯熵约束下的符号积分反演
+
+[第 24 项的径向公式](Run18ScaleOrbitResult.lean)已对 `α > 1`、`log k < h < log(k+l+m)`、正外侧重数和 `0 < u < 1` 验证。符号积分可积并还原唯一半径，包括 `l = 0`、`u = 1/2` 的两值情形。低熵下未截断角度积分的收敛性仍待形式化。
+
+[6 条定理](ScaleOrbit18.tsv) · [公理审计](ScaleOrbit18Audit.lean)。运行 `lake build ScaleOrbit18` 和 `lake env lean ScaleOrbit18Audit.lean`。
+
 ## 开区间上的精确反演
 
 [符号积分公式](Run18ScaleLocateResult.lean)在所列正则性和增长条件下还原正单根的半径。核函数区间可积，修正函数在交点处导数为零。核函数只需在开区间内逐点相等。

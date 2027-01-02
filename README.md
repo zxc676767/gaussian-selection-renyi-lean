@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Signed scale inversion for the Gaussian entropy problem
+
+[The radial part of item 24](Run18ScaleOrbitResult.lean) now follows for `α > 1`, `log k < h < log(k+l+m)`, positive outer multiplicities and `0 < u < 1`. The signed integral is finite and reconstructs the unique entropy radius. It includes the two-level choice `l = 0`, `u = 1/2`. Convergence of the separate uncut angular integral at low entropy remains open in this formalization.
+
+[6 theorems](ScaleOrbit18.tsv) · [audit](ScaleOrbit18Audit.lean). Run `lake build ScaleOrbit18` and `lake env lean ScaleOrbit18Audit.lean`.
+
 ## Exact recovery on the original open chart
 
 [The signed formula](Run18ScaleLocateResult.lean) recovers the radius of a positive simple zero under the stated regularity and growth conditions. The kernel is interval integrable and the corrected map has derivative zero at the crossing. Equality of kernels is only required in the open interval.

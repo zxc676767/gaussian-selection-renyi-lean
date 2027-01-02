@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.scaleorbit18_at	Run18ScaleOrbitResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.scaleorbit18_limit	Run18ScaleOrbitBase.lean	27	Classical.choice, Quot.sound, propext
+Selection.scaleorbit18_pos	Run18ScaleOrbitBase.lean	38	Classical.choice, Quot.sound, propext
+Selection.scaleorbit18_result	Run18ScaleOrbitResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.scaleorbit18_smooth	Run18ScaleOrbitBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.scaleorbit18_zero	Run18ScaleOrbitBase.lean	32	Classical.choice, Quot.sound, propext
