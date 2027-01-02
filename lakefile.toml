@@ -2152,3 +2152,9 @@ name = "ScaleTable18"
 roots = [
   "Run18ScaleTablePhase", "Run18ScaleTableAngles", "Run18ScaleTableResult", "ScaleTable18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleWins18"
+roots = [
+  "Run18ScaleWinsValue", "Run18ScaleWinsResult", "ScaleWins18Audit"
+]

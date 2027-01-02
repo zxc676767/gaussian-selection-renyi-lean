@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 符号积分恢复全部带标签极值解
+
+[双向等价定理](Run18ScaleWinsResult.lean)覆盖所有有限 `n ≥ 1`、`α > 1`、闭熵区间、两种极值和全部并列。均匀项直接计算，其他情形在生成角度、恢复概率与目标值时均使用符号积分。构造使用精确实数积分，低熵分支仍采用嵌套计数。
+
+[4 条定理](ScaleWins18.tsv) · [公理审计](ScaleWins18Audit.lean)。运行 `lake build ScaleWins18` 和 `lake env lean ScaleWins18Audit.lean`。
+
 ## 以符号积分计算所有候选标签
 
 [候选表](Run18ScaleTableResult.lean)在角度方程的每次求值中使用符号积分计算半径，并用相位积分生成候选角。计数覆盖两种情况，熵不超过 `log(k+l)` 时采用有界嵌套积分。

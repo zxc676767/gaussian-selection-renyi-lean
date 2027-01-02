@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## All labelled optimizers using the signed radius
+
+[The equivalence](Run18ScaleWinsResult.lean) covers every finite `n ≥ 1`, every `α > 1`, the closed entropy interval, both objectives and all ties. Uniform entries are evaluated directly. The signed radius is used both in generating the angles and in recovering the laws and values. This is an exact real integral construction, with the nested phase count in the low-entropy branch.
+
+[4 theorems](ScaleWins18.tsv) · [audit](ScaleWins18Audit.lean). Run `lake build ScaleWins18` and `lake env lean ScaleWins18Audit.lean`.
+
 ## The stationary table with the signed radial formula
 
 [The index table](Run18ScaleTableResult.lean) uses the signed radial integral at every angular evaluation, then phase integrals to compute the candidate angles. Both branches of the count are covered. At and below `log(k+l)` the construction uses the bounded nested count.

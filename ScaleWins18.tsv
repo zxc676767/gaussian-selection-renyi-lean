@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.scalewins18_laws	Run18ScaleWinsResult.lean	37	Classical.choice, Quot.sound, propext
+Selection.scalewins18_result	Run18ScaleWinsResult.lean	46	Classical.choice, Quot.sound, propext
+Selection.scalewins18_value	Run18ScaleWinsValue.lean	22	Classical.choice, Quot.sound, propext
+Selection.scalewins18_win	Run18ScaleWinsResult.lean	20	Classical.choice, Quot.sound, propext
