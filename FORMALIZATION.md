@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 存在不等价极小分布的正熵值只有有限个
+
+[分布层面的结论](Run18SameTieResult.lean)对每个固定的 α > 1 和每个非空有限维成立，排除仅因坐标置换产生的重复。[证明](Run18SameTieFinite.lean)分别处理不同支撑数和同一支撑数的两种情况。
+
+[5 条定理](SameTie18.tsv) · [公理审计](SameTie18Audit.lean)。运行 `lake build SameTie18` 和 `lake env lean SameTie18Audit.lean`。
+
 ## 同一支撑数的两种端点形状只在有限个熵值处并列
 
 对每个固定的 α > 1 和大于 2 的支撑数，[两种端点成本](Run18SameBranchResult.lean)在各自定义域的公共开区间内只有有限个交点。均匀端点处的解析匹配排除交点聚集。二点分布的两种写法只差一个排列。

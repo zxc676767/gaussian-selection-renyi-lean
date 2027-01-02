@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.sametie18_codes	Run18SameTieKeys.lean	27	Classical.choice, Quot.sound, propext
+Selection.sametie18_contact	Run18SameTieContact.lean	13	Classical.choice, Quot.sound, propext
+Selection.sametie18_finite	Run18SameTieFinite.lean	13	Classical.choice, Quot.sound, propext
+Selection.sametie18_result	Run18SameTieResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.sametie18_size	Run18SameTieKeys.lean	17	Classical.choice, Quot.sound, propext

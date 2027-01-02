@@ -2340,3 +2340,9 @@ name = "SameBranch18"
 roots = [
   "Run18SameBranchOpen", "Run18SameBranchFinite", "Run18SameBranchMatch", "Run18SameBranchResult", "SameBranch18Audit"
 ]
+
+[[lean_lib]]
+name = "SameTie18"
+roots = [
+  "Run18SameTieKeys", "Run18SameTieContact", "Run18SameTieFinite", "Run18SameTieResult", "SameTie18Audit"
+]

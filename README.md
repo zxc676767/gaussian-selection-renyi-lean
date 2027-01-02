@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Finitely many levels with inequivalent minimizers
+
+[The statement for distributions](Run18SameTieResult.lean) counts two minimizers only if no permutation relates them. It covers every fixed order above one and all nonempty dimensions. [The proof](Run18SameTieFinite.lean) treats differing support sizes and equal sizes separately.
+
+[5 theorems](SameTie18.tsv) · [audit](SameTie18Audit.lean). Run `lake build SameTie18` and `lake env lean SameTie18Audit.lean`.
+
 ## Finitely many ties for the two shapes at one size
 
 For every fixed order above one and every size larger than two, [the two endpoint costs](Run18SameBranchResult.lean) agree at only finitely many levels in their common open cell. Analytic matching excludes accumulation at the uniform limit. At size two the two descriptions are permutations.
