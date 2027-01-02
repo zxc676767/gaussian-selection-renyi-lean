@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 候选表全部驻点根的有限性
+
+对任意 $\alpha>1$ 和任意熵，[每个允许的重数模式都只有有限个驻点根](Run18RootFinResult.lean)，包括没有达到极值的驻点。[单点组结论](Run18RootFinOne.lean)允许单点组处于三个位置中的任意一个。定理 20 的定性有限性由此得到。根数的指定上界与参数胞腔分解仍待形式化。
+
+[4 条定理](RootFin18.tsv) · [公理审计](RootFin18Audit.lean)。运行 `lake build RootFin18` 和 `lake env lean RootFin18Audit.lean`。
+
 ## 高熵区间的全部驻点根有限性
 
 当 $l,m>0$、$\alpha>1$ 且 $h>\log(l+m)$ 时，$(1,l,m)$ 行的[全部驻点根有限](Run18RootHighResult.lean)。若根无穷，中点和两种端点必须等宽。满支撑与最小值两值定理说明这个共同值是全局最小值，和三值中点的严格不等式矛盾。证明调用了已核验的最小值定理及其数值证书。

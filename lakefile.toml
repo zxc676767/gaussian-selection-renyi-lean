@@ -1757,3 +1757,9 @@ name = "RootHigh18"
 roots = [
   "Run18RootHighMinimum", "Run18RootHighStrict", "Run18RootHighResult", "RootHigh18Audit"
 ]
+
+[[lean_lib]]
+name = "RootFin18"
+roots = [
+  "Run18RootFinPair", "Run18RootFinOne", "Run18RootFinResult", "RootFin18Audit"
+]
