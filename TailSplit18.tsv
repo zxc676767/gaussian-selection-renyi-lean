@@ -1,0 +1,15 @@
+declaration	module	line	axioms
+Selection.BandTest18Pair.tail_first	Run18TailSplitSecond.lean	22	Classical.choice, Quot.sound, propext
+Selection.BandTest18Pair.tail_second	Run18TailSplitSecond.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_count	Run18TailSplitCount.lean	26	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_exact	Run18TailSplitNear.lean	41	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_layer	Run18TailSplitLayer.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_levels	Run18TailSplitSecond.lean	44	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_near	Run18TailSplitNear.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_open	Run18TailSplitSharp.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_path	Run18TailSplitShape.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_result	Run18TailSplitResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_row	Run18TailSplitLayer.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_sharp	Run18TailSplitSharp.lean	38	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_uniform	Run18TailSplitUniform.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailsplit18_weight	Run18TailSplitLayer.lean	42	Classical.choice, Quot.sound, propext

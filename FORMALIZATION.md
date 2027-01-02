@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 上转变以上的精确最大值重数
+
+原维数为 $n=c+2$，其中 $c\ge1$。在定理 29 上转变点严格以上的任意正紧集内，$\beta$ 充分小时，每个最大值分布都具有全支撑和三个不同的正概率，按从大到小的重数为 $(1,1,c)$。[尾部最大坐标唯一性](Run18TailSplitNear.lean)也适用于中心化误差趋零的近似最大值。对精确最大值，[重数定理](Run18TailSplitShape.lean)进一步使用了三值上界。
+
+[一致计数](Run18TailSplitResult.lean)为 $n(n-1)k$，其中 $k\ge1$ 是该行的获胜参数数目，可在[首个完整层](Run18TailSplitLayer.lean)计算。该结论允许行内并列。统一证明 $k=1$、处理等值侧及定位实际转变仍需进一步工作。
+
+[14 条定理](TailSplit18.tsv) · [公理审计](TailSplit18Audit.lean)。运行 `lake build TailSplit18` 和 `lake env lean TailSplit18Audit.lean`。
+
 ## 一致支撑公式和带标签最小值的个数
 
 固定原维数 $d+1$，取避开下转变点的任意紧集 $K\subset(0,\infty)$。[一致分类定理](Run18TailRegionResult.lean)给出一个共同的 $\delta>0$，对所有 $0<\beta<\delta$ 和所有使 $M\in K$ 的熵同时适用。把当前 $M$ 代入 $r=\min(d,\lceil(\sqrt{1+4(M/e)^2}-1)/2\rceil)$，最小值分布的支撑数恰为 $1+r$，由一个最大坐标和 $r$ 个相等的较小正坐标构成。[带标签的解数](Run18TailRegionCount.lean)恰为 $(d+1)\binom{d}{r}$。

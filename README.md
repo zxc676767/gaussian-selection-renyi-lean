@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact multiplicities above the upper transition
+
+In ambient dimension $n=c+2$ with $c\ge1$, take any compact subset of the positive $M$-axis strictly above the upper transition of Theorem 29. For sufficiently small $\beta$, every maximizing distribution has full support and exactly three positive levels in decreasing order, with multiplicities $(1,1,c)$. The [persistence argument](Run18TailSplitNear.lean) gives a strict leader after deleting the largest coordinate, even for vanishing errors in the centered objective. The [exact multiplicity theorem](Run18TailSplitShape.lean) for true optimizers also uses the three-value bound.
+
+The [uniform count](Run18TailSplitResult.lean) is $n(n-1)k$, where $k\ge1$ is the winning parameter count in that one row, computed by the [first complete layer](Run18TailSplitLayer.lean). The proof allows ties within the row. Proving $k=1$ uniformly, treating the constant side and locating the actual crossing remain separate questions.
+
+[14 theorems](TailSplit18.tsv) · [audit](TailSplit18Audit.lean). Run `lake build TailSplit18` and `lake env lean TailSplit18Audit.lean`.
+
 ## A uniform support formula and the number of labelled minima
 
 For any compact $K\subset(0,\infty)$ avoiding the lower transitions in dimension $d+1$, the [uniform theorem](Run18TailRegionResult.lean) supplies a single $\delta>0$ for all $0<\beta<\delta$ and all entropies with $M\in K$. Use the **current** $M$ in $r=\min(d,\lceil(\sqrt{1+4(M/e)^2}-1)/2\rceil)$. Every minimizing law has support size $1+r$, with one leader and equal positive followers. The [number of labelled minima](Run18TailRegionCount.lean) is exactly $(d+1)\binom{d}{r}$.

@@ -1061,3 +1061,10 @@ roots = [
   "Run18TailRegionStable", "Run18TailRegionUniform", "Run18TailRegionLocal", "Run18TailRegionModel", "Run18TailRegionLabels",
   "Run18TailRegionCount", "Run18TailRegionBand", "Run18TailRegionResult", "TailRegion18Audit"
 ]
+
+[[lean_lib]]
+name = "TailSplit18"
+roots = [
+  "Run18TailSplitSharp", "Run18TailSplitNear", "Run18TailSplitSecond", "Run18TailSplitShape", "Run18TailSplitCount",
+  "Run18TailSplitLayer", "Run18TailSplitUniform", "Run18TailSplitResult", "TailSplit18Audit"
+]
