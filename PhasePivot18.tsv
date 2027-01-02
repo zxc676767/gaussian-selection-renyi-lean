@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.phasepivot18_angles	Run18PhasePivotCount.lean	25	Classical.choice, Quot.sound, propext
+Selection.phasepivot18_count	Run18PhasePivotCount.lean	19	Classical.choice, Quot.sound, propext
+Selection.phasepivot18_global	Run18PhasePivotPower.lean	32	Classical.choice, Quot.sound, propext
+Selection.phasepivot18_pattern	Run18PhasePivotCount.lean	30	Classical.choice, Quot.sound, propext
+Selection.phasepivot18_power	Run18PhasePivotPower.lean	23	Classical.choice, Quot.sound, propext
+Selection.phasepivot18_result	Run18PhasePivotResult.lean	18	Classical.choice, Quot.sound, propext

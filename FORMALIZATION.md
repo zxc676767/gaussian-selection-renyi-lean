@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 由相位矩判定最优重数和支撑数
+
+[每行获胜角的个数](Run18PhasePivotCount.lean)以及[全部最优支撑数](Run18PhasePivotResult.lean)由相位矩和有限次对称消元给出，覆盖两端极值、不可行行、并列和熵端点。低熵时用正截点计算加权矩。
+
+[6 条定理](PhasePivot18.tsv) · [公理审计](PhasePivot18Audit.lean)。运行 `lake build PhasePivot18` 和 `lake env lean PhasePivot18Audit.lean`。
+
 ## 全部熵值下的加权相位矩
 
 [任意阶带符号幂和](Run18PhaseTrimResult.lean)与有限驻点表相等。h ≤ log(k+l) 时，[正截点](Run18PhaseTrimRow.lean)取最小驻点角的一半，空行取 1/2。[尾区间积分](Run18PhaseTrimTrace.lean)加边值修正可计算任意 C¹ 测试函数的和。原文低熵时不截断的积分公式仍待形式化。

@@ -2037,3 +2037,9 @@ name = "PhaseTrim18"
 roots = [
   "Run18PhaseTrimCut", "Run18PhaseTrimRow", "Run18PhaseTrimTrace", "Run18PhaseTrimResult", "PhaseTrim18Audit"
 ]
+
+[[lean_lib]]
+name = "PhasePivot18"
+roots = [
+  "Run18PhasePivotPower", "Run18PhasePivotCount", "Run18PhasePivotResult", "PhasePivot18Audit"
+]

@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Optimal patterns and supports from phase power sums
+
+[Row counts](Run18PhasePivotCount.lean) and [the full set of support sizes](Run18PhasePivotResult.lean) for either extremum follow from the phase moments and finite symmetric elimination. This includes inactive rows, every tie, and the entropy endpoints. The low-entropy trace uses the positive cut.
+
+[6 theorems](PhasePivot18.tsv) · [audit](PhasePivot18Audit.lean). Run `lake build PhasePivot18` and `lake env lean PhasePivot18Audit.lean`.
+
 ## Exact weighted phase moments at all entropies
 
 [All signed powers](Run18PhaseTrimResult.lean) agree with the finite stationary table. When h ≤ log(k+l), use [a positive cut](Run18PhaseTrimRow.lean) at half the smallest stationary angle, or 1/2 for an empty row. [The tail integral](Run18PhaseTrimTrace.lean) with its exact boundary correction evaluates every C¹ test. This avoids the singular left endpoint. The original uncut low-entropy formula remains open in this formalization.
