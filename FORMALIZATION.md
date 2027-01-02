@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 用有限个矩阵符号差计数
+
+[子族中全部获胜指标的个数](Run18HermiteAlgResult.lean)等于有限个带权矩阵符号差的线性组合。通过幺半群代数展开多项式符号的乘积，并合并相同的多项式。公式覆盖空族、并列和导数为零的情形。本步输入仍含全局与子族的候选多项式。
+
+[9 条定理](HermiteAlg18.tsv) · [公理审计](HermiteAlg18Audit.lean)。运行 `lake build HermiteAlg18` 和 `lake env lean HermiteAlg18Audit.lean`。
+
 ## 实候选族的 Hermite 符号差公式
 
 对任意实权函数，矩阵阶数达到不同候选值的个数时，[正负惯性指数之差等于权重符号对不同取值的和](Run18HermiteIdxResult.lean)。求值给出正定子空间维数的上界，在非正节点补零再插值可以达到上界。这是经典方法的独立特化证明，相关实现见 [CatLib](https://github.com/shencebebetterme/CatLib/blob/6ed4e73d58df27602e4f37461a0773b7691d8584/CatLib/LinearAlgebra/PowerMoments.lean)、[MathFinLib](https://github.com/formal-applied-math/mathfinlib/blob/d3e38c603e10d079c1f6f53d51f34116cf25231a/MathFinLib/Probability/Analysis/RealRoots/HermiteIdentity.lean)、[Azurite](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/BasuPollackRoy/Chapter4/Section4_3/Theorem_4_58.lean)。此处尚未证明数值消元算法。

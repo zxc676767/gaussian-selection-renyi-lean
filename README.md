@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Finite expansion into signatures
+
+[Count all winners in a subfamily](Run18HermiteAlgResult.lean) by a finite linear combination of moment matrix signatures. A monoid algebra expands products of polynomial signs and combines equal polynomial products. The formula covers empty families, ties and vanishing derivatives. The inputs here still include the two score polynomials.
+
+[9 theorems](HermiteAlg18.tsv) · [audit](HermiteAlg18Audit.lean). Run `lake build HermiteAlg18` and `lake env lean HermiteAlg18Audit.lean`.
+
 ## Hermite signatures for real score lists
 
 For any real function on the scores and any matrix order at least the number of distinct scores, [the signature is the sum of the signs over distinct scores](Run18HermiteIdxResult.lean). The positive index is proved to be an attained maximum over positive subspaces. Evaluation gives the upper bound and zero-padded interpolation gives the lower bound. This is an independent specialization of a classical method. See also [CatLib](https://github.com/shencebebetterme/CatLib/blob/6ed4e73d58df27602e4f37461a0773b7691d8584/CatLib/LinearAlgebra/PowerMoments.lean), [MathFinLib](https://github.com/formal-applied-math/mathfinlib/blob/d3e38c603e10d079c1f6f53d51f34116cf25231a/MathFinLib/Probability/Analysis/RealRoots/HermiteIdentity.lean), [Azurite](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/BasuPollackRoy/Chapter4/Section4_3/Theorem_4_58.lean). No numerical matrix algorithm is asserted here.

@@ -1,0 +1,10 @@
+declaration	module	line	axioms
+Selection.hermitealg18_answer	Run18HermiteAlgResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.hermitealg18_atom	Run18HermiteAlgMap.lean	40	Classical.choice, Quot.sound, propext
+Selection.hermitealg18_bit	Run18HermiteAlgExpr.lean	27	Classical.choice, Quot.sound, propext
+Selection.hermitealg18_i	Run18HermiteAlgExpr.lean	34	Classical.choice, Quot.sound, propext
+Selection.hermitealg18_l	Run18HermiteAlgExpr.lean	39	Classical.choice, Quot.sound, propext
+Selection.hermitealg18_mul	Run18HermiteAlgMap.lean	15	Classical.choice, Quot.sound, propext
+Selection.hermitealg18_result	Run18HermiteAlgResult.lean	30	Classical.choice, Quot.sound, propext
+Selection.hermitealg18_sig	Run18HermiteAlgSum.lean	26	Classical.choice, Quot.sound, propext
+Selection.hermitealg18_sum	Run18HermiteAlgSum.lean	18	Classical.choice, Quot.sound, propext

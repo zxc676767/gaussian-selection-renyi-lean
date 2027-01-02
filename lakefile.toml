@@ -1892,3 +1892,9 @@ roots = [
   "Run18HermiteIdxIndex", "Run18HermiteIdxPad", "Run18HermiteIdxUpper", "Run18HermiteIdxLower", "Run18HermiteIdxNeg",
   "Run18HermiteIdxResult", "HermiteIdx18Audit"
 ]
+
+[[lean_lib]]
+name = "HermiteAlg18"
+roots = [
+  "Run18HermiteAlgMap", "Run18HermiteAlgExpr", "Run18HermiteAlgSum", "Run18HermiteAlgResult", "HermiteAlg18Audit"
+]
