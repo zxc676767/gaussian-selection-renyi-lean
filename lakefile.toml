@@ -752,3 +752,11 @@ roots = [
   "Run18TracePower", "Run18TraceWidth", "Run18TraceBinary", "Run18TraceAll", "Run18TraceLow",
   "Run18TraceShannon", "Run18TraceSharp", "TraceChoice18Audit"
 ]
+
+[[lean_lib]]
+name = "EntropyLimit18"
+roots = [
+  "Run18ShannonTail", "Run18ShannonLog", "Run18ShannonEntropy", "Run18ShannonGrowth", "Run18ShannonRatio",
+  "Run18ShannonParam", "Run18ShannonInverse", "Run18ShannonLimit", "Run18ShannonZero", "Run18ShannonCompare",
+  "Run18ShannonTotal", "EntropyLimit18Audit"
+]

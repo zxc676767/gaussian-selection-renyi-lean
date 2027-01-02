@@ -7,6 +7,18 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Corollary 16 and the Shannon asymptotic
+
+[Corollary 16](Run18ShannonTotal.lean) now combines all three parts. For each admissible trace entropy and $D\ge0$, the sharp Gaussian value at every feasible level equals $D/\sqrt 2$ times the independent optimum. For $0<h<H_2$ the same binary formula holds with equality or an entropy budget. At [zero diameter](Run18ShannonZero.lean) the value is zero for every prescribed law.
+
+For $n\ge2$, $D>0$ and Shannon entropy, [the sharp value](Run18ShannonLimit.lean) satisfies
+
+$$\lim_{h\downarrow0}\frac{V_D(h)}{D\sqrt 2\,h/\sqrt{\log(1/h)}}=1.$$
+
+Write $u=\Phi(-x)$ and $B(u)=-u\log u-(1-u)\log(1-u)$. [The elementary entropy remainder](Run18ShannonEntropy.lean) gives $0\le B(u)/u+\log u\le1$. The [tail calculation](Run18ShannonGrowth.lean) gives $B(u)/(ux^2)\to1/2$ and $\log(1/B(u))/x^2\to1/2$. [Monotonicity](Run18ShannonInverse.lean) transfers the limit to $h\downarrow0$. The result uses the Gaussian model defined under Theorem 17, including singular linear images and extra selector randomness. The general noise classification in Theorem 15 remains open in this formalization.
+
+[34 declarations](EntropyLimit18.tsv) · [audit](EntropyLimit18Audit.lean). Run `lake build EntropyLimit18` and `lake env lean EntropyLimit18Audit.lean`.
+
 ## Gaussian selection under a trace entropy
 
 For a continuous summand $\psi$ vanishing at both endpoints, assume $\psi''<0$ in the interior and $-x\psi''(x)$ nonincreasing. [The precise assumptions](Run18TraceBase.lean) require two derivatives on the interior only. Put $S(p)=\sum_i\psi(p_i)$ and $H_k=k\psi(1/k)$.

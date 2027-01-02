@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 推论 16 与 Shannon 小熵渐近式
+
+[合并声明](Run18ShannonTotal.lean)覆盖一般可加熵的全区间比较、低熵二点公式和 Shannon 小熵渐近。对于 $D\ge0$，联合优化模型和选择规则所得的尖锐值等于独立标准正态最优值乘 $D/\sqrt2$。[零直径时](Run18ShannonZero.lean)任意指定分布的最优值均为零。
+
+对 $n\ge2$、$D>0$ 和 Shannon 熵，[最优值与 $D\sqrt2\,h/\sqrt{\log(1/h)}$ 的比值趋于 1](Run18ShannonLimit.lean)。取 $u=\Phi(-x)$，用[二点熵余项](Run18ShannonEntropy.lean)和[高斯尾部估计](Run18ShannonGrowth.lean)证明极限，再由[熵参数反演](Run18ShannonInverse.lean)得到 $h\downarrow0$ 的结论。模型与定理 17 相同。定理 15 的一般噪声分类仍待完成。
+
+新增 11 个模块、[34 条声明](EntropyLimit18.tsv)及[审计入口](EntropyLimit18Audit.lean)。
+
 ## 一般可加熵约束下的高斯选择
 
 令 $S(p)=\sum_i\psi(p_i)$、$H_k=k\psi(1/k)$。[对熵函数的假设](Run18TraceBase.lean)包括两端为零、连续、内部二阶导数为负、$-x\psi''(x)$ 不增。
