@@ -1,0 +1,24 @@
+declaration	module	line	axioms
+Selection.tailcost18_binary_d	Run18TailCostDerivative.lean	12	Classical.choice, Quot.sound, propext
+Selection.tailcost18_charge_cont	Run18TailCostBase.lean	31	Classical.choice, Quot.sound, propext
+Selection.tailcost18_charge_d	Run18TailCostCharge.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailcost18_charge_zero	Run18TailCostBase.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailcost18_compare	Run18TailCostCompare.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailcost18_cont	Run18TailCostContinuity.lean	12	Classical.choice, Quot.sound, propext
+Selection.tailcost18_deriv	Run18TailCostDerivative.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailcost18_endpoint	Run18TailCostEndpoint.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailcost18_error	Run18TailCostError.lean	20	Classical.choice, Quot.sound, propext
+Selection.tailcost18_h_cont	Run18TailCostError.lean	17	Classical.choice, Quot.sound, propext
+Selection.tailcost18_h_zero	Run18TailCostError.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailcost18_j_cont	Run18TailCostContinuity.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailcost18_j_deriv	Run18TailCostDerivative.lean	26	Classical.choice, Quot.sound, propext
+Selection.tailcost18_j_zero	Run18TailCostBase.lean	28	Classical.choice, Quot.sound, propext
+Selection.tailcost18_log	Run18TailCostCharge.lean	12	Classical.choice, Quot.sound, propext
+Selection.tailcost18_lt	Run18TailCostContinuity.lean	26	Classical.choice, Quot.sound, propext
+Selection.tailcost18_mem	Run18TailCostCompare.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailcost18_near	Run18TailCostResult.lean	14	Classical.choice, Quot.sound, propext
+Selection.tailcost18_nonneg	Run18TailCostCompare.lean	17	Classical.choice, Quot.sound, propext
+Selection.tailcost18_power	Run18TailCostCharge.lean	16	Classical.choice, Quot.sound, propext
+Selection.tailcost18_small	Run18TailCostEndpoint.lean	13	Classical.choice, Quot.sound, propext
+Selection.tailcost18_vanish	Run18TailCostResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailcost18_zero	Run18TailCostBase.lean	25	Classical.choice, Quot.sound, propext

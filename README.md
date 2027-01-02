@@ -7,6 +7,21 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The centered binary objective at zero mass
+
+For $\rho=e^{-K}$, $R=X(K)/(1-e^{-\beta K})$, and the binary profile $w$, define
+
+$$C(y)=(1+\beta)y-\rho^\beta y^{1+\beta},\qquad
+U(y)=K^{3/2}\left(\frac{w(\rho y)}{\rho}-R\frac{C(y)}{1+\beta}\right).$$
+
+For $\beta>0$ the [derivative](Run18TailCostDerivative.lean) on $0<\rho y<1$ is $T_\beta(-\log y)$. The [endpoint comparison](Run18TailCostEndpoint.lean) uses Cauchy's mean value theorem with $f(y)=y((\log y-1)^2+1)$, $f(0)=0$. Eventually as $\beta\to0^+$,
+
+$$|U(y)|\le \tfrac{\zeta+4}2 f(y)\qquad (0\le y\le e^{-1}).$$
+
+Along any nonnegative path $y\to0$, [the value tends to zero](Run18TailCostResult.lean). The error relative to $cf(y)$, $c=(\zeta-1/2)/2$, is uniformly small on a sufficiently short interval starting at zero.
+
+[23 declarations](TailCost18.tsv) · [audit](TailCost18Audit.lean). Run `lake build TailCost18` and `lake env lean TailCost18Audit.lean`.
+
 ## An envelope down to arbitrarily small masses
 
 Let $K,D,T_\beta$ be as above in the critical scaling. For every moving width $r\ge0$ with $r/K\to0$ we have, eventually and simultaneously,

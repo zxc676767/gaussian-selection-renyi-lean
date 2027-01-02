@@ -1,5 +1,20 @@
 # Lean 形式化进度
 
+## 零质量处的中心化二元目标
+
+取 $\rho=e^{-K}$，$R=X(K)/(1-e^{-\beta K})$，用二元剖面 $w$ 定义
+
+$$C(y)=(1+\beta)y-\rho^\beta y^{1+\beta},\qquad
+U(y)=K^{3/2}\left(\frac{w(\rho y)}{\rho}-R\frac{C(y)}{1+\beta}\right).$$
+
+对 $\beta>0$，在 $0<\rho y<1$ 上，[导数](Run18TailCostDerivative.lean)等于 $T_\beta(-\log y)$。令 $f(y)=y((\log y-1)^2+1)$，$f(0)=0$。[端点比较](Run18TailCostEndpoint.lean)利用柯西中值定理，证明当 $\beta\to0^+$ 时最终有
+
+$$|U(y)|\le \tfrac{\zeta+4}2 f(y)\qquad (0\le y\le e^{-1}).$$
+
+对任何趋零的非负路径 $y$，[目标值都趋于零](Run18TailCostResult.lean)。取 $c=(\zeta-1/2)/2$，在以零为起点的充分短区间内，$U(y)-cf(y)$ 一致地小。
+
+[23 条声明](TailCost18.tsv) · [公理审计](TailCost18Audit.lean)。运行 `lake build TailCost18` 和 `lake env lean TailCost18Audit.lean`。
+
 ## 覆盖任意小正质量的统一上界
 
 在临界尺度下，设 $K,D,T_\beta$ 如前。对任何满足 $r\ge0,\ r/K\to0$ 的移动宽度，当阶数增量充分小时，下列不等式同时成立

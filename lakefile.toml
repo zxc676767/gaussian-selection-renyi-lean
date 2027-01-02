@@ -996,3 +996,10 @@ roots = [
   "Run18TailEnvelopeCurve", "Run18TailEnvelopeTilt", "Run18TailEnvelopeHalf", "Run18TailEnvelopeSelect", "Run18TailEnvelopeBand",
   "Run18TailEnvelopePoint", "Run18TailEnvelopeGrowth", "Run18TailEnvelopeResult", "TailEnvelope18Audit"
 ]
+
+[[lean_lib]]
+name = "TailCost18"
+roots = [
+  "Run18TailCostBase", "Run18TailCostCharge", "Run18TailCostContinuity", "Run18TailCostDerivative", "Run18TailCostCompare",
+  "Run18TailCostEndpoint", "Run18TailCostError", "Run18TailCostResult", "TailCost18Audit"
+]
