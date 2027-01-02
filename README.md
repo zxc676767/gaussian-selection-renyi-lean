@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Derivative limits at the compactification endpoint
+
+[The endpoint estimates](Run18ScaleLimitResult.lean) send both transformed derivative expressions to zero as `t ↑ 1`, for `d = t/(1-t)`. In fact a factor `(1+d)^k` for any natural `k ≤ 5` preserves convergence to zero under the sixth-order decay bound.
+
+[5 theorems](ScaleLimit18.tsv) · [audit](ScaleLimit18Audit.lean). Run `lake build ScaleLimit18` and `lake env lean ScaleLimit18Audit.lean`.
+
 ## Strictly positive radial derivative without a middle-block restriction
 
 [The derivative](Run18ScaleStrictResult.lean) is positive for all `d > 0`, orders `α > 1` and directions in `[0,1]`. The dedicated binary proof removes the unused component before differentiating and uses the balance of the remaining probabilities.

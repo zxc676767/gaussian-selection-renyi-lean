@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.scalelimit18_bound	Run18ScaleLimitWeight.lean	16	Classical.choice, Quot.sound, propext
+Selection.scalelimit18_lift	Run18ScaleLimitLift.lean	28	Classical.choice, Quot.sound, propext
+Selection.scalelimit18_result	Run18ScaleLimitResult.lean	21	Classical.choice, Quot.sound, propext
+Selection.scalelimit18_top	Run18ScaleLimitLift.lean	16	Classical.choice, Quot.sound, propext
+Selection.scalelimit18_weight	Run18ScaleLimitWeight.lean	29	Classical.choice, Quot.sound, propext

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 紧化右端的导数极限
+
+[端点估计](Run18ScaleLimitResult.lean)证明 `d = t/(1-t)` 时，两阶导数的链式法则表达式在 `t ↑ 1` 时都趋于零。六次幂衰减乘以 `(1+d)^k` 后仍趋于零，其中 `k` 为任意不超过 5 的自然数。
+
+[5 条定理](ScaleLimit18.tsv) · [公理审计](ScaleLimit18Audit.lean)。运行 `lake build ScaleLimit18` 和 `lake env lean ScaleLimit18Audit.lean`。
+
 ## 径向导数严格为正
 
 [严格导数界](Run18ScaleStrictResult.lean)覆盖所有 `d > 0`、`α > 1` 及 `[0,1]` 中的方向。中间组为空时，先去除该项，再利用两端概率导数的平衡恒等式。

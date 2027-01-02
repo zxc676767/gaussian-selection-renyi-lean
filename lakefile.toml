@@ -2110,3 +2110,9 @@ name = "ScaleStrict18"
 roots = [
   "Run18ScaleStrictBinary", "Run18ScaleStrictResult", "ScaleStrict18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleLimit18"
+roots = [
+  "Run18ScaleLimitWeight", "Run18ScaleLimitLift", "Run18ScaleLimitResult", "ScaleLimit18Audit"
+]
