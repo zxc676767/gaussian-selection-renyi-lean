@@ -1017,3 +1017,11 @@ roots = [
   "Run18TailChargeTop", "Run18TailChargeMean", "Run18TailChargeBounds", "Run18TailChargeScale", "Run18TailChargeAtom",
   "Run18TailChargeIdentity", "Run18TailChargeLimit", "Run18TailChargePath", "Run18TailChargeResult", "TailCharge18Audit"
 ]
+
+[[lean_lib]]
+name = "TailCorrect18"
+roots = [
+  "Run18TailCorrectPrice", "Run18TailCorrectAlgebra", "Run18TailCorrectLimit", "Run18TailCorrectDecay", "Run18TailCorrectOverlap",
+  "Run18TailCorrectFactor", "Run18TailCorrectWindow", "Run18TailCorrectAlphabet", "Run18TailCorrectUniform", "Run18TailCorrectResult",
+  "TailCorrect18Audit"
+]

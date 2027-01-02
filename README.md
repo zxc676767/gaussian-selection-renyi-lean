@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Uniform control of the entropy and overlap corrections
+
+Let $E$ be the excess charge and write $L=1-e^{-\zeta}$. In the scaled score the entropy correction is $A=K^{3/2}R E/(1+\beta)$. When the omitted mass satisfies $(1-p_j)/\rho\to m$ on the entropy fiber, the [precise limit](Run18TailCorrectLimit.lean) is
+
+$$A/(K\rho)\to \zeta m^2/L.$$
+
+Suppose now $M\to m>0$ and $j$ is a largest coordinate. For every fixed integer $q\ge0$, [the entropy correction](Run18TailCorrectUniform.lean) satisfies $K^q A\to0$ uniformly across **all** finite dimensions. Let $D$ denote the sum of the binary widths of the other coordinates minus the Gaussian width. The [overlap estimate](Run18TailCorrectAlphabet.lean) and [combined estimate](Run18TailCorrectResult.lean) give, for every fixed $a<1/6$,
+
+$$ K^q K^{3/2}D/\rho\to0,\qquad K^q(A-K^{3/2}D/\rho)\to0$$
+
+uniformly over all feasible laws of dimension $n\le e^{aK}$.
+
+[17 declarations](TailCorrect18.tsv) · [audit](TailCorrect18Audit.lean). Run `lake build TailCorrect18` and `lake env lean TailCorrect18Audit.lean`.
+
 ## Leading coefficient of the entropy remainder
 
 Choose any coordinate $p_j=x$ of a probability vector with $H_{1+\beta}=h$. Write $y_i=p_i/\rho$ for $i\ne j$, and let $C$ be the single-coordinate entropy charge. The [exact excess](Run18TailChargeIdentity.lean) is

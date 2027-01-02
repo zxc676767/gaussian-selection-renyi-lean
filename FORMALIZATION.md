@@ -1,5 +1,19 @@
 # Lean 形式化进度
 
+## 熵修正与重叠误差的统一控制
+
+设 $E$ 为熵余项，$L=1-e^{-\zeta}$。在放大后的目标中，熵修正项为 $A=K^{3/2}R E/(1+\beta)$。若在熵约束下有 $(1-p_j)/\rho\to m$，则[精确极限](Run18TailCorrectLimit.lean)为
+
+$$A/(K\rho)\to \zeta m^2/L.$$
+
+进一步设 $M\to m>0$，$j$ 对应一个最大坐标。对每个固定整数 $q\ge0$，[熵修正项](Run18TailCorrectUniform.lean)满足 $K^q A\to0$，对所有有限维同时成立。记 $D$ 为其余坐标二元宽度之和减去高斯宽度。对任意固定 $a<1/6$，[重叠估计](Run18TailCorrectAlphabet.lean)与[合并估计](Run18TailCorrectResult.lean)给出
+
+$$K^q K^{3/2}D/\rho\to0,\qquad K^q(A-K^{3/2}D/\rho)\to0.$$
+
+这两个极限对维数 $n\le e^{aK}$ 的所有可行分布一致成立。
+
+[17 条声明](TailCorrect18.tsv) · [公理审计](TailCorrect18Audit.lean)。运行 `lake build TailCorrect18` 和 `lake env lean TailCorrect18Audit.lean`。
+
 ## 熵余项的精确首项系数
 
 从 $H_{1+\beta}=h$ 的概率向量中任取坐标 $p_j=x$，其余令 $y_i=p_i/\rho$，用 $C$ 表示单坐标熵项。[精确余项](Run18TailChargeIdentity.lean)为

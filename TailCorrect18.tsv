@@ -1,0 +1,18 @@
+declaration	module	line	axioms
+Selection.tailcorr18_bound	Run18TailCorrectWindow.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_convert	Run18TailCorrectOverlap.lean	23	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_decay	Run18TailCorrectPrice.lean	26	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_decay_charge	Run18TailCorrectDecay.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_factor	Run18TailCorrectFactor.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_identity	Run18TailCorrectAlgebra.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_limit	Run18TailCorrectLimit.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_net	Run18TailCorrectResult.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_overlap	Run18TailCorrectOverlap.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_overlap_uniform	Run18TailCorrectAlphabet.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_price	Run18TailCorrectPrice.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_ratio	Run18TailCorrectAlgebra.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_sqrt	Run18TailCorrectOverlap.lean	18	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_uniform	Run18TailCorrectUniform.lean	19	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_vary	Run18TailCorrectDecay.lean	29	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_weight	Run18TailCorrectFactor.lean	27	Classical.choice, Quot.sound, propext
+Selection.tailcorr18_window	Run18TailCorrectWindow.lean	30	Classical.choice, Quot.sound, propext
