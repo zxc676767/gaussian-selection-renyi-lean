@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Transporting an extremal support along a fixed law
+
+Fix a finite dimension $n+1$ with $n\ge 1$. Suppose a law minimizes Gaussian width at its own Rényi entropy for order $1+v$. At its entropy for another order $1+u$, every minimizer has a [follower count](Run18OrderMoveMove.lean) at most the original count if $0<v<u$ and at least that count if $0<u<v$, provided the laws have one leader and equal followers.
+
+When the new entropy lies in $(0,\log 2)$ all minimizers have this form. The [endpoint theorem](Run18OrderMoveResult.lean) transports the entire binary class to higher orders and the full class to lower orders, including the exact number of minimizing laws in each case. Entropy is evaluated afresh on the fixed law at each order.
+
+[5 theorems](OrderMove18.tsv) · [audit](OrderMove18Audit.lean). Run `lake build OrderMove18` and `lake env lean OrderMove18Audit.lean`.
+
 ## A single crossing as the Rényi order varies
 
 Take two fixed laws on a finite alphabet, each with one leader and equal positive followers. Suppose their follower counts satisfy $0<k<l$ and their entropies agree at $1+u>1$. The [order comparison](Run18OrderGapResult.lean) gives strictly lower entropy for the narrower law at every order in $(1,1+u)$ and strictly higher entropy at every order above $1+u$. Zeros outside the two supports are allowed.

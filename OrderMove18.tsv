@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.ordmove18_binary	Run18OrderMoveResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.ordmove18_compare	Run18OrderMoveBase.lean	20	Classical.choice, Quot.sound, propext
+Selection.ordmove18_full	Run18OrderMoveResult.lean	26	Classical.choice, Quot.sound, propext
+Selection.ordmove18_order	Run18OrderMoveMove.lean	13	Classical.choice, Quot.sound, propext
+Selection.ordmove18_pattern	Run18OrderMoveBase.lean	13	Classical.choice, Quot.sound, propext

@@ -1173,3 +1173,9 @@ roots = [
   "Run18OrderGapLine", "Run18OrderGapNested", "Run18OrderGapEntropy", "Run18OrderGapCompare", "Run18OrderGapLift",
   "Run18OrderGapPowers", "Run18OrderGapResult", "OrderGap18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderMove18"
+roots = [
+  "Run18OrderMoveBase", "Run18OrderMoveMove", "Run18OrderMoveResult", "OrderMove18Audit"
+]
