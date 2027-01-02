@@ -1981,3 +1981,9 @@ roots = [
   "Run18PhaseCellGlue", "Run18PhaseCellFtc", "Run18PhaseCellExtend", "Run18PhaseCellWeight", "Run18PhaseCellResult",
   "PhaseCell18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseSum18"
+roots = [
+  "Run18PhaseSumFinite", "Run18PhaseSumSum", "Run18PhaseSumTrace", "Run18PhaseSumCount", "PhaseSum18Audit"
+]

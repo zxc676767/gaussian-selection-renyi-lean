@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 实零点的积分计数与加权求和
+
+设 F 在 [a,b] 的邻域解析，两端为零，并在区间内某点非零。[R 的积分减一](Run18PhaseSumCount.lean)给出互异内部零点数。对任意 C¹ 权函数 g，[加权积分](Run18PhaseSumTrace.lean)减去端点权重的平均值等于所有内部零点处 g 值之和。证明包含有限性与可积性。计数方法见 [Hungerbühler 和 Wasem 定理 2.4](https://arxiv.org/abs/1808.09690)。左端奇异时仍需额外分析。
+
+[7 条定理](PhaseSum18.tsv) · [公理审计](PhaseSum18Audit.lean)。运行 `lake build PhaseSum18` 和 `lake env lean PhaseSum18Audit.lean`。
+
 ## 相邻零点之间的加权相位积分
 
 [分段恒等式](Run18PhaseCellResult.lean)适用于闭区间 [a,b] 上解析且在开区间内无零点的 F 和任意 C¹ 权函数 g。被积函数 gR − g′θ 可积，积分为 g(a)θ(a+) − g(b)θ(b−)，允许任一端点为重零点。

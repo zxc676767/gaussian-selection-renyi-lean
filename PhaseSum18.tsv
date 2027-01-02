@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.phasesum18_count	Run18PhaseSumCount.lean	21	Classical.choice, Quot.sound, propext
+Selection.phasesum18_finite	Run18PhaseSumFinite.lean	14	Classical.choice, Quot.sound, propext
+Selection.phasesum18_formula	Run18PhaseSumTrace.lean	16	Classical.choice, Quot.sound, propext
+Selection.phasesum18_result	Run18PhaseSumCount.lean	30	Classical.choice, Quot.sound, propext
+Selection.phasesum18_sum	Run18PhaseSumSum.lean	14	Classical.choice, Quot.sound, propext
+Selection.phasesum18_trace	Run18PhaseSumTrace.lean	26	Classical.choice, Quot.sound, propext
+Selection.phasesum18_unit	Run18PhaseSumCount.lean	16	Classical.choice, Quot.sound, propext
