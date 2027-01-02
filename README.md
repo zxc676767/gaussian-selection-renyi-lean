@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Exact equal tails below the limiting split
+
+Fix $N=c+2\ge3$. For $u\downarrow0$ suppose the normalized mass $M$ tends to $m$ strictly between zero and the [limiting threshold](Run18SplitGainResult.lean). Among maximizers every follower probability divided by the centering scale converges to $m/(c+1)<1$, even with [varying labels](Run18ScoreFlatScale.lean). The stationary score comparison then forces [exact equality](Run18ScoreFlatEqual.lean) at finite order.
+
+[Uniformly on compact subsets](Run18ScoreFlatUniform.lean) of this range, for all sufficiently small $u>0$ every maximizer has one leader and $c+1$ equal positive followers. This step gives no effective bound on $u$ and excludes the transition itself.
+
+[5 theorems](ScoreFlat18.tsv) · [audit](ScoreFlat18Audit.lean). Run `lake build ScoreFlat18` and `lake env lean ScoreFlat18Audit.lean`.
+
 ## Positive score margin below unit scaled mass
 
 At order $1+u$ let $\rho(u)$ be the [centering scale](Run18CenterLawBase.lean). Suppose the largest mass tends to one and the second divided by $\rho(u)$ tends to $d\in(0,1)$. Writing $\zeta$ for the positive solution of $e^\zeta=1+2\zeta$, the [limiting difference](Run18ScoreCenterMargin.lean) in the score test is

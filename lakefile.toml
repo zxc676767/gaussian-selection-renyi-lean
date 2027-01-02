@@ -1258,3 +1258,9 @@ roots = [
   "Run18ScoreCenterBase", "Run18ScoreCenterQuantile", "Run18ScoreCenterShift", "Run18ScoreCenterMargin", "Run18ScoreCenterResult",
   "ScoreCenter18Audit"
 ]
+
+[[lean_lib]]
+name = "ScoreFlat18"
+roots = [
+  "Run18ScoreFlatScale", "Run18ScoreFlatEqual", "Run18ScoreFlatPath", "Run18ScoreFlatUniform", "ScoreFlat18Audit"
+]

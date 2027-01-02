@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 临界值以下极大分布的小概率完全相等
+
+固定 $N=c+2\ge3$，令 $u\downarrow0$，归一化质量 $M$ 趋于零与[极限临界值](Run18SplitGainResult.lean)之间的 $m$。首位以外每个概率除以中心尺度均趋于 $m/(c+1)<1$，允许[标签变化](Run18ScoreFlatScale.lean)。得分判据进而给出有限阶下的[精确相等性](Run18ScoreFlatEqual.lean)。
+
+在该开区间的任意紧集上，$u>0$ 充分小时，所有极大分布[一致具有](Run18ScoreFlatUniform.lean)一个大概率和 $c+1$ 个相等的小正概率。此步未给出 $u$ 的有效上界，也不含临界点。
+
+[5 条定理](ScoreFlat18.tsv) · [公理审计](ScoreFlat18Audit.lean)。运行 `lake build ScoreFlat18` 和 `lake env lean ScoreFlat18Audit.lean`。
+
 ## 归一化次大概率小于一时的严格余量
 
 在 $1+u$ 阶，记[中心尺度](Run18CenterLawBase.lean)为 $\rho(u)$。若最大概率趋于一，次大概率除以 $\rho(u)$ 后趋于 $d\in(0,1)$，则得分判据中[差值的极限](Run18ScoreCenterMargin.lean)为

@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.scoreflat18_equal	Run18ScoreFlatEqual.lean	23	Classical.choice, Quot.sound, propext
+Selection.scoreflat18_path	Run18ScoreFlatPath.lean	20	Classical.choice, Quot.sound, propext
+Selection.scoreflat18_scale	Run18ScoreFlatScale.lean	28	Classical.choice, Quot.sound, propext
+Selection.scoreflat18_uniform	Run18ScoreFlatUniform.lean	20	Classical.choice, Quot.sound, propext
+Selection.scoreflat18_unit	Run18ScoreFlatScale.lean	19	Classical.choice, Quot.sound, propext
