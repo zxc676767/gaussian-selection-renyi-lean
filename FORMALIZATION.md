@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 实候选族的 Hermite 符号差公式
+
+对任意实权函数，矩阵阶数达到不同候选值的个数时，[正负惯性指数之差等于权重符号对不同取值的和](Run18HermiteIdxResult.lean)。求值给出正定子空间维数的上界，在非正节点补零再插值可以达到上界。这是经典方法的独立特化证明，相关实现见 [CatLib](https://github.com/shencebebetterme/CatLib/blob/6ed4e73d58df27602e4f37461a0773b7691d8584/CatLib/LinearAlgebra/PowerMoments.lean)、[MathFinLib](https://github.com/formal-applied-math/mathfinlib/blob/d3e38c603e10d079c1f6f53d51f34116cf25231a/MathFinLib/Probability/Analysis/RealRoots/HermiteIdentity.lean)、[Azurite](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/BasuPollackRoy/Chapter4/Section4_3/Theorem_4_58.lean)。此处尚未证明数值消元算法。
+
+[10 条定理](HermiteIdx18.tsv) · [公理审计](HermiteIdx18Audit.lean)。运行 `lake build HermiteIdx18` 和 `lake env lean HermiteIdx18Audit.lean`。
+
 ## 不同取值上的矩矩阵
 
 [带权汉克尔矩阵的二次型](Run18HermiteMomResult.lean)分解为平方项之和，各项系数等于权重乘重数。矩阵阶数达到不同候选值的个数时，插值给出求值映射的右逆。这些是经典方法，相关 Lean 实现见 [CatLib](https://github.com/shencebebetterme/CatLib/blob/6ed4e73d58df27602e4f37461a0773b7691d8584/CatLib/LinearAlgebra/PowerMoments.lean)、[MathFinLib](https://github.com/formal-applied-math/mathfinlib/blob/d3e38c603e10d079c1f6f53d51f34116cf25231a/MathFinLib/Probability/Analysis/RealRoots/HermiteIdentity.lean)、[Azurite](https://github.com/mhogrefe/azurite/blob/ba53eeef03a7578bf059477320ea4f7ce7e978bb/Azurite/Texts/BasuPollackRoy/Chapter4/Section4_3/Theorem_4_58.lean)。

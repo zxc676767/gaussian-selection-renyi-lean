@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.hermiteidx18_bound	Run18HermiteIdxIndex.lean	28	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_greatest	Run18HermiteIdxResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_lower	Run18HermiteIdxLower.lean	17	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_neg	Run18HermiteIdxNeg.lean	16	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_pos	Run18HermiteIdxResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_result	Run18HermiteIdxResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_sign	Run18HermiteIdxNeg.lean	21	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_upper	Run18HermiteIdxUpper.lean	15	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_witness	Run18HermiteIdxPad.lean	30	Classical.choice, Quot.sound, propext
+Selection.hermiteidx18_zero	Run18HermiteIdxPad.lean	26	Classical.choice, Quot.sound, propext

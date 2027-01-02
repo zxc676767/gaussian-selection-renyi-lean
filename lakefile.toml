@@ -1885,3 +1885,10 @@ name = "HermiteMom18"
 roots = [
   "Run18HermiteMomForm", "Run18HermiteMomInterp", "Run18HermiteMomExpand", "Run18HermiteMomResult", "HermiteMom18Audit"
 ]
+
+[[lean_lib]]
+name = "HermiteIdx18"
+roots = [
+  "Run18HermiteIdxIndex", "Run18HermiteIdxPad", "Run18HermiteIdxUpper", "Run18HermiteIdxLower", "Run18HermiteIdxNeg",
+  "Run18HermiteIdxResult", "HermiteIdx18Audit"
+]
