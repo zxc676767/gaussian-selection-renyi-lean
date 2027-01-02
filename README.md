@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Finiteness through the largest merger entropy
+
+For $r=k+l+m$, $\alpha>1$ and positive multiplicities, [the full root set is finite](Run18RootRowsResult.lean) whenever $h\le\log(r-\min(k,l,m))$. Infinitude would pass to all six orders. For the listed patterns, which contain a singleton, this leaves only $\log(r-1)<h<\log r$. No numerical root count is asserted.
+
+[6 theorems](RootRows18.tsv) · [audit](RootRows18Audit.lean). Run `lake build RootRows18` and `lake env lean RootRows18Audit.lean`.
+
 ## Changing order across the two merged configurations
 
 Solutions just outside the unit interval can be rewritten with positive scales and ordinary angle ratios. The [left transition](Run18RootFlipLeft.lean) sends $u<0$ to $-u/(1-u)$ and exchanges the first two multiplicities. The [right transition](Run18RootFlipRight.lean) sends $u>1$ to $1/u$ and exchanges the last two. Both the entropy and stationary equations are preserved.

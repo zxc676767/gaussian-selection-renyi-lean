@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 最大合并熵以下所有排列的驻点根有限性
+
+设 $r=k+l+m$，$\alpha>1$，三组重数均正。若 $h\le\log(r-\min(k,l,m))$，[全部驻点根有限](Run18RootRowsResult.lean)。根集无穷会传递给全部六种排列。对包含单点组的论文模式，仅剩 $\log(r-1)<h<\log r$ 需要排查。本结论未给出根数的数值上界。
+
+[6 条定理](RootRows18.tsv) · [公理审计](RootRows18Audit.lean)。运行 `lake build RootRows18` 和 `lake env lean RootRows18Audit.lean`。
+
 ## 两个合并端点外的重排公式
 
 单位区间外的解可换成正尺度且间隙比在单位区间内的解。[左端换位](Run18RootFlipLeft.lean)将 $u<0$ 变为 $-u/(1-u)$ 并交换前两组重数。[右端换位](Run18RootFlipRight.lean)将 $u>1$ 变为 $1/u$ 并交换后两组重数。两种变换都保持熵方程和驻点方程。

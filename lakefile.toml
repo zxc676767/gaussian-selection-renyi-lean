@@ -1727,3 +1727,9 @@ name = "RootFlip18"
 roots = [
   "Run18RootFlipShift", "Run18RootFlipAlgebra", "Run18RootFlipLeft", "Run18RootFlipRight", "RootFlip18Audit"
 ]
+
+[[lean_lib]]
+name = "RootRows18"
+roots = [
+  "Run18RootRowsLift", "Run18RootRowsLeft", "Run18RootRowsRight", "Run18RootRowsResult", "RootRows18Audit"
+]

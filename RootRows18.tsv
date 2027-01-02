@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.rootrows18_interval	Run18RootRowsLift.lean	20	Classical.choice, Quot.sound, propext
+Selection.rootrows18_left	Run18RootRowsLeft.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootrows18_lift	Run18RootRowsLift.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootrows18_many	Run18RootRowsResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.rootrows18_result	Run18RootRowsResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.rootrows18_right	Run18RootRowsRight.lean	13	Classical.choice, Quot.sound, propext
