@@ -873,3 +873,10 @@ roots = [
   "Run18ShiftPairBase", "Run18ShiftPairContinuity", "Run18ShiftPairDerivative", "Run18ShiftPairBand", "Run18ShiftPairMin",
   "Run18ShiftPairMax", "Run18ShiftPairVector", "Run18ShiftPairFace", "Run18ShiftPairLargest", "ShiftPair18Audit"
 ]
+
+[[lean_lib]]
+name = "Fill18"
+roots = [
+  "Run18FillCompact", "Run18FillPad", "Run18FillSupport", "Run18FillExists", "Run18FillNecessary",
+  "Run18FillClass", "Run18FillResult", "Run18FillCard", "Run18FillCount", "Fill18Audit"
+]

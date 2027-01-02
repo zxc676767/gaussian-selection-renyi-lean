@@ -1,0 +1,25 @@
+declaration	module	line	axioms
+Selection.fill18_at	Run18FillResult.lean	36	Classical.choice, Quot.sound, propext
+Selection.fill18_card	Run18FillCount.lean	16	Classical.choice, Quot.sound, propext
+Selection.fill18_compact	Run18FillCompact.lean	12	Classical.choice, Quot.sound, propext
+Selection.fill18_const	Run18FillCompact.lean	31	Classical.choice, Quot.sound, propext
+Selection.fill18_continuous	Run18FillCompact.lean	27	Classical.choice, Quot.sound, propext
+Selection.fill18_cost	Run18FillNecessary.lean	13	Classical.choice, Quot.sound, propext
+Selection.fill18_count	Run18FillCard.lean	28	Classical.choice, Quot.sound, propext
+Selection.fill18_disjoint	Run18FillCard.lean	37	Classical.choice, Quot.sound, propext
+Selection.fill18_explicit	Run18FillResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.fill18_feasible	Run18FillPad.lean	22	Classical.choice, Quot.sound, propext
+Selection.fill18_finite	Run18FillCount.lean	12	Classical.choice, Quot.sound, propext
+Selection.fill18_iff	Run18FillClass.lean	25	Classical.choice, Quot.sound, propext
+Selection.fill18_injective	Run18FillCard.lean	23	Classical.choice, Quot.sound, propext
+Selection.fill18_labels	Run18FillExists.lean	12	Classical.choice, Quot.sound, propext
+Selection.fill18_mass	Run18FillSupport.lean	13	Classical.choice, Quot.sound, propext
+Selection.fill18_max	Run18FillExists.lean	21	Classical.choice, Quot.sound, propext
+Selection.fill18_min	Run18FillExists.lean	17	Classical.choice, Quot.sound, propext
+Selection.fill18_necessary	Run18FillNecessary.lean	19	Classical.choice, Quot.sound, propext
+Selection.fill18_sufficient	Run18FillClass.lean	12	Classical.choice, Quot.sound, propext
+Selection.fill18_sum	Run18FillPad.lean	16	Classical.choice, Quot.sound, propext
+Selection.fill18_support	Run18FillCard.lean	12	Classical.choice, Quot.sound, propext
+Selection.fill18_uniform	Run18FillSupport.lean	23	Classical.choice, Quot.sound, propext
+Selection.fill18_value	Run18FillPad.lean	30	Classical.choice, Quot.sound, propext
+Selection.fill18_value_exact	Run18FillCount.lean	34	Classical.choice, Quot.sound, propext

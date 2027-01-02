@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## All minimizers in the critical limiting problem
+
+On the nonnegative simplex of mass $m>0$ in dimension $d\ge1$, let $r$ be the first winning support size given by [the adjacent comparison](Run18RungResult.lean). [The complete minimizing set](Run18FillResult.lean) consists of the vectors with $r$ entries equal to $m/r$ and the rest zero. Include also the analogous vectors of support size $r+1$ exactly when $r<d$ and $m=e\sqrt{r(r+1)}$.
+
+[The labeled count and minimum](Run18FillCount.lean) are $\binom dr$ plus $\binom d{r+1}$ in the tie case, and $m((\log(m/r)-1)^2+1)$, respectively. These formulas concern the limiting objective in Theorem 29. The Gaussian convergence step is separate.
+
+[24 declarations](Fill18.tsv) · [audit](Fill18Audit.lean). Run `lake build Fill18` and `lake env lean Fill18Audit.lean`.
+
 ## Pairwise transfers on the limiting simplex
 
 For $f(y)=y((\log y-1)^2+1)$ with $f(0)=0$, minimize or maximize $\sum_i f(y_i)$ subject to $y_i\ge0$ and $\sum_i y_i=m$. The [two-entry derivative](Run18ShiftPairDerivative.lean) has sign determined by the product of the varied entries when they are ordered.
