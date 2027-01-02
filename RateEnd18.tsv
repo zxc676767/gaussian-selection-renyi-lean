@@ -1,0 +1,9 @@
+declaration	module	line	axioms
+Selection.rateend18_above	Run18RateEndPass.lean	18	Classical.choice, Quot.sound, propext
+Selection.rateend18_cut	Run18RateEndCut.lean	27	Classical.choice, Quot.sound, propext
+Selection.rateend18_low	Run18RateEndSmall.lean	21	Classical.choice, Quot.sound, propext
+Selection.rateend18_mono	Run18RateEndCut.lean	17	Classical.choice, Quot.sound, propext
+Selection.rateend18_pass	Run18RateEndPass.lean	33	Classical.choice, Quot.sound, propext
+Selection.rateend18_result	Run18RateEndResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.rateend18_small	Run18RateEndSmall.lean	40	Classical.choice, Quot.sound, propext
+Selection.rateend18_square	Run18RateEndSmall.lean	17	Classical.choice, Quot.sound, propext

@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The scalar correction extends to zero
+
+Let $U_u$ be the centered one-coordinate cost, $F(y)=y((\log y-1)^2+1)$ and $P(y)=y-y\log y$ with both profiles zero at zero. For any nonnegative path $y_u\to y$ the [first correction](Run18RateEndResult.lean) satisfies
+
+$$\frac{U_u(y_u)-C F(y_u)}{u\log^2(1/u)}\longrightarrow a_* P(y).$$
+
+The [endpoint bound](Run18RateEndSmall.lean) controls the whole closed interval $[0,u^2]$. The [joining argument](Run18RateEndPass.lean) allows paths crossing the cutoff arbitrarily often. The leading profile is evaluated at the moving point $y_u$.
+
+[8 theorems](RateEnd18.tsv) · [audit](RateEnd18Audit.lean). Run `lake build RateEnd18` and `lake env lean RateEnd18Audit.lean`.
+
 ## Weighted comparison above the shrinking cutoff
 
 For positive scaled probability $y$ set $P(y)=y-y\log y$. Subtract the limiting scalar objective from the centered cost, divide by $R=u\log^2(1/u)$, and subtract $a_*P(y)$. Call the resulting error $E(u,y)$.

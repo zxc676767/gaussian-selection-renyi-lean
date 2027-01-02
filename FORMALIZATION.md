@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 标量代价修正延伸到零端点
+
+设 $U_u$ 为单坐标中心化代价，$F(y)=y((\log y-1)^2+1)$，$P(y)=y-y\log y$，两函数在零点都取零。对任意非负路径 $y_u\to y$，[首项修正](Run18RateEndResult.lean)满足
+
+$$\frac{U_u(y_u)-C F(y_u)}{u\log^2(1/u)}\longrightarrow a_* P(y).$$
+
+[端点估计](Run18RateEndSmall.lean)覆盖整个闭区间 $[0,u^2]$。[合并证明](Run18RateEndPass.lean)允许路径反复跨过截断点。主项在移动点 $y_u$ 处计算。
+
+[8 条定理](RateEnd18.tsv) · [公理审计](RateEnd18Audit.lean)。运行 `lake build RateEnd18` 和 `lake env lean RateEnd18Audit.lean`。
+
 ## 收缩截断点以上的加权比较
 
 对正归一化概率 $y$ 记 $P(y)=y-y\log y$。从中心化代价中减去极限主项，除以 $R=u\log^2(1/u)$，再减去 $a_*P(y)$，将结果记作 $E(u,y)$。

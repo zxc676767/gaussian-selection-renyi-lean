@@ -1386,3 +1386,9 @@ roots = [
   "Run18RateCostBase", "Run18RateCostWindow", "Run18RateCostCompare", "Run18RateCostWeighted", "Run18RateCostResult",
   "RateCost18Audit"
 ]
+
+[[lean_lib]]
+name = "RateEnd18"
+roots = [
+  "Run18RateEndCut", "Run18RateEndSmall", "Run18RateEndPass", "Run18RateEndResult", "RateEnd18Audit"
+]
