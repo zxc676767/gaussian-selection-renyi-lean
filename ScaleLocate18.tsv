@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.scalelocate18_corr	Run18ScaleLocateCongr.lean	18	Classical.choice, Quot.sound, propext
+Selection.scalelocate18_eq	Run18ScaleLocateCongr.lean	14	Classical.choice, Quot.sound, propext
+Selection.scalelocate18_kernel	Run18ScaleLocateCongr.lean	25	Classical.choice, Quot.sound, propext
+Selection.scalelocate18_result	Run18ScaleLocateResult.lean	16	Classical.choice, Quot.sound, propext

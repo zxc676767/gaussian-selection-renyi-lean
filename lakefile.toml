@@ -2134,3 +2134,9 @@ name = "ScaleCompact18"
 roots = [
   "Run18ScaleCompactResult", "Run18ScaleCompactSlope", "ScaleCompact18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleLocate18"
+roots = [
+  "Run18ScaleLocateCongr", "Run18ScaleLocateResult", "ScaleLocate18Audit"
+]

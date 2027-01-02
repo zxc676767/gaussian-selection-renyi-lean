@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 开区间上的精确反演
+
+[符号积分公式](Run18ScaleLocateResult.lean)在所列正则性和增长条件下还原正单根的半径。核函数区间可积，修正函数在交点处导数为零。核函数只需在开区间内逐点相等。
+
+[4 条定理](ScaleLocate18.tsv) · [公理审计](ScaleLocate18Audit.lean)。运行 `lake build ScaleLocate18` 和 `lake env lean ScaleLocate18Audit.lean`。
+
 ## 跨过无穷远的二阶连续可微延拓
 
 [紧化剖面](Run18ScaleCompactResult.lean)及其导数在 `t=1` 处连续可微，两阶导数在此为零。[斜率公式](Run18ScaleCompactSlope.lean)保留原点斜率，并从正半径处的导数严格正性推出闭区间上的严格单调性。
