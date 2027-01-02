@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Weights at successive zeros
+
+A [length test](Run18RootNextHit.lean) recovers the first zero to the right, with $1$ as the terminal value. Weighting the reciprocal interval length by this value passed through any function $g$ [extracts $g(c)$ at the least remaining zero $c$](Run18RootNextResult.lean). The final zero-free component contributes $g(1)$.
+
+[6 theorems](RootNext18.tsv) · [audit](RootNext18Audit.lean). Run `lake build RootNext18` and `lake env lean RootNext18Audit.lean`.
+
 ## Direct integral classification in every finite dimension
 
 For $n\ge1$, $\alpha>1$ and $0\le h\le\log n$, the [direct output](Run18RootFullResult.lean) equals the complete labelled set of maximizers or minimizers. The definition uses bounded multiplicity loops, integral counts, ranked angles, an integral radial formula, weak comparisons and permutations. There is no angular root search in this definition. Exact nested integrals and exact comparisons are required. The proof gives an alternative to the logarithmic-derivative construction of Theorem 24. It does not verify that specific formula or the prescribed numerical bound in Theorem 20.

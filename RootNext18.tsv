@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.rootnext18_end	Run18RootNextEnd.lean	15	Classical.choice, Quot.sound, propext
+Selection.rootnext18_final	Run18RootNextResult.lean	16	Classical.choice, Quot.sound, propext
+Selection.rootnext18_front	Run18RootNextWeight.lean	26	Classical.choice, Quot.sound, propext
+Selection.rootnext18_hit	Run18RootNextHit.lean	18	Classical.choice, Quot.sound, propext
+Selection.rootnext18_result	Run18RootNextResult.lean	23	Classical.choice, Quot.sound, propext
+Selection.rootnext18_unit	Run18RootNextWeight.lean	19	Classical.choice, Quot.sound, propext

@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 逐个零点的权重
+
+用[长度判据](Run18RootNextHit.lean)恢复右方第一个零点，若已无零点则返回 $1$。用任意函数 $g$ 在该位置的取值加权区间长度的倒数，便可[提取剩余最小零点 $c$ 处的 $g(c)$](Run18RootNextResult.lean)。最后的无根区间贡献 $g(1)$。
+
+[6 条定理](RootNext18.tsv) · [公理审计](RootNext18Audit.lean)。运行 `lake build RootNext18` 和 `lake env lean RootNext18Audit.lean`。
+
 ## 任意有限维的直接积分分类
 
 对 $n\ge1$、$\alpha>1$、$0\le h\le\log n$，[直接公式生成的有限集](Run18RootFullResult.lean)等于全部带标号极大值或极小值分布。定义只用有界重数循环、积分计数、按序号取角度、径向积分、弱比较和置换，无需角度求根。需要精确嵌套积分与精确比较。这是定理 24 直接分类的另一种构造。原文指定的对数导数公式与定理 20 的数值上界仍待核验。
