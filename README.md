@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Transport of a Gaussian width maximizer to higher orders
+
+Suppose a law with one leader and equal positive followers filling the entire alphabet maximizes Gaussian width at its own entropy at some order $a>1$. For every $u>a$, at this law's order-$u$ entropy the [entire maximizing set](Run18OrderMaxResult.lean) is exactly its permutation orbit. The hypothesis at $a$ allows other tied shapes.
+
+For $N\ge3$ and $0<h\le\log 2$, the [two options](Run18OrderMaxOptions.lean) at any order above one are this equal-tail pattern and the three distinct positive values with multiplicities $(1,1,N-2)$. A higher-order split conclusion along the same candidate excludes an equal-tail winner at the lower order.
+
+[7 theorems](OrderMax18.tsv) · [audit](OrderMax18Audit.lean). Run `lake build OrderMax18` and `lake env lean OrderMax18Audit.lean`.
+
 ## Strict comparison with an equal-tail law at a second order
 
 The sharp cross-order entropy bounds are established in [Sakai and Iwata, Theorem 2, equations (252)–(253)](https://arxiv.org/pdf/1605.00019#page=23). This formalization treats the one-leader side for finite orders greater than one. It includes an explicit strictness argument outside the indicated class.

@@ -1218,3 +1218,9 @@ roots = [
   "Run18OrderPeakBase", "Run18OrderPeakStrict", "Run18OrderPeakSpread", "Run18OrderPeakSort", "Run18OrderPeakResult",
   "OrderPeak18Audit"
 ]
+
+[[lean_lib]]
+name = "OrderMax18"
+roots = [
+  "Run18OrderMaxTransport", "Run18OrderMaxOptions", "Run18OrderMaxResult", "OrderMax18Audit"
+]

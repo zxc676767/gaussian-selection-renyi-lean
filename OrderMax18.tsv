@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.ordmax18_domain	Run18OrderMaxOptions.lean	22	Classical.choice, Quot.sound, propext
+Selection.ordmax18_exclude	Run18OrderMaxResult.lean	39	Classical.choice, Quot.sound, propext
+Selection.ordmax18_higher	Run18OrderMaxResult.lean	18	Classical.choice, Quot.sound, propext
+Selection.ordmax18_not	Run18OrderMaxOptions.lean	54	Classical.choice, Quot.sound, propext
+Selection.ordmax18_options	Run18OrderMaxOptions.lean	27	Classical.choice, Quot.sound, propext
+Selection.ordmax18_perm	Run18OrderMaxTransport.lean	30	Classical.choice, Quot.sound, propext
+Selection.ordmax18_transport	Run18OrderMaxTransport.lean	21	Classical.choice, Quot.sound, propext
