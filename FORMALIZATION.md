@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 相位的单侧边值和求导
+
+[两侧 C¹ 延拓](Run18PhaseArcResult.lean)在每个孤立实解析零点分别给出 −1/2、1/2。[在非零点](Run18PhaseArcDiff.lean)相位导数恰为 −R。这一步形式化了 [Hungerbühler 和 Wasem 定理 2.4](https://arxiv.org/abs/1808.09690) 的局部相位论证。
+
+[7 条定理](PhaseArc18.tsv) · [公理审计](PhaseArc18Audit.lean)。运行 `lake build PhaseArc18` 和 `lake env lean PhaseArc18Audit.lean`。
+
 ## 孤立零点的解析分解
 
 [局部对数导数](Run18PhaseLogResult.lean)。在实解析函数的孤立零点 a 附近，F′/F 等于 1/((x−a)q(x))，其中 q 解析，q(a) 等于重数的倒数。点 a 处的等式使用 Lean 的除零约定。本节为 [Hungerbühler 和 Wasem 定理 2.4](https://arxiv.org/abs/1808.09690) 的相位论证作准备。

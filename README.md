@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Phase traces and differentiation
+
+[Two one-sided C¹ extensions](Run18PhaseArcResult.lean) give traces −1/2 and 1/2 at each isolated real analytic zero. [Off the zeros](Run18PhaseArcDiff.lean), the derivative is exactly −R. This formalizes the local phase step of [Hungerbühler and Wasem, Theorem 2.4](https://arxiv.org/abs/1808.09690).
+
+[7 theorems](PhaseArc18.tsv) · [audit](PhaseArc18Audit.lean). Run `lake build PhaseArc18` and `lake env lean PhaseArc18Audit.lean`.
+
 ## Analytic normal form at an isolated zero
 
 [Local logarithmic derivative](Run18PhaseLogResult.lean). At a real analytic zero a with nonzero germ, F′/F agrees near a with 1/((x−a)q(x)), where q is analytic and q(a) is the reciprocal multiplicity. The equality at a uses Lean’s total division. This prepares the angle argument in [Hungerbühler and Wasem, Theorem 2.4](https://arxiv.org/abs/1808.09690).

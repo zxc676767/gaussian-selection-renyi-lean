@@ -1967,3 +1967,10 @@ name = "PhaseLog18"
 roots = [
   "Run18PhaseLogFactor", "Run18PhaseLogRatio", "Run18PhaseLogDiff", "Run18PhaseLogResult", "PhaseLog18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseArc18"
+roots = [
+  "Run18PhaseArcBounds", "Run18PhaseArcJump", "Run18PhaseArcSmooth", "Run18PhaseArcDiff", "Run18PhaseArcResult",
+  "PhaseArc18Audit"
+]

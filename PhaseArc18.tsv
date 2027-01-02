@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.phasearc18_bounds	Run18PhaseArcBounds.lean	24	Classical.choice, Quot.sound, propext
+Selection.phasearc18_diff	Run18PhaseArcDiff.lean	14	Classical.choice, Quot.sound, propext
+Selection.phasearc18_jump	Run18PhaseArcJump.lean	14	Classical.choice, Quot.sound, propext
+Selection.phasearc18_rem	Run18PhaseArcSmooth.lean	14	Classical.choice, Quot.sound, propext
+Selection.phasearc18_result	Run18PhaseArcResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.phasearc18_smooth	Run18PhaseArcSmooth.lean	18	Classical.choice, Quot.sound, propext
+Selection.phasearc18_zero	Run18PhaseArcBounds.lean	31	Classical.choice, Quot.sound, propext
