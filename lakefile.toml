@@ -2320,3 +2320,11 @@ name = "TwinDeficit18"
 roots = [
   "Run18TwinDeficitBasic", "Run18TwinDeficitResult", "TwinDeficit18Audit"
 ]
+
+[[lean_lib]]
+name = "Twin18"
+roots = [
+  "Run18TwinLagArea", "Run18TwinLagResult", "Run18TwinGapNext", "Run18TwinGapResult", "Run18TwinEdgesBoundary",
+  "Run18TwinEdgesResult", "Run18TwinSpanBase", "Run18TwinSpanLeft", "Run18TwinSpanResult", "Run18TwinWeightPiece",
+  "Run18TwinWeightResult", "Run18TwinMeanPoint", "Run18TwinMeanResult", "Run18TwinStatisticResult", "Twin18Audit"
+]

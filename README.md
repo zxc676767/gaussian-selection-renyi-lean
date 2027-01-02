@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 182 · one integral per jump statistic
+
+[The formal statement and direction counts](Run18TwinStatisticResult.lean) apply in every nonempty finite dimension at order 1+b with b positive. [The actual clipped deficits](Run18TwinLagArea.lean) determine the two durations. [Their sum](Run18TwinSpanResult.lean) gives the full interval length outside a finite exceptional set. [The normalized integrand](Run18TwinMeanResult.lean) agrees almost everywhere with a finite sum of interval indicators and is integrable for **any real-valued statistic**. Only its values at the finite event set matter. The first interval contributes zero. Each direct change is counted once, including the last interval ending at log n. An isolated tie with unchanged neighboring sizes contributes nothing.
+
+[34 theorems](Twin18.tsv) · [audit](Twin18Audit.lean). Run `lake build Twin18` and `lake env lean Twin18Audit.lean`.
+
 ## The exact clipped support deficit
 
 [Each clipped cost gap](Run18TwinDeficitBasic.lean) belongs to the unit interval and vanishes precisely on the support winners. [It is Borel measurable](Run18TwinDeficitResult.lean), including isolated ties and absent rows.

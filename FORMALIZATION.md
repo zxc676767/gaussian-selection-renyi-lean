@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 定理 182 · 每种跳变统计量只需一个积分
+
+[正式陈述与增减计数](Run18TwinStatisticResult.lean)适用于所有非空有限维和正阶数增量 b。[截断成本差](Run18TwinLagArea.lean)给出左右时长。除有限个例外点外，[两者之和](Run18TwinSpanResult.lean)等于所在区间的全长。[归一化被积函数](Run18TwinMeanResult.lean)几乎处处等于有限个区间指示函数的加权和，对任意实值统计量可积。只有有限个跳变点处的取值会起作用。首段贡献零，之后每次直接变化恰好计入一次，末段延伸至 log n。两侧支撑数相同的孤立并列不计入。
+
+[34 条定理](Twin18.tsv) · [公理审计](Twin18Audit.lean)。运行 `lake build Twin18` 和 `lake env lean Twin18Audit.lean`。
+
 ## 截断后的支撑成本差
 
 [支撑成本差](Run18TwinDeficitBasic.lean)在截断后介于零和一之间，恰在对应支撑数获胜时为零。[Borel 可测性](Run18TwinDeficitResult.lean)包含孤立并列和不可行的支撑。
