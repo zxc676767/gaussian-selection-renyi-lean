@@ -1,0 +1,13 @@
+import Run18ScoreCenterBase
+import Run18ScoreCenterQuantile
+import Run18ScoreCenterShift
+import Run18ScoreCenterMargin
+import Run18ScoreCenterResult
+
+#print axioms Selection.scorecenter18_base
+#print axioms Selection.scorecenter18_escape
+#print axioms Selection.scorecenter18_margin
+#print axioms Selection.scorecenter18_move
+#print axioms Selection.scorecenter18_quant
+#print axioms Selection.scorecenter18_result
+#print axioms Selection.scorecenter18_shift

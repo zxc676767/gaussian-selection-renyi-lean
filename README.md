@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Positive score margin below unit scaled mass
+
+At order $1+u$ let $\rho(u)$ be the [centering scale](Run18CenterLawBase.lean). Suppose the largest mass tends to one and the second divided by $\rho(u)$ tends to $d\in(0,1)$. Writing $\zeta$ for the positive solution of $e^\zeta=1+2\zeta$, the [limiting difference](Run18ScoreCenterMargin.lean) in the score test is
+
+$$(e^\zeta-2)(-\log d)>0.$$
+
+The [stationary conclusion](Run18ScoreCenterResult.lean) is eventual exact equality among the positive followers in fixed dimension at least three. The result allows varying leading labels and prices and leaves the boundary $d=1$ open.
+
+[7 theorems](ScoreCenter18.tsv) · [audit](ScoreCenter18Audit.lean). Run `lake build ScoreCenter18` and `lake env lean ScoreCenter18Audit.lean`.
+
 ## Excluding a third positive mass from a score inequality
 
 Write $x=v_i-v_j$ for the leader to runner-up gap and $z=-\log p_j$. At order $1+u$ a third, smaller positive probability [forces](Run18ScoreLimitForce.lean) the price gap times the score above $T=(\exp(u\log(p_i/p_j))-1)/u$. The [upper bound](Run18ScoreLimitBound.lean) for that product is the binary quantile times its hazard at $z$, plus an explicit error tending to zero as $x\to\infty$.

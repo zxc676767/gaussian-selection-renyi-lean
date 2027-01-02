@@ -1251,3 +1251,10 @@ roots = [
   "Run18ScoreLimitError", "Run18ScoreLimitBound", "Run18ScoreLimitForce", "Run18ScoreLimitEscape", "Run18ScoreLimitTest",
   "Run18ScoreLimitResult", "ScoreLimit18Audit"
 ]
+
+[[lean_lib]]
+name = "ScoreCenter18"
+roots = [
+  "Run18ScoreCenterBase", "Run18ScoreCenterQuantile", "Run18ScoreCenterShift", "Run18ScoreCenterMargin", "Run18ScoreCenterResult",
+  "ScoreCenter18Audit"
+]

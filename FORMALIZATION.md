@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 归一化次大概率小于一时的严格余量
+
+在 $1+u$ 阶，记[中心尺度](Run18CenterLawBase.lean)为 $\rho(u)$。若最大概率趋于一，次大概率除以 $\rho(u)$ 后趋于 $d\in(0,1)$，则得分判据中[差值的极限](Run18ScoreCenterMargin.lean)为
+
+$$(e^\zeta-2)(-\log d)>0,$$
+
+其中 $\zeta$ 是 $e^\zeta=1+2\zeta$ 的正根。固定维数至少为三时，[驻点结论](Run18ScoreCenterResult.lean)给出首位以外各正分量最终完全相等。首两名标签和价格均可变化。本结论不覆盖 $d=1$。
+
+[7 条定理](ScoreCenter18.tsv) · [公理审计](ScoreCenter18Audit.lean)。运行 `lake build ScoreCenter18` 和 `lake env lean ScoreCenter18Audit.lean`。
+
 ## 由得分不等式排除第三种正分量
 
 设首两名价格差为 $x=v_i-v_j$，$z=-\log p_j$。在 $1+u$ 阶，若还存在更小的正概率，则[必要条件](Run18ScoreLimitForce.lean)要求价格差乘得分严格超过 $T=(\exp(u\log(p_i/p_j))-1)/u$。这个乘积的[上界](Run18ScoreLimitBound.lean)是 $z$ 处二元正态分位数与相应风险率的乘积，加一个在 $x\to\infty$ 时趋于零的显式误差。

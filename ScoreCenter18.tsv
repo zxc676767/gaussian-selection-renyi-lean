@@ -1,0 +1,8 @@
+declaration	module	line	axioms
+Selection.scorecenter18_base	Run18ScoreCenterBase.lean	18	Classical.choice, Quot.sound, propext
+Selection.scorecenter18_escape	Run18ScoreCenterQuantile.lean	15	Classical.choice, Quot.sound, propext
+Selection.scorecenter18_margin	Run18ScoreCenterMargin.lean	15	Classical.choice, Quot.sound, propext
+Selection.scorecenter18_move	Run18ScoreCenterBase.lean	27	Classical.choice, Quot.sound, propext
+Selection.scorecenter18_quant	Run18ScoreCenterQuantile.lean	23	Classical.choice, Quot.sound, propext
+Selection.scorecenter18_result	Run18ScoreCenterResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.scorecenter18_shift	Run18ScoreCenterShift.lean	14	Classical.choice, Quot.sound, propext
