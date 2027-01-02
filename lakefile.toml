@@ -1574,3 +1574,9 @@ name = "ThinScale18"
 roots = [
   "Run18ThinScaleMills", "Run18ThinScaleScale", "Run18ThinScaleLimit", "Run18ThinScaleResult", "ThinScale18Audit"
 ]
+
+[[lean_lib]]
+name = "ThinOverlap18"
+roots = [
+  "Run18ThinOverlapAlgebra", "Run18ThinOverlapResult", "ThinOverlap18Audit"
+]

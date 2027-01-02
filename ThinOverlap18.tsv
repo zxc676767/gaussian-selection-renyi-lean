@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.thinoverlap18_rescale	Run18ThinOverlapAlgebra.lean	29	Classical.choice, Quot.sound, propext
+Selection.thinoverlap18_result	Run18ThinOverlapResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.thinoverlap18_trigger	Run18ThinOverlapAlgebra.lean	19	Classical.choice, Quot.sound, propext

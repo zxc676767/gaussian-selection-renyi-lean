@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 分散尾部的重叠误差
+
+固定 $a<1/2$ 和 $s\ge1$。除一个正参考坐标外，设其余正坐标共有 $1\le d\le e^{aK}$ 个，各自质量不超过 $s e^{-K}/d$。当 $K\to\infty$，对任意固定非负整数 $q$，[重叠误差](Run18ThinOverlapResult.lean)一致为 $o(e^{-K}K^{-q})$。环境维数不限，正尾部坐标的质量可以互不相等。
+
+[3 条定理](ThinOverlap18.tsv) · [公理审计](ThinOverlap18Audit.lean)。运行 `lake build ThinOverlap18` 和 `lake env lean ThinOverlap18Audit.lean`。
+
 ## 指数范围内所有重数的统一高斯尾部阈值
 
 固定 $a<1/2$、$s\ge1$、非负整数 $q$ 和 $\varepsilon>0$。对充分大的 $K$ 和所有实数 $1\le d\le e^{aK}$，存在[阈值](Run18ThinScaleResult.lean) $z\ge1$ 满足

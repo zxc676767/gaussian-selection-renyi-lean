@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Negligible overlap for dispersed tails
+
+For fixed $a<1/2$ and $s\ge1$, take a positive reference atom with $1\le d\le e^{aK}$ other positive atoms, each of mass at most $s e^{-K}/d$. The [overlap loss](Run18ThinOverlapResult.lean) is $o(e^{-K}K^{-q})$ for every fixed nonnegative integer $q$, uniformly as $K\to\infty$. The ambient dimension is unrestricted. The other positive masses may differ.
+
+[3 theorems](ThinOverlap18.tsv) · [audit](ThinOverlap18Audit.lean). Run `lake build ThinOverlap18` and `lake env lean ThinOverlap18Audit.lean`.
+
 ## Uniform Gaussian tail thresholds for all multiplicities below an exponential bound
 
 Fix $a<1/2$, $s\ge1$, a nonnegative integer $q$ and $\varepsilon>0$. For every sufficiently large $K$ and every real $1\le d\le e^{aK}$, [a threshold](Run18ThinScaleResult.lean) $z\ge1$ satisfies
