@@ -1904,3 +1904,9 @@ name = "NewtonPoly18"
 roots = [
   "Run18NewtonPolyStep", "Run18NewtonPolyEval", "Run18NewtonPolyRow", "Run18NewtonPolyResult", "NewtonPoly18Audit"
 ]
+
+[[lean_lib]]
+name = "NewtonMom18"
+roots = [
+  "Run18NewtonMomMod", "Run18NewtonMomMat", "Run18NewtonMomCount", "Run18NewtonMomResult", "NewtonMom18Audit"
+]

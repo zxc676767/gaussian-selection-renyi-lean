@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Two finite moment vectors suffice for exact counting
+
+For a family of $M$ real scores and a subfamily of size $N$, the [count of globally winning indices in the subfamily](Run18NewtonMomResult.lean) takes just two finite vectors as inputs. Their entries are power sums of orders $1$ through $M$ and $1$ through $N$, respectively. Polynomial remainders reduce all moments of higher order. Empty lists and repeated scores are allowed. The formula uses exact positive indices.
+
+[6 theorems](NewtonMom18.tsv) · [audit](NewtonMom18Audit.lean). Run `lake build NewtonMom18` and `lake env lean NewtonMom18Audit.lean`.
+
 ## Newton reconstruction with a bounded input range
 
 For a real family of known size $M$, [the first $M$ positive power sums recover the monic score polynomial](Run18NewtonPolyResult.lean) after $M$ simultaneous substitutions. The proof works also for repeated scores and the empty family. It uses mathlib's Newton identities and Viète formula. Related uses of the classical identities in Lean include [PhaseEncoding](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/Analysis/PlaneSpectrum/PhaseEncoding.lean), [Powers385](https://github.com/JonahGao786/erdos-385-lean/blob/096050b24c6b0ed50f252cbc0f798e52fc46dd84/work/Atg385/Powers385/Newton.lean), [Rhone](https://github.com/cenozoic-works/rhone-theory/blob/65eb9e0a2c9b56595d583f4b5403e9b354726ebd/Rhone/Statistics/SamplingFormulas/GeneDiversitySpectrum.lean).

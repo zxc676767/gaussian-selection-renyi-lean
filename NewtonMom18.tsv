@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.newtonmom18_count	Run18NewtonMomCount.lean	21	Classical.choice, Quot.sound, propext
+Selection.newtonmom18_input	Run18NewtonMomResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.newtonmom18_mat	Run18NewtonMomMat.lean	19	Classical.choice, Quot.sound, propext
+Selection.newtonmom18_mod	Run18NewtonMomMod.lean	18	Classical.choice, Quot.sound, propext
+Selection.newtonmom18_result	Run18NewtonMomResult.lean	28	Classical.choice, Quot.sound, propext
+Selection.newtonmom18_trace	Run18NewtonMomMod.lean	35	Classical.choice, Quot.sound, propext
