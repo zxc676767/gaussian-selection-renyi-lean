@@ -7,6 +7,20 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A two-sided score estimate on any support face
+
+For $n\ge3$, let $i$ be the unique leading label and $j$ any runner-up of positive mass. Put $k=\log(p_i/p_j)$, $x=v_i-v_j$ and $m=M(-v_j)$ for a stationary price solution. For any $0<K\le k\le U$, [the normalized score](Run18LowBandInterval.lean) satisfies
+
+$$2-\frac{2\log((n-1)\sqrt{2\pi}(1+\sqrt{2U}))}{K}
+\le \frac{xm}{k}\le
+2+\frac{2(2+\sqrt{2\log(n-1)})}{\sqrt K}.$$
+
+The [binary win probability](Run18LowBandPair.lean) is bounded by the total mass outside the leader. An [affine lower bound](Run18LowBandLine.lean) for an exponential is nonpositive on negative observations. Integrating this bound against the winning density and using the [shifted binary integral](Run18LowBandBudget.lean) gives the [upper score](Run18LowBandScore.lean) directly. This is the analytic estimate in Theorem 27. Applying its sign to the two optimization problems requires further steps.
+
+For related Gaussian choice models see Peter Cotton's [work on multinomial probit calibration](https://github.com/microprediction/winning/blob/02940dad112ce39fbc6ab66d372f82bc035aac9a/papers/factor-probit-transform/scalable-share-calibration.tex). The estimate above concerns a specific logarithmic score for stationary laws.
+
+[24 declarations](LowBand18.tsv) · [audit](LowBand18Audit.lean). Run `lake build LowBand18` and `lake env lean LowBand18Audit.lean`.
+
 ## Proposition 34 including the entropy thresholds
 
 [Selection.proposition34](Run18FaceLimitTotal.lean) combines the eventual shapes, the uniqueness of the limiting mass and gap, and the logarithmic rate for every choice of maximizing distributions as $\alpha\downarrow1$. For $2\le k<n$ and $\log(k-1)<h\le\log k$, write $z_\alpha$ for the smallest mass. At $h=\log k$ the gap tends to zero. If $m_k$ is the [uniform Gaussian score](Rank8Mean.lean), then

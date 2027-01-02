@@ -1,0 +1,25 @@
+declaration	module	line	axioms
+Selection.PriceSolution.lowband18_cost	Run18LowBandStrip.lean	36	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.lowband18_density	Run18LowBandTilt.lean	13	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.lowband18_gap	Run18LowBandGap.lean	13	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.lowband18_interval	Run18LowBandInterval.lean	17	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.lowband18_pair	Run18LowBandPair.lean	22	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.lowband18_point	Run18LowBandScore.lean	15	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.lowband18_score	Run18LowBandScore.lean	28	Classical.choice, Quot.sound, propext
+Selection.PriceSolution.lowband18_tail	Run18LowBandPair.lean	32	Classical.choice, Quot.sound, propext
+Selection.lowband18_at_zero	Run18LowBandMills.lean	14	Classical.choice, Quot.sound, propext
+Selection.lowband18_average	Run18LowBandAverage.lean	13	Classical.choice, Quot.sound, propext
+Selection.lowband18_binary	Run18LowBandLoss.lean	12	Classical.choice, Quot.sound, propext
+Selection.lowband18_budget	Run18LowBandBudget.lean	14	Classical.choice, Quot.sound, propext
+Selection.lowband18_cost	Run18LowBandLoss.lean	32	Classical.choice, Quot.sound, propext
+Selection.lowband18_cross	Run18LowBandPair.lean	14	Classical.choice, Quot.sound, propext
+Selection.lowband18_line	Run18LowBandLine.lean	14	Classical.choice, Quot.sound, propext
+Selection.lowband18_log	Run18LowBandMills.lean	23	Classical.choice, Quot.sound, propext
+Selection.lowband18_lower	Run18LowBandStrip.lean	27	Classical.choice, Quot.sound, propext
+Selection.lowband18_mills	Run18LowBandMills.lean	18	Classical.choice, Quot.sound, propext
+Selection.lowband18_radius	Run18LowBandGap.lean	23	Classical.choice, Quot.sound, propext
+Selection.lowband18_scale	Run18LowBandLine.lean	28	Classical.choice, Quot.sound, propext
+Selection.lowband18_shift	Run18LowBandMills.lean	34	Classical.choice, Quot.sound, propext
+Selection.lowband18_tilt	Run18LowBandTilt.lean	23	Classical.choice, Quot.sound, propext
+Selection.lowband18_tilt_mass	Run18LowBandTilt.lean	29	Classical.choice, Quot.sound, propext
+Selection.lowband18_upper	Run18LowBandStrip.lean	14	Classical.choice, Quot.sound, propext

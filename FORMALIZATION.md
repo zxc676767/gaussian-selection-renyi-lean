@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 定理 27 的双侧分数界
+
+给定 $n\ge3$，记 $i$ 为唯一最大质量标签，$j$ 为任一正质量次大标签。设 $k=\log(p_i/p_j)$，$x=v_i-v_j$，$m=M(-v_j)$。对满足驻点价格方程的分布，任取 $0<K\le k\le U$ 都有[双侧界](Run18LowBandInterval.lean)
+
+$$2-\frac{2\log((n-1)\sqrt{2\pi}(1+\sqrt{2U}))}{K}
+\le \frac{xm}{k}\le
+2+\frac{2(2+\sqrt{2\log(n-1)})}{\sqrt K}.$$
+
+证明允许其余标签质量为零。先用其余标签总质量控制[二元胜出概率](Run18LowBandPair.lean)，再将[指数函数的仿射下界](Run18LowBandLine.lean)按真实胜出密度积分，直接得到[分数上界](Run18LowBandScore.lean)。这一批给出解析估计，极值分类所需的符号比较另行处理。
+
+相关模型可参见 Peter Cotton 的[多项 Probit 校准论文](https://github.com/microprediction/winning/blob/02940dad112ce39fbc6ab66d372f82bc035aac9a/papers/factor-probit-transform/scalable-share-calibration.tex)。此处估计的是驻点分布的特定对数分数。新增 11 个模块、[24 条声明](LowBand18.tsv)及[审计入口](LowBand18Audit.lean)。
+
 ## 命题 34 及熵区间交界点
 
 [Selection.proposition34](Run18FaceLimitTotal.lean) 合并了极值形状、极限质量与偏移的唯一性，以及任意选取的极大分布族的衰减率。固定 $2\le k<n$，当 $h=\log k$ 时，第一偏移差和两项质量的对数差同时趋于零。记 $m_k$ 为均匀分布的高斯分数，末组质量为 $z_\alpha$。此时

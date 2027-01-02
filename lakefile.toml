@@ -791,3 +791,11 @@ roots = [
   "Run18FaceLimitLower", "Run18FaceLimitUpper", "Run18FaceLimitKernel", "Run18FaceLimitValue", "Run18FaceLimitShape",
   "Run18FaceLimitSlope", "Run18FaceLimitEdge", "Run18FaceLimitTotal", "FaceLimit18Audit"
 ]
+
+[[lean_lib]]
+name = "LowBand18"
+roots = [
+  "Run18LowBandPair", "Run18LowBandMills", "Run18LowBandTilt", "Run18LowBandLine", "Run18LowBandAverage",
+  "Run18LowBandBudget", "Run18LowBandScore", "Run18LowBandLoss", "Run18LowBandGap", "Run18LowBandStrip",
+  "Run18LowBandInterval", "LowBand18Audit"
+]
