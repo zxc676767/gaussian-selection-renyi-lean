@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## A two-candidate decision including the lower transition windows
+
+Fix any compact $K\subset(0,\infty)$ and tolerance $\varepsilon>0$. A [single sufficiently small order bound](Run18TailZoneResult.lean) now covers **all** $M\in K$. With $n$ tail coordinates, let $c_j=e\sqrt{j(j+1)}$, $b_j=(c_j+c_{j+1})/2$, and $r$ be the lower integer decision at $M$. Put $d=r-1$ if $M<b_{r-1}$ and $d=r$ otherwise. This [direct lookup](Run18TailZoneFind.lean) identifies the only possible window.
+
+If $1\le d<n$, $b_{d-1}<M<b_d$ and $|M-c_d|<\varepsilon$, [compare](Run18TailZoneDecision.lean) the two exact widths for $d$ and $d+1$ followers, keeping all minimizers. Otherwise keep $r$. The output determines both the [entire labelled set and its size](Run18TailZoneCount.lean). Exact profile comparisons may involve implicit real functions. The proof gives no effective cutoff in $\beta$.
+
+[15 theorems](TailZone18.tsv) · [audit](TailZone18Audit.lean). Run `lake build TailZone18` and `lake env lean TailZone18Audit.lean`.
+
 ## Simultaneous ties of all adjacent minimizing supports
 
 Fix the ambient dimension $N\ge3$. For **every** tolerance $\varepsilon>0$ there is a common $\delta>0$ such that, for every $0<\beta<\delta$, one can choose $N-2$ [strictly increasing entropies](Run18TailTieResult.lean) in $(0,\log 2)$. At the $r$-th of them the current $M$ is within $\varepsilon$ of $e\sqrt{r(r+1)}$. There are exactly two minimizing orbits, with a single leader and $r$ or $r+1$ equal positive followers. Their [disjoint union](Run18TailTieAll.lean) contains [exactly](Run18TailTieCount.lean) $N\binom{N}{r+1}$ labelled distributions.

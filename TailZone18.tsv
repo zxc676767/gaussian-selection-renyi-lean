@@ -1,0 +1,16 @@
+declaration	module	line	axioms
+Selection.tailzone18_all	Run18TailZoneBand.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailzone18_change	Run18TailZoneResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailzone18_choose	Run18TailZoneChoose.lean	35	Classical.choice, Quot.sound, propext
+Selection.tailzone18_count	Run18TailZoneCount.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailzone18_decide	Run18TailZoneDecision.lean	38	Classical.choice, Quot.sound, propext
+Selection.tailzone18_find	Run18TailZoneFind.lean	25	Classical.choice, Quot.sound, propext
+Selection.tailzone18_find_iff	Run18TailZoneFind.lean	42	Classical.choice, Quot.sound, propext
+Selection.tailzone18_hit	Run18TailZoneNear.lean	32	Classical.choice, Quot.sound, propext
+Selection.tailzone18_left	Run18TailZoneChoose.lean	21	Classical.choice, Quot.sound, propext
+Selection.tailzone18_pair	Run18TailZoneBand.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailzone18_result	Run18TailZoneResult.lean	30	Classical.choice, Quot.sound, propext
+Selection.tailzone18_safe	Run18TailZoneNear.lean	41	Classical.choice, Quot.sound, propext
+Selection.tailzone18_set	Run18TailZoneCount.lean	24	Classical.choice, Quot.sound, propext
+Selection.tailzone18_uniform	Run18TailZoneUniform.lean	22	Classical.choice, Quot.sound, propext
+Selection.tailzone18_unique	Run18TailZoneNear.lean	25	Classical.choice, Quot.sound, propext

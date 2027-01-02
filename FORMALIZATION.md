@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 覆盖下转变窗口的双候选判据
+
+固定任意正紧集 $K\subset(0,\infty)$ 和容差 $\varepsilon>0$。[统一的小阶数门槛](Run18TailZoneResult.lean)覆盖全部 $M\in K$。尾坐标数为 $n$，记 $c_j=e\sqrt{j(j+1)}$，$b_j=(c_j+c_{j+1})/2$，由当前 $M$ 算出下转变的整数判据 $r$。若 $M<b_{r-1}$ 则置 $d=r-1$，否则置 $d=r$。[这一步](Run18TailZoneFind.lean)直接定位唯一可能的窗口。
+
+若 $1\le d<n$、$b_{d-1}<M<b_d$ 且 $|M-c_d|<\varepsilon$，则[比较](Run18TailZoneDecision.lean)较小正坐标数分别为 $d,d+1$ 的两个精确宽度，保留所有胜者。其他情形只取 $r$。输出确定[全部带标签的最小值分布及其个数](Run18TailZoneCount.lean)。精确宽度比较可能用到隐式实函数，证明尚未给出 $\beta$ 的有效数值门槛。
+
+[15 条定理](TailZone18.tsv) · [公理审计](TailZone18Audit.lean)。运行 `lake build TailZone18` 和 `lake env lean TailZone18Audit.lean`。
+
 ## 全部相邻最小值支撑同时出现并列
 
 固定原维数 $N\ge3$。对任意 $\varepsilon>0$，存在共同的 $\delta>0$，使每个 $0<\beta<\delta$ 都能在 $(0,\log 2)$ 内选出 $N-2$ 个[严格递增的熵值](Run18TailTieResult.lean)。在第 $r$ 个熵值处，当前 $M$ 与 $e\sqrt{r(r+1)}$ 之差的绝对值小于 $\varepsilon$。此时恰有两个最小值置换轨道，都有一个最大坐标，较小正坐标数分别为 $r$ 和 $r+1$。两者的[不交并](Run18TailTieAll.lean)共含[恰好](Run18TailTieCount.lean) $N\binom{N}{r+1}$ 个带标签的分布。
