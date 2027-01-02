@@ -1277,3 +1277,9 @@ name = "PeakPin18"
 roots = [
   "Run18PeakPinBase", "Run18PeakPinUpper", "Run18PeakPinLower", "Run18PeakPinResult", "PeakPin18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakSeparate18"
+roots = [
+  "Run18PeakSeparateMax", "Run18PeakSeparateExclude", "Run18PeakSeparateLimit", "Run18PeakSeparateResult", "PeakSeparate18Audit"
+]

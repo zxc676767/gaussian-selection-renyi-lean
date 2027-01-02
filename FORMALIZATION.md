@@ -1,5 +1,15 @@
 # Lean 形式化进度
 
+## 极限并列时三值分支的次大概率
+
+固定 $N=c+2\ge3$。沿 $u\downarrow0$ 的任意三值极大分布序列，设归一化质量趋于 $m>0$。在[首两名条件](Run18BandTestChoose.lean)下，次大概率除以中心尺度后[收敛至](Run18PeakSeparateResult.lean)
+
+$$t=\frac{m+\sqrt{m^2-4c}}{2}.$$
+
+该结论包括极限临界点。若 $c>1$，[严格得分判据](Run18PeakSeparateExclude.lean)排除了三值分支在此处趋于等尾极限的可能。若 $c=1,m=2$，两种极限形状重合。有限阶下三值参数的唯一性仍待证明。
+
+[4 条定理](PeakSeparate18.tsv) · [公理审计](PeakSeparate18Audit.lean)。运行 `lake build PeakSeparate18` 和 `lake env lean PeakSeparate18Audit.lean`。
+
 ## 极大分布形状可能逆转的区域
 
 固定 $N=c+2\ge3$。任意大于一的阶数和 $0<h\le\log 2$ 下，[两种形状](Run18PeakPinBase.lean)中至少一种给出极大值。沿 $u\downarrow0$，若 $0<h_1\le h_2\le\log 2$，在 $h_1$ 处有三值极大分布，在 $h_2$ 处有等尾极大分布，则[两处的归一化质量均趋向极限临界值](Run18PeakPinResult.lean)。这涵盖 $h_1=h_2$ 时并列取胜的情形，无需预设归一化质量收敛或有界。

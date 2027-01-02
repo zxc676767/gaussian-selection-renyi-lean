@@ -7,6 +7,16 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## The split branch at a limiting tie
+
+Let $N=c+2\ge3$ be fixed. Take any sequence of split maximizing laws with $u\downarrow0$ and normalized mass tending to $m>0$. Under the [leader and runner-up conditions](Run18BandTestChoose.lean), the [rescaled runner-up probability converges](Run18PeakSeparateResult.lean) to
+
+$$t=\frac{m+\sqrt{m^2-4c}}{2}.$$
+
+The result includes the limiting transition. For $c>1$ the [score exclusion](Run18PeakSeparateExclude.lean) rules out a split sequence tending to the constant limiting maximizer there. For $c=1,m=2$ the two limiting profiles agree. The conclusion concerns convergence, with no claim of uniqueness of the finite-order split parameter.
+
+[4 theorems](PeakSeparate18.tsv) · [audit](PeakSeparate18Audit.lean). Run `lake build PeakSeparate18` and `lake env lean PeakSeparate18Audit.lean`.
+
 ## Where a reversal of maximizing shapes could occur
 
 Fix $N=c+2\ge3$. On $0<h\le\log 2$ at least one of the [two shapes](Run18PeakPinBase.lean) is maximizing for each order above one. Suppose that along $u\downarrow0$, a split law wins at $h_1$ and an equal-tail law wins at $h_2$ with $0<h_1\le h_2\le\log 2$. Both [normalized masses converge](Run18PeakPinResult.lean) to the same limiting threshold. This includes a possible tie at $h_1=h_2$. No convergence or boundedness of the normalized masses is assumed.

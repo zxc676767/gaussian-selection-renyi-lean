@@ -1,0 +1,5 @@
+declaration	module	line	axioms
+Selection.peaksep18_exclude	Run18PeakSeparateExclude.lean	23	Classical.choice, Quot.sound, propext
+Selection.peaksep18_limit	Run18PeakSeparateLimit.lean	19	Classical.choice, Quot.sound, propext
+Selection.peaksep18_max	Run18PeakSeparateMax.lean	19	Classical.choice, Quot.sound, propext
+Selection.peaksep18_result	Run18PeakSeparateResult.lean	19	Classical.choice, Quot.sound, propext
