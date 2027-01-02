@@ -1303,3 +1303,10 @@ roots = [
   "Run18PeakChargeBase", "Run18PeakChargeSlope", "Run18PeakChargeIdentity", "Run18PeakChargeError", "Run18PeakChargeResult",
   "PeakCharge18Audit"
 ]
+
+[[lean_lib]]
+name = "PeakReach18"
+roots = [
+  "Run18PeakReachStep", "Run18PeakReachPath", "Run18PeakReachChange", "Run18PeakReachFrame", "Run18PeakReachLaw",
+  "Run18PeakReachResult", "PeakReach18Audit"
+]

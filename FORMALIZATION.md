@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 只变动两个概率就能精确达到相邻熵值
+
+令 $u\downarrow0$，设 $h_1<h_2$ 对应的归一化质量均趋于 $m>0$。在熵为 $h_1$ 的分布中，若指定的非首位概率除以 $\rho$ 趋于 $t>0$，就能[增大该概率并从首位扣除等量质量](Run18PeakReachResult.lean)，使熵**精确等于** $h_2$。改变后的归一化概率仍趋于 $t$。原分布无须最优。
+
+[试探步长](Run18PeakReachStep.lean)取所需正增量的平方根。割线斜率趋于严格正数，保证试探后越过目标，进而由介值定理取到目标值。
+
+[10 条定理](PeakReach18.tsv) · [公理审计](PeakReach18Audit.lean)。运行 `lake build PeakReach18` 和 `lake env lean PeakReach18Audit.lean`。
+
 ## 两坐标变分的归一化质量增量
 
 设变化的两个坐标之和为 $w$，定义[函数](Run18PeakChargeBase.lean)

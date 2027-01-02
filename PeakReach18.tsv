@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.PeakReach18Data.cap	Run18PeakReachFrame.lean	50	Classical.choice, Quot.sound, propext
+Selection.PeakReach18Data.frozen	Run18PeakReachFrame.lean	34	Classical.choice, Quot.sound, propext
+Selection.PeakReach18Data.head	Run18PeakReachLaw.lean	20	Classical.choice, Quot.sound, propext
+Selection.PeakReach18Data.law	Run18PeakReachLaw.lean	27	Classical.choice, Quot.sound, propext
+Selection.PeakReach18Data.reach	Run18PeakReachResult.lean	22	Classical.choice, Quot.sound, propext
+Selection.PeakReach18Data.total	Run18PeakReachFrame.lean	42	Classical.choice, Quot.sound, propext
+Selection.peakreach18_exact	Run18PeakReachChange.lean	23	Classical.choice, Quot.sound, propext
+Selection.peakreach18_inc	Run18PeakReachChange.lean	38	Classical.choice, Quot.sound, propext
+Selection.peakreach18_path	Run18PeakReachPath.lean	20	Classical.choice, Quot.sound, propext
+Selection.peakreach18_step	Run18PeakReachStep.lean	20	Classical.choice, Quot.sound, propext

@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Reach a nearby entropy by changing two probabilities
+
+Suppose $u\downarrow0$, the normalized masses of $h_1<h_2$ both tend to $m>0$, and at $h_1$ a chosen nonleading probability divided by $\rho$ tends to $t>0$. The [lift](Run18PeakReachResult.lean) increases this probability, compensates at the leading label, and attains $h_2$ **exactly**. Its new scaled value still tends to $t$. Optimality of the input law is unnecessary.
+
+The [trial increment](Run18PeakReachStep.lean) is the square root of the required positive charge change. Convergence of secant slopes to a positive number ensures an overshoot, so the intermediate value theorem applies.
+
+[10 theorems](PeakReach18.tsv) · [audit](PeakReach18Audit.lean). Run `lake build PeakReach18` and `lake env lean PeakReach18Audit.lean`.
+
 ## True change in normalized mass under the two-label transfer
 
 Let $w$ be the combined probability of the two moving labels. Their [charge](Run18PeakChargeBase.lean) is
