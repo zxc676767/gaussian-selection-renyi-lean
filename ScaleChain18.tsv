@@ -1,0 +1,4 @@
+declaration	module	line	axioms
+Selection.scalechain18_first	Run18ScaleChainFirst.lean	14	Classical.choice, Quot.sound, propext
+Selection.scalechain18_result	Run18ScaleChainResult.lean	13	Classical.choice, Quot.sound, propext
+Selection.scalechain18_second	Run18ScaleChainFirst.lean	18	Classical.choice, Quot.sound, propext

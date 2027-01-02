@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 开区间内的链式法则
+
+[两阶导数](Run18ScaleChainFirst.lean)分别为 `p′(d)(1+d)²` 和 `p″(d)(1+d)⁴ + 2p′(d)(1+d)³`，后者在 `t < 1` 时[连续](Run18ScaleChainResult.lean)。
+
+[3 条定理](ScaleChain18.tsv) · [公理审计](ScaleChain18Audit.lean)。运行 `lake build ScaleChain18` 和 `lake env lean ScaleChain18Audit.lean`。
+
 ## 平坦端点的常值延拓
 
 [常值延拓](Run18ScaleGlueResult.lean)在导数趋于零时连续可微，并给出导数函数的明确表达，便于再次延拓。此法属于经典分析，[已有更一般的分段拼接论证](https://github.com/qinz1yang/differential-geometry/blob/260d78bde1734eea2c25ed8b015c254d680f481f/DifferentialGeometry/Analysis/Calculus/Derivative/Gluing.lean)也使用 Mathlib 的单侧延拓定理。

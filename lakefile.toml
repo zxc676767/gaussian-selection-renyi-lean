@@ -2122,3 +2122,9 @@ name = "ScaleGlue18"
 roots = [
   "Run18ScaleGlueBase", "Run18ScaleGlueDeriv", "Run18ScaleGlueResult", "ScaleGlue18Audit"
 ]
+
+[[lean_lib]]
+name = "ScaleChain18"
+roots = [
+  "Run18ScaleChainFirst", "Run18ScaleChainResult", "ScaleChain18Audit"
+]
