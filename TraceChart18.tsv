@@ -1,0 +1,11 @@
+declaration	module	line	axioms
+Selection.trchart18_eq	Run18TraceChartExact.lean	18	Classical.choice, Quot.sound, propext
+Selection.trchart18_exact	Run18TraceChartExact.lean	26	Classical.choice, Quot.sound, propext
+Selection.trchart18_increasing	Run18TraceChartOrder.lean	18	Classical.choice, Quot.sound, propext
+Selection.trchart18_law	Run18TraceChartBase.lean	25	Classical.choice, Quot.sound, propext
+Selection.trchart18_limit	Run18TraceChartLimit.lean	19	Classical.choice, Quot.sound, propext
+Selection.trchart18_ratio	Run18TraceChartRatio.lean	21	Classical.choice, Quot.sound, propext
+Selection.trchart18_result	Run18TraceChartResult.lean	20	Classical.choice, Quot.sound, propext
+Selection.trchart18_sum	Run18TraceChartBase.lean	35	Classical.choice, Quot.sound, propext
+Selection.trchart18_unit	Run18TraceChartBase.lean	31	Classical.choice, Quot.sound, propext
+Selection.trchart18_values	Run18TraceChartExact.lean	37	Classical.choice, Quot.sound, propext

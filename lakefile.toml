@@ -1124,3 +1124,10 @@ roots = [
   "Run18TraceTransferLeader", "Run18TraceTransferMass", "Run18TraceTransferGap", "Run18TraceTransferWindow", "Run18TraceTransferLocal",
   "Run18TraceTransferResult", "TraceTransfer18Audit"
 ]
+
+[[lean_lib]]
+name = "TraceChart18"
+roots = [
+  "Run18TraceChartBase", "Run18TraceChartExact", "Run18TraceChartLimit", "Run18TraceChartOrder", "Run18TraceChartRatio",
+  "Run18TraceChartResult", "TraceChart18Audit"
+]

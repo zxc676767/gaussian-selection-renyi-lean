@@ -1,5 +1,13 @@
 # Lean 形式化进度
 
+## 归一化熵坐标中的分支斜率
+
+设有 $n\ge1$ 个相等的小分量，$0<h<\log 2$。[坐标公式](Run18TraceChartExact.lean)根据熵恢复对应分布。每个小分量的缩放质量随熵严格递增。当 $M\to m>0$ 且 $u=\alpha-1\downarrow0$ 时，它趋于 $m/n$。
+
+取同一阶数下严格有序的两个熵值，两者对应的 $M$ 都趋于 $m>0$。[中心化宽度分支对 $M$ 的割线斜率](Run18TraceChartResult.lean)趋于 $c\log^2(m/n)$。[精确比值公式](Run18TraceChartRatio.lean)在取极限前消去质量增量，因此两点可以任意接近。
+
+[10 条定理](TraceChart18.tsv) · [公理审计](TraceChart18Audit.lean)。运行 `lake build TraceChart18` 和 `lake env lean TraceChart18Audit.lean`。
+
 ## 真实高斯宽度中心化后的割线极限
 
 固定正整数个小分量。当 $u=\alpha-1\downarrow0$ 且两个严格有序的质量参数趋于同一个正数 $v$ 时，[中心化宽度按每个小分量计算的割线斜率](Run18TraceTransferResult.lean)趋于 $c(\log v)^2$。两点间距可以比二元近似误差更快地趋于零。

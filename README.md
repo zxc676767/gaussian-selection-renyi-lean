@@ -7,6 +7,14 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Slopes in the normalized entropy coordinate
+
+For $n\ge1$ followers of equal mass and $0<h<\log 2$, the [chart](Run18TraceChartExact.lean) recovers the law from its entropy. The common scaled mass is strictly increasing in $h$ and tends to $m/n$ when $M\to m>0$ and $u=\alpha-1\downarrow0$.
+
+For two strictly ordered entropy paths at the same order, both with $M\to m>0$, the [secant of the centered branch with respect to $M$](Run18TraceChartResult.lean) tends to $c\log^2(m/n)$. The [exact ratio](Run18TraceChartRatio.lean) cancels the mass increment before the limit, allowing arbitrarily short secants. The claim is about the centered value at two entropy inputs.
+
+[10 theorems](TraceChart18.tsv) · [audit](TraceChart18Audit.lean). Run `lake build TraceChart18` and `lake env lean TraceChart18Audit.lean`.
+
 ## Secants of the exact centered Gaussian width
 
 Fix a positive follower count. For every pair of strictly ordered mass parameters tending to the same $v>0$ as $u=\alpha-1\downarrow0$, the [secant slope of the centered width per follower](Run18TraceTransferResult.lean) converges to $c(\log v)^2$. This holds even when the gap shrinks faster than the error of the binary approximation.
