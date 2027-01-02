@@ -1,5 +1,11 @@
 # Lean 形式化进度
 
+## 同一支撑数的两种端点形状只在有限个熵值处并列
+
+对每个固定的 α > 1 和大于 2 的支撑数，[两种端点成本](Run18SameBranchResult.lean)在各自定义域的公共开区间内只有有限个交点。均匀端点处的解析匹配排除交点聚集。二点分布的两种写法只差一个排列。
+
+[6 条定理](SameBranch18.tsv) · [公理审计](SameBranch18Audit.lean)。运行 `lake build SameBranch18` 和 `lake env lean SameBranch18Audit.lean`。
+
 ## 严格极小点两侧的解析匹配
 
 [匹配映射](Run18MergerResult.lean)把充分小的正数送到与其相反数等高的正数。通过分解解析函数并反演导数非零的坐标，证明也覆盖二阶导数为零的情形。

@@ -1,0 +1,7 @@
+declaration	module	line	axioms
+Selection.samebranch18_finite	Run18SameBranchFinite.lean	13	Classical.choice, Quot.sound, propext
+Selection.samebranch18_levels	Run18SameBranchResult.lean	27	Classical.choice, Quot.sound, propext
+Selection.samebranch18_match	Run18SameBranchMatch.lean	15	Classical.choice, Quot.sound, propext
+Selection.samebranch18_open	Run18SameBranchOpen.lean	17	Classical.choice, Quot.sound, propext
+Selection.samebranch18_result	Run18SameBranchResult.lean	15	Classical.choice, Quot.sound, propext
+Selection.samebranch18_tail	Run18SameBranchOpen.lean	27	Classical.choice, Quot.sound, propext

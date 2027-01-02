@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Finitely many ties for the two shapes at one size
+
+For every fixed order above one and every size larger than two, [the two endpoint costs](Run18SameBranchResult.lean) agree at only finitely many levels in their common open cell. Analytic matching excludes accumulation at the uniform limit. At size two the two descriptions are permutations.
+
+[6 theorems](SameBranch18.tsv) · [audit](SameBranch18Audit.lean). Run `lake build SameBranch18` and `lake env lean SameBranch18Audit.lean`.
+
 ## Analytic matching at a strict minimum
 
 [The matching map](Run18MergerResult.lean) takes small positive arguments to positive arguments of the same height as their negatives. Factoring the analytic germ and inverting a regular coordinate also covers a vanishing second derivative.
