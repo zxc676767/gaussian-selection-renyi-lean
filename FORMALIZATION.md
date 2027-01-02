@@ -1,5 +1,17 @@
 # Lean 形式化进度
 
+## 任意维数中的有界最优支撑数集合
+
+固定支撑上限 $D\ge2$。当阶数增量充分小时，[同一张严格递增的表](Run18RateWindowTable.lean)使用每对相邻支撑数在最小可用维数中的共存点。充分小的范围可依赖 $D$。
+
+对任意 $N\ge D$ 及任意 $h>0$，[不超过 D 的全部最小值支撑数](Run18RateWindowResult.lean)要么为空，要么恰为
+
+$$ \{2+\#\{i:H_i<h\},\;2+\#\{i:H_i\le h\}\}. $$
+
+表中有 $D-2$ 项。定理允许更大的最优支撑数，也允许截断集合为空。
+
+[5 条定理](RateWindow18.tsv) · [公理审计](RateWindow18Audit.lean)。运行 `lake build RateWindow18` 和 `lake env lean RateWindow18Audit.lean`。
+
 ## 保留同一个共存点的维数范围
 
 固定相邻支撑数 $r+1,r+2$，$r\ge1$。当阶数增量充分小时，[范围定理](Run18RateRangeResult.lean)给出两种可能。要么所有 $N\ge r+2$ 都在同一熵值保留共存，要么恰好 $r+2\le N\le N_*$ 的维数保留共存。

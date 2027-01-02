@@ -1,0 +1,6 @@
+declaration	module	line	axioms
+Selection.ratewindow18_equal	Run18RateWindowTable.lean	19	Classical.choice, Quot.sound, propext
+Selection.ratewindow18_high	Run18RateWindowHigh.lean	23	Classical.choice, Quot.sound, propext
+Selection.ratewindow18_result	Run18RateWindowResult.lean	17	Classical.choice, Quot.sound, propext
+Selection.ratewindow18_size	Run18RateWindowHigh.lean	35	Classical.choice, Quot.sound, propext
+Selection.ratewindow18_table	Run18RateWindowTable.lean	29	Classical.choice, Quot.sound, propext
