@@ -2405,3 +2405,11 @@ roots = [
   "Run18OrderScanCode", "Run18OrderScanPrefix", "Run18OrderScanBest", "Run18OrderScanResult", "Run18OrderFinalArea",
   "Run18OrderFinalScan", "Run18OrderFinalResult", "OrderFinal18Audit"
 ]
+
+[[lean_lib]]
+name = "PhaseLimit18"
+roots = [
+  "Run18PhaseLowRate", "Run18PhaseLowLarge", "Run18PhaseLowScores", "Run18PhaseLowSmall", "Run18PhaseLowResult",
+  "Run18PhaseSlopeMinor", "Run18PhaseSlopePath", "Run18PhaseSlopeResult", "Run18PhaseLimitTheta", "Run18PhaseLimitHigh",
+  "Run18PhaseLimitLow", "Run18PhaseLimitResult", "PhaseLimit18Audit"
+]

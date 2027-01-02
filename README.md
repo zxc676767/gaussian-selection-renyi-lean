@@ -7,6 +7,12 @@
 
 **Correction to Theorem 198.** The estimate marked on p. 355 fails arithmetically. Pages 417–418 replace it, and pp. 419–421 give a second calculation. The [replay package](three-label-replay.zip) checks the two computations externally and the resulting integer comparisons in Lean. That archive documents the older calculation. The separate grid with verified numerical and analytic bounds establishes Theorem 180 under the stronger local minimum hypothesis. [Theorem 198](Diagonal17Conclusion.lean) now follows from a separate diagonal grid and real error proof.
 
+## Theorem 24 in progress · unrounded improper phase count
+
+For every admissible row, [the phase integral from a positive endpoint to one, minus one](Run18PhaseLimitResult.lean), tends to the number of distinct interior stationary angles as the endpoint decreases to zero. In the low-entropy and anchor cases [the logarithmic derivative is at least 1/(3u)](Run18PhaseSlopeResult.lean) on an explicit interval. This proves the improper limit. Absolute convergence at a singular endpoint and the full weighted formula remain separate questions.
+
+[18 theorems](PhaseLimit18.tsv) · [audit](PhaseLimit18Audit.lean). Run `lake build PhaseLimit18` and `lake env lean PhaseLimit18Audit.lean`.
+
 ## Theorem 183 · an all-dimensional integer test
 
 [The combined theorem](Run18OrderFinalResult.lean) proves the interval criterion, including empty data and edge minimizers, the maximum direct drop over all orders, its indicator sum and the bisection bound using the actual iterated integrals. For `1 ≤ D ≤ n−2`, the [pair scan](Run18OrderScanResult.lean) takes exactly `n−D−1` additions and `2(n−D−2)` comparisons after the input costs are available. The theorem counts exact operations. Evaluation of an integral and exact comparison of real numbers may themselves be expensive.
